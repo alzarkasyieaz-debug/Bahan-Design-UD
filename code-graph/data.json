@@ -1,0 +1,732 @@
+{
+ "nodes": [
+  {
+   "id": "src_Root_tsx",
+   "label": "Root.tsx",
+   "file": "src/Root.tsx",
+   "layer": 1,
+   "in": 2,
+   "out": 2
+  },
+  {
+   "id": "src_Video_tsx",
+   "label": "Video.tsx",
+   "file": "src/Video.tsx",
+   "layer": 1,
+   "in": 1,
+   "out": 31
+  },
+  {
+   "id": "src_components_Figure_tsx",
+   "label": "Figure.tsx",
+   "file": "src/components/Figure.tsx",
+   "layer": 3,
+   "in": 20,
+   "out": 0
+  },
+  {
+   "id": "src_components_Pattern_tsx",
+   "label": "Pattern.tsx",
+   "file": "src/components/Pattern.tsx",
+   "layer": 3,
+   "in": 2,
+   "out": 0
+  },
+  {
+   "id": "src_components_Props_tsx",
+   "label": "Props.tsx",
+   "file": "src/components/Props.tsx",
+   "layer": 3,
+   "in": 18,
+   "out": 0
+  },
+  {
+   "id": "src_components_Typography_tsx",
+   "label": "Typography.tsx",
+   "file": "src/components/Typography.tsx",
+   "layer": 3,
+   "in": 5,
+   "out": 5
+  },
+  {
+   "id": "src_components_core_tsx",
+   "label": "core.tsx",
+   "file": "src/components/core.tsx",
+   "layer": 0,
+   "in": 28,
+   "out": 1
+  },
+  {
+   "id": "src_data_script_ts",
+   "label": "script.ts",
+   "file": "src/data/script.ts",
+   "layer": 4,
+   "in": 8,
+   "out": 0
+  },
+  {
+   "id": "src_data_vo-manifest_json",
+   "label": "vo-manifest.json",
+   "file": "src/data/vo-manifest.json",
+   "layer": 4,
+   "in": 2,
+   "out": 0
+  },
+  {
+   "id": "src_index_ts",
+   "label": "index.ts",
+   "file": "src/index.ts",
+   "layer": 1,
+   "in": 0,
+   "out": 2
+  },
+  {
+   "id": "src_scenes_Scene01_tsx",
+   "label": "Scene01.tsx",
+   "file": "src/scenes/Scene01.tsx",
+   "layer": 2,
+   "in": 2,
+   "out": 6
+  },
+  {
+   "id": "src_scenes_Scene02_tsx",
+   "label": "Scene02.tsx",
+   "file": "src/scenes/Scene02.tsx",
+   "layer": 2,
+   "in": 2,
+   "out": 6
+  },
+  {
+   "id": "src_scenes_Scene03_tsx",
+   "label": "Scene03.tsx",
+   "file": "src/scenes/Scene03.tsx",
+   "layer": 2,
+   "in": 2,
+   "out": 6
+  },
+  {
+   "id": "src_scenes_Scene04_tsx",
+   "label": "Scene04.tsx",
+   "file": "src/scenes/Scene04.tsx",
+   "layer": 2,
+   "in": 2,
+   "out": 6
+  },
+  {
+   "id": "src_scenes_Scene05_tsx",
+   "label": "Scene05.tsx",
+   "file": "src/scenes/Scene05.tsx",
+   "layer": 2,
+   "in": 2,
+   "out": 2
+  },
+  {
+   "id": "src_scenes_Scene06_tsx",
+   "label": "Scene06.tsx",
+   "file": "src/scenes/Scene06.tsx",
+   "layer": 2,
+   "in": 2,
+   "out": 6
+  },
+  {
+   "id": "src_scenes_Scene07_tsx",
+   "label": "Scene07.tsx",
+   "file": "src/scenes/Scene07.tsx",
+   "layer": 2,
+   "in": 2,
+   "out": 6
+  },
+  {
+   "id": "src_scenes_Scene08_tsx",
+   "label": "Scene08.tsx",
+   "file": "src/scenes/Scene08.tsx",
+   "layer": 2,
+   "in": 2,
+   "out": 4
+  },
+  {
+   "id": "src_scenes_Scene09_tsx",
+   "label": "Scene09.tsx",
+   "file": "src/scenes/Scene09.tsx",
+   "layer": 2,
+   "in": 2,
+   "out": 8
+  },
+  {
+   "id": "src_scenes_Scene10_tsx",
+   "label": "Scene10.tsx",
+   "file": "src/scenes/Scene10.tsx",
+   "layer": 2,
+   "in": 2,
+   "out": 9
+  },
+  {
+   "id": "src_scenes_Scene11_tsx",
+   "label": "Scene11.tsx",
+   "file": "src/scenes/Scene11.tsx",
+   "layer": 2,
+   "in": 2,
+   "out": 2
+  },
+  {
+   "id": "src_scenes_Scene12_tsx",
+   "label": "Scene12.tsx",
+   "file": "src/scenes/Scene12.tsx",
+   "layer": 2,
+   "in": 2,
+   "out": 8
+  }
+ ],
+ "edges": [
+  {
+   "s": "src_Root_tsx",
+   "t": "src_Video_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_Root_tsx",
+   "t": "src_data_script_ts",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_components_Typography_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_components_Typography_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_components_core_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_components_core_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_data_script_ts",
+   "r": "calls"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_data_script_ts",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_data_vo-manifest_json",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene01_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene01_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene02_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene02_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene03_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene03_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene04_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene04_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene05_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene05_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene06_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene06_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene07_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene07_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene08_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene08_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene09_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene09_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene10_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene10_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene11_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene11_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene12_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_Video_tsx",
+   "t": "src_scenes_Scene12_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_components_Typography_tsx",
+   "t": "src_components_core_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_components_Typography_tsx",
+   "t": "src_components_core_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_components_Typography_tsx",
+   "t": "src_data_script_ts",
+   "r": "calls"
+  },
+  {
+   "s": "src_components_Typography_tsx",
+   "t": "src_data_script_ts",
+   "r": "imports"
+  },
+  {
+   "s": "src_components_Typography_tsx",
+   "t": "src_data_vo-manifest_json",
+   "r": "imports"
+  },
+  {
+   "s": "src_components_core_tsx",
+   "t": "src_data_script_ts",
+   "r": "imports"
+  },
+  {
+   "s": "src_index_ts",
+   "t": "src_Root_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_index_ts",
+   "t": "src_Root_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene01_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene01_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene01_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene01_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene01_tsx",
+   "t": "src_components_core_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene01_tsx",
+   "t": "src_components_core_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene02_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene02_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene02_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene02_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene02_tsx",
+   "t": "src_components_core_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene02_tsx",
+   "t": "src_components_core_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene03_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene03_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene03_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene03_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene03_tsx",
+   "t": "src_components_core_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene03_tsx",
+   "t": "src_components_core_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene04_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene04_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene04_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene04_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene04_tsx",
+   "t": "src_components_core_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene04_tsx",
+   "t": "src_components_core_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene05_tsx",
+   "t": "src_components_core_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene05_tsx",
+   "t": "src_components_core_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene06_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene06_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene06_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene06_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene06_tsx",
+   "t": "src_components_core_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene06_tsx",
+   "t": "src_components_core_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene07_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene07_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene07_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene07_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene07_tsx",
+   "t": "src_components_core_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene07_tsx",
+   "t": "src_components_core_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene08_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene08_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene08_tsx",
+   "t": "src_components_core_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene08_tsx",
+   "t": "src_components_core_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene09_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene09_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene09_tsx",
+   "t": "src_components_Pattern_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene09_tsx",
+   "t": "src_components_Pattern_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene09_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene09_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene09_tsx",
+   "t": "src_components_core_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene09_tsx",
+   "t": "src_components_core_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene10_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene10_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene10_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene10_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene10_tsx",
+   "t": "src_components_Typography_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene10_tsx",
+   "t": "src_components_Typography_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene10_tsx",
+   "t": "src_components_core_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene10_tsx",
+   "t": "src_components_core_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene10_tsx",
+   "t": "src_data_script_ts",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene11_tsx",
+   "t": "src_components_core_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene11_tsx",
+   "t": "src_components_core_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene12_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene12_tsx",
+   "t": "src_components_Figure_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene12_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene12_tsx",
+   "t": "src_components_Props_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene12_tsx",
+   "t": "src_components_Typography_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene12_tsx",
+   "t": "src_components_core_tsx",
+   "r": "calls"
+  },
+  {
+   "s": "src_scenes_Scene12_tsx",
+   "t": "src_components_core_tsx",
+   "r": "imports"
+  },
+  {
+   "s": "src_scenes_Scene12_tsx",
+   "t": "src_data_script_ts",
+   "r": "imports"
+  }
+ ]
+}

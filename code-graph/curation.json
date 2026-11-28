@@ -1,0 +1,199 @@
+{
+  "_meta": {
+    "curated_against_commit": "e428436",
+    "why_criterion": "Kesan jika rosak (dipilih pengguna)",
+    "fields": "character, what, why, ux, when, if_broken, gotcha, issue"
+  },
+  "src/index.ts": {
+    "character": "Titik masuk Remotion (entry point) — fail 4 baris, tiada logik",
+    "what": "Memanggil registerRoot(RemotionRoot). Inilah fail yang dibaca oleh `remotion studio` dan `remotion render` untuk mencari senarai komposisi.",
+    "why": "Tanpa fail ini, Remotion tidak menjumpai sebarang komposisi: `npm run render` gagal dengan ralat 'KekayaanSebenar' tidak wujud, dan tiada MP4 dihasilkan.",
+    "ux": "Tidak kelihatan dalam video.",
+    "when": "Dijalankan sekali apabila Remotion memulakan bundle (studio atau render), sebelum mana-mana frame dilukis.",
+    "if_broken": "Render tidak bermula langsung.",
+    "gotcha": "Pengekstrak AST tidak mengeluarkan sebarang simbol untuk fail ini; satu-satunya garis (index.ts → Root.tsx) disahkan dengan membaca import literal `from './Root'` dalam fail."
+  },
+  "src/Root.tsx": {
+    "character": "Pendaftar komposisi Remotion + pemuat fon (kesan sampingan peringkat modul)",
+    "what": "Mendaftar satu Composition 'KekayaanSebenar' (1080×1920, FPS dan TOTAL_FRAMES dari script.ts). Pada peringkat modul, memuatkan 5 fail fon tempatan (Bebas Neue, Inter 400/600/700, Playfair Display Italic) dan menahan render dengan delayRender sehingga semuanya siap.",
+    "why": "Jika delayRender/continueRender ini rosak, frame awal akan dirender dengan fon sandaran sistem — tajuk Bebas Neue dan subtitle Inter akan kelihatan seperti Arial, dan boleh berbeza antara frame. Jika saiz/fps di sini salah, keseluruhan video tersalah nisbah atau tempoh.",
+    "ux": "Penonton melihat tipografi yang konsisten dari frame pertama; format menegak 9:16 untuk Reels/TikTok.",
+    "when": "Fon dimuat sebaik modul diimport (sebelum frame 0). Render menunggu continueRender sebelum melukis apa-apa.",
+    "if_broken": "Fon salah, atau render tergantung jika salah satu fail .woff2 tiada (Promise tidak pernah selesai → delayRender timeout).",
+    "gotcha": "Promise.all tiada .catch: jika satu fail fon hilang dari public/fonts, continueRender tidak dipanggil dan render gagal selepas timeout delayRender (lalai 30 s), bukan dengan mesej jelas."
+  },
+  "src/Video.tsx": {
+    "character": "Komponen komposisi utama (React FC yang dirender setiap frame oleh Remotion)",
+    "what": "Menyusun 12 babak sebagai <Sequence> 300 frame setiap satu dengan pertindihan XFADE=18 frame untuk cross-dissolve; membungkus setiap babak dengan SceneCtx (offset & indeks), ColorGrade ikut warmthOf(i), SceneTitle dan Subtitles. Menambah Vignette & FilmGrain global, fade in/out keseluruhan, dan tiga lapisan audio: muzik (dengan ducking), ambien, dan VO setiap babak jika ada dalam vo-manifest.",
+    "why": "Ini satu-satunya tempat yang menentukan BILA setiap babak muncul. Jika matematik `from`/`durationInFrames` di sini salah, babak akan bertindih, ada jurang hitam, atau subtitle tidak selari dengan babak. Jika SceneCtx tidak dibekalkan, useT() dalam semua babak akan kira masa salah sebanyak 18 frame.",
+    "ux": "Peralihan lembut 0.6 s antara babak, warna beransur biru → emas, tajuk dan subtitle muncul setiap babak, grain lebih kuat di babak 7 & 10 (nostalgia).",
+    "when": "Dirender pada setiap frame 0–3599. sceneIdx = floor(frame/300) mengawal FilmGrain; setiap Sequence aktif dari i*300−18 hingga (i+1)*300+18.",
+    "if_broken": "Babak hilang/bertindih, audio tiada, atau seluruh video hitam (fadeIn*fadeOut).",
+    "gotcha": "Babak 10 dan 12 sengaja TIDAK diberi SceneTitle di sini — Scene10 lukis tajuknya sendiri (lewat, 4.7 s) dan Scene12 ada teks penutup sendiri. Jangan 'betulkan' syarat `scene.id !== 12 && scene.id !== 10`.\nmusicVolume() hanya ducking jika ada VO; dengan vo-manifest kosong sekarang, muzik kekal 0.9 sepanjang video.\nDUPLIKASI: jenis `Manifest` dan cast `voManifest as Manifest` ditulis semula dalam Typography.tsx. Jika format manifest berubah, kedua-dua tempat perlu dikemas kini.",
+    "issue": "duplicate"
+  },
+  "src/data/script.ts": {
+    "character": "Modul data + fungsi tulen (tiada React, tiada state)",
+    "what": "Pemalar masa (FPS 30, 10 s sebabak, 3600 frame, tetingkap VO 0.6–9.4 s), senarai SCENES (12 babak: label, nombor 01–08, tajuk, teks VO penuh, chunk subtitle, kata kunci emas), dan timeChunks() yang mengagihkan masa setiap chunk subtitle ikut bilangan aksara + jeda selepas tanda baca (… 0.7 s, . ? 0.45 s, , 0.25 s). Jika timing.json sebenar wujud dan bilangan chunk sepadan, ia digunakan terus.",
+    "why": "Semua teks yang dibaca penonton datang dari sini. Jika SCENE_FRAMES/TOTAL_FRAMES diubah tanpa mengemas kini Video.tsx (yang andaikan 12 babak × 10 s melalui `Math.min(11, …)` dan `sec / 10`), babak dan ducking muzik akan tersasar. Jika timeChunks rosak, subtitle muncul pada masa salah atau tidak muncul.",
+    "ux": "Subtitle 2 baris yang muncul satu chunk pada satu masa, dengan 'nafas' selepas ayat penting.",
+    "when": "SCENES dibaca setiap frame oleh Video.tsx, Typography (Subtitles) dan Scene10/12. timeChunks dipanggil setiap frame oleh Subtitles dan musicVolume.",
+    "if_broken": "Teks salah, subtitle tidak selari, atau tempoh video berubah.",
+    "gotcha": "Kata kunci mesti ditulis dalam huruf kecil; tanda baca dibuang oleh norm() dalam Typography, jadi 'disayangi.' dan 'disayangi' sama sahaja.\nOverride timing hanya dipakai jika panjangnya SAMA dengan bilangan chunk — jika tidak, ia diabaikan secara senyap.\nSCENE_SECONDS dan TimedChunk dieksport tetapi tidak diimport di luar fail ini (tidak berbahaya)."
+  },
+  "src/data/vo-manifest.json": {
+    "character": "Fail data yang DIJANA (jangan sunting manual) oleh `npm run vo:scan`",
+    "what": "Peta { files: {nombor babak → laluan audio VO}, timing: {nombor babak → [[mula, tamat], …]} }. Dijana oleh scripts/scan-vo.mjs daripada public/audio/vo/babak-01…12.(wav|mp3|m4a|aac) dan timing.json.",
+    "why": "Inilah suis yang menentukan sama ada video ada suara latar. Sekarang ia KOSONG ({files:{}, timing:{}}) dan folder public/audio/vo tidak wujud — jadi MP4 yang dirender tiada voice-over, subtitle guna masa anggaran, dan muzik tidak pernah diperlahankan.",
+    "ux": "Kosong → penonton dengar muzik + ambien sahaja dan baca subtitle; tiada suara.",
+    "when": "Diimport sekali semasa bundle oleh Video.tsx dan Typography.tsx; dijana semula setiap kali `npm run studio` atau `npm run render` (kedua-duanya jalankan vo:scan dahulu).",
+    "if_broken": "JSON rosak → bundle gagal. Laluan salah → Audio gagal dimuat semasa render.",
+    "gotcha": "Kerana render sentiasa jalankan vo:scan dahulu, sebarang suntingan manual akan ditimpa. Untuk tambah VO: letak fail babak-NN.wav dalam public/audio/vo/ dan render semula."
+  },
+  "src/components/core.tsx": {
+    "character": "Pustaka utiliti + komponen visual dikongsi (kumpulan 0: dipakai hampir semua babak)",
+    "what": "Tiga bahagian: (1) Masa babak — SceneCtx dan useT() yang memberi saat relatif kepada permulaan babak (tolak offset cross-dissolve), tw() = interpolate + clamp + easing sinematik; (2) Palet — warmthOf(i) lengkung biru→emas 0..1 dan palette(w) 12 warna langit/siluet/dalaman; (3) Kamera & kesan — Layer (parallax 2.5D ikut depth), Stage (kanvas SVG 1080×1920), Sky, SunGlow, LightRays, Bokeh, Particles, FilmGrain, Vignette, LensFlare, ColorGrade, Bloom.",
+    "why": "Hampir setiap animasi dalam 12 babak bergantung pada useT(). Jika offset dalam useT salah, semua pemasaan (rack focus, berjalan, tajuk) tersasar serentak. Jika warmthOf/palette diubah, perubahan warna emosi biru→emas yang menjadi tulang belakang cerita akan hilang untuk keseluruhan video.",
+    "ux": "Rasa 'sinematik' video: kedalaman parallax, cahaya, partikel, grain dan peralihan warna yang beransur hangat.",
+    "when": "Komponen dan hook dipanggil setiap frame oleh setiap babak. FilmGrain menukar corak setiap 2 frame (seed = floor(frame/2) % 50).",
+    "if_broken": "Semua babak terjejas sekaligus — ini fail dengan impak terbesar.",
+    "gotcha": "Komen baris 6 menyebut '15 frame lebih awal' tetapi XFADE sebenar dalam Video.tsx ialah 18 frame. Percaya kod, bukan komen.\nuseT() boleh pulangkan nilai NEGATIF semasa peralihan masuk — babak menggunakan Math.max(0, t) di tempat yang perlu.\nSemua rawak guna random(seed) Remotion supaya setiap frame deterministik; jangan tukar kepada Math.random() (partikel akan berkelip antara frame).\nKOD MATI: Bloom dan useSceneIndex dieksport tetapi tiada pengguna dalam projek (Scene05 buat bloom sendiri secara manual).",
+    "issue": "dead"
+  },
+  "src/components/Figure.tsx": {
+    "character": "Komponen SVG parametrik + fungsi pose tulen (tiada state)",
+    "what": "Melukis figura siluet (man/woman/boy/girl) daripada sudut sendi dalam objek Pose: torso berkontur (profil Catmull-Rom), kepala, tudung & jubah untuk wanita, kopiah pilihan, rim light, dan objek di tangan. POSES = 17 pose siap (stand, sit, sitCup, sitDoa, kneelDoa, hug, shake, armsOpen …). lerpPose() mencampur dua pose, walkPose()/runPose() menjana kitaran berjalan/berlari daripada fasa.",
+    "why": "Semua manusia dalam video dilukis oleh fail ini (10 daripada 12 babak). Jika ia rosak, babak hanya tinggal latar tanpa watak. Kerana pose adalah nombor, animasi seperti 'berjalan kemudian berhenti menarik nafas' (babak 2) hanyalah lerpPose antara dua pose — mengubah satu pose dalam POSES mengubah setiap babak yang menggunakannya.",
+    "ux": "Watak siluet backlit yang bergerak lancar — berjalan, berdoa, memeluk, bersalaman.",
+    "when": "Dipanggil setiap frame; pose dikira semula setiap frame daripada t.",
+    "if_broken": "Watak hilang atau anggota badan terpusing pelik.",
+    "gotcha": "Konvensyen sudut: 0 = ke bawah, 90 = ke hadapan, 180 = ke atas. 'l' = anggota sebelah JAUH, 'r' = sebelah DEKAT (dilukis di atas torso).\nKedudukan y = paras lantai; figura dianjak ke atas ikut titik terendah kaki/lutut, jadi pose duduk/melutut tetap 'mendarat' di lantai.\nKanak-kanak diskala 0.64 dan wanita 0.93 secara automatik — jangan tambah skala manual dua kali."
+  },
+  "src/components/Props.tsx": {
+    "character": "Koleksi komponen SVG latar tanpa state",
+    "what": "Prop yang dikongsi antara babak: Hills (bukit rawak deterministik), Tree (pokok bulat berkelompok), Plant (tumbuhan pasu), PhotoFrame (bingkai dengan gambar sebenar dari public/img + kilauan kaca), Steam (wap cawan beranimasi ikut t), Cup, Sejadah (corak geometri tanpa imej makhluk), archPath (laluan SVG gerbang gaya mihrab).",
+    "why": "Membolehkan latar konsisten antara babak tanpa menyalin SVG. Jika PhotoFrame rosak, gambar keluarga sebenar hilang dari babak 1 dan montaj kenangan babak 10. Jika archPath rosak, tingkap gerbang babak 9 dan 12 hilang.",
+    "ux": "Suasana rumah, taman dan surau — bukit, pokok, kopi berasap, sejadah, bingkai gambar.",
+    "when": "Dipanggil setiap frame oleh babak; Steam bergantung pada t yang dihantar oleh babak.",
+    "if_broken": "Latar kosong atau gambar keluarga tidak muncul.",
+    "gotcha": "PhotoFrame mentakrif gradient dengan id tetap \"glass\" — beberapa bingkai dalam satu frame (babak 10 ada 4) menghasilkan id SVG berulang. Ia berfungsi kerana definisinya sama, tetapi jika warna kaca dijadikan parameter, semua bingkai akan guna definisi pertama.\nPhotoFrame perlukan prop `id` unik untuk clipPath."
+  },
+  "src/components/Typography.tsx": {
+    "character": "Komponen teks kinetik + pemalar fon",
+    "what": "SceneTitle: lencana nombor bulat (01–08) yang berputar masuk, tajuk Bebas Neue muncul perkataan demi perkataan dengan blur/letter-spacing, garis emas, scrim gelap di atas, dan keluar pada 9.35 s. Subtitles: memilih chunk aktif daripada timeChunks(), memaparkan satu chunk dengan fade, dan menukar kata kunci kepada emas + 'pop' pada anggaran masa perkataan itu disebut. Juga mengeksport FONT_TITLE/BODY/SERIF.",
+    "why": "Ini satu-satunya cara mesej video sampai kepada penonton yang menonton tanpa bunyi. Jika Subtitles rosak, video jadi visual sahaja tanpa cerita — dan sekarang tiada VO, jadi subtitle ialah SATU-SATUNYA pembawa teks skrip.",
+    "ux": "Tajuk besar beranimasi di atas, subtitle putih di bawah dengan perkataan penting bertukar emas.",
+    "when": "Dirender setiap frame untuk setiap babak oleh Video.tsx (SceneTitle kecuali babak 10 & 12); Scene10 panggil SceneTitle sendiri dengan delay 4.7 s; Scene12 hanya guna pemalar fon.",
+    "if_broken": "Tiada tajuk atau subtitle; atau fon salah jika nama keluarga fon di sini tidak sepadan dengan Root.tsx.",
+    "gotcha": "Nama fon di sini ('Bebas Neue', 'Inter', 'Playfair Display') MESTI sama dengan nama `family` dalam loadFont di Root.tsx.\nnorm() buang semua aksara selain a-z dan '-', jadi kata kunci dengan huruf beraksen tidak akan sepadan.\nDUPLIKASI: jenis Manifest + cast voManifest diulang dari Video.tsx.",
+    "issue": "duplicate"
+  },
+  "src/components/Pattern.tsx": {
+    "character": "Komponen SVG hiasan tanpa state",
+    "what": "StarPattern: grid bintang 8 bucu (dua segi empat bertindih 45° + bulatan), baris berselang dianjak separuh, pada kelegapan rendah.",
+    "why": "Memberi identiti ruang solat pada babak 9 tanpa sebarang imej makhluk. Jika dibuang, dinding babak 9 menjadi rata dan suasana surau hilang; tiada babak lain terjejas.",
+    "ux": "Corak geometri Islamik yang samar di dinding semasa adegan berdoa.",
+    "when": "Hanya babak 9 (01:20–01:30), setiap frame.",
+    "if_broken": "Dinding kosong di babak 9 sahaja."
+  },
+  "src/scenes/Scene01.tsx": {
+    "character": "Komponen babak (React FC, 10 s, masa dari useT)",
+    "what": "Babak 1, hook emosi (00:00–00:10): lelaki di tingkap ketika matahari terbit memegang gambar, jam dinding berdetik (jarum saat 'tick' setiap saat), dolly-in, rack focus pada 3.2–5.2 s daripada bingkai gambar keluarga di latar depan kepada lelaki, partikel debu dan sinar cahaya.",
+    "why": "Ini 3 saat pertama yang menentukan sama ada penonton terus menonton. Jika rack focus atau dolly rosak, pembukaan menjadi statik dan kehilangan 'hook'.",
+    "ux": "Rasa sunyi pagi dan masa yang berlalu (jam), fokus beralih dari gambar keluarga kepada lelaki.",
+    "when": "Frame 0–318 (babak pertama tiada lead; tamat dengan pertindihan 18 frame).",
+    "if_broken": "Pembukaan video kosong/hitam.",
+    "gotcha": "Warmth dikira terus (0.08 + t*0.012), bukan warmthOf(0) — sengaja supaya warna menghangat dalam babak itu sendiri."
+  },
+  "src/scenes/Scene02.tsx": {
+    "character": "Komponen babak (React FC, 10 s)",
+    "what": "Babak 2, 01 Kesihatan (00:10–00:20): lelaki berjalan perlahan di taman (walkPose), berhenti pada 5.6–6.8 s dan bertukar ke pose 'breathe' dengan dada mengembang; denyutan cahaya (drop-shadow) 3.0–7.4 s; daun gugur dua lapisan kedalaman; lens flare.",
+    "why": "Visualkan 'nikmat sihat'. Jika peralihan walk→breathe rosak, lelaki terus berjalan keluar skrin atau tersentak.",
+    "ux": "Tenang, slow motion, nafas segar, cahaya berdenyut seperti degupan jantung.",
+    "when": "Frame 282–618.",
+    "if_broken": "Babak 2 kosong.",
+    "gotcha": "Komen mengatakan degupan 'selari dengan audio 3.0 s – 7.2 s' — jika muzik/ambien dijana semula (generate_audio.py), semak semula penyelarasan ini secara manual."
+  },
+  "src/scenes/Scene03.tsx": {
+    "character": "Komponen babak (React FC, 10 s)",
+    "what": "Babak 3, 02 Hati tenang (00:20–00:30): beranda pada hari hujan, dua lapisan hujan (dekat & jauh), titisan dari cucur atap, lelaki duduk menghirup kopi pada 3.4–6.4 s (lerpPose sitCup), wap dari cawan di meja dan di tangan.",
+    "why": "Visualkan 'hati yang tenang'. Satu-satunya babak hujan; jika komponen Rain tempatan rosak, babak hilang suasana redup yang membezakannya.",
+    "ux": "Redup, sejuk, damai — bunyi hujan (ambien) dan kopi panas.",
+    "when": "Frame 582–918.",
+    "if_broken": "Babak 3 kosong."
+  },
+  "src/scenes/Scene04.tsx": {
+    "character": "Komponen babak (React FC, 10 s)",
+    "what": "Babak 4, 03 Rezeki berkat (00:30–00:40): keluarga empat orang di meja sarapan; semua berdoa makan 0–4 s, kemudian ayah menghulurkan mangkuk pada 5.2–7.2 s; kamera orbit sisi + zoom ke tangan; wap dari tiga hidangan.",
+    "why": "Visualkan 'rezeki yang cukup dan berkat'. Jika urutan doa → hulur rosak, mesej 'bersyukur sebelum makan' hilang.",
+    "ux": "Hangat, sederhana, kekeluargaan.",
+    "when": "Frame 882–1218.",
+    "if_broken": "Babak 4 kosong.",
+    "gotcha": "Pose anak perempuan menggunakan Math.max(doa, 0) — doa sentiasa 0..1, jadi Math.max tiada kesan (tidak berbahaya)."
+  },
+  "src/scenes/Scene05.tsx": {
+    "character": "Komponen babak berasaskan foto (React FC, 10 s)",
+    "what": "Babak 5, 04 Keluarga (00:40–00:50): gambar keluarga sebenar public/img/keluarga-tengah.jpg dalam tiga lapisan — latar kabur untuk mengisi ruang atas, foto utama dengan dolly-in + rack focus (blur 10→0 dalam 1.8 s), dan lapisan bloom manual. Foto dianjak 250 px ke bawah dengan mask supaya wajah tidak dilindungi tajuk dan subtitle.",
+    "why": "Babak ini membawa inspirasi utama projek (infografik keluarga). Jika imej tiada di public/img, Remotion gagal memuat <Img> dan render terhenti.",
+    "ux": "Gambar keluarga sebenar muncul jelas perlahan-lahan dengan cahaya hangat.",
+    "when": "Frame 1182–1518.",
+    "if_broken": "Render gagal (imej hilang) atau babak kosong.",
+    "gotcha": "Corak 3 lapisan foto + mask + anjakan 250 px yang sama diulang dalam Scene11 dengan nilai berbeza — ubah dengan sedar bahawa kedua-dua babak perlu nampak sepadan."
+  },
+  "src/scenes/Scene06.tsx": {
+    "character": "Komponen babak (React FC, 10 s)",
+    "what": "Babak 6, 05 Anak-anak (00:50–01:00): anak lelaki dan perempuan berlari/melompat bebas di halaman (runPose + hop), ayah memerhati; pada 5.2–6.6 s ayah melutut membuka tangan, anak-anak meluru kepadanya (5.4–7.2 s) dan berpelukan (7.0–7.8 s). Cahaya senja dari belakang (backlit), rumput bergoyang.",
+    "why": "Visualkan 'anak-anak yang sihat'. Ini babak dengan koreografi paling banyak; jika masa rush/hug tidak selari, anak-anak akan berhenti jauh dari ayah atau memeluk ruang kosong.",
+    "ux": "Riang kemudian mengharukan — pelukan ayah.",
+    "when": "Frame 1482–1818.",
+    "if_broken": "Babak 6 kosong."
+  },
+  "src/scenes/Scene07.tsx": {
+    "character": "Komponen babak dua bahagian (React FC, 10 s)",
+    "what": "Babak 7, 06 Sahabat (01:00–01:10): Bahagian 1 (0–5.6 s) dua sahabat berjalan bertemu dan bersalaman (POSES.shake, goyangan tangan); Bahagian 2 cross-dissolve 4.6–5.6 s kepada mereka duduk berbual sambil minum kopi di kedai dengan lampu gantung bergoyang dan bokeh jalan di tingkap.",
+    "why": "Visualkan 'sahabat yang ikhlas'. Jika nilai `seated` rosak, kedua-dua bahagian akan bertindih atau satu bahagian tidak pernah muncul.",
+    "ux": "Nostalgia; Video.tsx menggandakan film grain (0.12) pada babak ini.",
+    "when": "Frame 1782–2118."
+  },
+  "src/scenes/Scene08.tsx": {
+    "character": "Komponen babak (React FC, 10 s)",
+    "what": "Babak 8, 07 Bebas hutang (01:10–01:20): lelaki di meja menutup buku kewangan (2.9–3.45 s), pose bertukar ke 'relief'; 26 simbol beban (RM, %, −, !, $) berputar lalu larut naik menjadi cahaya emas (3.6–7.5 s); bilik menjadi terang; rack focus 6–8 s ke keluarga di pintu.",
+    "why": "Visualkan 'hidup tanpa beban hutang'. Jika `dissolve` rosak, simbol hutang kekal di skrin dan mesej menjadi sebaliknya.",
+    "ux": "Rasa lega — beban hilang, cahaya masuk, keluarga menanti.",
+    "when": "Frame 2082–2418.",
+    "gotcha": "Komen mengatakan bunyi buku ditutup pada 3.4 s — jika audio dijana semula, semak penyelarasan."
+  },
+  "src/scenes/Scene09.tsx": {
+    "character": "Komponen babak (React FC, 10 s)",
+    "what": "Babak 9, 08 Dekat dengan Allah (01:20–01:30): lelaki berkopiah melutut di sejadah, berzikir (kneelRest) kemudian mengangkat tangan berdoa (kneelDoa, 3.6–5.0 s); tingkap gerbang mihrab dengan langit Subuh yang cerah beransur (dawn 0.4→1); corak bintang Islamik di dinding; kamera naik perlahan.",
+    "why": "Klimaks rohani video. Jika dawn atau LightRays rosak, babak kehilangan simbolisme 'cahaya'.",
+    "ux": "Khusyuk, sunyi, cahaya Subuh menyinari sejadah.",
+    "when": "Frame 2382–2718.",
+    "gotcha": "Prinsip yang dicatat dalam komen: tiada sebarang penggambaran zat Allah — hanya cahaya semula jadi. Kekalkan prinsip ini dalam sebarang perubahan."
+  },
+  "src/scenes/Scene10.tsx": {
+    "character": "Komponen babak dua bahagian + melukis tajuknya sendiri (React FC, 10 s)",
+    "what": "Babak 10, Muhasabah (01:30–01:40): Bahagian 1 montaj 4 gambar kenangan sebenar (memori-anak, memori-ayah, memori-ibu-anak, keluarga-tengah) dalam PhotoFrame bertona sepia yang muncul setiap 1 s dan kabur; Bahagian 2 (dari 4.6–5.6 s) lelaki merenung di hadapan cermin bujur dengan pantulan 'diri yang lalu' yang lebih terang & kabur. Memanggil SceneTitle sendiri dengan delay 4.7 s.",
+    "why": "Titik refleksi naratif. Tajuk sengaja ditangguh ke bahagian cermin supaya tidak menutup montaj gambar — itulah sebab Video.tsx tidak melukis tajuk untuk babak ini.",
+    "ux": "Kenangan yang pudar, kemudian renungan diri.",
+    "when": "Frame 2682–3018; Video.tsx menggandakan film grain di sini.",
+    "if_broken": "Render gagal jika mana-mana daripada 4 imej tiada di public/img.",
+    "gotcha": "Bergantung pada SCENES[9] (indeks, bukan id) — jika babak disusun semula dalam script.ts, tajuk yang salah akan muncul."
+  },
+  "src/scenes/Scene11.tsx": {
+    "character": "Komponen babak berasaskan foto (React FC, 10 s)",
+    "what": "Babak 11, Kesyukuran (01:40–01:50): foto keluarga yang sama seperti babak 5, bermula zoom rapat 1.55× pada tangan yang menggenggam (transformOrigin 72% 46%) kemudian pull-back ke 1.05×; gred golden hour berlapis (sepia, saturate, soft-light oren); partikel dan bokeh 'memuncak' (swell 5.5–9 s) bersama muzik.",
+    "why": "Puncak emosi sebelum penutup. Jika transformOrigin diubah, zoom awal tidak lagi tertumpu pada tangan dan maksud 'saling menggenggam' hilang.",
+    "ux": "Hangat keemasan, rasa syukur, cahaya bertambah.",
+    "when": "Frame 2982–3318.",
+    "gotcha": "Titik zoom 72% 46% ditala untuk keluarga-tengah.jpg sahaja; jika gambar diganti, tala semula."
+  },
+  "src/scenes/Scene12.tsx": {
+    "character": "Komponen babak dua bahagian + teks penutup sendiri (React FC, 10 s)",
+    "what": "Babak 12, Penutup (01:50–02:00): Bahagian 1 lelaki berdoa di sejadah di bawah gerbang bercahaya senja; 3.6–5.0 s cross-dissolve ke Bahagian 2: keluarga empat orang berjalan bersama menuju matahari senja (warmth penuh = 1). Teks penutup ditulis terus: tajuk perkataan demi perkataan dengan 'KETENANGAN' dan 'KEBERKATAN' berwarna emas, garis emas, ayat kecil Playfair italic dan #nasihatharini.",
+    "why": "Mesej terakhir dan CTA hashtag. Video.tsx tidak melukis SceneTitle di sini kerana babak ini ada susun atur teksnya sendiri; jika kedua-duanya dipaparkan, tajuk bertindih.",
+    "ux": "Penutup hangat; video fade ke hitam dalam 1.5 s terakhir (dikawal Video.tsx).",
+    "when": "Frame 3282–3599 (babak terakhir, tiada pertindihan keluar).",
+    "gotcha": "Perkataan emas dikesan dengan regex /KETENANGAN|KEBERKATAN/ pada tajuk — jika tajuk dalam script.ts diubah, kemas kini regex ini juga.\nBergantung pada SCENES[11] (indeks).\nmix('#ffd9a0', '#ffd9a0', 1) memulangkan warna yang sama — tidak berbahaya."
+  }
+}
