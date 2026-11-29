@@ -1,0 +1,46 @@
+{
+  "title": "BICARA PANTUN MELAYU",
+  "subtitle": "Warisan Bahasa, Cerminan Jiwa",
+  "closing": "Indah Bahasa, Tinggi Budi.",
+  "pantun": [
+    {
+      "id": 1,
+      "slug": "merpati",
+      "lines": [
+        "Terbang merpati di waktu senja,",
+        "Hinggap sebentar di pohon ara;",
+        "Rezeki bukan di tangan manusia,",
+        "Allah menentukan segala perkara."
+      ],
+      "emphasis": [["merpati", "senja"], ["pohon", "ara"], ["Rezeki", "manusia"], ["Allah", "segala", "perkara"]]
+    },
+    {
+      "id": 2,
+      "slug": "tempua",
+      "lines": [
+        "Burung tempua terbang ke hulu,",
+        "Mencari makan di pohon jati;",
+        "Andai manusia menutup pintu,",
+        "Pintu Allah luas menanti."
+      ],
+      "emphasis": [["tempua", "hulu"], ["pohon", "jati"], ["menutup", "pintu"], ["Pintu", "Allah", "luas", "menanti"]]
+    },
+    {
+      "id": 3,
+      "slug": "sena",
+      "lines": [
+        "Singgah berteduh di pohon sena,",
+        "Melihat indah cahaya mentari;",
+        "Usah gentar kehilangan manusia,",
+        "Allah tetap pemberi rezeki."
+      ],
+      "emphasis": [["berteduh", "sena"], ["cahaya", "mentari"], ["gentar", "kehilangan"], ["Allah", "pemberi", "rezeki"]]
+    }
+  ],
+  "timeline": {
+    "fps": 30,
+    "durationSec": 36,
+    "scenes": [0, 5, 11, 17, 23, 29, 36],
+    "textStart": { "lines": [5.7, 11.7, 17.6, 23.6], "closing": 32.4 }
+  }
+}
