@@ -211,7 +211,7 @@ const SceneView: React.FC<{ s: Scene }> = ({ s }) => {
                     <div style={{ width: s.items.length > 2 ? 250 : 300, height: 320, borderRadius: 22, background: on ? GOLD : 'rgba(255,255,255,0.06)', border: `3px solid ${on ? '#FFE08A' : 'rgba(216,180,106,0.4)'}`,
                       display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `rotateX(${(1 - p) * 80}deg)`, boxShadow: on ? '0 0 40px rgba(255,214,140,0.6)' : 'none',
                       fontFamily: FONT.display, fontSize: 230, color: on ? C.charcoal : 'rgba(216,180,106,0.5)' }}>{it.n}</div>
-                    <div style={{ fontFamily: FONT.sans, fontWeight: 900, fontSize: 46, letterSpacing: '0.06em', color: on ? C.goldLight : 'rgba(247,244,237,0.3)' }}>{it.t}</div>
+                    <div style={{ fontFamily: FONT.sans, fontWeight: 900, fontSize: Math.min(46, Math.floor(((s.items.length > 2 ? 250 : 300) + 20) / (it.t.length * 0.7))), letterSpacing: '0.04em', whiteSpace: 'nowrap', color: on ? C.goldLight : 'rgba(247,244,237,0.3)' }}>{it.t}</div>
                   </div>
                 );
               })}

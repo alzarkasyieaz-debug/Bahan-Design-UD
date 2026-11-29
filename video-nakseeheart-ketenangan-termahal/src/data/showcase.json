@@ -1,0 +1,237 @@
+{
+ "theme": "merah",
+ "_nota": "Style Nasihat V4 — lihat styles/nasihat-v4/STYLE.md.",
+ "face": {
+  "x": 520,
+  "y": 620
+ },
+ "zoom": [
+  1.0,
+  1.12
+ ],
+ "logo": {
+  "name": "NAKSEEHEART",
+  "tagline": "NASIHAT · DARI · HATI",
+  "scale": 0.62
+ },
+ "label": "SHARING MOMENT",
+ "cta": {
+  "caption": "Nasihat Dari *Hati* Untuk *Hati*",
+  "handle": "@nakseeheart",
+  "clickAfter": 2.0,
+  "cardTop": "SETIAP NASIHAT",
+  "cardBig": "ADA MAKNA."
+ },
+ "scenes": [
+  {
+   "k": "side",
+   "a": 0.15,
+   "b": 5.4,
+   "small": "RAHSIA UNTUK",
+   "big": "TENANG"
+  },
+  {
+   "k": "word",
+   "a": 5.65,
+   "b": 9.3,
+   "small": "KETENANGAN",
+   "big": "TERMAHAL",
+   "box": true
+  },
+  {
+   "k": "list",
+   "a": 9.45,
+   "b": 15.0,
+   "title": "TAK MAMPU DIBELI DENGAN",
+   "items": [
+    {
+     "t": "KEMEWAHAN",
+     "at": 12.08
+    },
+    {
+     "t": "WANG RINGGIT",
+     "at": 13.59
+    }
+   ]
+  },
+  {
+   "k": "tiles",
+   "a": 15.2,
+   "b": 23.3,
+   "title": "HIDUP TENANG DALAM SETIAP",
+   "items": [
+    {
+     "n": "1",
+     "t": "KEHIDUPAN",
+     "at": 19.2
+    },
+    {
+     "n": "2",
+     "t": "PENGURUSAN",
+     "at": 21.8
+    }
+   ]
+  },
+  {
+   "k": "spot",
+   "a": 23.5,
+   "b": 26.6,
+   "small": "BETAPA",
+   "big": "MAHALNYA",
+   "sub": "SEBUAH KETENANGAN",
+   "subAt": 25.82,
+   "icon": "heart"
+  },
+  {
+   "k": "side",
+   "a": 26.8,
+   "b": 29.8,
+   "small": "RAHSIA UNTUK",
+   "big": "TENANG",
+   "right": true
+  },
+  {
+   "k": "tiles",
+   "a": 29.9,
+   "b": 36.45,
+   "title": "SENTIASA JAGA",
+   "items": [
+    {
+     "n": "1",
+     "t": "HUBUNGAN ALLAH",
+     "at": 31.01
+    },
+    {
+     "n": "2",
+     "t": "TANGGUNGJAWAB",
+     "at": 34.34
+    }
+   ]
+  },
+  {
+   "k": "silhouette",
+   "a": 36.55,
+   "b": 40.5,
+   "lines": [
+    "PASTI",
+    "KETENANGAN",
+    "DATANG"
+   ],
+   "silX": 430
+  },
+  {
+   "k": "side",
+   "a": 40.95,
+   "b": 41.85,
+   "small": "",
+   "big": "PERCAYALAH"
+  },
+  {
+   "k": "cta",
+   "a": "cta",
+   "b": "end"
+  }
+ ],
+ "points": [
+  {
+   "a": 0,
+   "b": 9.4,
+   "small": "KETENANGAN ADALAH",
+   "big": "PERKARA TERMAHAL",
+   "icon": "heart"
+  },
+  {
+   "a": 9.4,
+   "b": 15.1,
+   "small": "KETENANGAN TAK MAMPU",
+   "big": "DIBELI",
+   "icon": "coin",
+   "chips": [
+    {
+     "t": "Kemewahan",
+     "at": 12.08,
+     "x": true
+    },
+    {
+     "t": "Wang ringgit",
+     "at": 13.59,
+     "x": true
+    }
+   ]
+  },
+  {
+   "a": 15.1,
+   "b": 23.5,
+   "small": "MAMPU HIDUP",
+   "big": "TENANG",
+   "icon": "leaf",
+   "chips": [
+    {
+     "t": "Setiap kehidupan",
+     "at": 19.2
+    },
+    {
+     "t": "Setiap pengurusan",
+     "at": 21.8
+    }
+   ]
+  },
+  {
+   "a": 23.5,
+   "b": 26.7,
+   "small": "KITA AKAN JUMPA",
+   "big": "BETAPA MAHALNYA",
+   "icon": "star"
+  },
+  {
+   "a": 26.7,
+   "b": 36.5,
+   "small": "RAHSIA UNTUK TENANG",
+   "big": "JAGA HUBUNGAN ALLAH",
+   "icon": "mosque",
+   "chips": [
+    {
+     "t": "Laksana tanggungjawab",
+     "at": 34.34
+    },
+    {
+     "t": "Sebagai hamba Allah",
+     "at": 35.45
+    }
+   ]
+  },
+  {
+   "a": 36.5,
+   "b": "cta",
+   "small": "PASTI",
+   "big": "KETENANGAN DATANG",
+   "icon": "moon"
+  }
+ ],
+ "cover": {
+  "frameAt": 17.0,
+  "photo": "media/cover-v4-frame.jpg",
+  "zoom": 1.0,
+  "photoTop": -240,
+  "photoLeft": -120,
+  "question": "MAHU HIDUP TENANG?",
+  "small": "KETENANGAN",
+  "big": "PERKARA TERMAHAL",
+  "quote": "Rahsia untuk tenang",
+  "watch": "TONTON SAMPAI HABIS",
+  "chips": [
+   {
+    "icon": "mosque",
+    "t": "Hubungan Allah"
+   },
+   {
+    "icon": "hand",
+    "t": "Tanggungjawab"
+   },
+   {
+    "icon": "coin",
+    "t": "Tak dapat dibeli"
+   }
+  ]
+ }
+}

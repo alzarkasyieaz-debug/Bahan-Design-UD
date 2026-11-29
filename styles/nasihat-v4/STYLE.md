@@ -26,7 +26,7 @@ Contoh: `examples/nasihat-v4-preview.jpg`, `examples/logo-premium.png`, data pen
 
 ## 1. Cipta projek
 Projek Qoute Interaktif yang **sudah ada** (EDL/subtitle/audio siap): salin lapisan `overlay/` (Showcase.tsx, fon, `assets/click.wav` → `public/audio/`, skrip),
-tampal Root.tsx seperti `new_video.sh`, tulis `showcase.json`, kemudian `V4_OUT=<output>-v4 bash scripts/render_v4.sh`.
+tampal Root.tsx seperti `new_video.sh`, tulis `showcase.json` (projek lama tanpa `components/InfoFX.tsx`: salin dari templat QI dan takrif `IconName` di dalamnya), kemudian `V4_OUT=<output>-v4 bash scripts/render_v4.sh`.
 
 Projek baharu:
 ```bash
@@ -65,7 +65,7 @@ Babak selain `side` ialah **kad skrin penuh** (subtitle panel disembunyikan sema
 | `ring` | `small, big, icon` | cincin emas melengkap + ikon |
 | `silhouette` | `lines[3]`, `silX?`, `silY?`, `silFlip?` | kad kertas + siluet penceramah (`public/media/silhouette.png`, dijana automatik); laras/cermin supaya tidak bertindih teks |
 | `list` | `title, items[{t, at}]` | senarai ✗ (perkara negatif) |
-| `tiles` | `title, items[{n, t, at}]` | jubin bernombor 1-2-3 menyala ikut beat |
+| `tiles` | `title, items[{n, t, at}]` | jubin bernombor 1-2-3 menyala ikut beat (label auto-saiz; ≤ 14 aksara paling kemas) |
 | `spot` | `small, big, sub, subAt?, icon` | sorotan cahaya + medalion ikon |
 | `cta` | `a:"cta", b:"end"` | kad penutup `cardTop`/`cardBig` + FOLLOW |
 
