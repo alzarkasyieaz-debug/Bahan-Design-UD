@@ -39,3 +39,9 @@ Warna dinormalkan (kulit wajah). Suara dibersihkan, muzik disintesis (ducking -1
 > Ketenangan ialah perkara termahal dalam hidup, tak mampu dibeli dengan wang ringgit. Rahsianya: jaga hubungan dengan Allah. 🤍
 > Follow @NakSeeHeart untuk nasihat ringkas, makna mendalam.
 > #ketenangan #tenang #nasihat #motivasiislam #nakseeheart #fyp
+
+## Versi Nasihat V4 (tema hijau)
+[`out/nakseeheart-ketenangan-termahal-v4.mp4`](out/nakseeheart-ketenangan-termahal-v4.mp4) — 48.4 s (cover 1 s di awal + thumbnail), −15.4 LUFS.
+Style [Nasihat V4](../styles/nasihat-v4/STYLE.md), `theme: hijau`, cover Konsep A (`out/nakseeheart-ketenangan-termahal-v4-cover.jpg`, bingkai 17 s).
+EDL, subtitle dan audio sama dengan versi Qoute Interaktif (ucapan tidak diubah). Data: `src/data/showcase.json`.
+Render: `V4_OUT=nakseeheart-ketenangan-termahal-v4 bash scripts/render_v4.sh`.
