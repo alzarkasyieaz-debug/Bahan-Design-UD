@@ -138,6 +138,8 @@ TEXTS = [
     dict(kind="editorial", words=[("Apa", 41.0), ("peranan", 41.4), ("kita?", 41.9)], t1=46.9, y=0.215, size=84),
     # S05
     dict(kind="kinetic", text="UKHUWAH", t0=49.0, t1=53.8, y=0.32, size=140),
+    dict(kind="editorial", words=[("Bersatu", 55.0), ("dalam", 55.4), ("fikrah,", 55.8)], t1=61.4, y=0.16, size=76),
+    dict(kind="editorial", words=[("bersaudara", 56.8), ("kerana", 57.3), ("Allah.", 57.8)], t1=61.4, y=0.215, size=76, gold=True),
     # S06
     dict(kind="lower", t0=62.4, t1=66.4, who=2),
     dict(kind="kinetic", text="MATLAMAT PERJUANGAN", t0=63.14, t1=67.8, y=0.14, size=84),
