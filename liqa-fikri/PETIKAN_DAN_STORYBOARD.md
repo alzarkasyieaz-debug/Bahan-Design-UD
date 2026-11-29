@@ -30,7 +30,7 @@ Klip yang mengandungi **ucapan jelas**: v02, v04, v07, v09 (penceramah); v08, v1
 | 7–17 | p23 (2.5D parallax), v08, p01, v03, p08 | Piano + strings | "Ilmu. Tarbiyyah. Muhasabah." · Kad maklumat: Tajuk, tarikh, tempat |
 | 17–32 | v02 (Fawwaz) → v09 → p13 → p06 → v01 | Petikan 1 & 2 (J-cut ke b-roll), muzik di-duck −13 dB | Lower third · MUSTAHAK · PENTING · PERKARA BESAR · subtitle perkataan-demi-perkataan |
 | 32–48 | v07 → p03 (L-cut) → p17 → v10 → p21 | Petikan 3, kemudian muzik reflektif | TAATLAH · "Penyatuan Ummah — Apa peranan kita?" |
-| 48–62 | v06, v11, p11, p24 | Ambient lokasi + muzik | UKHUWAH · "Bersatu dalam fikrah, bersaudara kerana Allah." (teks editorial, bukan petikan) |
+| 48–62 | v06, v11, p11, p24 | Ambient lokasi + muzik | UKHUWAH |
 | 62–80 | v04 (Ismi) → p25 → p12 wide | Petikan 4, impact, resolve | Lower third · MATLAMAT PERJUANGAN · tajuk penutup · "Sebuah Ruang Ilmu dan Muhasabah" · tarikh & tempat · fade out |
 
 ## Audio
