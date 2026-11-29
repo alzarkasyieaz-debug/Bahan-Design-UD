@@ -1,0 +1,5 @@
+assets/
+out/*.wav
+out/_*
+out/still_*
+__pycache__/

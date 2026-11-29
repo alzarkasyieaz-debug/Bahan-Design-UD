@@ -1,0 +1,679 @@
+{
+ "v01.mp4": [
+  {
+   "start": 0.0,
+   "end": 2.4,
+   "text": "Terima kasih kerana menonton!",
+   "words": [
+    [
+     0.0,
+     1.78,
+     " Terima"
+    ],
+    [
+     1.78,
+     2.4,
+     " kasih"
+    ],
+    [
+     2.4,
+     2.4,
+     " kerana"
+    ],
+    [
+     2.4,
+     2.4,
+     " menonton!"
+    ]
+   ]
+  }
+ ],
+ "v02.mp4": [
+  {
+   "start": 0.0,
+   "end": 3.4,
+   "text": "Ini adalah satu program yang sangat mustahak.",
+   "words": [
+    [
+     0.0,
+     1.06,
+     " Ini"
+    ],
+    [
+     1.06,
+     1.86,
+     " adalah"
+    ],
+    [
+     1.86,
+     2.08,
+     " satu"
+    ],
+    [
+     2.08,
+     2.4,
+     " program"
+    ],
+    [
+     2.4,
+     2.64,
+     " yang"
+    ],
+    [
+     2.64,
+     2.86,
+     " sangat"
+    ],
+    [
+     2.86,
+     3.4,
+     " mustahak."
+    ]
+   ]
+  }
+ ],
+ "v03.mp4": [
+  {
+   "start": 0.0,
+   "end": 4.16,
+   "text": "Terima kasih kerana menonton.",
+   "words": [
+    [
+     0.0,
+     1.92,
+     " Terima"
+    ],
+    [
+     1.92,
+     3.74,
+     " kasih"
+    ],
+    [
+     3.74,
+     4.12,
+     " kerana"
+    ],
+    [
+     4.12,
+     4.16,
+     " menonton."
+    ]
+   ]
+  }
+ ],
+ "v04.mp4": [
+  {
+   "start": 0.0,
+   "end": 5.68,
+   "text": "bahawa matlamat perjuangan kita ini bukan yang lain, hanya sengaja",
+   "words": [
+    [
+     0.0,
+     1.28,
+     " bahawa"
+    ],
+    [
+     1.28,
+     1.92,
+     " matlamat"
+    ],
+    [
+     1.92,
+     2.42,
+     " perjuangan"
+    ],
+    [
+     2.42,
+     2.78,
+     " kita"
+    ],
+    [
+     2.78,
+     3.42,
+     " ini"
+    ],
+    [
+     3.42,
+     3.72,
+     " bukan"
+    ],
+    [
+     3.72,
+     3.98,
+     " yang"
+    ],
+    [
+     3.98,
+     4.4,
+     " lain,"
+    ],
+    [
+     4.7,
+     5.2,
+     " hanya"
+    ],
+    [
+     5.2,
+     5.68,
+     " sengaja"
+    ]
+   ]
+  }
+ ],
+ "v05.mp4": [
+  {
+   "start": 0.0,
+   "end": 4.38,
+   "text": "Terima kasih kerana menonton",
+   "words": [
+    [
+     0.0,
+     2.16,
+     " Terima"
+    ],
+    [
+     2.16,
+     2.88,
+     " kasih"
+    ],
+    [
+     2.88,
+     2.88,
+     " kerana"
+    ],
+    [
+     2.88,
+     4.38,
+     " menonton"
+    ]
+   ]
+  }
+ ],
+ "v06.mp4": [
+  {
+   "start": 0.0,
+   "end": 5.88,
+   "text": "Terima kasih kerana menonton video ini.",
+   "words": [
+    [
+     0.0,
+     0.6,
+     " Terima"
+    ],
+    [
+     0.6,
+     0.6,
+     " kasih"
+    ],
+    [
+     0.6,
+     1.56,
+     " kerana"
+    ],
+    [
+     1.56,
+     1.56,
+     " menonton"
+    ],
+    [
+     1.56,
+     1.56,
+     " video"
+    ],
+    [
+     1.56,
+     5.88,
+     " ini."
+    ]
+   ]
+  }
+ ],
+ "v07.mp4": [
+  {
+   "start": 1.78,
+   "end": 6.16,
+   "text": "Dengan lebih dahulu Allah Ta'ala beritahu kepada kita, Ta'alah kepada Allah dan Rasulnya.",
+   "words": [
+    [
+     1.78,
+     2.3,
+     " Dengan"
+    ],
+    [
+     2.3,
+     2.54,
+     " lebih"
+    ],
+    [
+     2.54,
+     2.86,
+     " dahulu"
+    ],
+    [
+     2.86,
+     3.12,
+     " Allah"
+    ],
+    [
+     3.12,
+     3.26,
+     " Ta"
+    ],
+    [
+     3.26,
+     3.38,
+     "'ala"
+    ],
+    [
+     3.38,
+     3.78,
+     " beritahu"
+    ],
+    [
+     3.78,
+     4.02,
+     " kepada"
+    ],
+    [
+     4.02,
+     4.22,
+     " kita,"
+    ],
+    [
+     4.3,
+     4.6,
+     " Ta"
+    ],
+    [
+     4.6,
+     4.84,
+     "'alah"
+    ],
+    [
+     4.84,
+     5.1,
+     " kepada"
+    ],
+    [
+     5.1,
+     5.4,
+     " Allah"
+    ],
+    [
+     5.4,
+     5.64,
+     " dan"
+    ],
+    [
+     5.64,
+     6.16,
+     " Rasulnya."
+    ]
+   ]
+  }
+ ],
+ "v08.mp4": [
+  {
+   "start": 0.0,
+   "end": 7.02,
+   "text": "Bagi menyanyikan lagu Panasir Asma Rusna dan lagu tema pas",
+   "words": [
+    [
+     0.0,
+     0.94,
+     " Bagi"
+    ],
+    [
+     0.94,
+     2.68,
+     " menyanyikan"
+    ],
+    [
+     2.68,
+     3.4,
+     " lagu"
+    ],
+    [
+     3.4,
+     3.84,
+     " Panasir"
+    ],
+    [
+     3.84,
+     4.22,
+     " Asma"
+    ],
+    [
+     4.22,
+     5.34,
+     " Rusna"
+    ],
+    [
+     5.34,
+     5.86,
+     " dan"
+    ],
+    [
+     5.86,
+     6.3,
+     " lagu"
+    ],
+    [
+     6.3,
+     6.52,
+     " tema"
+    ],
+    [
+     6.52,
+     7.02,
+     " pas"
+    ]
+   ]
+  }
+ ],
+ "v09.mp4": [
+  {
+   "start": 0.0,
+   "end": 3.9,
+   "text": "Yang sangat perlu dan penting ketika ini",
+   "words": [
+    [
+     0.0,
+     0.86,
+     " Yang"
+    ],
+    [
+     0.86,
+     1.58,
+     " sangat"
+    ],
+    [
+     1.58,
+     1.98,
+     " perlu"
+    ],
+    [
+     1.98,
+     2.18,
+     " dan"
+    ],
+    [
+     2.18,
+     2.64,
+     " penting"
+    ],
+    [
+     2.64,
+     2.98,
+     " ketika"
+    ],
+    [
+     2.98,
+     3.9,
+     " ini"
+    ]
+   ]
+  },
+  {
+   "start": 3.9,
+   "end": 9.62,
+   "text": "kerana sekarang kita sedang berhadapan dengan satu daripada perkara besar",
+   "words": [
+    [
+     3.9,
+     5.16,
+     " kerana"
+    ],
+    [
+     5.16,
+     5.74,
+     " sekarang"
+    ],
+    [
+     5.74,
+     6.06,
+     " kita"
+    ],
+    [
+     6.06,
+     6.42,
+     " sedang"
+    ],
+    [
+     6.42,
+     6.96,
+     " berhadapan"
+    ],
+    [
+     6.96,
+     7.88,
+     " dengan"
+    ],
+    [
+     7.88,
+     8.38,
+     " satu"
+    ],
+    [
+     8.38,
+     8.86,
+     " daripada"
+    ],
+    [
+     8.86,
+     9.26,
+     " perkara"
+    ],
+    [
+     9.26,
+     9.62,
+     " besar"
+    ]
+   ]
+  }
+ ],
+ "v10.mp4": [
+  {
+   "start": 0.0,
+   "end": 3.68,
+   "text": "Kita akan menjelangkan masing-masing kita kepada Pak Isyaf.",
+   "words": [
+    [
+     0.0,
+     1.16,
+     " Kita"
+    ],
+    [
+     1.16,
+     1.44,
+     " akan"
+    ],
+    [
+     1.44,
+     1.84,
+     " menjelangkan"
+    ],
+    [
+     1.84,
+     2.04,
+     " masing"
+    ],
+    [
+     2.04,
+     2.14,
+     "-masing"
+    ],
+    [
+     2.14,
+     2.24,
+     " kita"
+    ],
+    [
+     2.24,
+     2.42,
+     " kepada"
+    ],
+    [
+     2.42,
+     2.6,
+     " Pak"
+    ],
+    [
+     2.6,
+     3.68,
+     " Isyaf."
+    ]
+   ]
+  },
+  {
+   "start": 3.94,
+   "end": 6.02,
+   "text": "Dia macam nak pergi kuliah.",
+   "words": [
+    [
+     3.94,
+     4.04,
+     " Dia"
+    ],
+    [
+     4.04,
+     5.3,
+     " macam"
+    ],
+    [
+     5.3,
+     5.5,
+     " nak"
+    ],
+    [
+     5.5,
+     5.66,
+     " pergi"
+    ],
+    [
+     5.66,
+     6.02,
+     " kuliah."
+    ]
+   ]
+  },
+  {
+   "start": 7.92,
+   "end": 10.4,
+   "text": "Saya minta kepada tetamu kehormatan.",
+   "words": [
+    [
+     7.92,
+     8.6,
+     " Saya"
+    ],
+    [
+     8.6,
+     9.02,
+     " minta"
+    ],
+    [
+     9.02,
+     9.46,
+     " kepada"
+    ],
+    [
+     9.46,
+     10.06,
+     " tetamu"
+    ],
+    [
+     10.06,
+     10.4,
+     " kehormatan."
+    ]
+   ]
+  }
+ ],
+ "v11.mp4": [
+  {
+   "start": 23.92,
+   "end": 29.98,
+   "text": "Sari kata oleh Anwar Hashim Mediacorp Pte Ltd",
+   "words": [
+    [
+     23.92,
+     24.72,
+     " Sari"
+    ],
+    [
+     24.72,
+     24.72,
+     " kata"
+    ],
+    [
+     24.72,
+     24.72,
+     " oleh"
+    ],
+    [
+     24.72,
+     24.72,
+     " Anwar"
+    ],
+    [
+     24.72,
+     29.5,
+     " Hashim"
+    ],
+    [
+     29.5,
+     29.9,
+     " Mediacorp"
+    ],
+    [
+     29.9,
+     29.94,
+     " Pte"
+    ],
+    [
+     29.94,
+     29.98,
+     " Ltd"
+    ]
+   ]
+  },
+  {
+   "start": 30.0,
+   "end": 35.0,
+   "text": "Sari kata oleh Anwar Hashim Mediacorp",
+   "words": [
+    [
+     30.0,
+     30.22,
+     " Sari"
+    ],
+    [
+     30.22,
+     31.16,
+     " kata"
+    ],
+    [
+     31.16,
+     31.16,
+     " oleh"
+    ],
+    [
+     31.16,
+     33.74,
+     " Anwar"
+    ],
+    [
+     33.74,
+     34.06,
+     " Hashim"
+    ],
+    [
+     34.06,
+     35.0,
+     " Mediacorp"
+    ]
+   ]
+  }
+ ]
+}
