@@ -77,11 +77,28 @@
   .btn{font-size:11px;padding:3px 10px;border-radius:6px;border:1px solid var(--border);background:var(--surface);color:var(--text3);cursor:pointer}
   .btn:hover{color:var(--text);border-color:var(--l1)}
   .lane.hidden{display:none}
+  button.node,button.fchip,button.btn,button.clr,button.rchip,button.rel{font:inherit;color:inherit;text-align:left}
+  button.node{display:block}
+  button.fchip{font-size:11px;color:var(--text3)} button.fchip.on{color:var(--text)}
+  button.btn{font-size:11px} button.clr{font-size:11px;background:none}
+  button.rel{display:block;width:100%;background:none;border:0;padding:2px 0;font-size:12px;color:var(--text2)}
+  button.rchip{font-size:12px}
+  :focus-visible{outline:2px solid #ffd27a;outline-offset:2px}
+  .p-title{font-size:16px;margin:12px 0 2px;font-family:"SFMono-Regular",Menlo,monospace}
+  .p-title:focus{outline:none} .p-title:focus-visible{outline:2px solid #ffd27a}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  @media (max-width:820px){
+    .layout{flex-direction:column;height:auto}
+    main{overflow:visible;padding:18px 14px}
+    aside{width:auto;border-left:0;border-top:1px solid var(--border);padding:18px 14px}
+    .searchbar{flex-wrap:wrap}
+  }
   .issue{display:inline-block;margin-top:12px;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:5px;background:#3a1620;color:#ffa8a8;border:1px solid #e64980}
   .node.has-issue{box-shadow:inset 3px 0 0 #e64980}
 </style>
 </head>
 <body>
+<div id="live" class="sr" aria-live="polite"></div>
 <div class="layout">
   <main>
     <svg id="edges"></svg>
@@ -99,13 +116,13 @@
         <span id="layerchips"></span>
         <span class="fl" style="margin-left:14px">Garis</span><span id="issuechip"></span>
         <span id="relchips"></span>
-        <span class="btn" id="resetfilters">Set semula</span>
+        <button type="button" class="btn" id="resetfilters">Set semula penapis</button>
       </div>
       <div id="results" class="results"></div>
       <div id="lanes"></div>
     </div>
   </main>
-  <aside id="panel">
+  <aside id="panel" aria-label="Butiran nod">
     <div class="p-empty" id="panel-empty">Pilih nod untuk melihat peranannya dan menyerlahkan hubungannya.</div>
   </aside>
 </div>
@@ -121,6 +138,7 @@ const CUR = JSON.parse(document.getElementById('curation').textContent);
 const LAYER_PALETTE = ['--l0','--l1','--l2','--l3','--l4','--l5','--l6','--l7'];
 const LAYERS = ([{"id": 0, "name": "Rentas (core)", "sub": "kamera, masa babak, palet warna & kesan cahaya — dipakai hampir semua babak"}, {"id": 1, "name": "Entry", "sub": "daftar komposisi, susun 12 babak, cross-dissolve & lapisan audio"}, {"id": 2, "name": "Babak", "sub": "satu fail bagi setiap babak 10 saat (Scene01–12)"}, {"id": 3, "name": "Komponen", "sub": "figura siluet, prop latar, tipografi kinetik, corak geometri"}, {"id": 4, "name": "Data", "sub": "skrip VO, chunk subtitle, pemasaan & manifest suara latar"}]).map((l, i) => ({ ...l, c: LAYER_PALETTE[i % LAYER_PALETTE.length] }));
 const byId = Object.fromEntries(DATA.nodes.map(n=>[n.id,n]));
+const isCurIssue = n => (CUR[n.file]&&CUR[n.file].issue) ? `, isu: ${CUR[n.file].issue}` : '';
 const hasIssue = n => !!(CUR[n.file] && CUR[n.file].issue);
 const ISSUE_LBL = {bug:'Pepijat (bug)', dead:'Kod mati (dead)', duplicate:'Logik berulang (duplicate)'};
 const layerColor = id => `var(${(LAYERS.find(l=>l.id===id)||LAYERS[0]).c})`;
@@ -146,7 +164,7 @@ LAYERS.forEach(L=>{
   lane.innerHTML = `<div class="lane-h">${L.id} · ${L.name}</div><div class="lane-sub">${L.sub}</div>`;
   const wrap = document.createElement('div'); wrap.className='nodes';
   ns.forEach(n=>{
-    const el = document.createElement('div');
+    const el = document.createElement('button'); el.type='button'; el.setAttribute('aria-label', `Pilih fail ${n.file} — diguna oleh ${n.in}, guna ${n.out}${isCurIssue(n)}`);
     const isCur = !!(CUR[n.file] && CUR[n.file].what);
     el.className='node'+(isCur?' curated':'')+(CUR[n.file]&&CUR[n.file].issue?' has-issue':''); el.style.setProperty('--lc',`var(${L.c})`); el.dataset.id=n.id;
     el.innerHTML=`<span class="dot" title="${isCur?'sudah dikurasi':'belum dikurasi'}"></span><div class="lbl">${esc(displayLabel(n))}</div><div class="deg">in ${n.in} · out ${n.out}</div>`;
@@ -166,7 +184,7 @@ function drawEdges(){
   const box = el => { const r=el.getBoundingClientRect(); return {x:r.left-base.left+ox+r.width/2, top:r.top-base.top+oy, bot:r.top-base.top+oy+r.height}; };
   DATA.edges.forEach(e=>{
     const a=nodeEls[e.s], b=nodeEls[e.t]; if(!a||!b) return;
-    if(typeof activeRels!=='undefined' && (!activeRels.has(e.r) || !activeLayers.has(byId[e.s].layer) || !activeLayers.has(byId[e.t].layer) || (onlyIssue && !(hasIssue(byId[e.s])||hasIssue(byId[e.t]))))) return;
+    if(typeof activeRels!=='undefined' && (!activeRels.has(e.r) || !activeLayers.has(byId[e.s].layer) || !activeLayers.has(byId[e.t].layer) || a.classList.contains('hidden') || b.classList.contains('hidden'))) return;
     const p1=box(a), p2=box(b);
     let y1, y2;
     if(p2.top >= p1.bot){ y1=p1.bot; y2=p2.top; }
@@ -207,11 +225,12 @@ function emptyPanelHTML(){
 }
 function clearSel(){
   curSel=null;
+  Object.values(nodeEls).forEach(el=>el.setAttribute('aria-pressed','false'));
   Object.values(nodeEls).forEach(el=>el.classList.remove('sel','neigh-out','neigh-in','faded'));
   svg.querySelectorAll('path').forEach(p=>p.classList.remove('hi-out','hi-in','dim'));
   document.getElementById('panel').innerHTML=emptyPanelHTML();
 }
-document.querySelector('main').addEventListener('click',clearSel);
+document.querySelector('main').addEventListener('click',ev=>{ if(ev.target.closest('button,input,label')) return; if(curSel){ clearSel(); announce('Pilihan dikosongkan.'); } });
 
 function select(id){
   curSel=id;
@@ -228,21 +247,31 @@ function select(id){
   });
   paintPaths(id);
   renderPanel(n,outs,ins);
+  Object.entries(nodeEls).forEach(([nid,el])=>el.setAttribute('aria-pressed', nid===id?'true':'false'));
+  const t=document.getElementById('p-title'); if(t) t.focus({preventScroll:false});
+  announce(`${displayLabel(n)} dipilih. Guna ${n.out}, diguna oleh ${n.in}.`);
 }
+function announce(msg){ const l=document.getElementById('live'); l.textContent=''; setTimeout(()=>{l.textContent=msg;},30); }
+function closePanel(){
+  const prev=curSel; clearSel();
+  if(prev && nodeEls[prev]) nodeEls[prev].focus();
+  announce('Butiran ditutup.');
+}
+document.addEventListener('keydown',ev=>{ if(ev.key==='Escape' && curSel) closePanel(); });
 
 function renderPanel(n,outs,ins){
   const cur=CUR[n.file]||{};
   const L=LAYERS.find(l=>l.id===n.layer)||LAYERS[0];
-  let h=`<span class="clr" onclick="clearSel()">✕ tutup</span><span class="badge" style="--lc:var(${L.c})">${L.id} · ${L.name}</span>`;
-  h+=`<div class="p-file" style="margin-top:10px">${esc(n.file)}</div>`;
+  let h=`<button type="button" class="clr" onclick="closePanel()" aria-label="Tutup butiran ${esc(displayLabel(n))}">✕ tutup</button><span class="badge" style="--lc:var(${L.c})">${L.id} · ${L.name}</span>`;
+  h+=`<h2 id="p-title" class="p-title" tabindex="-1">${esc(displayLabel(n))}</h2><div class="p-file">${esc(n.file)}</div>`;
   h+=`<div class="p-deg"><span><b>${n.in}</b> diguna oleh</span><span><b>${n.out}</b> guna</span></div>`;
   if(cur.issue){ h+=`<div class="issue">⚑ ${esc(ISSUE_LBL[cur.issue]||cur.issue)}</div>`; }
   [['character','Jenis'],['what','Apa ia buat'],['why','Kenapa (kesan jika rosak)'],['ux','Apa penonton nampak'],['when','Bila ia berjalan'],['if_broken','Jika gagal']].forEach(([k,l])=>{
     if(cur[k]) h+=`<div class="p-lbl">${l}</div><div class="p-val">${esc(cur[k])}</div>`; });
   if(cur.gotcha){ h+=`<div class="warn"><b>⚠ Amaran</b><br>${esc(cur.gotcha).replace(/\n/g,'<br><br>')}</div>`; }
   if(!cur.what){ h+=`<div class="warn">Nod belum dikurasi. Huraiannya ditulis dengan membaca fail.</div>`; }
-  if(outs.length){ h+=`<div class="p-lbl">Guna (${outs.length})</div>`+outs.map(e=>{const o=byId[e.t];return o?`<div class="rel" onclick="select('${o.id}')"><span class="arrow">→</span> ${esc(displayLabel(o))}<span class="rt">${e.r}</span></div>`:'';}).join(''); }
-  if(ins.length){ h+=`<div class="p-lbl">Diguna oleh (${ins.length})</div>`+ins.map(e=>{const o=byId[e.s];return o?`<div class="rel" onclick="select('${o.id}')"><span class="arrow">←</span> ${esc(displayLabel(o))}<span class="rt">${e.r}</span></div>`:'';}).join(''); }
+  if(outs.length){ h+=`<div class="p-lbl">Guna (${outs.length})</div>`+outs.map(e=>{const o=byId[e.t];return o?`<button type="button" class="rel" onclick="select('${o.id}')"><span class="arrow">→</span> ${esc(displayLabel(o))}<span class="rt">${e.r}</span></button>`:'';}).join(''); }
+  if(ins.length){ h+=`<div class="p-lbl">Diguna oleh (${ins.length})</div>`+ins.map(e=>{const o=byId[e.s];return o?`<button type="button" class="rel" onclick="select('${o.id}')"><span class="arrow">←</span> ${esc(displayLabel(o))}<span class="rt">${e.r}</span></button>`:'';}).join(''); }
   document.getElementById('panel').innerHTML=h;
 }
 
@@ -275,11 +304,12 @@ function runSearch(){
     return hit && unc;
   }).sort((a,b)=>b.out-a.out).slice(0,40);
   matches.forEach(n=>{
-    const chip=document.createElement('div'); chip.className='rchip';
+    const chip=document.createElement('button'); chip.type='button'; chip.className='rchip';
     chip.innerHTML=`<span class="rlayer" style="background:${layerColor(n.layer)}"></span>${esc(displayLabel(n))}<span class="dot" style="position:static;width:6px;height:6px;background:${isCurated(n)?'#20c997':'#3a4152'}"></span><span class="rfile">${esc(n.file.replace(/^src\//,''))}</span>`;
     chip.onclick=()=>jumpTo(n.id);
     resultsEl.appendChild(chip);
   });
+  announce(matches.length ? `${matches.length} hasil carian.` : 'Tiada hasil.');
   if(!matches.length){ resultsEl.innerHTML='<div class="rfile" style="padding:4px">Tiada hasil</div>'; }
 }
 searchEl.addEventListener('input', runSearch);
@@ -296,14 +326,14 @@ function buildFilterChips(){
   const lc = document.getElementById('layerchips');
   LAYERS.forEach(L=>{
     if(!DATA.nodes.some(n=>n.layer===L.id)) return;
-    const c=document.createElement('span'); c.className='fchip on'; c.style.setProperty('--fc',`var(${L.c})`);
+    const c=document.createElement('button'); c.type='button'; c.className='fchip on'; c.style.setProperty('--fc',`var(${L.c})`);
     c.innerHTML=`<span class="fdot"></span>${L.id}·${L.name}`;
     c.onclick=()=>{ c.classList.toggle('on'); c.classList.contains('on')?activeLayers.add(L.id):activeLayers.delete(L.id); applyFilters(); };
     lc.appendChild(c);
   });
   const rc = document.getElementById('relchips');
   REL_TYPES.forEach(r=>{
-    const c=document.createElement('span'); c.className='fchip on'; c.style.setProperty('--fc','var(--l1)');
+    const c=document.createElement('button'); c.type='button'; c.className='fchip on'; c.style.setProperty('--fc','var(--l1)');
     c.textContent=r;
     c.onclick=()=>{ c.classList.toggle('on'); c.classList.contains('on')?activeRels.add(r):activeRels.delete(r); applyFilters(); };
     rc.appendChild(c);
@@ -322,6 +352,9 @@ function applyFilters(){
   // aristas: ocultar las de tipo apagado o que tocan un nodo oculto
   Object.entries(nodeEls).forEach(([id,el])=>{ if(onlyIssue && !hasIssue(byId[id])) el.classList.add('hidden'); });
   drawEdges();
+  document.querySelectorAll('.fchip').forEach(c=>c.setAttribute('aria-pressed', c.classList.contains('on')?'true':'false'));
+  const vis = Object.values(nodeEls).filter(el=>!el.classList.contains('hidden')).length;
+  announce(`${vis} daripada ${DATA.nodes.length} nod dipaparkan.`);
 }
 document.getElementById('resetfilters').onclick=()=>{
   LAYERS.forEach(l=>activeLayers.add(l.id)); REL_TYPES.forEach(r=>activeRels.add(r)); onlyIssue=false; document.querySelectorAll('#issuechip .fchip').forEach(c=>c.classList.remove('on'));
@@ -329,12 +362,13 @@ document.getElementById('resetfilters').onclick=()=>{
   applyFilters();
 };
 buildFilterChips();
+document.querySelectorAll('.fchip').forEach(c=>c.setAttribute('aria-pressed','true'));
 (function(){
   const n = DATA.nodes.filter(hasIssue).length; if(!n) return;
-  const c=document.createElement('span'); c.className='fchip'; c.style.setProperty('--fc','var(--l6)'); c.style.marginLeft='14px';
+  const c=document.createElement('button'); c.type='button'; c.className='fchip'; c.style.setProperty('--fc','var(--l6)'); c.style.marginLeft='14px';
   c.innerHTML=`<span class="fdot"></span>⚑ isu sahaja (${n})`;
   c.onclick=()=>{ onlyIssue=!onlyIssue; c.classList.toggle('on',onlyIssue); applyFilters(); };
-  document.getElementById('issuechip').appendChild(c);
+  c.setAttribute('aria-pressed','false'); document.getElementById('issuechip').appendChild(c);
 })();
 // Panel inicial con los ejemplos top-3 generados desde los datos.
 document.getElementById('panel').innerHTML = emptyPanelHTML();
