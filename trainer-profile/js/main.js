@@ -269,7 +269,7 @@
           const q = pts[b], dx = p.x - q.x, dy = p.y - q.y, d2 = dx * dx + dy * dy;
           if (d2 < maxD2) {
             const o = (1 - d2 / maxD2) * .35 * Math.min(p.z, q.z);
-            ctx.strokeStyle = `rgba(0,200,255,${o})`;
+            ctx.strokeStyle = `rgba(70,200,120,${o})`;
             ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke();
           }
         }
@@ -277,9 +277,9 @@
       pts.forEach(p => {
         const tw = .6 + .4 * Math.sin(p.ph);
         const r = (1 + p.z * 1.8) * dpr;
-        ctx.fillStyle = p.gold ? `rgba(212,175,55,${.7 * tw})` : `rgba(140,240,255,${.85 * tw * p.z})`;
+        ctx.fillStyle = p.gold ? `rgba(212,175,55,${.7 * tw})` : `rgba(255,236,160,${.85 * tw * p.z})`;
         ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, Math.PI * 2); ctx.fill();
-        if (p.z > .85) { ctx.fillStyle = `rgba(0,229,255,${.08 * tw})`; ctx.beginPath(); ctx.arc(p.x, p.y, r * 5, 0, Math.PI * 2); ctx.fill(); }
+        if (p.z > .85) { ctx.fillStyle = `rgba(255,210,31,${.08 * tw})`; ctx.beginPath(); ctx.arc(p.x, p.y, r * 5, 0, Math.PI * 2); ctx.fill(); }
       });
     }
     return { resize, init, form, step, draw };
