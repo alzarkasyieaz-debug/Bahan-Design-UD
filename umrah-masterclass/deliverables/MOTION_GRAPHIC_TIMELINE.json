@@ -1,0 +1,240 @@
+{
+ "fps": 30,
+ "total_frames": 11493,
+ "total": "06:23.10",
+ "speech_end": "06:03.10",
+ "events": [
+  {
+   "t_out": "00:00.00",
+   "layer": "Opening",
+   "event": "Pembukaan sinematik: Kaabah Ken Burns, partikel emas, tajuk 3D, light sweep",
+   "dur_s": 12
+  },
+  {
+   "t_out": "00:12.00",
+   "t_src": 0,
+   "layer": "Layout",
+   "event": "A — Full Speaker · Cinematic framing, punch-in pada jump cut, color grade ringan"
+  },
+  {
+   "t_out": "00:13.50",
+   "layer": "Lower third",
+   "event": "Nama penceramah & organisasi"
+  },
+  {
+   "t_out": "00:29.10",
+   "t_src": 17.1,
+   "layer": "Layout",
+   "event": "A — Full Speaker · Cinematic framing, punch-in pada jump cut, color grade ringan"
+  },
+  {
+   "t_out": "00:44.10",
+   "t_src": 32.1,
+   "layer": "Layout",
+   "event": "B — Speaker 35% + Slaid 65% · Animated Slide Reveal + Progressive Card Reveal + Dynamic Highlight"
+  },
+  {
+   "t_out": "01:08.90",
+   "t_src": 56.9,
+   "layer": "Layout",
+   "event": "B — Speaker 35% + Slaid 65% · Animated Slide Reveal + Progressive Card Reveal + Dynamic Highlight + Focus Panel (simulasi mini)"
+  },
+  {
+   "t_out": "01:11.33",
+   "t_src": 59.35,
+   "layer": "Board",
+   "event": "Kad 1 'Niat Ihram Umrah' muncul (spring pop) + chime"
+  },
+  {
+   "t_out": "01:23.70",
+   "t_src": 71.7,
+   "layer": "Layout",
+   "event": "F — Doa & Dalil (teks Arab) · Elegant Arabic Typography + Word Highlight mengikut bacaan + Islamic Geometric Background"
+  },
+  {
+   "t_out": "01:23.77",
+   "t_src": 71.77,
+   "layer": "Arabic",
+   "event": "Serlah perkataan lafaz niat"
+  },
+  {
+   "t_out": "01:24.27",
+   "t_src": 72.27,
+   "layer": "Arabic",
+   "event": "Serlah perkataan lafaz niat"
+  },
+  {
+   "t_out": "01:24.70",
+   "t_src": 72.71,
+   "layer": "Arabic",
+   "event": "Serlah perkataan lafaz niat"
+  },
+  {
+   "t_out": "01:25.47",
+   "t_src": 73.45,
+   "layer": "Arabic",
+   "event": "Serlah perkataan lafaz niat"
+  },
+  {
+   "t_out": "01:27.23",
+   "t_src": 75.23,
+   "layer": "Arabic",
+   "event": "Serlah perkataan lafaz niat"
+  },
+  {
+   "t_out": "01:28.10",
+   "t_src": 76.11,
+   "layer": "Arabic",
+   "event": "Serlah perkataan lafaz niat"
+  },
+  {
+   "t_out": "01:32.40",
+   "t_src": 80.4,
+   "layer": "Layout",
+   "event": "D — Picture-in-Picture · Kinetic Typography + Simulasi SVG animasi (Niat Ihram Umrah) + foto slaid (Ken Burns)"
+  },
+  {
+   "t_out": "01:46.50",
+   "t_src": 94.5,
+   "layer": "Layout",
+   "event": "D — Picture-in-Picture · Kinetic Typography + Simulasi SVG animasi (Di Miqat) + foto slaid (Ken Burns)"
+  },
+  {
+   "t_out": "01:51.03",
+   "t_src": 99.03,
+   "layer": "Board",
+   "event": "Kad 2 'Di Miqat' muncul (spring pop) + chime"
+  },
+  {
+   "t_out": "02:02.60",
+   "t_src": 110.6,
+   "layer": "Layout",
+   "event": "C — Full Screen Slide Motion (voice-over) · Animated Comparison (kad 3D berputar) Rukun vs Wajib"
+  },
+  {
+   "t_out": "02:16.10",
+   "t_src": 124.1,
+   "layer": "Layout",
+   "event": "C — Full Screen Slide Motion (voice-over) · Info Miqat: radar animasi 5 lokasi (pin pop + gelombang), kad Makani/Zamani, foto masjid miqat"
+  },
+  {
+   "t_out": "02:29.10",
+   "t_src": 137.1,
+   "layer": "Layout",
+   "event": "D — Picture-in-Picture · Kinetic Typography + Simulasi SVG animasi (Jaga Larangan Ihram) + foto slaid (Ken Burns)"
+  },
+  {
+   "t_out": "02:35.93",
+   "t_src": 143.95,
+   "layer": "Board",
+   "event": "Kad 3 'Jaga Larangan Ihram' muncul (spring pop) + chime"
+  },
+  {
+   "t_out": "02:52.00",
+   "t_src": 160.0,
+   "layer": "Layout",
+   "event": "B — Speaker 35% + Slaid 65% · Animated Slide Reveal + Progressive Card Reveal + Dynamic Highlight"
+  },
+  {
+   "t_out": "03:05.10",
+   "t_src": 173.1,
+   "layer": "Layout",
+   "event": "C — Full Screen Slide Motion (voice-over) · Kinetic Typography + Simulasi SVG animasi (Tawaf) + foto slaid (Ken Burns)"
+  },
+  {
+   "t_out": "03:10.53",
+   "t_src": 178.53,
+   "layer": "Board",
+   "event": "Kad 4 'Tawaf' muncul (spring pop) + chime"
+  },
+  {
+   "t_out": "03:21.50",
+   "t_src": 189.5,
+   "layer": "Layout",
+   "event": "D — Picture-in-Picture · Kinetic Typography + Simulasi SVG animasi (Sa‘ie) + foto slaid (Ken Burns)"
+  },
+  {
+   "t_out": "03:23.00",
+   "t_src": 191.01,
+   "layer": "Board",
+   "event": "Kad 5 'Sa‘ie' muncul (spring pop) + chime"
+  },
+  {
+   "t_out": "03:29.10",
+   "t_src": 197.1,
+   "layer": "Layout",
+   "event": "C — Full Screen Slide Motion (voice-over) · Kinetic Typography + Simulasi SVG animasi (Tawaf) + foto slaid (Ken Burns)"
+  },
+  {
+   "t_out": "03:49.00",
+   "t_src": 217.0,
+   "layer": "Layout",
+   "event": "D — Picture-in-Picture · Kinetic Typography + Simulasi SVG animasi (Sa‘ie) + foto slaid (Ken Burns)"
+  },
+  {
+   "t_out": "03:59.00",
+   "t_src": 227.0,
+   "layer": "Layout",
+   "event": "D — Picture-in-Picture · Kinetic Typography + Simulasi SVG animasi (Tahallul) + foto slaid (Ken Burns)"
+  },
+  {
+   "t_out": "04:11.40",
+   "t_src": 239.41,
+   "layer": "Board",
+   "event": "Kad 6 'Tahallul' muncul (spring pop) + chime"
+  },
+  {
+   "t_out": "04:25.90",
+   "t_src": 253.9,
+   "layer": "Layout",
+   "event": "C — Full Screen Slide Motion (voice-over) · Kinetic Typography + Simulasi SVG animasi (Tertib) + foto slaid (Ken Burns)"
+  },
+  {
+   "t_out": "04:26.93",
+   "t_src": 254.93,
+   "layer": "Board",
+   "event": "Kad 7 'Tertib' muncul (spring pop) + chime"
+  },
+  {
+   "t_out": "04:41.80",
+   "t_src": 269.8,
+   "layer": "Layout",
+   "event": "B — Speaker 35% + Slaid 65% · Animated Slide Reveal + Progressive Card Reveal + Dynamic Highlight + Legenda rukun/wajib"
+  },
+  {
+   "t_out": "04:55.30",
+   "t_src": 283.3,
+   "layer": "Layout",
+   "event": "B — Speaker 35% + Slaid 65% · Animated Slide Reveal + Progressive Card Reveal + Dynamic Highlight"
+  },
+  {
+   "t_out": "05:05.80",
+   "t_src": 293.8,
+   "layer": "Layout",
+   "event": "B — Speaker 35% + Slaid 65% · Animated Slide Reveal + Progressive Card Reveal + Dynamic Highlight"
+  },
+  {
+   "t_out": "05:14.50",
+   "t_src": 302.5,
+   "layer": "Layout",
+   "event": "A — Full Speaker · Cinematic framing, punch-in pada jump cut, color grade ringan"
+  },
+  {
+   "t_out": "05:25.30",
+   "t_src": 313.3,
+   "layer": "Layout",
+   "event": "F — Doa & Dalil (teks Arab) · Kinetic Typography terjemahan dalil + penanda bacaan ayat + Islamic Geometric Background"
+  },
+  {
+   "t_out": "05:34.20",
+   "t_src": 322.2,
+   "layer": "Layout",
+   "event": "A — Full Speaker · Cinematic framing, punch-in pada jump cut, color grade ringan"
+  },
+  {
+   "t_out": "06:03.10",
+   "layer": "Closing",
+   "event": "Rumusan animasi (senarai semak 7 perkara) + outro"
+  }
+ ]
+}

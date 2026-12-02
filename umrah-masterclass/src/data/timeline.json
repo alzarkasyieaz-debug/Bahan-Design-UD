@@ -1,0 +1,524 @@
+{
+ "segs": [
+  {
+   "s": 0,
+   "e": 17.1,
+   "layout": "A",
+   "scene": {
+    "kind": "none"
+   },
+   "note": "Salam & pengenalan topik: rukun umrah dan wajib umrah",
+   "keywords": [
+    "rukun umrah",
+    "wajib umrah"
+   ],
+   "trigger": "Mula rakaman"
+  },
+  {
+   "s": 17.1,
+   "e": 32.1,
+   "layout": "A",
+   "scene": {
+    "kind": "none"
+   },
+   "note": "Kepentingan topik — asas kesempurnaan ibadah umrah",
+   "keywords": [
+    "asas",
+    "kesempurnaan"
+   ],
+   "trigger": "'Dan pastinya perkara ini…' (17.1s)"
+  },
+  {
+   "s": 32.1,
+   "e": 56.9,
+   "layout": "B",
+   "scene": {
+    "kind": "board",
+    "active": -1
+   },
+   "note": "Ajakan menyalin nota — papan 7 perkara dipaparkan (kad belum didedahkan)",
+   "keywords": [
+    "salin",
+    "rujukan"
+   ],
+   "trigger": "'ambil pen, ambil kertas' (32.1s)"
+  },
+  {
+   "s": 56.9,
+   "e": 71.7,
+   "layout": "B",
+   "scene": {
+    "kind": "board",
+    "active": 0
+   },
+   "keywords": [
+    "rukun umrah",
+    "niat ihram umrah"
+   ],
+   "trigger": "'rukun umrah iaitu niat ihram umrah' (59.35s) → kad 01 muncul"
+  },
+  {
+   "s": 71.7,
+   "e": 80.4,
+   "layout": "F",
+   "scene": {
+    "kind": "niat"
+   },
+   "keywords": [
+    "Nawaitul umrah"
+   ],
+   "trigger": "Lafaz niat dibaca 2× (71.77s & 77.13s)",
+   "review": "Teks Arab niat disalin daripada slaid asal 26 (seperti simulasi slaid 12) — sila sahkan baris & padanan dengan bacaan."
+  },
+  {
+   "s": 80.4,
+   "e": 94.5,
+   "layout": "D",
+   "scene": {
+    "kind": "item",
+    "idx": 0
+   },
+   "keywords": [
+    "niat",
+    "rukun umrah"
+   ],
+   "trigger": "'Seperti mana ibadah-ibadah yang lain memerlukan kepada niat' (85.5s)"
+  },
+  {
+   "s": 94.5,
+   "e": 110.6,
+   "layout": "D",
+   "scene": {
+    "kind": "item",
+    "idx": 1
+   },
+   "keywords": [
+    "di miqat",
+    "wajib"
+   ],
+   "trigger": "'Di miqat, tempat berniat ihram' (99.03s) → kad 02"
+  },
+  {
+   "s": 110.6,
+   "e": 124.1,
+   "layout": "C",
+   "scene": {
+    "kind": "compare",
+    "rukunAt": 116.7,
+    "wajibAt": 118.5
+   },
+   "keywords": [
+    "rukun",
+    "wajib"
+   ],
+   "trigger": "'kita akan belajar dua perkara' (110.7s)"
+  },
+  {
+   "s": 124.1,
+   "e": 137.1,
+   "layout": "C",
+   "scene": {
+    "kind": "miqat",
+    "pins": [
+     125.0,
+     126.4,
+     127.8,
+     129.2,
+     130.6
+    ],
+    "makaniAt": 132.41,
+    "zamaniAt": 134.87
+   },
+   "keywords": [
+    "miqat makani",
+    "miqat zamani"
+   ],
+   "trigger": "'niat ihram di mana? Mesti di miqat' (124.2s)",
+   "review": "Info Miqat ditambah atas permintaan pengguna; kandungan disalin daripada slaid Miqat (19–24) dalam artifak kursus, bukan slaid 12. Jarak hanya yang tertulis dalam slaid.",
+   "note": "Info Miqat (atas permintaan): pengertian, Miqat Makani & Zamani, 5 lokasi miqat — daripada slaid kursus 19–24"
+  },
+  {
+   "s": 137.1,
+   "e": 160.0,
+   "layout": "D",
+   "scene": {
+    "kind": "item",
+    "idx": 2
+   },
+   "keywords": [
+    "menjaga larangan",
+    "ihram"
+   ],
+   "trigger": "'menjaga larangan-larangan dalam ihram' (143.95s) → kad 03",
+   "review": "Contoh lisan 'lelaki tidak boleh memakai pakaian berjahit' tidak tertulis pada slaid 12; simulasi menggunakan contoh slaid (wangian, gunting kuku, kopiah, purdah). ASR: 'kerana kepakai' tidak jelas."
+  },
+  {
+   "s": 160.0,
+   "e": 173.1,
+   "layout": "B",
+   "scene": {
+    "kind": "board",
+    "active": -1,
+    "filter": "wajib",
+    "title": "Dua perkara wajib",
+    "hud": "Ulang kaji · Wajib Umrah"
+   },
+   "keywords": [
+    "wajib umrah",
+    "miqat",
+    "larangan"
+   ],
+   "trigger": "'Tadi dah ada dua wajib umrah' (162.45s)",
+   "review": "162–167s: penceramah menyebut 'dua wajib umrah… yang pertama adalah niat… di miqat'. Mengikut slaid, wajib = berniat ihram DI MIQAT (niat itu sendiri ialah rukun). Grafik mengikut slaid — mohon penceramah sahkan."
+  },
+  {
+   "s": 173.1,
+   "e": 189.5,
+   "layout": "C",
+   "scene": {
+    "kind": "item",
+    "idx": 3
+   },
+   "keywords": [
+    "tawaf",
+    "rukun umrah yang kedua"
+   ],
+   "trigger": "'Rukun umrah yang kedua adalah melaksanakan tawaf' (178.53s) → kad 04"
+  },
+  {
+   "s": 189.5,
+   "e": 197.1,
+   "layout": "D",
+   "scene": {
+    "kind": "item",
+    "idx": 4
+   },
+   "keywords": [
+    "sa‘ie",
+    "Safa",
+    "Marwah"
+   ],
+   "trigger": "'Rukun umrah yang ketiga disebut sebagai sa‘ie' (191.0s) → kad 05"
+  },
+  {
+   "s": 197.1,
+   "e": 217.0,
+   "layout": "C",
+   "scene": {
+    "kind": "item",
+    "idx": 3
+   },
+   "keywords": [
+    "Hajarul Aswad",
+    "tujuh pusingan"
+   ],
+   "trigger": "'Sama juga tawaf tadi… bermula di Hajarul Aswad' (198.75s)",
+   "review": "197.1s 'Sebanyak tujuh pusingan' (selepas sa‘ie) — slaid menyebut sa‘ie '7 perjalanan'. Tiada pembetulan automatik."
+  },
+  {
+   "s": 217.0,
+   "e": 227.0,
+   "layout": "D",
+   "scene": {
+    "kind": "item",
+    "idx": 4
+   },
+   "keywords": [
+    "bukit Safa",
+    "bukit Marwah",
+    "tujuh"
+   ],
+   "trigger": "'Seterusnya sa‘ie. Perjalanan daripada bukit Safa ke bukit Marwah' (218.55s)",
+   "review": "223.4s sa‘ie 'sebanyak tujuh pusingan' — slaid: '7 perjalanan'."
+  },
+  {
+   "s": 227.0,
+   "e": 253.9,
+   "layout": "D",
+   "scene": {
+    "kind": "item",
+    "idx": 5
+   },
+   "keywords": [
+    "tahallul",
+    "bercukur",
+    "bergunting",
+    "tiga helai"
+   ],
+   "trigger": "'Yang seterusnya adalah tahallul' (239.41s) → kad 06"
+  },
+  {
+   "s": 253.9,
+   "e": 269.8,
+   "layout": "C",
+   "scene": {
+    "kind": "item",
+    "idx": 6
+   },
+   "keywords": [
+    "tertib",
+    "urutan"
+   ],
+   "trigger": "'Rukun umrah yang terakhir ialah tertib' (254.93s) → kad 07"
+  },
+  {
+   "s": 269.8,
+   "e": 283.3,
+   "layout": "B",
+   "scene": {
+    "kind": "board",
+    "active": -1,
+    "legend": 270.4,
+    "title": "Rumusan: dua kategori",
+    "hud": "Rukun & Wajib Umrah"
+   },
+   "keywords": [
+    "wajib umrah",
+    "rukun umrah"
+   ],
+   "trigger": "'Jadi ini adalah dua perkara' (269.89s)"
+  },
+  {
+   "s": 283.3,
+   "e": 293.8,
+   "layout": "B",
+   "scene": {
+    "kind": "board",
+    "active": -1,
+    "filter": "rukun",
+    "title": "Lima rukun umrah",
+    "hud": "Rumusan · Rukun"
+   },
+   "keywords": [
+    "niat",
+    "tawaf",
+    "sa‘ie",
+    "tahallul",
+    "tertib"
+   ],
+   "trigger": "'Rukun umrah ada yang pertama niat' (283.31s)"
+  },
+  {
+   "s": 293.8,
+   "e": 302.5,
+   "layout": "B",
+   "scene": {
+    "kind": "board",
+    "active": -1,
+    "filter": "wajib",
+    "title": "Dua wajib umrah",
+    "hud": "Rumusan · Wajib"
+   },
+   "keywords": [
+    "di miqat",
+    "larangan"
+   ],
+   "trigger": "'Manakala wajib umrah ada dua' (293.81s)"
+  },
+  {
+   "s": 302.5,
+   "e": 313.3,
+   "layout": "A",
+   "scene": {
+    "kind": "none"
+   },
+   "note": "Pesanan: jaga perkara ini sebagai tetamu Allah",
+   "keywords": [
+    "tetamu Allah"
+   ],
+   "trigger": "'Maka ini perkara yang tuan-tuan… perlu jaga' (302.55s)"
+  },
+  {
+   "s": 313.3,
+   "e": 322.2,
+   "layout": "F",
+   "scene": {
+    "kind": "dalil",
+    "recite": [
+     316.3,
+     318.6
+    ],
+    "words": [
+     318.61,
+     319.25,
+     319.6,
+     319.89,
+     320.37,
+     320.59,
+     320.99,
+     321.25,
+     321.47
+    ]
+   },
+   "note": "Dalil Al-Baqarah:196 — terjemahan seperti slaid Hukum & Dalil",
+   "keywords": [
+    "sempurnakanlah",
+    "haji",
+    "umrah"
+   ],
+   "trigger": "'Seperti mana dalam Al-Quran, Allah Ta‘ala menyebut' (313.35s)",
+   "review": "316.3–318.6s penceramah membaca ayat (ASR Arab: 'واتم الحجة والعمرة لله'). Teks Arab TIDAK dipaparkan kerana tiada dalam slaid asal; hanya terjemahan slaid 13 + rujukan. Sahkan jika mahu tambah teks Arab."
+  },
+  {
+   "s": 322.2,
+   "e": 352.5,
+   "layout": "A",
+   "scene": {
+    "kind": "none"
+   },
+   "note": "Pesanan akhir — pastikan tahu asas wajib & rukun umrah",
+   "keywords": [
+    "kesempurnaan",
+    "wajib umrah",
+    "rukun umrah"
+   ],
+   "trigger": "'Maka untuk mendapat kesempurnaan' (321.87s)"
+  }
+ ],
+ "reveal": [
+  59.35,
+  99.03,
+  143.95,
+  178.53,
+  191.01,
+  239.41,
+  254.93
+ ],
+ "lower_third": [
+  1.5,
+  9.0
+ ],
+ "markers": [
+  "Pengenalan",
+  "Niat",
+  "Miqat",
+  "Larangan",
+  "Tawaf",
+  "Sa‘ie",
+  "Tahallul",
+  "Tertib",
+  "Rumusan"
+ ],
+ "marker_t": [
+  0,
+  56.9,
+  94.5,
+  137.1,
+  173.1,
+  189.5,
+  227.0,
+  253.9,
+  269.8
+ ],
+ "niat_words": [
+  71.77,
+  72.27,
+  72.71,
+  73.45,
+  75.23,
+  76.11
+ ],
+ "niat_words2": [
+  77.13,
+  77.67,
+  78.09,
+  78.67,
+  79.09,
+  79.95
+ ],
+ "sfx": [
+  {
+   "t": 59.35,
+   "k": "chime"
+  },
+  {
+   "t": 99.03,
+   "k": "chime"
+  },
+  {
+   "t": 143.95,
+   "k": "chime"
+  },
+  {
+   "t": 178.53,
+   "k": "chime"
+  },
+  {
+   "t": 191.01,
+   "k": "chime"
+  },
+  {
+   "t": 239.41,
+   "k": "chime"
+  },
+  {
+   "t": 254.93,
+   "k": "chime"
+  },
+  {
+   "t": 71.7,
+   "k": "whoosh"
+  },
+  {
+   "t": 110.6,
+   "k": "whoosh"
+  },
+  {
+   "t": 173.1,
+   "k": "whoosh"
+  },
+  {
+   "t": 197.1,
+   "k": "whoosh"
+  },
+  {
+   "t": 253.9,
+   "k": "whoosh"
+  },
+  {
+   "t": 313.3,
+   "k": "whoosh"
+  },
+  {
+   "t": 124.1,
+   "k": "whoosh"
+  }
+ ],
+ "items": [
+  {
+   "name": "Niat Ihram Umrah",
+   "cat": "rukun",
+   "desc": "Rukun 1 · Berniat di dalam hati memasuki ibadah umrah — lafaz membantu."
+  },
+  {
+   "name": "Di Miqat",
+   "cat": "wajib",
+   "desc": "Wajib · Niat ihram mesti dibuat sebelum melepasi sempadan miqat."
+  },
+  {
+   "name": "Jaga Larangan Ihram",
+   "cat": "wajib",
+   "desc": "Wajib · Selepas niat, elakkan semua larangan sehingga bertahallul."
+  },
+  {
+   "name": "Tawaf",
+   "cat": "rukun",
+   "desc": "Rukun 2 · 7 pusingan, Kaabah di sebelah kiri, bermula & berakhir di Hajarul Aswad."
+  },
+  {
+   "name": "Sa‘ie",
+   "cat": "rukun",
+   "desc": "Rukun 3 · 7 perjalanan, bermula di Safa dan berakhir di Marwah."
+  },
+  {
+   "name": "Tahallul",
+   "cat": "rukun",
+   "desc": "Rukun 4 · Bercukur atau bergunting sekurang-kurangnya 3 helai rambut selepas sa‘ie."
+  },
+  {
+   "name": "Tertib",
+   "cat": "rukun",
+   "desc": "Rukun 5 · Niat → Tawaf → Sa‘ie → Bercukur, mengikut susunan."
+  }
+ ]
+}

@@ -1,0 +1,5854 @@
+{
+ "source": "IMG_4678.MOV (Google Drive: Test Power)",
+ "engine": "faster-whisper large-v3 (int8, CPU), bahasa ms, word timestamps",
+ "note": "Masa = saat dalam rakaman SUMBER. Ejaan istilah dibetulkan (lihat corrections); maksud tidak diubah. Semakan manusia diperlukan.",
+ "corrections": {
+  "jumat-jumat": "jemaah-jemaah",
+  "jumat": "jemaah",
+  "perempuan": "puan-puan",
+  "makan ni": "makani",
+  "safa'i": "Safa",
+  "sa'i": "sa‘ie",
+  "zaman ni": "zamani",
+  "Mengelengi": "Mengelilingi",
+  "demiqad": "di miqat",
+  "miqad": "miqat",
+  "haji-haja": "haji-hajah",
+  "Ka'bah": "Kaabah",
+  "Hajar al-Aswad": "Hajarul Aswad",
+  "Nawaitul": "Nawaitul",
+  "insyaAllah": "insya-Allah"
+ },
+ "segments": [
+  {
+   "start": 0.85,
+   "end": 9.19,
+   "text_asr": "Baik Assalamualaikum warahmatullahi wabarakatuh. Untuk kali ni kita nak bincangkan sikit tentang perkara-perkara yang disebut dengan rukun umrah dan juga wajib umrah.",
+   "text": "Baik Assalamualaikum warahmatullahi wabarakatuh. Untuk kali ni kita nak bincangkan sikit tentang perkara-perkara yang disebut dengan rukun umrah dan juga wajib umrah.",
+   "words": [
+    {
+     "w": "Baik",
+     "start": 0.85,
+     "end": 1.35,
+     "prob": 0.93
+    },
+    {
+     "w": "Assalamualaikum",
+     "start": 1.35,
+     "end": 2.03,
+     "prob": 0.82
+    },
+    {
+     "w": "warahmatullahi",
+     "start": 2.03,
+     "end": 2.59,
+     "prob": 0.86
+    },
+    {
+     "w": "wabarakatuh.",
+     "start": 2.59,
+     "end": 2.67,
+     "prob": 1.0
+    },
+    {
+     "w": "Untuk",
+     "start": 2.67,
+     "end": 3.01,
+     "prob": 1.0
+    },
+    {
+     "w": "kali",
+     "start": 3.01,
+     "end": 3.13,
+     "prob": 1.0
+    },
+    {
+     "w": "ni",
+     "start": 3.13,
+     "end": 3.33,
+     "prob": 0.74
+    },
+    {
+     "w": "kita",
+     "start": 3.33,
+     "end": 3.51,
+     "prob": 1.0
+    },
+    {
+     "w": "nak",
+     "start": 3.51,
+     "end": 3.75,
+     "prob": 1.0
+    },
+    {
+     "w": "bincangkan",
+     "start": 3.75,
+     "end": 4.27,
+     "prob": 1.0
+    },
+    {
+     "w": "sikit",
+     "start": 4.27,
+     "end": 4.57,
+     "prob": 1.0
+    },
+    {
+     "w": "tentang",
+     "start": 4.57,
+     "end": 4.83,
+     "prob": 1.0
+    },
+    {
+     "w": "perkara",
+     "start": 4.83,
+     "end": 5.73,
+     "prob": 1.0
+    },
+    {
+     "w": "-perkara",
+     "start": 5.73,
+     "end": 6.41,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 6.41,
+     "end": 6.65,
+     "prob": 1.0
+    },
+    {
+     "w": "disebut",
+     "start": 6.65,
+     "end": 7.07,
+     "prob": 1.0
+    },
+    {
+     "w": "dengan",
+     "start": 7.07,
+     "end": 7.31,
+     "prob": 1.0
+    },
+    {
+     "w": "rukun",
+     "start": 7.31,
+     "end": 7.81,
+     "prob": 0.84
+    },
+    {
+     "w": "umrah",
+     "start": 7.81,
+     "end": 8.21,
+     "prob": 1.0
+    },
+    {
+     "w": "dan",
+     "start": 8.21,
+     "end": 8.39,
+     "prob": 1.0
+    },
+    {
+     "w": "juga",
+     "start": 8.39,
+     "end": 8.61,
+     "prob": 0.99
+    },
+    {
+     "w": "wajib",
+     "start": 8.61,
+     "end": 8.93,
+     "prob": 0.92
+    },
+    {
+     "w": "umrah.",
+     "start": 8.93,
+     "end": 9.19,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 9.37,
+   "end": 17.13,
+   "text_asr": "Perkara ini sangat penting kepada semua jumat-jumat terutamanya bagi mereka-mereka yang kali pertama melaksanakan umrah.",
+   "text": "Perkara ini sangat penting kepada semua jemaah-jemaah terutamanya bagi mereka-mereka yang kali pertama melaksanakan umrah.",
+   "words": [
+    {
+     "w": "Perkara",
+     "start": 9.37,
+     "end": 10.03,
+     "prob": 1.0
+    },
+    {
+     "w": "ini",
+     "start": 10.03,
+     "end": 10.19,
+     "prob": 0.86
+    },
+    {
+     "w": "sangat",
+     "start": 10.19,
+     "end": 10.45,
+     "prob": 1.0
+    },
+    {
+     "w": "penting",
+     "start": 10.45,
+     "end": 11.05,
+     "prob": 1.0
+    },
+    {
+     "w": "kepada",
+     "start": 11.05,
+     "end": 11.27,
+     "prob": 1.0
+    },
+    {
+     "w": "semua",
+     "start": 11.27,
+     "end": 11.69,
+     "prob": 1.0
+    },
+    {
+     "w": "jemaah",
+     "start": 11.69,
+     "end": 12.21,
+     "prob": 0.61
+    },
+    {
+     "w": "-jemaah",
+     "start": 12.21,
+     "end": 12.57,
+     "prob": 1.0
+    },
+    {
+     "w": "terutamanya",
+     "start": 12.57,
+     "end": 13.85,
+     "prob": 0.94
+    },
+    {
+     "w": "bagi",
+     "start": 13.85,
+     "end": 14.21,
+     "prob": 1.0
+    },
+    {
+     "w": "mereka",
+     "start": 14.21,
+     "end": 14.39,
+     "prob": 1.0
+    },
+    {
+     "w": "-mereka",
+     "start": 14.39,
+     "end": 14.93,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 14.93,
+     "end": 15.25,
+     "prob": 1.0
+    },
+    {
+     "w": "kali",
+     "start": 15.25,
+     "end": 15.55,
+     "prob": 1.0
+    },
+    {
+     "w": "pertama",
+     "start": 15.55,
+     "end": 15.95,
+     "prob": 1.0
+    },
+    {
+     "w": "melaksanakan",
+     "start": 15.95,
+     "end": 16.73,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah.",
+     "start": 16.73,
+     "end": 17.13,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 17.13,
+   "end": 32.01,
+   "text_asr": "Dan pastinya perkara ini adalah perkara yang perlu tuan-tuan dan perempuan tahu, haji dan hajah tuan-tuan dan perempuan tahu kerana ini adalah asas untuk kita pastikan kesempurnaan kita dalam melaksanakan ibadah umrah.",
+   "text": "Dan pastinya perkara ini adalah perkara yang perlu tuan-tuan dan puan-puan tahu, haji dan hajah tuan-tuan dan puan-puan tahu kerana ini adalah asas untuk kita pastikan kesempurnaan kita dalam melaksanakan ibadah umrah.",
+   "words": [
+    {
+     "w": "Dan",
+     "start": 17.13,
+     "end": 17.63,
+     "prob": 0.89
+    },
+    {
+     "w": "pastinya",
+     "start": 17.63,
+     "end": 18.15,
+     "prob": 1.0
+    },
+    {
+     "w": "perkara",
+     "start": 18.15,
+     "end": 18.55,
+     "prob": 0.97
+    },
+    {
+     "w": "ini",
+     "start": 18.55,
+     "end": 18.75,
+     "prob": 0.95
+    },
+    {
+     "w": "adalah",
+     "start": 18.75,
+     "end": 19.03,
+     "prob": 1.0
+    },
+    {
+     "w": "perkara",
+     "start": 19.03,
+     "end": 19.51,
+     "prob": 0.98
+    },
+    {
+     "w": "yang",
+     "start": 19.51,
+     "end": 19.69,
+     "prob": 1.0
+    },
+    {
+     "w": "perlu",
+     "start": 19.69,
+     "end": 20.15,
+     "prob": 1.0
+    },
+    {
+     "w": "tuan",
+     "start": 20.15,
+     "end": 20.61,
+     "prob": 0.96
+    },
+    {
+     "w": "-tuan",
+     "start": 20.61,
+     "end": 20.83,
+     "prob": 1.0
+    },
+    {
+     "w": "dan",
+     "start": 20.83,
+     "end": 21.03,
+     "prob": 1.0
+    },
+    {
+     "w": "puan-puan",
+     "start": 21.03,
+     "end": 21.35,
+     "prob": 0.98
+    },
+    {
+     "w": "tahu,",
+     "start": 21.35,
+     "end": 21.71,
+     "prob": 1.0
+    },
+    {
+     "w": "haji",
+     "start": 21.97,
+     "end": 22.73,
+     "prob": 1.0
+    },
+    {
+     "w": "dan",
+     "start": 22.73,
+     "end": 22.97,
+     "prob": 1.0
+    },
+    {
+     "w": "hajah",
+     "start": 22.97,
+     "end": 23.41,
+     "prob": 0.92
+    },
+    {
+     "w": "tuan",
+     "start": 23.41,
+     "end": 23.69,
+     "prob": 1.0
+    },
+    {
+     "w": "-tuan",
+     "start": 23.69,
+     "end": 23.77,
+     "prob": 1.0
+    },
+    {
+     "w": "dan",
+     "start": 23.77,
+     "end": 23.91,
+     "prob": 0.92
+    },
+    {
+     "w": "puan-puan",
+     "start": 23.91,
+     "end": 24.05,
+     "prob": 1.0
+    },
+    {
+     "w": "tahu",
+     "start": 24.05,
+     "end": 24.33,
+     "prob": 1.0
+    },
+    {
+     "w": "kerana",
+     "start": 24.33,
+     "end": 24.81,
+     "prob": 0.98
+    },
+    {
+     "w": "ini",
+     "start": 24.81,
+     "end": 25.03,
+     "prob": 1.0
+    },
+    {
+     "w": "adalah",
+     "start": 25.03,
+     "end": 25.31,
+     "prob": 1.0
+    },
+    {
+     "w": "asas",
+     "start": 25.31,
+     "end": 25.95,
+     "prob": 1.0
+    },
+    {
+     "w": "untuk",
+     "start": 25.95,
+     "end": 26.83,
+     "prob": 1.0
+    },
+    {
+     "w": "kita",
+     "start": 26.83,
+     "end": 27.45,
+     "prob": 1.0
+    },
+    {
+     "w": "pastikan",
+     "start": 27.45,
+     "end": 28.13,
+     "prob": 0.96
+    },
+    {
+     "w": "kesempurnaan",
+     "start": 28.13,
+     "end": 29.91,
+     "prob": 1.0
+    },
+    {
+     "w": "kita",
+     "start": 29.91,
+     "end": 30.21,
+     "prob": 1.0
+    },
+    {
+     "w": "dalam",
+     "start": 30.21,
+     "end": 30.59,
+     "prob": 1.0
+    },
+    {
+     "w": "melaksanakan",
+     "start": 30.59,
+     "end": 31.27,
+     "prob": 1.0
+    },
+    {
+     "w": "ibadah",
+     "start": 31.27,
+     "end": 31.75,
+     "prob": 0.9
+    },
+    {
+     "w": "umrah.",
+     "start": 31.75,
+     "end": 32.01,
+     "prob": 0.92
+    }
+   ]
+  },
+  {
+   "start": 32.13,
+   "end": 47.01,
+   "text_asr": "Maka oleh kerana itu apabila kita berkongsi tentang perkara ini, tuan-tuan, perempuan, kakak-kakak, makcik-makcik, abang-abang semua ambil pen, ambil kertas, buku, nota dan salin perkara ini sebagai rujukan untuk tuan-tuan dan perempuan.",
+   "text": "Maka oleh kerana itu apabila kita berkongsi tentang perkara ini, tuan-tuan, puan-puan, kakak-kakak, makcik-makcik, abang-abang semua ambil pen, ambil kertas, buku, nota dan salin perkara ini sebagai rujukan untuk tuan-tuan dan puan-puan.",
+   "words": [
+    {
+     "w": "Maka",
+     "start": 32.13,
+     "end": 32.69,
+     "prob": 0.99
+    },
+    {
+     "w": "oleh",
+     "start": 32.69,
+     "end": 32.91,
+     "prob": 0.99
+    },
+    {
+     "w": "kerana",
+     "start": 32.91,
+     "end": 33.29,
+     "prob": 0.96
+    },
+    {
+     "w": "itu",
+     "start": 33.29,
+     "end": 33.55,
+     "prob": 1.0
+    },
+    {
+     "w": "apabila",
+     "start": 33.55,
+     "end": 34.69,
+     "prob": 0.78
+    },
+    {
+     "w": "kita",
+     "start": 34.69,
+     "end": 34.95,
+     "prob": 1.0
+    },
+    {
+     "w": "berkongsi",
+     "start": 34.95,
+     "end": 35.45,
+     "prob": 1.0
+    },
+    {
+     "w": "tentang",
+     "start": 35.45,
+     "end": 35.69,
+     "prob": 1.0
+    },
+    {
+     "w": "perkara",
+     "start": 35.69,
+     "end": 36.13,
+     "prob": 1.0
+    },
+    {
+     "w": "ini,",
+     "start": 36.13,
+     "end": 36.41,
+     "prob": 1.0
+    },
+    {
+     "w": "tuan",
+     "start": 36.55,
+     "end": 37.07,
+     "prob": 1.0
+    },
+    {
+     "w": "-tuan,",
+     "start": 37.07,
+     "end": 37.47,
+     "prob": 1.0
+    },
+    {
+     "w": "puan-puan,",
+     "start": 37.51,
+     "end": 38.15,
+     "prob": 1.0
+    },
+    {
+     "w": "kakak",
+     "start": 38.39,
+     "end": 38.79,
+     "prob": 1.0
+    },
+    {
+     "w": "-kakak,",
+     "start": 38.79,
+     "end": 39.21,
+     "prob": 1.0
+    },
+    {
+     "w": "makcik",
+     "start": 39.23,
+     "end": 39.49,
+     "prob": 0.81
+    },
+    {
+     "w": "-makcik,",
+     "start": 39.49,
+     "end": 39.73,
+     "prob": 1.0
+    },
+    {
+     "w": "abang",
+     "start": 39.77,
+     "end": 39.87,
+     "prob": 0.99
+    },
+    {
+     "w": "-abang",
+     "start": 39.87,
+     "end": 40.07,
+     "prob": 0.99
+    },
+    {
+     "w": "semua",
+     "start": 40.07,
+     "end": 40.21,
+     "prob": 1.0
+    },
+    {
+     "w": "ambil",
+     "start": 40.21,
+     "end": 40.83,
+     "prob": 0.97
+    },
+    {
+     "w": "pen,",
+     "start": 40.83,
+     "end": 41.05,
+     "prob": 0.99
+    },
+    {
+     "w": "ambil",
+     "start": 41.31,
+     "end": 41.61,
+     "prob": 1.0
+    },
+    {
+     "w": "kertas,",
+     "start": 41.61,
+     "end": 42.11,
+     "prob": 1.0
+    },
+    {
+     "w": "buku,",
+     "start": 42.11,
+     "end": 42.67,
+     "prob": 1.0
+    },
+    {
+     "w": "nota",
+     "start": 42.69,
+     "end": 42.91,
+     "prob": 0.95
+    },
+    {
+     "w": "dan",
+     "start": 42.91,
+     "end": 43.61,
+     "prob": 0.99
+    },
+    {
+     "w": "salin",
+     "start": 43.61,
+     "end": 44.01,
+     "prob": 0.99
+    },
+    {
+     "w": "perkara",
+     "start": 44.01,
+     "end": 44.35,
+     "prob": 1.0
+    },
+    {
+     "w": "ini",
+     "start": 44.35,
+     "end": 44.55,
+     "prob": 1.0
+    },
+    {
+     "w": "sebagai",
+     "start": 44.55,
+     "end": 44.89,
+     "prob": 1.0
+    },
+    {
+     "w": "rujukan",
+     "start": 44.89,
+     "end": 45.55,
+     "prob": 0.99
+    },
+    {
+     "w": "untuk",
+     "start": 45.55,
+     "end": 45.93,
+     "prob": 1.0
+    },
+    {
+     "w": "tuan",
+     "start": 45.93,
+     "end": 46.33,
+     "prob": 1.0
+    },
+    {
+     "w": "-tuan",
+     "start": 46.33,
+     "end": 46.51,
+     "prob": 1.0
+    },
+    {
+     "w": "dan",
+     "start": 46.51,
+     "end": 46.63,
+     "prob": 1.0
+    },
+    {
+     "w": "puan-puan.",
+     "start": 46.63,
+     "end": 47.01,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 47.13,
+   "end": 56.79,
+   "text_asr": "Jadi tuan-tuan, menjadi panduan selama mana tuan-tuan berada di tanah haram, selama mana tuan-tuan mengerjakan umrah, maka perkara-perkara ini wajib tuan-tuan tahu.",
+   "text": "Jadi tuan-tuan, menjadi panduan selama mana tuan-tuan berada di tanah haram, selama mana tuan-tuan mengerjakan umrah, maka perkara-perkara ini wajib tuan-tuan tahu.",
+   "words": [
+    {
+     "w": "Jadi",
+     "start": 47.13,
+     "end": 47.27,
+     "prob": 0.02
+    },
+    {
+     "w": "tuan",
+     "start": 47.27,
+     "end": 47.27,
+     "prob": 0.55
+    },
+    {
+     "w": "-tuan,",
+     "start": 47.27,
+     "end": 47.27,
+     "prob": 0.95
+    },
+    {
+     "w": "menjadi",
+     "start": 47.27,
+     "end": 47.89,
+     "prob": 0.67
+    },
+    {
+     "w": "panduan",
+     "start": 47.89,
+     "end": 48.61,
+     "prob": 1.0
+    },
+    {
+     "w": "selama",
+     "start": 48.61,
+     "end": 49.71,
+     "prob": 0.96
+    },
+    {
+     "w": "mana",
+     "start": 49.71,
+     "end": 50.07,
+     "prob": 0.96
+    },
+    {
+     "w": "tuan",
+     "start": 50.07,
+     "end": 50.41,
+     "prob": 1.0
+    },
+    {
+     "w": "-tuan",
+     "start": 50.41,
+     "end": 50.63,
+     "prob": 1.0
+    },
+    {
+     "w": "berada",
+     "start": 50.63,
+     "end": 51.09,
+     "prob": 1.0
+    },
+    {
+     "w": "di",
+     "start": 51.09,
+     "end": 51.33,
+     "prob": 1.0
+    },
+    {
+     "w": "tanah",
+     "start": 51.33,
+     "end": 51.61,
+     "prob": 0.97
+    },
+    {
+     "w": "haram,",
+     "start": 51.61,
+     "end": 51.99,
+     "prob": 0.99
+    },
+    {
+     "w": "selama",
+     "start": 52.05,
+     "end": 52.63,
+     "prob": 1.0
+    },
+    {
+     "w": "mana",
+     "start": 52.63,
+     "end": 52.89,
+     "prob": 1.0
+    },
+    {
+     "w": "tuan",
+     "start": 52.89,
+     "end": 53.11,
+     "prob": 1.0
+    },
+    {
+     "w": "-tuan",
+     "start": 53.11,
+     "end": 53.33,
+     "prob": 1.0
+    },
+    {
+     "w": "mengerjakan",
+     "start": 53.33,
+     "end": 54.13,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah,",
+     "start": 54.13,
+     "end": 54.55,
+     "prob": 0.98
+    },
+    {
+     "w": "maka",
+     "start": 54.59,
+     "end": 54.95,
+     "prob": 1.0
+    },
+    {
+     "w": "perkara",
+     "start": 54.95,
+     "end": 55.39,
+     "prob": 1.0
+    },
+    {
+     "w": "-perkara",
+     "start": 55.39,
+     "end": 55.77,
+     "prob": 1.0
+    },
+    {
+     "w": "ini",
+     "start": 55.77,
+     "end": 55.91,
+     "prob": 0.61
+    },
+    {
+     "w": "wajib",
+     "start": 55.91,
+     "end": 56.27,
+     "prob": 1.0
+    },
+    {
+     "w": "tuan",
+     "start": 56.27,
+     "end": 56.45,
+     "prob": 1.0
+    },
+    {
+     "w": "-tuan",
+     "start": 56.45,
+     "end": 56.61,
+     "prob": 1.0
+    },
+    {
+     "w": "tahu.",
+     "start": 56.61,
+     "end": 56.79,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 56.97,
+   "end": 61.59,
+   "text_asr": "Yang pertama, apa dia yang pertama adalah rukun umrah iaitu niat ihram umrah.",
+   "text": "Yang pertama, apa dia yang pertama adalah rukun umrah iaitu niat ihram umrah.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 56.97,
+     "end": 57.31,
+     "prob": 1.0
+    },
+    {
+     "w": "pertama,",
+     "start": 57.31,
+     "end": 57.73,
+     "prob": 1.0
+    },
+    {
+     "w": "apa",
+     "start": 57.99,
+     "end": 58.19,
+     "prob": 0.99
+    },
+    {
+     "w": "dia",
+     "start": 58.19,
+     "end": 58.39,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 58.39,
+     "end": 58.49,
+     "prob": 0.81
+    },
+    {
+     "w": "pertama",
+     "start": 58.49,
+     "end": 58.83,
+     "prob": 1.0
+    },
+    {
+     "w": "adalah",
+     "start": 58.83,
+     "end": 59.35,
+     "prob": 0.93
+    },
+    {
+     "w": "rukun",
+     "start": 59.35,
+     "end": 59.79,
+     "prob": 0.96
+    },
+    {
+     "w": "umrah",
+     "start": 59.79,
+     "end": 60.09,
+     "prob": 1.0
+    },
+    {
+     "w": "iaitu",
+     "start": 60.09,
+     "end": 60.49,
+     "prob": 0.96
+    },
+    {
+     "w": "niat",
+     "start": 60.49,
+     "end": 60.81,
+     "prob": 1.0
+    },
+    {
+     "w": "ihram",
+     "start": 60.81,
+     "end": 61.19,
+     "prob": 0.87
+    },
+    {
+     "w": "umrah.",
+     "start": 61.19,
+     "end": 61.59,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 62.03,
+   "end": 69.75,
+   "text_asr": "Maka semua jumat-jumat pastikan tuan-tuan melaksanakan ini yang namanya niat ihram umrah.",
+   "text": "Maka semua jemaah-jemaah pastikan tuan-tuan melaksanakan ini yang namanya niat ihram umrah.",
+   "words": [
+    {
+     "w": "Maka",
+     "start": 62.03,
+     "end": 62.71,
+     "prob": 1.0
+    },
+    {
+     "w": "semua",
+     "start": 62.71,
+     "end": 63.57,
+     "prob": 0.54
+    },
+    {
+     "w": "jemaah",
+     "start": 63.57,
+     "end": 64.23,
+     "prob": 0.4
+    },
+    {
+     "w": "-jemaah",
+     "start": 64.23,
+     "end": 64.67,
+     "prob": 0.94
+    },
+    {
+     "w": "pastikan",
+     "start": 64.67,
+     "end": 65.99,
+     "prob": 0.66
+    },
+    {
+     "w": "tuan",
+     "start": 65.99,
+     "end": 66.49,
+     "prob": 1.0
+    },
+    {
+     "w": "-tuan",
+     "start": 66.49,
+     "end": 66.81,
+     "prob": 1.0
+    },
+    {
+     "w": "melaksanakan",
+     "start": 66.81,
+     "end": 67.71,
+     "prob": 1.0
+    },
+    {
+     "w": "ini",
+     "start": 67.71,
+     "end": 67.97,
+     "prob": 0.98
+    },
+    {
+     "w": "yang",
+     "start": 67.97,
+     "end": 68.09,
+     "prob": 1.0
+    },
+    {
+     "w": "namanya",
+     "start": 68.09,
+     "end": 68.39,
+     "prob": 1.0
+    },
+    {
+     "w": "niat",
+     "start": 68.39,
+     "end": 68.85,
+     "prob": 1.0
+    },
+    {
+     "w": "ihram",
+     "start": 68.85,
+     "end": 69.39,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah.",
+     "start": 69.39,
+     "end": 69.75,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 69.87,
+   "end": 71.67,
+   "text_asr": "Itu yang pertama. Apa dia?",
+   "text": "Itu yang pertama. Apa dia?",
+   "words": [
+    {
+     "w": "Itu",
+     "start": 69.87,
+     "end": 70.51,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 70.51,
+     "end": 70.67,
+     "prob": 1.0
+    },
+    {
+     "w": "pertama.",
+     "start": 70.67,
+     "end": 70.99,
+     "prob": 1.0
+    },
+    {
+     "w": "Apa",
+     "start": 71.19,
+     "end": 71.45,
+     "prob": 1.0
+    },
+    {
+     "w": "dia?",
+     "start": 71.45,
+     "end": 71.67,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 71.77,
+   "end": 76.59,
+   "text_asr": "Nawaitul umrah wa ahram tubiha lillahi ta'ala.",
+   "text": "Nawaitul umrah wa ahram tubiha lillahi ta'ala.",
+   "words": [
+    {
+     "w": "Nawaitul",
+     "start": 71.77,
+     "end": 72.27,
+     "prob": 0.72
+    },
+    {
+     "w": "umrah",
+     "start": 72.27,
+     "end": 72.71,
+     "prob": 0.97
+    },
+    {
+     "w": "wa",
+     "start": 72.71,
+     "end": 72.97,
+     "prob": 0.83
+    },
+    {
+     "w": "ahram",
+     "start": 72.97,
+     "end": 73.45,
+     "prob": 0.66
+    },
+    {
+     "w": "tubiha",
+     "start": 73.45,
+     "end": 75.23,
+     "prob": 0.71
+    },
+    {
+     "w": "lillahi",
+     "start": 75.23,
+     "end": 76.11,
+     "prob": 0.89
+    },
+    {
+     "w": "ta",
+     "start": 76.11,
+     "end": 76.37,
+     "prob": 1.0
+    },
+    {
+     "w": "'ala.",
+     "start": 76.37,
+     "end": 76.59,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 77.13,
+   "end": 80.31,
+   "text_asr": "Nawaitul umrah wa ahram tubiha lillahi ta'ala.",
+   "text": "Nawaitul umrah wa ahram tubiha lillahi ta'ala.",
+   "words": [
+    {
+     "w": "Nawaitul",
+     "start": 77.13,
+     "end": 77.67,
+     "prob": 0.55
+    },
+    {
+     "w": "umrah",
+     "start": 77.67,
+     "end": 78.09,
+     "prob": 0.76
+    },
+    {
+     "w": "wa",
+     "start": 78.09,
+     "end": 78.33,
+     "prob": 0.84
+    },
+    {
+     "w": "ahram",
+     "start": 78.33,
+     "end": 78.67,
+     "prob": 0.44
+    },
+    {
+     "w": "tubiha",
+     "start": 78.67,
+     "end": 79.09,
+     "prob": 0.85
+    },
+    {
+     "w": "lillahi",
+     "start": 79.09,
+     "end": 79.95,
+     "prob": 0.82
+    },
+    {
+     "w": "ta",
+     "start": 79.95,
+     "end": 80.19,
+     "prob": 0.99
+    },
+    {
+     "w": "'ala.",
+     "start": 80.19,
+     "end": 80.31,
+     "prob": 0.99
+    }
+   ]
+  },
+  {
+   "start": 80.37,
+   "end": 81.21,
+   "text_asr": "Itu perkara yang pertama.",
+   "text": "Itu perkara yang pertama.",
+   "words": [
+    {
+     "w": "Itu",
+     "start": 80.37,
+     "end": 80.47,
+     "prob": 0.95
+    },
+    {
+     "w": "perkara",
+     "start": 80.47,
+     "end": 80.83,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 80.83,
+     "end": 80.97,
+     "prob": 1.0
+    },
+    {
+     "w": "pertama.",
+     "start": 80.97,
+     "end": 81.21,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 81.49,
+   "end": 84.41,
+   "text_asr": "Yang mana perkara ini tuan-tuan perlu laksanakan.",
+   "text": "Yang mana perkara ini tuan-tuan perlu laksanakan.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 81.49,
+     "end": 81.87,
+     "prob": 1.0
+    },
+    {
+     "w": "mana",
+     "start": 81.87,
+     "end": 82.03,
+     "prob": 1.0
+    },
+    {
+     "w": "perkara",
+     "start": 82.03,
+     "end": 82.43,
+     "prob": 1.0
+    },
+    {
+     "w": "ini",
+     "start": 82.43,
+     "end": 82.61,
+     "prob": 0.86
+    },
+    {
+     "w": "tuan",
+     "start": 82.61,
+     "end": 82.97,
+     "prob": 0.84
+    },
+    {
+     "w": "-tuan",
+     "start": 82.97,
+     "end": 83.17,
+     "prob": 1.0
+    },
+    {
+     "w": "perlu",
+     "start": 83.17,
+     "end": 83.59,
+     "prob": 0.99
+    },
+    {
+     "w": "laksanakan.",
+     "start": 83.59,
+     "end": 84.41,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 85.51,
+   "end": 93.77,
+   "text_asr": "Seperti mana ibadah-ibadah yang lain memerlukan kepada niat, sama juga umrah, bahkan ia menjadi sebagai rukun umrah iaitu niat ihram umrah.",
+   "text": "Seperti mana ibadah-ibadah yang lain memerlukan kepada niat, sama juga umrah, bahkan ia menjadi sebagai rukun umrah iaitu niat ihram umrah.",
+   "words": [
+    {
+     "w": "Seperti",
+     "start": 85.51,
+     "end": 86.11,
+     "prob": 0.89
+    },
+    {
+     "w": "mana",
+     "start": 86.11,
+     "end": 86.29,
+     "prob": 1.0
+    },
+    {
+     "w": "ibadah",
+     "start": 86.29,
+     "end": 87.35,
+     "prob": 0.88
+    },
+    {
+     "w": "-ibadah",
+     "start": 87.35,
+     "end": 87.65,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 87.65,
+     "end": 87.79,
+     "prob": 0.99
+    },
+    {
+     "w": "lain",
+     "start": 87.79,
+     "end": 87.95,
+     "prob": 1.0
+    },
+    {
+     "w": "memerlukan",
+     "start": 87.95,
+     "end": 88.43,
+     "prob": 0.87
+    },
+    {
+     "w": "kepada",
+     "start": 88.43,
+     "end": 88.63,
+     "prob": 1.0
+    },
+    {
+     "w": "niat,",
+     "start": 88.63,
+     "end": 88.97,
+     "prob": 1.0
+    },
+    {
+     "w": "sama",
+     "start": 88.99,
+     "end": 89.21,
+     "prob": 0.99
+    },
+    {
+     "w": "juga",
+     "start": 89.21,
+     "end": 89.55,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah,",
+     "start": 89.55,
+     "end": 89.97,
+     "prob": 1.0
+    },
+    {
+     "w": "bahkan",
+     "start": 90.05,
+     "end": 90.57,
+     "prob": 1.0
+    },
+    {
+     "w": "ia",
+     "start": 90.57,
+     "end": 90.77,
+     "prob": 0.99
+    },
+    {
+     "w": "menjadi",
+     "start": 90.77,
+     "end": 91.07,
+     "prob": 1.0
+    },
+    {
+     "w": "sebagai",
+     "start": 91.07,
+     "end": 91.37,
+     "prob": 1.0
+    },
+    {
+     "w": "rukun",
+     "start": 91.37,
+     "end": 91.83,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah",
+     "start": 91.83,
+     "end": 92.13,
+     "prob": 1.0
+    },
+    {
+     "w": "iaitu",
+     "start": 92.13,
+     "end": 92.51,
+     "prob": 0.83
+    },
+    {
+     "w": "niat",
+     "start": 92.51,
+     "end": 93.19,
+     "prob": 0.99
+    },
+    {
+     "w": "ihram",
+     "start": 93.19,
+     "end": 93.49,
+     "prob": 0.84
+    },
+    {
+     "w": "umrah.",
+     "start": 93.49,
+     "end": 93.77,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 93.81,
+   "end": 94.31,
+   "text_asr": "Itu yang pertama.",
+   "text": "Itu yang pertama.",
+   "words": [
+    {
+     "w": "Itu",
+     "start": 93.81,
+     "end": 93.95,
+     "prob": 0.98
+    },
+    {
+     "w": "yang",
+     "start": 93.95,
+     "end": 94.07,
+     "prob": 0.89
+    },
+    {
+     "w": "pertama.",
+     "start": 94.07,
+     "end": 94.31,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 94.57,
+   "end": 98.85,
+   "text_asr": "Yang kedua, niat ihram umrah ini, umrah ini mesti dibuat di mana?",
+   "text": "Yang kedua, niat ihram umrah ini, umrah ini mesti dibuat di mana?",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 94.57,
+     "end": 94.97,
+     "prob": 1.0
+    },
+    {
+     "w": "kedua,",
+     "start": 94.97,
+     "end": 95.57,
+     "prob": 1.0
+    },
+    {
+     "w": "niat",
+     "start": 95.57,
+     "end": 95.93,
+     "prob": 1.0
+    },
+    {
+     "w": "ihram",
+     "start": 95.93,
+     "end": 96.21,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah",
+     "start": 96.21,
+     "end": 96.53,
+     "prob": 1.0
+    },
+    {
+     "w": "ini,",
+     "start": 96.53,
+     "end": 96.73,
+     "prob": 0.57
+    },
+    {
+     "w": "umrah",
+     "start": 96.81,
+     "end": 98.05,
+     "prob": 0.97
+    },
+    {
+     "w": "ini",
+     "start": 98.05,
+     "end": 98.19,
+     "prob": 0.99
+    },
+    {
+     "w": "mesti",
+     "start": 98.19,
+     "end": 98.41,
+     "prob": 1.0
+    },
+    {
+     "w": "dibuat",
+     "start": 98.41,
+     "end": 98.63,
+     "prob": 0.87
+    },
+    {
+     "w": "di",
+     "start": 98.63,
+     "end": 98.75,
+     "prob": 1.0
+    },
+    {
+     "w": "mana?",
+     "start": 98.75,
+     "end": 98.85,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 99.03,
+   "end": 101.33,
+   "text_asr": "Di miqat, tempat berniat ihram.",
+   "text": "Di miqat, tempat berniat ihram.",
+   "words": [
+    {
+     "w": "Di",
+     "start": 99.03,
+     "end": 99.25,
+     "prob": 1.0
+    },
+    {
+     "w": "miqat,",
+     "start": 99.25,
+     "end": 99.87,
+     "prob": 0.77
+    },
+    {
+     "w": "tempat",
+     "start": 99.99,
+     "end": 100.63,
+     "prob": 1.0
+    },
+    {
+     "w": "berniat",
+     "start": 100.63,
+     "end": 100.97,
+     "prob": 0.81
+    },
+    {
+     "w": "ihram.",
+     "start": 100.97,
+     "end": 101.33,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 101.37,
+   "end": 104.61,
+   "text_asr": "Yang tadi niat ihram umrah adalah rukun umrah.",
+   "text": "Yang tadi niat ihram umrah adalah rukun umrah.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 101.37,
+     "end": 101.91,
+     "prob": 1.0
+    },
+    {
+     "w": "tadi",
+     "start": 101.91,
+     "end": 102.27,
+     "prob": 1.0
+    },
+    {
+     "w": "niat",
+     "start": 102.27,
+     "end": 102.65,
+     "prob": 0.81
+    },
+    {
+     "w": "ihram",
+     "start": 102.65,
+     "end": 103.09,
+     "prob": 0.99
+    },
+    {
+     "w": "umrah",
+     "start": 103.09,
+     "end": 103.47,
+     "prob": 1.0
+    },
+    {
+     "w": "adalah",
+     "start": 103.47,
+     "end": 103.73,
+     "prob": 1.0
+    },
+    {
+     "w": "rukun",
+     "start": 103.73,
+     "end": 104.31,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah.",
+     "start": 104.31,
+     "end": 104.61,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 104.89,
+   "end": 107.05,
+   "text_asr": "Manakala yang ini disebut sebagai wajib.",
+   "text": "Manakala yang ini disebut sebagai wajib.",
+   "words": [
+    {
+     "w": "Manakala",
+     "start": 104.89,
+     "end": 105.49,
+     "prob": 0.98
+    },
+    {
+     "w": "yang",
+     "start": 105.49,
+     "end": 105.71,
+     "prob": 0.99
+    },
+    {
+     "w": "ini",
+     "start": 105.71,
+     "end": 105.93,
+     "prob": 1.0
+    },
+    {
+     "w": "disebut",
+     "start": 105.93,
+     "end": 106.29,
+     "prob": 1.0
+    },
+    {
+     "w": "sebagai",
+     "start": 106.29,
+     "end": 106.53,
+     "prob": 1.0
+    },
+    {
+     "w": "wajib.",
+     "start": 106.53,
+     "end": 107.05,
+     "prob": 0.9
+    }
+   ]
+  },
+  {
+   "start": 107.13,
+   "end": 107.51,
+   "text_asr": "Umrah.",
+   "text": "Umrah.",
+   "words": [
+    {
+     "w": "Umrah.",
+     "start": 107.13,
+     "end": 107.51,
+     "prob": 0.64
+    }
+   ]
+  },
+  {
+   "start": 107.93,
+   "end": 109.15,
+   "text_asr": "Tadi rukun umrah.",
+   "text": "Tadi rukun umrah.",
+   "words": [
+    {
+     "w": "Tadi",
+     "start": 107.93,
+     "end": 108.45,
+     "prob": 0.91
+    },
+    {
+     "w": "rukun",
+     "start": 108.45,
+     "end": 108.83,
+     "prob": 0.76
+    },
+    {
+     "w": "umrah.",
+     "start": 108.83,
+     "end": 109.15,
+     "prob": 0.89
+    }
+   ]
+  },
+  {
+   "start": 109.25,
+   "end": 110.63,
+   "text_asr": "Yang ini namanya wajib umrah.",
+   "text": "Yang ini namanya wajib umrah.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 109.25,
+     "end": 109.63,
+     "prob": 0.74
+    },
+    {
+     "w": "ini",
+     "start": 109.63,
+     "end": 109.77,
+     "prob": 0.53
+    },
+    {
+     "w": "namanya",
+     "start": 109.77,
+     "end": 110.13,
+     "prob": 0.96
+    },
+    {
+     "w": "wajib",
+     "start": 110.13,
+     "end": 110.47,
+     "prob": 0.99
+    },
+    {
+     "w": "umrah.",
+     "start": 110.47,
+     "end": 110.63,
+     "prob": 0.99
+    }
+   ]
+  },
+  {
+   "start": 110.69,
+   "end": 114.63,
+   "text_asr": "Jadi tuan-tuan dalam isu, dalam topik ini kita akan belajar dua perkara.",
+   "text": "Jadi tuan-tuan dalam isu, dalam topik ini kita akan belajar dua perkara.",
+   "words": [
+    {
+     "w": "Jadi",
+     "start": 110.69,
+     "end": 110.79,
+     "prob": 1.0
+    },
+    {
+     "w": "tuan",
+     "start": 110.79,
+     "end": 111.03,
+     "prob": 0.9
+    },
+    {
+     "w": "-tuan",
+     "start": 111.03,
+     "end": 111.19,
+     "prob": 0.99
+    },
+    {
+     "w": "dalam",
+     "start": 111.19,
+     "end": 111.45,
+     "prob": 0.9
+    },
+    {
+     "w": "isu,",
+     "start": 111.45,
+     "end": 111.97,
+     "prob": 0.98
+    },
+    {
+     "w": "dalam",
+     "start": 112.03,
+     "end": 112.23,
+     "prob": 1.0
+    },
+    {
+     "w": "topik",
+     "start": 112.23,
+     "end": 112.79,
+     "prob": 1.0
+    },
+    {
+     "w": "ini",
+     "start": 112.79,
+     "end": 112.93,
+     "prob": 1.0
+    },
+    {
+     "w": "kita",
+     "start": 112.93,
+     "end": 113.21,
+     "prob": 0.94
+    },
+    {
+     "w": "akan",
+     "start": 113.21,
+     "end": 113.45,
+     "prob": 1.0
+    },
+    {
+     "w": "belajar",
+     "start": 113.45,
+     "end": 114.01,
+     "prob": 1.0
+    },
+    {
+     "w": "dua",
+     "start": 114.01,
+     "end": 114.17,
+     "prob": 0.97
+    },
+    {
+     "w": "perkara.",
+     "start": 114.17,
+     "end": 114.63,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 114.65,
+   "end": 116.59,
+   "text_asr": "Kita akan tahu dua perkara.",
+   "text": "Kita akan tahu dua perkara.",
+   "words": [
+    {
+     "w": "Kita",
+     "start": 114.65,
+     "end": 114.87,
+     "prob": 0.98
+    },
+    {
+     "w": "akan",
+     "start": 114.87,
+     "end": 115.73,
+     "prob": 0.99
+    },
+    {
+     "w": "tahu",
+     "start": 115.73,
+     "end": 116.05,
+     "prob": 1.0
+    },
+    {
+     "w": "dua",
+     "start": 116.05,
+     "end": 116.17,
+     "prob": 1.0
+    },
+    {
+     "w": "perkara.",
+     "start": 116.17,
+     "end": 116.59,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 116.69,
+   "end": 118.41,
+   "text_asr": "Yang pertama rukun umrah.",
+   "text": "Yang pertama rukun umrah.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 116.69,
+     "end": 117.19,
+     "prob": 1.0
+    },
+    {
+     "w": "pertama",
+     "start": 117.19,
+     "end": 117.59,
+     "prob": 1.0
+    },
+    {
+     "w": "rukun",
+     "start": 117.59,
+     "end": 118.15,
+     "prob": 0.98
+    },
+    {
+     "w": "umrah.",
+     "start": 118.15,
+     "end": 118.41,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 118.51,
+   "end": 119.87,
+   "text_asr": "Yang kedua wajib umrah.",
+   "text": "Yang kedua wajib umrah.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 118.51,
+     "end": 118.97,
+     "prob": 1.0
+    },
+    {
+     "w": "kedua",
+     "start": 118.97,
+     "end": 119.35,
+     "prob": 0.98
+    },
+    {
+     "w": "wajib",
+     "start": 119.35,
+     "end": 119.63,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah.",
+     "start": 119.63,
+     "end": 119.87,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 120.01,
+   "end": 121.97,
+   "text_asr": "Ada perkara yang disebut sebagai rukun.",
+   "text": "Ada perkara yang disebut sebagai rukun.",
+   "words": [
+    {
+     "w": "Ada",
+     "start": 120.01,
+     "end": 120.37,
+     "prob": 1.0
+    },
+    {
+     "w": "perkara",
+     "start": 120.37,
+     "end": 120.83,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 120.83,
+     "end": 120.99,
+     "prob": 0.77
+    },
+    {
+     "w": "disebut",
+     "start": 120.99,
+     "end": 121.21,
+     "prob": 1.0
+    },
+    {
+     "w": "sebagai",
+     "start": 121.21,
+     "end": 121.47,
+     "prob": 1.0
+    },
+    {
+     "w": "rukun.",
+     "start": 121.47,
+     "end": 121.97,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 121.97,
+   "end": 124.03,
+   "text_asr": "Ada perkara yang disebut sebagai wajib umrah.",
+   "text": "Ada perkara yang disebut sebagai wajib umrah.",
+   "words": [
+    {
+     "w": "Ada",
+     "start": 121.97,
+     "end": 122.45,
+     "prob": 1.0
+    },
+    {
+     "w": "perkara",
+     "start": 122.45,
+     "end": 122.89,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 122.89,
+     "end": 123.03,
+     "prob": 0.7
+    },
+    {
+     "w": "disebut",
+     "start": 123.03,
+     "end": 123.19,
+     "prob": 1.0
+    },
+    {
+     "w": "sebagai",
+     "start": 123.19,
+     "end": 123.39,
+     "prob": 1.0
+    },
+    {
+     "w": "wajib",
+     "start": 123.39,
+     "end": 123.83,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah.",
+     "start": 123.83,
+     "end": 124.03,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 124.17,
+   "end": 126.99,
+   "text_asr": "Dan yang kedua ni kita sebut sebagai niat ihram di mana?",
+   "text": "Dan yang kedua ni kita sebut sebagai niat ihram di mana?",
+   "words": [
+    {
+     "w": "Dan",
+     "start": 124.17,
+     "end": 124.49,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 124.49,
+     "end": 124.65,
+     "prob": 1.0
+    },
+    {
+     "w": "kedua",
+     "start": 124.65,
+     "end": 124.95,
+     "prob": 1.0
+    },
+    {
+     "w": "ni",
+     "start": 124.95,
+     "end": 125.11,
+     "prob": 0.31
+    },
+    {
+     "w": "kita",
+     "start": 125.11,
+     "end": 125.27,
+     "prob": 1.0
+    },
+    {
+     "w": "sebut",
+     "start": 125.27,
+     "end": 125.55,
+     "prob": 1.0
+    },
+    {
+     "w": "sebagai",
+     "start": 125.55,
+     "end": 125.87,
+     "prob": 1.0
+    },
+    {
+     "w": "niat",
+     "start": 125.87,
+     "end": 126.41,
+     "prob": 0.98
+    },
+    {
+     "w": "ihram",
+     "start": 126.41,
+     "end": 126.73,
+     "prob": 0.87
+    },
+    {
+     "w": "di",
+     "start": 126.73,
+     "end": 126.87,
+     "prob": 0.86
+    },
+    {
+     "w": "mana?",
+     "start": 126.87,
+     "end": 126.99,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 127.41,
+   "end": 128.79,
+   "text_asr": "Mesti di miqat.",
+   "text": "Mesti di miqat.",
+   "words": [
+    {
+     "w": "Mesti",
+     "start": 127.41,
+     "end": 127.93,
+     "prob": 1.0
+    },
+    {
+     "w": "di",
+     "start": 127.93,
+     "end": 128.23,
+     "prob": 0.94
+    },
+    {
+     "w": "miqat.",
+     "start": 128.23,
+     "end": 128.79,
+     "prob": 0.74
+    }
+   ]
+  },
+  {
+   "start": 129.15,
+   "end": 130.71,
+   "text_asr": "Miqat ini ada dua keadaan.",
+   "text": "Miqat ini ada dua keadaan.",
+   "words": [
+    {
+     "w": "Miqat",
+     "start": 129.15,
+     "end": 129.67,
+     "prob": 0.99
+    },
+    {
+     "w": "ini",
+     "start": 129.67,
+     "end": 129.81,
+     "prob": 0.88
+    },
+    {
+     "w": "ada",
+     "start": 129.81,
+     "end": 130.03,
+     "prob": 1.0
+    },
+    {
+     "w": "dua",
+     "start": 130.03,
+     "end": 130.27,
+     "prob": 1.0
+    },
+    {
+     "w": "keadaan.",
+     "start": 130.27,
+     "end": 130.71,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 130.75,
+   "end": 131.89,
+   "text_asr": "Itu kita akan terangkan.",
+   "text": "Itu kita akan terangkan.",
+   "words": [
+    {
+     "w": "Itu",
+     "start": 130.75,
+     "end": 130.97,
+     "prob": 1.0
+    },
+    {
+     "w": "kita",
+     "start": 130.97,
+     "end": 131.15,
+     "prob": 1.0
+    },
+    {
+     "w": "akan",
+     "start": 131.15,
+     "end": 131.41,
+     "prob": 1.0
+    },
+    {
+     "w": "terangkan.",
+     "start": 131.41,
+     "end": 131.89,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 132.41,
+   "end": 134.85,
+   "text_asr": "Iaitu yang pertama miqat makan ni.",
+   "text": "Iaitu yang pertama miqat makani.",
+   "words": [
+    {
+     "w": "Iaitu",
+     "start": 132.41,
+     "end": 132.93,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 132.93,
+     "end": 133.19,
+     "prob": 0.53
+    },
+    {
+     "w": "pertama",
+     "start": 133.19,
+     "end": 133.79,
+     "prob": 1.0
+    },
+    {
+     "w": "miqat",
+     "start": 133.79,
+     "end": 134.35,
+     "prob": 0.99
+    },
+    {
+     "w": "makan",
+     "start": 134.35,
+     "end": 134.65,
+     "prob": 0.91
+    },
+    {
+     "w": "ni.",
+     "start": 134.65,
+     "end": 134.85,
+     "prob": 0.69
+    }
+   ]
+  },
+  {
+   "start": 134.87,
+   "end": 135.99,
+   "text_asr": "Yang kedua miqat zaman ni.",
+   "text": "Yang kedua miqat zamani.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 134.87,
+     "end": 134.97,
+     "prob": 1.0
+    },
+    {
+     "w": "kedua",
+     "start": 134.97,
+     "end": 135.11,
+     "prob": 1.0
+    },
+    {
+     "w": "miqat",
+     "start": 135.11,
+     "end": 135.49,
+     "prob": 1.0
+    },
+    {
+     "w": "zaman",
+     "start": 135.49,
+     "end": 135.73,
+     "prob": 0.89
+    },
+    {
+     "w": "ni.",
+     "start": 135.73,
+     "end": 135.99,
+     "prob": 0.99
+    }
+   ]
+  },
+  {
+   "start": 136.53,
+   "end": 137.05,
+   "text_asr": "Seterusnya.",
+   "text": "Seterusnya.",
+   "words": [
+    {
+     "w": "Seterusnya.",
+     "start": 136.53,
+     "end": 137.05,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 137.13,
+   "end": 140.01,
+   "text_asr": "Bila kita dah niat ihram dan niat ihram ni miqat.",
+   "text": "Bila kita dah niat ihram dan niat ihram ni miqat.",
+   "words": [
+    {
+     "w": "Bila",
+     "start": 137.13,
+     "end": 137.31,
+     "prob": 0.69
+    },
+    {
+     "w": "kita",
+     "start": 137.31,
+     "end": 137.59,
+     "prob": 0.99
+    },
+    {
+     "w": "dah",
+     "start": 137.59,
+     "end": 137.97,
+     "prob": 0.99
+    },
+    {
+     "w": "niat",
+     "start": 137.97,
+     "end": 138.27,
+     "prob": 0.95
+    },
+    {
+     "w": "ihram",
+     "start": 138.27,
+     "end": 138.85,
+     "prob": 0.82
+    },
+    {
+     "w": "dan",
+     "start": 138.85,
+     "end": 139.15,
+     "prob": 0.19
+    },
+    {
+     "w": "niat",
+     "start": 139.15,
+     "end": 139.37,
+     "prob": 0.98
+    },
+    {
+     "w": "ihram",
+     "start": 139.37,
+     "end": 139.53,
+     "prob": 0.27
+    },
+    {
+     "w": "ni",
+     "start": 139.53,
+     "end": 139.69,
+     "prob": 0.5
+    },
+    {
+     "w": "miqat.",
+     "start": 139.69,
+     "end": 140.01,
+     "prob": 0.66
+    }
+   ]
+  },
+  {
+   "start": 140.27,
+   "end": 146.51,
+   "text_asr": "Perkara wajib umrah yang kedua adalah yang kita sebut sebagai menjaga larangan-larangan dalam ihram.",
+   "text": "Perkara wajib umrah yang kedua adalah yang kita sebut sebagai menjaga larangan-larangan dalam ihram.",
+   "words": [
+    {
+     "w": "Perkara",
+     "start": 140.27,
+     "end": 140.91,
+     "prob": 1.0
+    },
+    {
+     "w": "wajib",
+     "start": 140.91,
+     "end": 141.21,
+     "prob": 0.94
+    },
+    {
+     "w": "umrah",
+     "start": 141.21,
+     "end": 141.49,
+     "prob": 0.99
+    },
+    {
+     "w": "yang",
+     "start": 141.49,
+     "end": 141.65,
+     "prob": 1.0
+    },
+    {
+     "w": "kedua",
+     "start": 141.65,
+     "end": 142.07,
+     "prob": 1.0
+    },
+    {
+     "w": "adalah",
+     "start": 142.07,
+     "end": 142.57,
+     "prob": 0.74
+    },
+    {
+     "w": "yang",
+     "start": 142.57,
+     "end": 143.05,
+     "prob": 0.96
+    },
+    {
+     "w": "kita",
+     "start": 143.05,
+     "end": 143.31,
+     "prob": 1.0
+    },
+    {
+     "w": "sebut",
+     "start": 143.31,
+     "end": 143.69,
+     "prob": 1.0
+    },
+    {
+     "w": "sebagai",
+     "start": 143.69,
+     "end": 143.95,
+     "prob": 1.0
+    },
+    {
+     "w": "menjaga",
+     "start": 143.95,
+     "end": 144.67,
+     "prob": 0.97
+    },
+    {
+     "w": "larangan",
+     "start": 144.67,
+     "end": 145.33,
+     "prob": 1.0
+    },
+    {
+     "w": "-larangan",
+     "start": 145.33,
+     "end": 145.75,
+     "prob": 1.0
+    },
+    {
+     "w": "dalam",
+     "start": 145.75,
+     "end": 146.07,
+     "prob": 1.0
+    },
+    {
+     "w": "ihram.",
+     "start": 146.07,
+     "end": 146.51,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 147.01,
+   "end": 148.35,
+   "text_asr": "Menjaga larangan ihram ni banyak.",
+   "text": "Menjaga larangan ihram ni banyak.",
+   "words": [
+    {
+     "w": "Menjaga",
+     "start": 147.01,
+     "end": 147.65,
+     "prob": 1.0
+    },
+    {
+     "w": "larangan",
+     "start": 147.65,
+     "end": 147.89,
+     "prob": 1.0
+    },
+    {
+     "w": "ihram",
+     "start": 147.89,
+     "end": 148.13,
+     "prob": 0.91
+    },
+    {
+     "w": "ni",
+     "start": 148.13,
+     "end": 148.23,
+     "prob": 0.98
+    },
+    {
+     "w": "banyak.",
+     "start": 148.23,
+     "end": 148.35,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 148.67,
+   "end": 154.25,
+   "text_asr": "Antaranya seperti kalau bagi jemaah lelaki kerana kepakai tidak boleh memakai pakaian berjahit.",
+   "text": "Antaranya seperti kalau bagi jemaah lelaki kerana kepakai tidak boleh memakai pakaian berjahit.",
+   "words": [
+    {
+     "w": "Antaranya",
+     "start": 148.67,
+     "end": 149.31,
+     "prob": 1.0
+    },
+    {
+     "w": "seperti",
+     "start": 149.31,
+     "end": 149.93,
+     "prob": 0.41
+    },
+    {
+     "w": "kalau",
+     "start": 149.93,
+     "end": 150.37,
+     "prob": 1.0
+    },
+    {
+     "w": "bagi",
+     "start": 150.37,
+     "end": 150.83,
+     "prob": 1.0
+    },
+    {
+     "w": "jemaah",
+     "start": 150.83,
+     "end": 151.13,
+     "prob": 0.98
+    },
+    {
+     "w": "lelaki",
+     "start": 151.13,
+     "end": 151.39,
+     "prob": 0.97
+    },
+    {
+     "w": "kerana",
+     "start": 151.39,
+     "end": 151.91,
+     "prob": 0.64
+    },
+    {
+     "w": "kepakai",
+     "start": 151.91,
+     "end": 152.43,
+     "prob": 0.81
+    },
+    {
+     "w": "tidak",
+     "start": 152.43,
+     "end": 152.85,
+     "prob": 0.62
+    },
+    {
+     "w": "boleh",
+     "start": 152.85,
+     "end": 153.15,
+     "prob": 1.0
+    },
+    {
+     "w": "memakai",
+     "start": 153.15,
+     "end": 153.41,
+     "prob": 0.98
+    },
+    {
+     "w": "pakaian",
+     "start": 153.41,
+     "end": 153.85,
+     "prob": 0.98
+    },
+    {
+     "w": "berjahit.",
+     "start": 153.85,
+     "end": 154.25,
+     "prob": 0.99
+    }
+   ]
+  },
+  {
+   "start": 154.33,
+   "end": 156.01,
+   "text_asr": "Itu antara contoh-contoh.",
+   "text": "Itu antara contoh-contoh.",
+   "words": [
+    {
+     "w": "Itu",
+     "start": 154.33,
+     "end": 154.61,
+     "prob": 1.0
+    },
+    {
+     "w": "antara",
+     "start": 154.61,
+     "end": 155.09,
+     "prob": 1.0
+    },
+    {
+     "w": "contoh",
+     "start": 155.09,
+     "end": 155.63,
+     "prob": 1.0
+    },
+    {
+     "w": "-contoh.",
+     "start": 155.63,
+     "end": 156.01,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 156.09,
+   "end": 159.83,
+   "text_asr": "Kita akan terangkan dengan lebih detail lagi selepas ini insyaAllah.",
+   "text": "Kita akan terangkan dengan lebih detail lagi selepas ini insya-Allah.",
+   "words": [
+    {
+     "w": "Kita",
+     "start": 156.09,
+     "end": 156.59,
+     "prob": 1.0
+    },
+    {
+     "w": "akan",
+     "start": 156.59,
+     "end": 156.83,
+     "prob": 1.0
+    },
+    {
+     "w": "terangkan",
+     "start": 156.83,
+     "end": 157.83,
+     "prob": 1.0
+    },
+    {
+     "w": "dengan",
+     "start": 157.83,
+     "end": 157.99,
+     "prob": 0.67
+    },
+    {
+     "w": "lebih",
+     "start": 157.99,
+     "end": 158.27,
+     "prob": 1.0
+    },
+    {
+     "w": "detail",
+     "start": 158.27,
+     "end": 158.61,
+     "prob": 1.0
+    },
+    {
+     "w": "lagi",
+     "start": 158.61,
+     "end": 158.83,
+     "prob": 0.99
+    },
+    {
+     "w": "selepas",
+     "start": 158.83,
+     "end": 159.23,
+     "prob": 1.0
+    },
+    {
+     "w": "ini",
+     "start": 159.23,
+     "end": 159.41,
+     "prob": 0.58
+    },
+    {
+     "w": "insya-Allah.",
+     "start": 159.41,
+     "end": 159.83,
+     "prob": 0.93
+    }
+   ]
+  },
+  {
+   "start": 160.07,
+   "end": 162.43,
+   "text_asr": "Kemudian seterusnya rukun umrah pula.",
+   "text": "Kemudian seterusnya rukun umrah pula.",
+   "words": [
+    {
+     "w": "Kemudian",
+     "start": 160.07,
+     "end": 160.55,
+     "prob": 1.0
+    },
+    {
+     "w": "seterusnya",
+     "start": 160.55,
+     "end": 161.21,
+     "prob": 1.0
+    },
+    {
+     "w": "rukun",
+     "start": 161.21,
+     "end": 161.87,
+     "prob": 0.88
+    },
+    {
+     "w": "umrah",
+     "start": 161.87,
+     "end": 162.19,
+     "prob": 1.0
+    },
+    {
+     "w": "pula.",
+     "start": 162.19,
+     "end": 162.43,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 162.45,
+   "end": 163.87,
+   "text_asr": "Tadi dah ada dua wajib umrah.",
+   "text": "Tadi dah ada dua wajib umrah.",
+   "words": [
+    {
+     "w": "Tadi",
+     "start": 162.45,
+     "end": 162.77,
+     "prob": 1.0
+    },
+    {
+     "w": "dah",
+     "start": 162.77,
+     "end": 162.87,
+     "prob": 1.0
+    },
+    {
+     "w": "ada",
+     "start": 162.87,
+     "end": 163.01,
+     "prob": 0.99
+    },
+    {
+     "w": "dua",
+     "start": 163.01,
+     "end": 163.19,
+     "prob": 0.98
+    },
+    {
+     "w": "wajib",
+     "start": 163.19,
+     "end": 163.61,
+     "prob": 0.99
+    },
+    {
+     "w": "umrah.",
+     "start": 163.61,
+     "end": 163.87,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 164.03,
+   "end": 166.17,
+   "text_asr": "Yang pertama adalah niat.",
+   "text": "Yang pertama adalah niat.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 164.03,
+     "end": 164.45,
+     "prob": 1.0
+    },
+    {
+     "w": "pertama",
+     "start": 164.45,
+     "end": 164.79,
+     "prob": 1.0
+    },
+    {
+     "w": "adalah",
+     "start": 164.79,
+     "end": 165.31,
+     "prob": 1.0
+    },
+    {
+     "w": "niat.",
+     "start": 165.31,
+     "end": 166.17,
+     "prob": 0.94
+    }
+   ]
+  },
+  {
+   "start": 166.19,
+   "end": 166.65,
+   "text_asr": "Niat.",
+   "text": "Niat.",
+   "words": [
+    {
+     "w": "Niat.",
+     "start": 166.19,
+     "end": 166.65,
+     "prob": 0.64
+    }
+   ]
+  },
+  {
+   "start": 167.13,
+   "end": 167.69,
+   "text_asr": "Di miqat.",
+   "text": "Di miqat.",
+   "words": [
+    {
+     "w": "Di",
+     "start": 167.13,
+     "end": 167.31,
+     "prob": 0.01
+    },
+    {
+     "w": "miqat.",
+     "start": 167.31,
+     "end": 167.69,
+     "prob": 0.64
+    }
+   ]
+  },
+  {
+   "start": 167.75,
+   "end": 168.51,
+   "text_asr": "Yang kedua.",
+   "text": "Yang kedua.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 167.75,
+     "end": 167.97,
+     "prob": 1.0
+    },
+    {
+     "w": "kedua.",
+     "start": 167.97,
+     "end": 168.51,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 169.19,
+   "end": 170.93,
+   "text_asr": "Menjaga larangan-larangan dalam ihram.",
+   "text": "Menjaga larangan-larangan dalam ihram.",
+   "words": [
+    {
+     "w": "Menjaga",
+     "start": 169.19,
+     "end": 169.75,
+     "prob": 1.0
+    },
+    {
+     "w": "larangan",
+     "start": 169.75,
+     "end": 170.31,
+     "prob": 0.92
+    },
+    {
+     "w": "-larangan",
+     "start": 170.31,
+     "end": 170.63,
+     "prob": 0.99
+    },
+    {
+     "w": "dalam",
+     "start": 170.63,
+     "end": 170.77,
+     "prob": 0.0
+    },
+    {
+     "w": "ihram.",
+     "start": 170.77,
+     "end": 170.93,
+     "prob": 0.66
+    }
+   ]
+  },
+  {
+   "start": 171.07,
+   "end": 173.01,
+   "text_asr": "Maka kita teruskan yang seterusnya.",
+   "text": "Maka kita teruskan yang seterusnya.",
+   "words": [
+    {
+     "w": "Maka",
+     "start": 171.07,
+     "end": 171.53,
+     "prob": 1.0
+    },
+    {
+     "w": "kita",
+     "start": 171.53,
+     "end": 171.73,
+     "prob": 0.87
+    },
+    {
+     "w": "teruskan",
+     "start": 171.73,
+     "end": 172.29,
+     "prob": 0.93
+    },
+    {
+     "w": "yang",
+     "start": 172.29,
+     "end": 172.43,
+     "prob": 0.97
+    },
+    {
+     "w": "seterusnya.",
+     "start": 172.43,
+     "end": 173.01,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 173.19,
+   "end": 174.65,
+   "text_asr": "Rukun umrah yang kedua.",
+   "text": "Rukun umrah yang kedua.",
+   "words": [
+    {
+     "w": "Rukun",
+     "start": 173.19,
+     "end": 173.75,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah",
+     "start": 173.75,
+     "end": 174.13,
+     "prob": 0.96
+    },
+    {
+     "w": "yang",
+     "start": 174.13,
+     "end": 174.29,
+     "prob": 1.0
+    },
+    {
+     "w": "kedua.",
+     "start": 174.29,
+     "end": 174.65,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 174.75,
+   "end": 176.99,
+   "text_asr": "Tadi rukun umrah yang pertama adalah niat ihram umrah.",
+   "text": "Tadi rukun umrah yang pertama adalah niat ihram umrah.",
+   "words": [
+    {
+     "w": "Tadi",
+     "start": 174.75,
+     "end": 174.89,
+     "prob": 0.99
+    },
+    {
+     "w": "rukun",
+     "start": 174.89,
+     "end": 175.11,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah",
+     "start": 175.11,
+     "end": 175.35,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 175.35,
+     "end": 175.45,
+     "prob": 1.0
+    },
+    {
+     "w": "pertama",
+     "start": 175.45,
+     "end": 175.71,
+     "prob": 1.0
+    },
+    {
+     "w": "adalah",
+     "start": 175.71,
+     "end": 176.13,
+     "prob": 0.85
+    },
+    {
+     "w": "niat",
+     "start": 176.13,
+     "end": 176.47,
+     "prob": 0.98
+    },
+    {
+     "w": "ihram",
+     "start": 176.47,
+     "end": 176.73,
+     "prob": 0.99
+    },
+    {
+     "w": "umrah.",
+     "start": 176.73,
+     "end": 176.99,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 177.11,
+   "end": 178.43,
+   "text_asr": "Rukun umrah yang kedua apa?",
+   "text": "Rukun umrah yang kedua apa?",
+   "words": [
+    {
+     "w": "Rukun",
+     "start": 177.11,
+     "end": 177.61,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah",
+     "start": 177.61,
+     "end": 177.89,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 177.89,
+     "end": 178.01,
+     "prob": 1.0
+    },
+    {
+     "w": "kedua",
+     "start": 178.01,
+     "end": 178.27,
+     "prob": 1.0
+    },
+    {
+     "w": "apa?",
+     "start": 178.27,
+     "end": 178.43,
+     "prob": 0.99
+    }
+   ]
+  },
+  {
+   "start": 178.53,
+   "end": 181.77,
+   "text_asr": "Rukun umrah yang kedua adalah melaksanakan tawaf.",
+   "text": "Rukun umrah yang kedua adalah melaksanakan tawaf.",
+   "words": [
+    {
+     "w": "Rukun",
+     "start": 178.53,
+     "end": 178.77,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah",
+     "start": 178.77,
+     "end": 178.93,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 178.93,
+     "end": 179.03,
+     "prob": 0.98
+    },
+    {
+     "w": "kedua",
+     "start": 179.03,
+     "end": 179.29,
+     "prob": 1.0
+    },
+    {
+     "w": "adalah",
+     "start": 179.29,
+     "end": 179.83,
+     "prob": 0.82
+    },
+    {
+     "w": "melaksanakan",
+     "start": 179.83,
+     "end": 181.15,
+     "prob": 1.0
+    },
+    {
+     "w": "tawaf.",
+     "start": 181.15,
+     "end": 181.77,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 181.91,
+   "end": 184.83,
+   "text_asr": "Ini juga disebut sebagai rukun umrah.",
+   "text": "Ini juga disebut sebagai rukun umrah.",
+   "words": [
+    {
+     "w": "Ini",
+     "start": 181.91,
+     "end": 182.43,
+     "prob": 1.0
+    },
+    {
+     "w": "juga",
+     "start": 182.43,
+     "end": 182.65,
+     "prob": 1.0
+    },
+    {
+     "w": "disebut",
+     "start": 182.65,
+     "end": 183.73,
+     "prob": 1.0
+    },
+    {
+     "w": "sebagai",
+     "start": 183.73,
+     "end": 183.95,
+     "prob": 1.0
+    },
+    {
+     "w": "rukun",
+     "start": 183.95,
+     "end": 184.49,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah.",
+     "start": 184.49,
+     "end": 184.83,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 184.93,
+   "end": 189.43,
+   "text_asr": "Maka tuan-tuan perlu lakukan dan laksanakan rukun umrah.",
+   "text": "Maka tuan-tuan perlu lakukan dan laksanakan rukun umrah.",
+   "words": [
+    {
+     "w": "Maka",
+     "start": 184.93,
+     "end": 185.35,
+     "prob": 1.0
+    },
+    {
+     "w": "tuan",
+     "start": 185.35,
+     "end": 185.71,
+     "prob": 0.97
+    },
+    {
+     "w": "-tuan",
+     "start": 185.71,
+     "end": 185.85,
+     "prob": 1.0
+    },
+    {
+     "w": "perlu",
+     "start": 185.85,
+     "end": 186.19,
+     "prob": 0.99
+    },
+    {
+     "w": "lakukan",
+     "start": 186.19,
+     "end": 187.13,
+     "prob": 1.0
+    },
+    {
+     "w": "dan",
+     "start": 187.13,
+     "end": 187.39,
+     "prob": 1.0
+    },
+    {
+     "w": "laksanakan",
+     "start": 187.39,
+     "end": 187.99,
+     "prob": 0.99
+    },
+    {
+     "w": "rukun",
+     "start": 187.99,
+     "end": 188.97,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah.",
+     "start": 188.97,
+     "end": 189.43,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 189.55,
+   "end": 190.69,
+   "text_asr": "Yang ketiga.",
+   "text": "Yang ketiga.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 189.55,
+     "end": 190.07,
+     "prob": 1.0
+    },
+    {
+     "w": "ketiga.",
+     "start": 190.07,
+     "end": 190.69,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 191.01,
+   "end": 194.19,
+   "text_asr": "Rukun umrah yang ketiga disebut sebagai sa'i.",
+   "text": "Rukun umrah yang ketiga disebut sebagai sa‘ie.",
+   "words": [
+    {
+     "w": "Rukun",
+     "start": 191.01,
+     "end": 191.57,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah",
+     "start": 191.57,
+     "end": 191.87,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 191.87,
+     "end": 192.07,
+     "prob": 1.0
+    },
+    {
+     "w": "ketiga",
+     "start": 192.07,
+     "end": 192.49,
+     "prob": 1.0
+    },
+    {
+     "w": "disebut",
+     "start": 192.49,
+     "end": 193.03,
+     "prob": 0.99
+    },
+    {
+     "w": "sebagai",
+     "start": 193.03,
+     "end": 193.41,
+     "prob": 1.0
+    },
+    {
+     "w": "sa",
+     "start": 193.41,
+     "end": 193.93,
+     "prob": 0.93
+    },
+    {
+     "w": "'i.",
+     "start": 193.93,
+     "end": 194.19,
+     "prob": 0.76
+    }
+   ]
+  },
+  {
+   "start": 194.33,
+   "end": 197.09,
+   "text_asr": "Iaitu perjalanan di antara safa'i dan marwah.",
+   "text": "Iaitu perjalanan di antara Safa dan marwah.",
+   "words": [
+    {
+     "w": "Iaitu",
+     "start": 194.33,
+     "end": 194.85,
+     "prob": 0.96
+    },
+    {
+     "w": "perjalanan",
+     "start": 194.85,
+     "end": 195.51,
+     "prob": 0.97
+    },
+    {
+     "w": "di",
+     "start": 195.51,
+     "end": 195.55,
+     "prob": 0.88
+    },
+    {
+     "w": "antara",
+     "start": 195.55,
+     "end": 195.91,
+     "prob": 0.96
+    },
+    {
+     "w": "safa",
+     "start": 195.91,
+     "end": 196.51,
+     "prob": 0.68
+    },
+    {
+     "w": "'i",
+     "start": 196.51,
+     "end": 196.61,
+     "prob": 0.03
+    },
+    {
+     "w": "dan",
+     "start": 196.61,
+     "end": 196.67,
+     "prob": 0.97
+    },
+    {
+     "w": "marwah.",
+     "start": 196.67,
+     "end": 197.09,
+     "prob": 0.68
+    }
+   ]
+  },
+  {
+   "start": 197.09,
+   "end": 198.75,
+   "text_asr": "Sebanyak tujuh pusingan.",
+   "text": "Sebanyak tujuh pusingan.",
+   "words": [
+    {
+     "w": "Sebanyak",
+     "start": 197.09,
+     "end": 197.91,
+     "prob": 0.76
+    },
+    {
+     "w": "tujuh",
+     "start": 197.91,
+     "end": 198.27,
+     "prob": 0.89
+    },
+    {
+     "w": "pusingan.",
+     "start": 198.27,
+     "end": 198.75,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 198.75,
+   "end": 200.01,
+   "text_asr": "Sama juga tawaf tadi.",
+   "text": "Sama juga tawaf tadi.",
+   "words": [
+    {
+     "w": "Sama",
+     "start": 198.75,
+     "end": 199.05,
+     "prob": 0.96
+    },
+    {
+     "w": "juga",
+     "start": 199.05,
+     "end": 199.27,
+     "prob": 1.0
+    },
+    {
+     "w": "tawaf",
+     "start": 199.27,
+     "end": 199.77,
+     "prob": 0.95
+    },
+    {
+     "w": "tadi.",
+     "start": 199.77,
+     "end": 200.01,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 201.17,
+   "end": 204.73,
+   "text_asr": "Bermula di Hajar al-Aswad dan berakhir di Hajar al-Aswad.",
+   "text": "Bermula di Hajarul Aswad dan berakhir di Hajarul Aswad.",
+   "words": [
+    {
+     "w": "Bermula",
+     "start": 201.17,
+     "end": 201.79,
+     "prob": 0.98
+    },
+    {
+     "w": "di",
+     "start": 201.79,
+     "end": 201.97,
+     "prob": 0.98
+    },
+    {
+     "w": "Hajar",
+     "start": 201.97,
+     "end": 202.21,
+     "prob": 0.86
+    },
+    {
+     "w": "al",
+     "start": 202.21,
+     "end": 202.27,
+     "prob": 0.39
+    },
+    {
+     "w": "-Aswad",
+     "start": 202.27,
+     "end": 202.61,
+     "prob": 0.87
+    },
+    {
+     "w": "dan",
+     "start": 202.61,
+     "end": 202.89,
+     "prob": 0.84
+    },
+    {
+     "w": "berakhir",
+     "start": 202.89,
+     "end": 203.43,
+     "prob": 1.0
+    },
+    {
+     "w": "di",
+     "start": 203.43,
+     "end": 203.57,
+     "prob": 0.97
+    },
+    {
+     "w": "Hajar",
+     "start": 203.57,
+     "end": 204.25,
+     "prob": 1.0
+    },
+    {
+     "w": "al",
+     "start": 204.25,
+     "end": 204.33,
+     "prob": 1.0
+    },
+    {
+     "w": "-Aswad.",
+     "start": 204.33,
+     "end": 204.73,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 205.05,
+   "end": 206.87,
+   "text_asr": "Sebanyak tujuh pusingan.",
+   "text": "Sebanyak tujuh pusingan.",
+   "words": [
+    {
+     "w": "Sebanyak",
+     "start": 205.05,
+     "end": 205.67,
+     "prob": 1.0
+    },
+    {
+     "w": "tujuh",
+     "start": 205.67,
+     "end": 206.23,
+     "prob": 1.0
+    },
+    {
+     "w": "pusingan.",
+     "start": 206.23,
+     "end": 206.87,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 207.27,
+   "end": 209.95,
+   "text_asr": "Juga disebut sebagai tujuh pusingan.",
+   "text": "Juga disebut sebagai tujuh pusingan.",
+   "words": [
+    {
+     "w": "Juga",
+     "start": 207.27,
+     "end": 207.89,
+     "prob": 1.0
+    },
+    {
+     "w": "disebut",
+     "start": 207.89,
+     "end": 208.69,
+     "prob": 1.0
+    },
+    {
+     "w": "sebagai",
+     "start": 208.69,
+     "end": 208.93,
+     "prob": 1.0
+    },
+    {
+     "w": "tujuh",
+     "start": 208.93,
+     "end": 209.31,
+     "prob": 1.0
+    },
+    {
+     "w": "pusingan.",
+     "start": 209.31,
+     "end": 209.95,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 210.75,
+   "end": 215.05,
+   "text_asr": "Mengelengi Ka'bah dalam bermula dan berakhir di Hajar al-Aswad.",
+   "text": "Mengelilingi Kaabah dalam bermula dan berakhir di Hajarul Aswad.",
+   "words": [
+    {
+     "w": "Mengelilingi",
+     "start": 210.75,
+     "end": 211.37,
+     "prob": 0.82
+    },
+    {
+     "w": "Ka",
+     "start": 211.37,
+     "end": 211.65,
+     "prob": 0.87
+    },
+    {
+     "w": "'bah",
+     "start": 211.65,
+     "end": 211.89,
+     "prob": 0.62
+    },
+    {
+     "w": "dalam",
+     "start": 211.89,
+     "end": 212.29,
+     "prob": 0.89
+    },
+    {
+     "w": "bermula",
+     "start": 212.29,
+     "end": 213.85,
+     "prob": 0.99
+    },
+    {
+     "w": "dan",
+     "start": 213.85,
+     "end": 213.99,
+     "prob": 0.99
+    },
+    {
+     "w": "berakhir",
+     "start": 213.99,
+     "end": 214.37,
+     "prob": 1.0
+    },
+    {
+     "w": "di",
+     "start": 214.37,
+     "end": 214.49,
+     "prob": 0.99
+    },
+    {
+     "w": "Hajar",
+     "start": 214.49,
+     "end": 214.65,
+     "prob": 1.0
+    },
+    {
+     "w": "al",
+     "start": 214.65,
+     "end": 214.77,
+     "prob": 0.97
+    },
+    {
+     "w": "-Aswad.",
+     "start": 214.77,
+     "end": 215.05,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 215.15,
+   "end": 216.25,
+   "text_asr": "Sebanyak tujuh pusingan.",
+   "text": "Sebanyak tujuh pusingan.",
+   "words": [
+    {
+     "w": "Sebanyak",
+     "start": 215.15,
+     "end": 215.57,
+     "prob": 1.0
+    },
+    {
+     "w": "tujuh",
+     "start": 215.57,
+     "end": 215.89,
+     "prob": 1.0
+    },
+    {
+     "w": "pusingan.",
+     "start": 215.89,
+     "end": 216.25,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 216.27,
+   "end": 217.03,
+   "text_asr": "Itu tawaf.",
+   "text": "Itu tawaf.",
+   "words": [
+    {
+     "w": "Itu",
+     "start": 216.27,
+     "end": 216.49,
+     "prob": 1.0
+    },
+    {
+     "w": "tawaf.",
+     "start": 216.49,
+     "end": 217.03,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 217.05,
+   "end": 218.51,
+   "text_asr": "Dan seterusnya rukun umrah.",
+   "text": "Dan seterusnya rukun umrah.",
+   "words": [
+    {
+     "w": "Dan",
+     "start": 217.05,
+     "end": 217.39,
+     "prob": 0.98
+    },
+    {
+     "w": "seterusnya",
+     "start": 217.39,
+     "end": 217.91,
+     "prob": 1.0
+    },
+    {
+     "w": "rukun",
+     "start": 217.91,
+     "end": 218.23,
+     "prob": 0.91
+    },
+    {
+     "w": "umrah.",
+     "start": 218.23,
+     "end": 218.51,
+     "prob": 0.97
+    }
+   ]
+  },
+  {
+   "start": 218.55,
+   "end": 219.35,
+   "text_asr": "Seterusnya sa'i.",
+   "text": "Seterusnya sa‘ie.",
+   "words": [
+    {
+     "w": "Seterusnya",
+     "start": 218.55,
+     "end": 218.87,
+     "prob": 0.93
+    },
+    {
+     "w": "sa",
+     "start": 218.87,
+     "end": 219.15,
+     "prob": 0.55
+    },
+    {
+     "w": "'i.",
+     "start": 219.15,
+     "end": 219.35,
+     "prob": 0.97
+    }
+   ]
+  },
+  {
+   "start": 219.83,
+   "end": 223.03,
+   "text_asr": "Perjalanan daripada bukit safa'i ke bukit marwah.",
+   "text": "Perjalanan daripada bukit Safa ke bukit marwah.",
+   "words": [
+    {
+     "w": "Perjalanan",
+     "start": 219.83,
+     "end": 220.45,
+     "prob": 0.7
+    },
+    {
+     "w": "daripada",
+     "start": 220.45,
+     "end": 220.99,
+     "prob": 1.0
+    },
+    {
+     "w": "bukit",
+     "start": 220.99,
+     "end": 221.69,
+     "prob": 0.54
+    },
+    {
+     "w": "safa",
+     "start": 221.69,
+     "end": 222.21,
+     "prob": 0.36
+    },
+    {
+     "w": "'i",
+     "start": 222.21,
+     "end": 222.31,
+     "prob": 0.01
+    },
+    {
+     "w": "ke",
+     "start": 222.31,
+     "end": 222.45,
+     "prob": 0.99
+    },
+    {
+     "w": "bukit",
+     "start": 222.45,
+     "end": 222.69,
+     "prob": 1.0
+    },
+    {
+     "w": "marwah.",
+     "start": 222.69,
+     "end": 223.03,
+     "prob": 0.88
+    }
+   ]
+  },
+  {
+   "start": 223.39,
+   "end": 225.39,
+   "text_asr": "Sebanyak tujuh pusingan.",
+   "text": "Sebanyak tujuh pusingan.",
+   "words": [
+    {
+     "w": "Sebanyak",
+     "start": 223.39,
+     "end": 224.01,
+     "prob": 1.0
+    },
+    {
+     "w": "tujuh",
+     "start": 224.01,
+     "end": 224.75,
+     "prob": 1.0
+    },
+    {
+     "w": "pusingan.",
+     "start": 224.75,
+     "end": 225.39,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 225.45,
+   "end": 226.67,
+   "text_asr": "Ini juga rukun umrah.",
+   "text": "Ini juga rukun umrah.",
+   "words": [
+    {
+     "w": "Ini",
+     "start": 225.45,
+     "end": 225.65,
+     "prob": 0.98
+    },
+    {
+     "w": "juga",
+     "start": 225.65,
+     "end": 225.87,
+     "prob": 1.0
+    },
+    {
+     "w": "rukun",
+     "start": 225.87,
+     "end": 226.35,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah.",
+     "start": 226.35,
+     "end": 226.67,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 226.69,
+   "end": 227.07,
+   "text_asr": "Yang ketiga.",
+   "text": "Yang ketiga.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 226.69,
+     "end": 226.85,
+     "prob": 0.86
+    },
+    {
+     "w": "ketiga.",
+     "start": 226.85,
+     "end": 227.07,
+     "prob": 0.46
+    }
+   ]
+  },
+  {
+   "start": 227.09,
+   "end": 229.21,
+   "text_asr": "Rukun umrah yang keempat.",
+   "text": "Rukun umrah yang keempat.",
+   "words": [
+    {
+     "w": "Rukun",
+     "start": 227.09,
+     "end": 228.15,
+     "prob": 0.69
+    },
+    {
+     "w": "umrah",
+     "start": 228.15,
+     "end": 228.49,
+     "prob": 0.93
+    },
+    {
+     "w": "yang",
+     "start": 228.49,
+     "end": 228.63,
+     "prob": 0.99
+    },
+    {
+     "w": "keempat.",
+     "start": 228.63,
+     "end": 229.21,
+     "prob": 0.97
+    }
+   ]
+  },
+  {
+   "start": 229.21,
+   "end": 231.07,
+   "text_asr": "Selepas kita dah niat.",
+   "text": "Selepas kita dah niat.",
+   "words": [
+    {
+     "w": "Selepas",
+     "start": 229.21,
+     "end": 229.73,
+     "prob": 0.99
+    },
+    {
+     "w": "kita",
+     "start": 229.73,
+     "end": 230.03,
+     "prob": 1.0
+    },
+    {
+     "w": "dah",
+     "start": 230.03,
+     "end": 230.39,
+     "prob": 0.99
+    },
+    {
+     "w": "niat.",
+     "start": 230.39,
+     "end": 231.07,
+     "prob": 0.94
+    }
+   ]
+  },
+  {
+   "start": 231.29,
+   "end": 233.89,
+   "text_asr": "Dan lepas kita miqad.",
+   "text": "Dan lepas kita miqat.",
+   "words": [
+    {
+     "w": "Dan",
+     "start": 231.29,
+     "end": 231.95,
+     "prob": 0.96
+    },
+    {
+     "w": "lepas",
+     "start": 231.95,
+     "end": 232.43,
+     "prob": 0.99
+    },
+    {
+     "w": "kita",
+     "start": 232.43,
+     "end": 232.69,
+     "prob": 1.0
+    },
+    {
+     "w": "miqat.",
+     "start": 232.69,
+     "end": 233.89,
+     "prob": 0.73
+    }
+   ]
+  },
+  {
+   "start": 234.17,
+   "end": 237.59,
+   "text_asr": "Dan selepas kita jaga larangan dan ihram.",
+   "text": "Dan selepas kita jaga larangan dan ihram.",
+   "words": [
+    {
+     "w": "Dan",
+     "start": 234.17,
+     "end": 234.39,
+     "prob": 1.0
+    },
+    {
+     "w": "selepas",
+     "start": 234.39,
+     "end": 234.99,
+     "prob": 1.0
+    },
+    {
+     "w": "kita",
+     "start": 234.99,
+     "end": 235.33,
+     "prob": 1.0
+    },
+    {
+     "w": "jaga",
+     "start": 235.33,
+     "end": 236.79,
+     "prob": 0.89
+    },
+    {
+     "w": "larangan",
+     "start": 236.79,
+     "end": 237.03,
+     "prob": 1.0
+    },
+    {
+     "w": "dan",
+     "start": 237.03,
+     "end": 237.19,
+     "prob": 0.97
+    },
+    {
+     "w": "ihram.",
+     "start": 237.19,
+     "end": 237.59,
+     "prob": 0.65
+    }
+   ]
+  },
+  {
+   "start": 237.79,
+   "end": 239.31,
+   "text_asr": "Selepas tawaf, sa'i.",
+   "text": "Selepas tawaf, sa‘ie.",
+   "words": [
+    {
+     "w": "Selepas",
+     "start": 237.79,
+     "end": 238.47,
+     "prob": 1.0
+    },
+    {
+     "w": "tawaf,",
+     "start": 238.47,
+     "end": 238.99,
+     "prob": 0.99
+    },
+    {
+     "w": "sa",
+     "start": 238.99,
+     "end": 239.11,
+     "prob": 0.81
+    },
+    {
+     "w": "'i.",
+     "start": 239.11,
+     "end": 239.31,
+     "prob": 0.93
+    }
+   ]
+  },
+  {
+   "start": 239.41,
+   "end": 241.67,
+   "text_asr": "Yang seterusnya adalah tahallul.",
+   "text": "Yang seterusnya adalah tahallul.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 239.41,
+     "end": 239.81,
+     "prob": 0.93
+    },
+    {
+     "w": "seterusnya",
+     "start": 239.81,
+     "end": 240.23,
+     "prob": 0.99
+    },
+    {
+     "w": "adalah",
+     "start": 240.23,
+     "end": 240.55,
+     "prob": 1.0
+    },
+    {
+     "w": "tahallul.",
+     "start": 240.55,
+     "end": 241.67,
+     "prob": 0.83
+    }
+   ]
+  },
+  {
+   "start": 242.59,
+   "end": 243.99,
+   "text_asr": "Bercukur atau bergunting.",
+   "text": "Bercukur atau bergunting.",
+   "words": [
+    {
+     "w": "Bercukur",
+     "start": 242.59,
+     "end": 243.27,
+     "prob": 0.99
+    },
+    {
+     "w": "atau",
+     "start": 243.27,
+     "end": 243.41,
+     "prob": 1.0
+    },
+    {
+     "w": "bergunting.",
+     "start": 243.41,
+     "end": 243.99,
+     "prob": 0.82
+    }
+   ]
+  },
+  {
+   "start": 244.19,
+   "end": 245.85,
+   "text_asr": "Sekurang-kurangnya tiga.",
+   "text": "Sekurang-kurangnya tiga.",
+   "words": [
+    {
+     "w": "Sekurang",
+     "start": 244.19,
+     "end": 244.69,
+     "prob": 0.95
+    },
+    {
+     "w": "-kurangnya",
+     "start": 244.69,
+     "end": 245.19,
+     "prob": 1.0
+    },
+    {
+     "w": "tiga.",
+     "start": 245.19,
+     "end": 245.85,
+     "prob": 0.84
+    }
+   ]
+  },
+  {
+   "start": 246.17,
+   "end": 247.77,
+   "text_asr": "Tiga helai rambut.",
+   "text": "Tiga helai rambut.",
+   "words": [
+    {
+     "w": "Tiga",
+     "start": 246.17,
+     "end": 246.85,
+     "prob": 1.0
+    },
+    {
+     "w": "helai",
+     "start": 246.85,
+     "end": 247.21,
+     "prob": 0.99
+    },
+    {
+     "w": "rambut.",
+     "start": 247.21,
+     "end": 247.77,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 247.91,
+   "end": 249.81,
+   "text_asr": "Ini lepas kita dah selesai semua.",
+   "text": "Ini lepas kita dah selesai semua.",
+   "words": [
+    {
+     "w": "Ini",
+     "start": 247.91,
+     "end": 248.41,
+     "prob": 0.3
+    },
+    {
+     "w": "lepas",
+     "start": 248.41,
+     "end": 248.95,
+     "prob": 0.98
+    },
+    {
+     "w": "kita",
+     "start": 248.95,
+     "end": 249.17,
+     "prob": 1.0
+    },
+    {
+     "w": "dah",
+     "start": 249.17,
+     "end": 249.35,
+     "prob": 1.0
+    },
+    {
+     "w": "selesai",
+     "start": 249.35,
+     "end": 249.67,
+     "prob": 1.0
+    },
+    {
+     "w": "semua.",
+     "start": 249.67,
+     "end": 249.81,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 250.11,
+   "end": 252.43,
+   "text_asr": "Dan rukun umrah yang keempat.",
+   "text": "Dan rukun umrah yang keempat.",
+   "words": [
+    {
+     "w": "Dan",
+     "start": 250.11,
+     "end": 250.73,
+     "prob": 1.0
+    },
+    {
+     "w": "rukun",
+     "start": 250.73,
+     "end": 251.15,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah",
+     "start": 251.15,
+     "end": 251.47,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 251.47,
+     "end": 251.67,
+     "prob": 1.0
+    },
+    {
+     "w": "keempat.",
+     "start": 251.67,
+     "end": 252.43,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 252.43,
+   "end": 253.93,
+   "text_asr": "Iaitu rukun umrah tahallul.",
+   "text": "Iaitu rukun umrah tahallul.",
+   "words": [
+    {
+     "w": "Iaitu",
+     "start": 252.43,
+     "end": 252.93,
+     "prob": 0.99
+    },
+    {
+     "w": "rukun",
+     "start": 252.93,
+     "end": 253.19,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah",
+     "start": 253.19,
+     "end": 253.41,
+     "prob": 1.0
+    },
+    {
+     "w": "tahallul.",
+     "start": 253.41,
+     "end": 253.93,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 253.97,
+   "end": 254.91,
+   "text_asr": "Dan yang terakhir.",
+   "text": "Dan yang terakhir.",
+   "words": [
+    {
+     "w": "Dan",
+     "start": 253.97,
+     "end": 254.11,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 254.11,
+     "end": 254.29,
+     "prob": 1.0
+    },
+    {
+     "w": "terakhir.",
+     "start": 254.29,
+     "end": 254.91,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 254.93,
+   "end": 256.75,
+   "text_asr": "Rukun umrah yang terakhir ialah tertib.",
+   "text": "Rukun umrah yang terakhir ialah tertib.",
+   "words": [
+    {
+     "w": "Rukun",
+     "start": 254.93,
+     "end": 255.31,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah",
+     "start": 255.31,
+     "end": 255.57,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 255.57,
+     "end": 255.71,
+     "prob": 1.0
+    },
+    {
+     "w": "terakhir",
+     "start": 255.71,
+     "end": 256.03,
+     "prob": 0.99
+    },
+    {
+     "w": "ialah",
+     "start": 256.03,
+     "end": 256.25,
+     "prob": 0.63
+    },
+    {
+     "w": "tertib.",
+     "start": 256.25,
+     "end": 256.75,
+     "prob": 0.83
+    }
+   ]
+  },
+  {
+   "start": 257.65,
+   "end": 260.39,
+   "text_asr": "Tertib bermaksud kita mengikut urutan.",
+   "text": "Tertib bermaksud kita mengikut urutan.",
+   "words": [
+    {
+     "w": "Tertib",
+     "start": 257.65,
+     "end": 258.17,
+     "prob": 0.83
+    },
+    {
+     "w": "bermaksud",
+     "start": 258.17,
+     "end": 258.69,
+     "prob": 0.99
+    },
+    {
+     "w": "kita",
+     "start": 258.69,
+     "end": 259.33,
+     "prob": 0.82
+    },
+    {
+     "w": "mengikut",
+     "start": 259.33,
+     "end": 259.93,
+     "prob": 0.99
+    },
+    {
+     "w": "urutan.",
+     "start": 259.93,
+     "end": 260.39,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 260.53,
+   "end": 261.51,
+   "text_asr": "Tak boleh buat sa'i dulu.",
+   "text": "Tak boleh buat sa‘ie dulu.",
+   "words": [
+    {
+     "w": "Tak",
+     "start": 260.53,
+     "end": 260.65,
+     "prob": 0.99
+    },
+    {
+     "w": "boleh",
+     "start": 260.65,
+     "end": 260.87,
+     "prob": 1.0
+    },
+    {
+     "w": "buat",
+     "start": 260.87,
+     "end": 261.07,
+     "prob": 0.99
+    },
+    {
+     "w": "sa",
+     "start": 261.07,
+     "end": 261.27,
+     "prob": 0.39
+    },
+    {
+     "w": "'i",
+     "start": 261.27,
+     "end": 261.35,
+     "prob": 0.83
+    },
+    {
+     "w": "dulu.",
+     "start": 261.35,
+     "end": 261.51,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 261.69,
+   "end": 262.81,
+   "text_asr": "Mesti buat tawaf dulu.",
+   "text": "Mesti buat tawaf dulu.",
+   "words": [
+    {
+     "w": "Mesti",
+     "start": 261.69,
+     "end": 262.07,
+     "prob": 1.0
+    },
+    {
+     "w": "buat",
+     "start": 262.07,
+     "end": 262.25,
+     "prob": 0.99
+    },
+    {
+     "w": "tawaf",
+     "start": 262.25,
+     "end": 262.69,
+     "prob": 0.98
+    },
+    {
+     "w": "dulu.",
+     "start": 262.69,
+     "end": 262.81,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 262.89,
+   "end": 263.87,
+   "text_asr": "Lepas tawaf baru sa'i.",
+   "text": "Lepas tawaf baru sa‘ie.",
+   "words": [
+    {
+     "w": "Lepas",
+     "start": 262.89,
+     "end": 263.01,
+     "prob": 0.86
+    },
+    {
+     "w": "tawaf",
+     "start": 263.01,
+     "end": 263.35,
+     "prob": 1.0
+    },
+    {
+     "w": "baru",
+     "start": 263.35,
+     "end": 263.55,
+     "prob": 0.93
+    },
+    {
+     "w": "sa",
+     "start": 263.55,
+     "end": 263.75,
+     "prob": 0.94
+    },
+    {
+     "w": "'i.",
+     "start": 263.75,
+     "end": 263.87,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 263.97,
+   "end": 265.31,
+   "text_asr": "Tak boleh buat tahallul dulu.",
+   "text": "Tak boleh buat tahallul dulu.",
+   "words": [
+    {
+     "w": "Tak",
+     "start": 263.97,
+     "end": 264.37,
+     "prob": 1.0
+    },
+    {
+     "w": "boleh",
+     "start": 264.37,
+     "end": 264.55,
+     "prob": 1.0
+    },
+    {
+     "w": "buat",
+     "start": 264.55,
+     "end": 264.73,
+     "prob": 1.0
+    },
+    {
+     "w": "tahallul",
+     "start": 264.73,
+     "end": 265.13,
+     "prob": 0.31
+    },
+    {
+     "w": "dulu.",
+     "start": 265.13,
+     "end": 265.31,
+     "prob": 0.92
+    }
+   ]
+  },
+  {
+   "start": 265.73,
+   "end": 269.63,
+   "text_asr": "Mesti tawaf, sa'i, tahallul dan tertib.",
+   "text": "Mesti tawaf, sa‘ie, tahallul dan tertib.",
+   "words": [
+    {
+     "w": "Mesti",
+     "start": 265.73,
+     "end": 266.25,
+     "prob": 1.0
+    },
+    {
+     "w": "tawaf,",
+     "start": 266.25,
+     "end": 267.63,
+     "prob": 1.0
+    },
+    {
+     "w": "sa",
+     "start": 267.65,
+     "end": 267.83,
+     "prob": 1.0
+    },
+    {
+     "w": "'i,",
+     "start": 267.83,
+     "end": 268.27,
+     "prob": 1.0
+    },
+    {
+     "w": "tahallul",
+     "start": 268.29,
+     "end": 268.95,
+     "prob": 0.93
+    },
+    {
+     "w": "dan",
+     "start": 268.95,
+     "end": 269.21,
+     "prob": 0.99
+    },
+    {
+     "w": "tertib.",
+     "start": 269.21,
+     "end": 269.63,
+     "prob": 0.99
+    }
+   ]
+  },
+  {
+   "start": 269.89,
+   "end": 271.83,
+   "text_asr": "Jadi ini adalah dua perkara.",
+   "text": "Jadi ini adalah dua perkara.",
+   "words": [
+    {
+     "w": "Jadi",
+     "start": 269.89,
+     "end": 270.41,
+     "prob": 1.0
+    },
+    {
+     "w": "ini",
+     "start": 270.41,
+     "end": 270.75,
+     "prob": 0.65
+    },
+    {
+     "w": "adalah",
+     "start": 270.75,
+     "end": 271.11,
+     "prob": 1.0
+    },
+    {
+     "w": "dua",
+     "start": 271.11,
+     "end": 271.43,
+     "prob": 0.93
+    },
+    {
+     "w": "perkara.",
+     "start": 271.43,
+     "end": 271.83,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 272.01,
+   "end": 274.87,
+   "text_asr": "Yang pertama kita sebutkan sebagai wajib umrah.",
+   "text": "Yang pertama kita sebutkan sebagai wajib umrah.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 272.01,
+     "end": 272.25,
+     "prob": 1.0
+    },
+    {
+     "w": "pertama",
+     "start": 272.25,
+     "end": 272.55,
+     "prob": 1.0
+    },
+    {
+     "w": "kita",
+     "start": 272.55,
+     "end": 272.87,
+     "prob": 0.94
+    },
+    {
+     "w": "sebutkan",
+     "start": 272.87,
+     "end": 273.57,
+     "prob": 1.0
+    },
+    {
+     "w": "sebagai",
+     "start": 273.57,
+     "end": 273.87,
+     "prob": 1.0
+    },
+    {
+     "w": "wajib",
+     "start": 273.87,
+     "end": 274.51,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah.",
+     "start": 274.51,
+     "end": 274.87,
+     "prob": 0.99
+    }
+   ]
+  },
+  {
+   "start": 274.95,
+   "end": 277.17,
+   "text_asr": "Yang kedua kita sebut sebagai rukun umrah.",
+   "text": "Yang kedua kita sebut sebagai rukun umrah.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 274.95,
+     "end": 275.45,
+     "prob": 1.0
+    },
+    {
+     "w": "kedua",
+     "start": 275.45,
+     "end": 275.81,
+     "prob": 1.0
+    },
+    {
+     "w": "kita",
+     "start": 275.81,
+     "end": 275.95,
+     "prob": 1.0
+    },
+    {
+     "w": "sebut",
+     "start": 275.95,
+     "end": 276.21,
+     "prob": 1.0
+    },
+    {
+     "w": "sebagai",
+     "start": 276.21,
+     "end": 276.47,
+     "prob": 0.9
+    },
+    {
+     "w": "rukun",
+     "start": 276.47,
+     "end": 276.85,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah.",
+     "start": 276.85,
+     "end": 277.17,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 277.33,
+   "end": 278.71,
+   "text_asr": "Wajib umrah dalam ni adalah apa?",
+   "text": "Wajib umrah dalam ni adalah apa?",
+   "words": [
+    {
+     "w": "Wajib",
+     "start": 277.33,
+     "end": 277.85,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah",
+     "start": 277.85,
+     "end": 278.15,
+     "prob": 1.0
+    },
+    {
+     "w": "dalam",
+     "start": 278.15,
+     "end": 278.29,
+     "prob": 0.78
+    },
+    {
+     "w": "ni",
+     "start": 278.29,
+     "end": 278.51,
+     "prob": 0.49
+    },
+    {
+     "w": "adalah",
+     "start": 278.51,
+     "end": 278.59,
+     "prob": 0.35
+    },
+    {
+     "w": "apa?",
+     "start": 278.59,
+     "end": 278.71,
+     "prob": 0.94
+    }
+   ]
+  },
+  {
+   "start": 278.89,
+   "end": 280.21,
+   "text_asr": "Wajib umrah dalam ni ada dua.",
+   "text": "Wajib umrah dalam ni ada dua.",
+   "words": [
+    {
+     "w": "Wajib",
+     "start": 278.89,
+     "end": 279.39,
+     "prob": 0.99
+    },
+    {
+     "w": "umrah",
+     "start": 279.39,
+     "end": 279.61,
+     "prob": 1.0
+    },
+    {
+     "w": "dalam",
+     "start": 279.61,
+     "end": 279.77,
+     "prob": 1.0
+    },
+    {
+     "w": "ni",
+     "start": 279.77,
+     "end": 279.87,
+     "prob": 1.0
+    },
+    {
+     "w": "ada",
+     "start": 279.87,
+     "end": 279.93,
+     "prob": 0.96
+    },
+    {
+     "w": "dua.",
+     "start": 279.93,
+     "end": 280.21,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 280.53,
+   "end": 283.25,
+   "text_asr": "Dan selebihnya ada rukun umrah.",
+   "text": "Dan selebihnya ada rukun umrah.",
+   "words": [
+    {
+     "w": "Dan",
+     "start": 280.53,
+     "end": 281.01,
+     "prob": 1.0
+    },
+    {
+     "w": "selebihnya",
+     "start": 281.01,
+     "end": 281.55,
+     "prob": 1.0
+    },
+    {
+     "w": "ada",
+     "start": 281.55,
+     "end": 281.83,
+     "prob": 1.0
+    },
+    {
+     "w": "rukun",
+     "start": 281.83,
+     "end": 282.97,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah.",
+     "start": 282.97,
+     "end": 283.25,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 283.31,
+   "end": 285.13,
+   "text_asr": "Rukun umrah ada yang pertama niat.",
+   "text": "Rukun umrah ada yang pertama niat.",
+   "words": [
+    {
+     "w": "Rukun",
+     "start": 283.31,
+     "end": 283.51,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah",
+     "start": 283.51,
+     "end": 283.83,
+     "prob": 1.0
+    },
+    {
+     "w": "ada",
+     "start": 283.83,
+     "end": 284.03,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 284.03,
+     "end": 284.21,
+     "prob": 0.83
+    },
+    {
+     "w": "pertama",
+     "start": 284.21,
+     "end": 284.51,
+     "prob": 1.0
+    },
+    {
+     "w": "niat.",
+     "start": 284.51,
+     "end": 285.13,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 285.13,
+   "end": 287.43,
+   "text_asr": "Yang kedua tawaf.",
+   "text": "Yang kedua tawaf.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 285.13,
+     "end": 285.93,
+     "prob": 0.89
+    },
+    {
+     "w": "kedua",
+     "start": 285.93,
+     "end": 286.53,
+     "prob": 1.0
+    },
+    {
+     "w": "tawaf.",
+     "start": 286.53,
+     "end": 287.43,
+     "prob": 0.68
+    }
+   ]
+  },
+  {
+   "start": 287.43,
+   "end": 288.59,
+   "text_asr": "Yang ketiga sa'i.",
+   "text": "Yang ketiga sa‘ie.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 287.43,
+     "end": 287.73,
+     "prob": 1.0
+    },
+    {
+     "w": "ketiga",
+     "start": 287.73,
+     "end": 288.15,
+     "prob": 1.0
+    },
+    {
+     "w": "sa",
+     "start": 288.15,
+     "end": 288.43,
+     "prob": 0.51
+    },
+    {
+     "w": "'i.",
+     "start": 288.43,
+     "end": 288.59,
+     "prob": 0.89
+    }
+   ]
+  },
+  {
+   "start": 288.67,
+   "end": 290.07,
+   "text_asr": "Yang keempat tahallul.",
+   "text": "Yang keempat tahallul.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 288.67,
+     "end": 288.93,
+     "prob": 1.0
+    },
+    {
+     "w": "keempat",
+     "start": 288.93,
+     "end": 289.53,
+     "prob": 1.0
+    },
+    {
+     "w": "tahallul.",
+     "start": 289.53,
+     "end": 290.07,
+     "prob": 0.62
+    }
+   ]
+  },
+  {
+   "start": 290.13,
+   "end": 291.25,
+   "text_asr": "Dan yang kelima tertib.",
+   "text": "Dan yang kelima tertib.",
+   "words": [
+    {
+     "w": "Dan",
+     "start": 290.13,
+     "end": 290.29,
+     "prob": 0.98
+    },
+    {
+     "w": "yang",
+     "start": 290.29,
+     "end": 290.41,
+     "prob": 1.0
+    },
+    {
+     "w": "kelima",
+     "start": 290.41,
+     "end": 290.81,
+     "prob": 1.0
+    },
+    {
+     "w": "tertib.",
+     "start": 290.81,
+     "end": 291.25,
+     "prob": 0.65
+    }
+   ]
+  },
+  {
+   "start": 291.33,
+   "end": 293.73,
+   "text_asr": "Jadi ini adalah rukun umrah.",
+   "text": "Jadi ini adalah rukun umrah.",
+   "words": [
+    {
+     "w": "Jadi",
+     "start": 291.33,
+     "end": 291.71,
+     "prob": 1.0
+    },
+    {
+     "w": "ini",
+     "start": 291.71,
+     "end": 292.01,
+     "prob": 0.9
+    },
+    {
+     "w": "adalah",
+     "start": 292.01,
+     "end": 292.37,
+     "prob": 1.0
+    },
+    {
+     "w": "rukun",
+     "start": 292.37,
+     "end": 293.39,
+     "prob": 0.98
+    },
+    {
+     "w": "umrah.",
+     "start": 293.39,
+     "end": 293.73,
+     "prob": 0.98
+    }
+   ]
+  },
+  {
+   "start": 293.81,
+   "end": 295.15,
+   "text_asr": "Manakala wajib umrah ada dua.",
+   "text": "Manakala wajib umrah ada dua.",
+   "words": [
+    {
+     "w": "Manakala",
+     "start": 293.81,
+     "end": 294.33,
+     "prob": 0.93
+    },
+    {
+     "w": "wajib",
+     "start": 294.33,
+     "end": 294.59,
+     "prob": 0.99
+    },
+    {
+     "w": "umrah",
+     "start": 294.59,
+     "end": 294.85,
+     "prob": 1.0
+    },
+    {
+     "w": "ada",
+     "start": 294.85,
+     "end": 294.95,
+     "prob": 0.98
+    },
+    {
+     "w": "dua.",
+     "start": 294.95,
+     "end": 295.15,
+     "prob": 0.99
+    }
+   ]
+  },
+  {
+   "start": 295.25,
+   "end": 296.99,
+   "text_asr": "Yang pertama niat demiqad.",
+   "text": "Yang pertama niat di miqat.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 295.25,
+     "end": 295.35,
+     "prob": 1.0
+    },
+    {
+     "w": "pertama",
+     "start": 295.35,
+     "end": 295.67,
+     "prob": 1.0
+    },
+    {
+     "w": "niat",
+     "start": 295.67,
+     "end": 296.45,
+     "prob": 0.97
+    },
+    {
+     "w": "di miqat.",
+     "start": 296.45,
+     "end": 296.99,
+     "prob": 0.66
+    }
+   ]
+  },
+  {
+   "start": 297.35,
+   "end": 302.43,
+   "text_asr": "Yang kedua menjaga larangan-larangan di dalam ihram.",
+   "text": "Yang kedua menjaga larangan-larangan di dalam ihram.",
+   "words": [
+    {
+     "w": "Yang",
+     "start": 297.35,
+     "end": 298.03,
+     "prob": 1.0
+    },
+    {
+     "w": "kedua",
+     "start": 298.03,
+     "end": 298.59,
+     "prob": 1.0
+    },
+    {
+     "w": "menjaga",
+     "start": 298.59,
+     "end": 299.37,
+     "prob": 1.0
+    },
+    {
+     "w": "larangan",
+     "start": 299.37,
+     "end": 300.45,
+     "prob": 1.0
+    },
+    {
+     "w": "-larangan",
+     "start": 300.45,
+     "end": 301.29,
+     "prob": 0.99
+    },
+    {
+     "w": "di",
+     "start": 301.29,
+     "end": 301.67,
+     "prob": 0.99
+    },
+    {
+     "w": "dalam",
+     "start": 301.67,
+     "end": 301.97,
+     "prob": 1.0
+    },
+    {
+     "w": "ihram.",
+     "start": 301.97,
+     "end": 302.43,
+     "prob": 0.91
+    }
+   ]
+  },
+  {
+   "start": 302.55,
+   "end": 306.57,
+   "text_asr": "Maka ini perkara yang tuan-tuan, perempuan perlu jaga.",
+   "text": "Maka ini perkara yang tuan-tuan, puan-puan perlu jaga.",
+   "words": [
+    {
+     "w": "Maka",
+     "start": 302.55,
+     "end": 303.17,
+     "prob": 1.0
+    },
+    {
+     "w": "ini",
+     "start": 303.17,
+     "end": 303.47,
+     "prob": 1.0
+    },
+    {
+     "w": "perkara",
+     "start": 303.47,
+     "end": 304.17,
+     "prob": 1.0
+    },
+    {
+     "w": "yang",
+     "start": 304.17,
+     "end": 304.41,
+     "prob": 1.0
+    },
+    {
+     "w": "tuan",
+     "start": 304.41,
+     "end": 305.13,
+     "prob": 0.88
+    },
+    {
+     "w": "-tuan,",
+     "start": 305.13,
+     "end": 305.15,
+     "prob": 0.89
+    },
+    {
+     "w": "puan-puan",
+     "start": 305.15,
+     "end": 305.51,
+     "prob": 0.97
+    },
+    {
+     "w": "perlu",
+     "start": 305.51,
+     "end": 305.95,
+     "prob": 1.0
+    },
+    {
+     "w": "jaga.",
+     "start": 305.95,
+     "end": 306.57,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 307.09,
+   "end": 309.29,
+   "text_asr": "Sepanjang tuan-tuan berada di sana.",
+   "text": "Sepanjang tuan-tuan berada di sana.",
+   "words": [
+    {
+     "w": "Sepanjang",
+     "start": 307.09,
+     "end": 307.77,
+     "prob": 1.0
+    },
+    {
+     "w": "tuan",
+     "start": 307.77,
+     "end": 308.15,
+     "prob": 1.0
+    },
+    {
+     "w": "-tuan",
+     "start": 308.15,
+     "end": 308.35,
+     "prob": 1.0
+    },
+    {
+     "w": "berada",
+     "start": 308.35,
+     "end": 308.85,
+     "prob": 1.0
+    },
+    {
+     "w": "di",
+     "start": 308.85,
+     "end": 309.05,
+     "prob": 1.0
+    },
+    {
+     "w": "sana.",
+     "start": 309.05,
+     "end": 309.29,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 309.37,
+   "end": 310.71,
+   "text_asr": "Sebagai tetamu Allah.",
+   "text": "Sebagai tetamu Allah.",
+   "words": [
+    {
+     "w": "Sebagai",
+     "start": 309.37,
+     "end": 309.91,
+     "prob": 1.0
+    },
+    {
+     "w": "tetamu",
+     "start": 309.91,
+     "end": 310.49,
+     "prob": 0.99
+    },
+    {
+     "w": "Allah.",
+     "start": 310.49,
+     "end": 310.71,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 311.33,
+   "end": 313.21,
+   "text_asr": "Melaksanakan ibadah umrah.",
+   "text": "Melaksanakan ibadah umrah.",
+   "words": [
+    {
+     "w": "Melaksanakan",
+     "start": 311.33,
+     "end": 312.01,
+     "prob": 1.0
+    },
+    {
+     "w": "ibadah",
+     "start": 312.01,
+     "end": 312.83,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah.",
+     "start": 312.83,
+     "end": 313.21,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 313.35,
+   "end": 314.97,
+   "text_asr": "Seperti mana dalam Al-Quran.",
+   "text": "Seperti mana dalam Al-Quran.",
+   "words": [
+    {
+     "w": "Seperti",
+     "start": 313.35,
+     "end": 314.01,
+     "prob": 0.91
+    },
+    {
+     "w": "mana",
+     "start": 314.01,
+     "end": 314.15,
+     "prob": 1.0
+    },
+    {
+     "w": "dalam",
+     "start": 314.15,
+     "end": 314.39,
+     "prob": 1.0
+    },
+    {
+     "w": "Al",
+     "start": 314.39,
+     "end": 314.65,
+     "prob": 0.99
+    },
+    {
+     "w": "-Quran.",
+     "start": 314.65,
+     "end": 314.97,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 315.13,
+   "end": 316.25,
+   "text_asr": "Allah Ta'ala menyebut.",
+   "text": "Allah Ta'ala menyebut.",
+   "words": [
+    {
+     "w": "Allah",
+     "start": 315.13,
+     "end": 315.35,
+     "prob": 0.98
+    },
+    {
+     "w": "Ta",
+     "start": 315.35,
+     "end": 315.59,
+     "prob": 0.76
+    },
+    {
+     "w": "'ala",
+     "start": 315.59,
+     "end": 315.65,
+     "prob": 1.0
+    },
+    {
+     "w": "menyebut.",
+     "start": 315.65,
+     "end": 316.25,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 318.61,
+   "end": 321.73,
+   "text_asr": "Dan sempurnakan haji dan umrah kerana Allah Ta'ala.",
+   "text": "Dan sempurnakan haji dan umrah kerana Allah Ta'ala.",
+   "words": [
+    {
+     "w": "Dan",
+     "start": 318.61,
+     "end": 319.25,
+     "prob": 0.75
+    },
+    {
+     "w": "sempurnakan",
+     "start": 319.25,
+     "end": 319.89,
+     "prob": 0.97
+    },
+    {
+     "w": "haji",
+     "start": 319.89,
+     "end": 320.37,
+     "prob": 0.98
+    },
+    {
+     "w": "dan",
+     "start": 320.37,
+     "end": 320.59,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah",
+     "start": 320.59,
+     "end": 320.99,
+     "prob": 1.0
+    },
+    {
+     "w": "kerana",
+     "start": 320.99,
+     "end": 321.25,
+     "prob": 0.9
+    },
+    {
+     "w": "Allah",
+     "start": 321.25,
+     "end": 321.47,
+     "prob": 1.0
+    },
+    {
+     "w": "Ta",
+     "start": 321.47,
+     "end": 321.67,
+     "prob": 1.0
+    },
+    {
+     "w": "'ala.",
+     "start": 321.67,
+     "end": 321.73,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 321.87,
+   "end": 324.63,
+   "text_asr": "Maka untuk mendapat kesempurnaan.",
+   "text": "Maka untuk mendapat kesempurnaan.",
+   "words": [
+    {
+     "w": "Maka",
+     "start": 321.87,
+     "end": 322.35,
+     "prob": 1.0
+    },
+    {
+     "w": "untuk",
+     "start": 322.35,
+     "end": 322.57,
+     "prob": 0.91
+    },
+    {
+     "w": "mendapat",
+     "start": 322.57,
+     "end": 323.21,
+     "prob": 1.0
+    },
+    {
+     "w": "kesempurnaan.",
+     "start": 323.21,
+     "end": 324.63,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 324.77,
+   "end": 327.55,
+   "text_asr": "Maka tuan-tuan, perempuan, haji-haja.",
+   "text": "Maka tuan-tuan, puan-puan, haji-hajah.",
+   "words": [
+    {
+     "w": "Maka",
+     "start": 324.77,
+     "end": 325.41,
+     "prob": 1.0
+    },
+    {
+     "w": "tuan",
+     "start": 325.41,
+     "end": 325.75,
+     "prob": 0.97
+    },
+    {
+     "w": "-tuan,",
+     "start": 325.75,
+     "end": 325.99,
+     "prob": 1.0
+    },
+    {
+     "w": "puan-puan,",
+     "start": 326.13,
+     "end": 326.75,
+     "prob": 0.94
+    },
+    {
+     "w": "haji",
+     "start": 326.81,
+     "end": 327.27,
+     "prob": 1.0
+    },
+    {
+     "w": "-haja.",
+     "start": 327.27,
+     "end": 327.55,
+     "prob": 0.73
+    }
+   ]
+  },
+  {
+   "start": 328.29,
+   "end": 330.87,
+   "text_asr": "Pakcik-pakcik, ayah-ayah, makmum, makcik-makcik semua.",
+   "text": "Pakcik-pakcik, ayah-ayah, makmum, makcik-makcik semua.",
+   "words": [
+    {
+     "w": "Pakcik",
+     "start": 328.29,
+     "end": 328.93,
+     "prob": 0.99
+    },
+    {
+     "w": "-pakcik,",
+     "start": 328.93,
+     "end": 329.29,
+     "prob": 0.97
+    },
+    {
+     "w": "ayah",
+     "start": 329.29,
+     "end": 329.61,
+     "prob": 1.0
+    },
+    {
+     "w": "-ayah,",
+     "start": 329.61,
+     "end": 329.77,
+     "prob": 1.0
+    },
+    {
+     "w": "makmum,",
+     "start": 329.87,
+     "end": 330.27,
+     "prob": 0.84
+    },
+    {
+     "w": "makcik",
+     "start": 330.29,
+     "end": 330.51,
+     "prob": 0.92
+    },
+    {
+     "w": "-makcik",
+     "start": 330.51,
+     "end": 330.73,
+     "prob": 1.0
+    },
+    {
+     "w": "semua.",
+     "start": 330.73,
+     "end": 330.87,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 331.69,
+   "end": 334.91,
+   "text_asr": "Pastikan kita mengetahui asas ini.",
+   "text": "Pastikan kita mengetahui asas ini.",
+   "words": [
+    {
+     "w": "Pastikan",
+     "start": 331.69,
+     "end": 332.33,
+     "prob": 1.0
+    },
+    {
+     "w": "kita",
+     "start": 332.33,
+     "end": 332.97,
+     "prob": 0.48
+    },
+    {
+     "w": "mengetahui",
+     "start": 332.97,
+     "end": 333.99,
+     "prob": 1.0
+    },
+    {
+     "w": "asas",
+     "start": 333.99,
+     "end": 334.71,
+     "prob": 1.0
+    },
+    {
+     "w": "ini.",
+     "start": 334.71,
+     "end": 334.91,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 335.21,
+   "end": 338.03,
+   "text_asr": "Iaitu apa perkara disebut sebagai wajib umrah.",
+   "text": "Iaitu apa perkara disebut sebagai wajib umrah.",
+   "words": [
+    {
+     "w": "Iaitu",
+     "start": 335.21,
+     "end": 335.85,
+     "prob": 1.0
+    },
+    {
+     "w": "apa",
+     "start": 335.85,
+     "end": 336.15,
+     "prob": 0.96
+    },
+    {
+     "w": "perkara",
+     "start": 336.15,
+     "end": 336.63,
+     "prob": 1.0
+    },
+    {
+     "w": "disebut",
+     "start": 336.63,
+     "end": 336.99,
+     "prob": 0.72
+    },
+    {
+     "w": "sebagai",
+     "start": 336.99,
+     "end": 337.23,
+     "prob": 0.99
+    },
+    {
+     "w": "wajib",
+     "start": 337.23,
+     "end": 337.65,
+     "prob": 0.99
+    },
+    {
+     "w": "umrah.",
+     "start": 337.65,
+     "end": 338.03,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 338.11,
+   "end": 340.61,
+   "text_asr": "Dan apa perkara disebut sebagai rukun umrah.",
+   "text": "Dan apa perkara disebut sebagai rukun umrah.",
+   "words": [
+    {
+     "w": "Dan",
+     "start": 338.11,
+     "end": 338.55,
+     "prob": 1.0
+    },
+    {
+     "w": "apa",
+     "start": 338.55,
+     "end": 338.81,
+     "prob": 1.0
+    },
+    {
+     "w": "perkara",
+     "start": 338.81,
+     "end": 339.25,
+     "prob": 1.0
+    },
+    {
+     "w": "disebut",
+     "start": 339.25,
+     "end": 339.51,
+     "prob": 1.0
+    },
+    {
+     "w": "sebagai",
+     "start": 339.51,
+     "end": 339.77,
+     "prob": 1.0
+    },
+    {
+     "w": "rukun",
+     "start": 339.77,
+     "end": 340.27,
+     "prob": 1.0
+    },
+    {
+     "w": "umrah.",
+     "start": 340.27,
+     "end": 340.61,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 340.89,
+   "end": 344.65,
+   "text_asr": "InsyaAllah dapat jaga perkara-perkara ini.",
+   "text": "InsyaAllah dapat jaga perkara-perkara ini.",
+   "words": [
+    {
+     "w": "InsyaAllah",
+     "start": 340.89,
+     "end": 341.53,
+     "prob": 0.96
+    },
+    {
+     "w": "dapat",
+     "start": 341.53,
+     "end": 342.33,
+     "prob": 0.84
+    },
+    {
+     "w": "jaga",
+     "start": 342.33,
+     "end": 343.67,
+     "prob": 1.0
+    },
+    {
+     "w": "perkara",
+     "start": 343.67,
+     "end": 344.09,
+     "prob": 1.0
+    },
+    {
+     "w": "-perkara",
+     "start": 344.09,
+     "end": 344.43,
+     "prob": 1.0
+    },
+    {
+     "w": "ini.",
+     "start": 344.43,
+     "end": 344.65,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 344.65,
+   "end": 349.65,
+   "text_asr": "Kita akan dapat menjaga kesempurnaan ibadah umrah kita.",
+   "text": "Kita akan dapat menjaga kesempurnaan ibadah umrah kita.",
+   "words": [
+    {
+     "w": "Kita",
+     "start": 344.65,
+     "end": 345.35,
+     "prob": 0.58
+    },
+    {
+     "w": "akan",
+     "start": 345.35,
+     "end": 345.87,
+     "prob": 1.0
+    },
+    {
+     "w": "dapat",
+     "start": 345.87,
+     "end": 346.33,
+     "prob": 1.0
+    },
+    {
+     "w": "menjaga",
+     "start": 346.33,
+     "end": 346.85,
+     "prob": 0.97
+    },
+    {
+     "w": "kesempurnaan",
+     "start": 346.85,
+     "end": 348.15,
+     "prob": 0.96
+    },
+    {
+     "w": "ibadah",
+     "start": 348.15,
+     "end": 348.89,
+     "prob": 0.85
+    },
+    {
+     "w": "umrah",
+     "start": 348.89,
+     "end": 349.37,
+     "prob": 0.98
+    },
+    {
+     "w": "kita.",
+     "start": 349.37,
+     "end": 349.65,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 349.85,
+   "end": 350.89,
+   "text_asr": "InsyaAllah.",
+   "text": "InsyaAllah.",
+   "words": [
+    {
+     "w": "InsyaAllah.",
+     "start": 349.85,
+     "end": 350.89,
+     "prob": 0.94
+    }
+   ]
+  }
+ ]
+}
