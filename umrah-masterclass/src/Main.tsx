@@ -25,7 +25,7 @@ const PORT = (getInputProps() as { proxy?: string }).proxy === '540' ? 'video/sp
 // ---------- geometri susun atur ----------
 type Rect = { x: number; y: number; w: number; h: number; r: number; o: number };
 const RECT: Record<Layout, Rect> = {
-  A: { x: 656, y: 0, w: 608, h: 1080, r: 0, o: 1 },          // potret penuh di tengah + latar kabur (rakaman asal potret 9:16)
+  A: { x: 712, y: 96, w: 496, h: 882, r: 248, o: 1 },        // potret sederhana di tengah (bingkai kubah) + latar kabur — tidak terlalu dekat
   B: { x: 90, y: 110, w: 444, h: 790, r: 222, o: 1 },        // penceramah ~30–35% kiri, nisbah 9:16 (tiada potongan wajah)
   D: { x: 1604, y: 428, w: 240, h: 427, r: 120, o: 1 },      // PiP sudut kanan
   C: { x: 1604, y: 428, w: 240, h: 427, r: 120, o: 0 },      // tersembunyi (voice-over)
@@ -53,8 +53,8 @@ const SpeakerPiece: React.FC<{ out: number; srcFrame: number; idx: number }> = (
   const { r, land } = rectAt(f);
   if (r.o < 0.01) return null;
   // punch-in berselang pada setiap jump cut supaya potongan kelihatan disengajakan
-  const punch = idx % 2 ? 1.07 : 1.0;
-  const drift = 1 + lf / 6000;
+  const punch = idx % 2 ? 1.04 : 1.0;
+  const drift = 1 + 0.015 * Math.sin(lf / 240); // gerakan kamera halus, TIDAK terkumpul
   const vstyle: React.CSSProperties = { position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 40%',
     transform: `scale(${punch * drift})`, transformOrigin: '50% 35%', filter: 'contrast(1.06) saturate(1.06) brightness(1.03) sepia(.06)' };
   const src = staticFile(PORT);
@@ -65,13 +65,13 @@ const SpeakerPiece: React.FC<{ out: number; srcFrame: number; idx: number }> = (
         <div style={{ position: 'absolute', inset: 0, opacity: land, overflow: 'hidden', zIndex: 4 }}>
           <OffthreadVideo muted src={staticFile('video/speaker_blur.mp4')} startFrom={srcFrame} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
           <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 45%,rgba(4,8,24,.0) 25%,rgba(4,8,24,.75) 80%)' }} />
-          {[r.x - 18, r.x + r.w + 16].map((x, i) => <div key={i} style={{ position: 'absolute', left: x, top: 140, bottom: 140, width: 2, background: `linear-gradient(transparent,${C.gold},transparent)`, opacity: 0.7, boxShadow: `0 0 12px ${C.gold}` }} />)}
+          {[].map((x, i) => <div key={i} style={{ position: 'absolute', left: x, top: 140, bottom: 140, width: 2, background: `linear-gradient(transparent,${C.gold},transparent)`, opacity: 0.7, boxShadow: `0 0 12px ${C.gold}` }} />)}
         </div>
       )}
       <div style={{ position: 'absolute', left: r.x, top: r.y, width: r.w, height: r.h, opacity: r.o, overflow: 'hidden', zIndex: 5,
-        borderRadius: `${r.r}px ${r.r}px ${26 * (1 - land)}px ${26 * (1 - land)}px`,
-        border: `2px solid rgba(242,196,109,${0.75 * (1 - land)})`,
-        boxShadow: land > 0.5 ? '0 0 80px rgba(0,0,0,.6)' : `0 0 0 8px rgba(242,196,109,.08),0 0 60px rgba(242,196,109,.25)`, background: '#000' }}>
+        borderRadius: `${r.r}px ${r.r}px 26px 26px`,
+        border: `2px solid rgba(242,196,109,.75)`,
+        boxShadow: `0 0 0 8px rgba(242,196,109,.08),0 0 60px rgba(242,196,109,.25),0 30px 80px rgba(0,0,0,.6)`, background: '#000' }}>
         <OffthreadVideo muted src={src} startFrom={srcFrame} style={vstyle} />
         <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', background: 'linear-gradient(to top,rgba(4,8,24,.5),transparent 28%)' }} />
       </div>
