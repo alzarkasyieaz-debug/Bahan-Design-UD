@@ -11,7 +11,8 @@ import { ItemDetail } from './scenes/ItemDetail';
 import { NiatArabic, Compare, DalilScene } from './scenes/Special';
 import { MiqatInfo } from './scenes/MiqatInfo';
 import { EP, ITEMS, PHOTOS } from './data/episode';
-import { PIECES, OPEN_FRAMES, SPEECH_END, srcToOut, outToSrc } from './data/edl';
+import { Thumbnail } from './scenes/Thumbnail';
+import { PIECES, COVER_FRAMES, OPEN_FRAMES, SPEECH_END, srcToOut, outToSrc } from './data/edl';
 import { SEGS, Seg, Layout, REVEAL, LOWER_THIRD, MARKERS, markerAt, SFX, NIAT_WORDS, NIAT_WORDS2 } from './data/timeline';
 import subsJson from './data/subtitles.json';
 
@@ -146,7 +147,11 @@ export const Main: React.FC = () => {
       <LowerThird at={srcToOut(LOWER_THIRD[0])} dur={srcToOut(LOWER_THIRD[1]) - srcToOut(LOWER_THIRD[0])} name={EP.speaker.name} role={EP.speaker.role} org={EP.speaker.org} />
       {inSpeech && src >= 0 && seg.scene.kind !== 'niat' && seg.scene.kind !== 'dalil' && <Subtitles cues={SUBS} t={src} />}
       {/* pembukaan & penutup */}
-      <Sequence from={0} durationInFrames={OPEN_FRAMES + 10}><Opening dur={OPEN_FRAMES + 10} /></Sequence>
+      <Sequence from={COVER_FRAMES} durationInFrames={OPEN_FRAMES - COVER_FRAMES + 10}><Opening dur={OPEN_FRAMES - COVER_FRAMES + 10} /></Sequence>
+      {/* COVER VIDEO — reka bentuk thumbnail, 3 s, pudar ke pembukaan */}
+      <Sequence from={0} durationInFrames={COVER_FRAMES + 15}>
+        <AbsoluteFill style={{ opacity: interpolate(f, [COVER_FRAMES - 5, COVER_FRAMES + 15], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }), transform: `scale(${1 + f / 3000})` }}><Thumbnail /></AbsoluteFill>
+      </Sequence>
       <Sequence from={SPEECH_END} durationInFrames={CLOSE_FRAMES}><Closing dur={CLOSE_FRAMES} items={ITEMS} /></Sequence>
       {/* audio */}
       {PIECES.map((p, i) => (
@@ -158,7 +163,8 @@ export const Main: React.FC = () => {
         const open = fr < OPEN_FRAMES ? 0.55 : fr > SPEECH_END ? 0.5 : 0.07; // duck di bawah suara
         return open * Math.min(1, fr / 30) * Math.min(1, (TOTAL_FRAMES - fr) / 60);
       }} />
-      <Sequence from={40}><Audio src={staticFile('audio/impact.wav')} volume={0.5} /></Sequence>
+      <Sequence from={COVER_FRAMES + 40}><Audio src={staticFile('audio/impact.wav')} volume={0.5} /></Sequence>
+      <Sequence from={COVER_FRAMES - 8}><Audio src={staticFile('audio/whoosh.wav')} volume={0.22} /></Sequence>
       {SFX.map((x, i) => <Sequence key={`sfx${i}`} from={srcToOut(x.t) - 4}><Audio src={staticFile(`audio/${x.k}.wav`)} volume={x.k === 'whoosh' ? 0.16 : 0.12} /></Sequence>)}
       <Sequence from={SPEECH_END}><Audio src={staticFile('audio/whoosh.wav')} volume={0.25} /></Sequence>
     </AbsoluteFill>

@@ -7,7 +7,8 @@
 import json, os, html
 ROOT = os.path.join(os.path.dirname(__file__), '..')
 D = lambda *p: os.path.join(ROOT, *p)
-FPS, OPEN = 30, 12 * 30
+FPS, COVER = 30, 3 * 30
+OPEN = COVER + 12 * 30
 edl = json.load(open(D('src/data/edl.json')))
 subs = json.load(open(D('src/data/subtitles.json')))
 tl = json.load(open(D('src/data/timeline.json')))
@@ -72,7 +73,8 @@ json.dump({'source_slide': 'https://claude.ai/artifact/8S4WyvfLMJq73Moahs98oE#s1
           open(D('deliverables/SLIDE_CONTENT_MAPPING.json'), 'w'), ensure_ascii=False, indent=1)
 
 # --- Motion graphic timeline ---
-ev = [{'t_out': mmss(0), 'layer': 'Opening', 'event': 'Pembukaan sinematik: Kaabah Ken Burns, partikel emas, tajuk 3D, light sweep', 'dur_s': 12}]
+ev = [{'t_out': mmss(0), 'layer': 'Cover', 'event': 'Cover video (reka bentuk thumbnail) 3 s, pudar + whoosh', 'dur_s': 3},
+      {'t_out': mmss(COVER), 'layer': 'Opening', 'event': 'Pembukaan sinematik: Kaabah Ken Burns, partikel emas, tajuk 3D, light sweep', 'dur_s': 12}]
 for i, t in enumerate(tl['reveal']):
     if t < 9000: ev.append({'t_out': mmss(s2o(t)), 't_src': t, 'layer': 'Board', 'event': f"Kad {i + 1} '{items[i]['name']}' muncul (spring pop) + chime"})
 for sg in tl['segs']:

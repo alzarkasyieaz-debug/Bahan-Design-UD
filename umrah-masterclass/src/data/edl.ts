@@ -6,7 +6,8 @@ import { FPS } from '../theme';
 export type Piece = { s: number; e: number; out: number; frames: number; srcFrame: number };
 const raw = edlJson as { s: number; e: number }[];
 
-export const OPEN_FRAMES = 12 * FPS;  // pembukaan sinematik
+export const COVER_FRAMES = 3 * FPS; // cover video (reka bentuk thumbnail) di awal video
+export const OPEN_FRAMES = COVER_FRAMES + 12 * FPS;  // bingkai bermula penceramah = cover + pembukaan sinematik
 export const CROSS = 0;
 
 let acc = OPEN_FRAMES;
