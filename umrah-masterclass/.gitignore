@@ -2,3 +2,6 @@ node_modules/
 out/
 public/video/
 data/audio16k.wav
+
+# Fail video akhir > 100 MB (had GitHub) — dihantar terus kepada pengguna
+deliverables/UMRAH_MASTERCLASS_FINAL_1080P.mp4

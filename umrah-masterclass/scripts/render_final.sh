@@ -25,5 +25,5 @@ for f in out/chunks/part*.mp4; do echo "file '$(basename "$f")'"; done > out/chu
 ffmpeg -v error -y -f concat -safe 0 -i out/chunks/list.txt -c copy out/video_only.mp4
 ffmpeg -v error -y -i out/video_only.mp4 -i out/audio.wav -i out/UMRAH_MASTERCLASS_THUMBNAIL.png \
   -map 0:v -map 1:a -map 2:v -c:v:0 copy -c:a aac -b:a 192k -c:v:1 png -disposition:v:1 attached_pic \
-  -metadata title="Sharing Moment · Umrah Interaktif — Rukun & Wajib Umrah" -movflags +faststart -shortest \
+  -metadata title="Sharing Moment · Umrah Interaktif — Rukun & Wajib Umrah" -movflags +faststart \
   out/UMRAH_MASTERCLASS_FINAL_1080P.mp4 && echo SIAP
