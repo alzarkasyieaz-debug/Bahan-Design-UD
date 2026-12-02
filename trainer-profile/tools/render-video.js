@@ -1,5 +1,6 @@
 /* Render showreel MP4 secara deterministik daripada index.html?render=1
-   Guna: node tools/render-video.js [fps] [out.mp4]
+   Guna: node tools/render-video.js [fps] [out.mp4] [landscape|portrait]
+   portrait = 1080x1920 (TikTok / Reels / Shorts)
    Perlu: Playwright (Chromium), ffmpeg, pelayan statik pada port 8765
    (cth: python3 -m http.server 8765 dari folder trainer-profile). */
 const { chromium } = require('playwright');
@@ -8,9 +9,11 @@ const path = require('path');
 (async () => {
   const fps = +(process.argv[2] || 30);
   const out = process.argv[3] || path.join(__dirname, '..', 'video', 'frames.mp4');
+  const orient = process.argv[4] === 'portrait' ? 'portrait' : 'landscape';
+  const vp = orient === 'portrait' ? { width: 1080, height: 1920 } : { width: 1920, height: 1080 };
   const b = await chromium.launch();
-  const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
-  await p.goto('http://localhost:8765/index.html?render=1&orientation=landscape');
+  const p = await b.newPage({ viewport: vp });
+  await p.goto(`http://localhost:8765/index.html?render=1&orientation=${orient}`);
   await p.evaluate(() => window.__render.ready);
   await p.waitForTimeout(800);
   const total = await p.evaluate(() => window.__render.total);
