@@ -1,5 +1,5 @@
 import React from 'react';
-import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, interpolate, OffthreadVideo, Img } from 'remotion';
+import { AbsoluteFill, Audio, Sequence, staticFile, getInputProps, useCurrentFrame, interpolate, OffthreadVideo, Img } from 'remotion';
 import { C, F, FPS } from './theme';
 import { Hud } from './components/UI';
 import { inP, reveal } from './components/anim';
@@ -19,6 +19,8 @@ export const CLOSE_FRAMES = 20 * FPS;
 export const TOTAL_FRAMES = SPEECH_END + CLOSE_FRAMES;
 const SUBS = subsJson as SubCue[];
 const T = 12; // bingkai peralihan susun atur
+// proksi penceramah: 1080×1920 untuk render akhir, 540×960 untuk preview (--props='{"proxy":"540"}')
+const PORT = (getInputProps() as { proxy?: string }).proxy === '540' ? 'video/speaker_port_540.mp4' : 'video/speaker_port.mp4';
 
 // ---------- geometri susun atur ----------
 type Rect = { x: number; y: number; w: number; h: number; r: number; o: number };
@@ -55,15 +57,13 @@ const SpeakerPiece: React.FC<{ out: number; srcFrame: number; idx: number }> = (
   const drift = 1 + lf / 6000;
   const vstyle: React.CSSProperties = { position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 40%',
     transform: `scale(${punch * drift})`, transformOrigin: '50% 35%', filter: 'contrast(1.06) saturate(1.06) brightness(1.03) sepia(.06)' };
-  const src = staticFile('video/speaker_port.mp4');
+  const src = staticFile(PORT);
   return (
     <>
       {land > 0.01 && (
         // LAYOUT A: latar kabur daripada rakaman yang sama (diperkecil → murah untuk dirender)
         <div style={{ position: 'absolute', inset: 0, opacity: land, overflow: 'hidden', zIndex: 4 }}>
-          <div style={{ position: 'absolute', left: 0, top: 0, width: 480, height: 270, transform: 'scale(4)', transformOrigin: '0 0', filter: 'blur(9px) brightness(.42) saturate(1.2)' }}>
-            <OffthreadVideo muted src={src} startFrom={srcFrame} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 40%' }} />
-          </div>
+          <OffthreadVideo muted src={staticFile('video/speaker_blur.mp4')} startFrom={srcFrame} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
           <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 45%,rgba(4,8,24,.0) 25%,rgba(4,8,24,.75) 80%)' }} />
           {[r.x - 18, r.x + r.w + 16].map((x, i) => <div key={i} style={{ position: 'absolute', left: x, top: 140, bottom: 140, width: 2, background: `linear-gradient(transparent,${C.gold},transparent)`, opacity: 0.7, boxShadow: `0 0 12px ${C.gold}` }} />)}
         </div>

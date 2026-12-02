@@ -5,7 +5,7 @@
   "description": "UMRAH MASTERCLASS — templat Remotion boleh guna semula (slide-driven, disegerakkan dengan audio penceramah). Episod: Rukun & Wajib Umrah.",
   "scripts": {
     "studio": "remotion studio",
-    "preview": "remotion render UmrahMasterclass out/UMRAH_MASTERCLASS_PREVIEW_540P.mp4 --scale=0.5 --codec=h264 --crf=26 --audio-codec=aac",
+    "preview": "remotion render UmrahMasterclass out/UMRAH_MASTERCLASS_PREVIEW_540P.mp4 --scale=0.5 --props='{\"proxy\":\"540\"}' --codec=h264 --crf=26 --audio-codec=aac",
     "render": "remotion render UmrahMasterclass out/UMRAH_MASTERCLASS_FINAL_1080P.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac --audio-bitrate=192k",
     "thumbnail": "remotion still Thumbnail out/UMRAH_MASTERCLASS_THUMBNAIL.png"
   },

@@ -33,7 +33,7 @@ export const LowerThird: React.FC<{ at: number; dur: number; name: string; role:
   return (
     <div style={{ position: 'absolute', left: 80, bottom: 210, display: 'flex', alignItems: 'stretch', gap: 0, opacity: p, transform: `translateX(${(1 - p) * -40}px)`, zIndex: 25 }}>
       <div style={{ width: 8, background: `linear-gradient(${C.gold},${C.emer})`, boxShadow: `0 0 20px ${C.gold}`, transform: `scaleY(${bar})`, transformOrigin: 'top' }} />
-      <div style={{ background: 'linear-gradient(90deg,rgba(8,17,49,.94),rgba(8,17,49,.72))', backdropFilter: 'blur(10px)', padding: '18px 30px 18px 24px', borderTop: `1px solid ${C.line2}`, borderBottom: `1px solid ${C.line2}`, clipPath: `inset(0 ${(1 - bar) * 100}% 0 0)` }}>
+      <div style={{ background: 'linear-gradient(90deg,rgba(8,17,49,.94),rgba(8,17,49,.72))', padding: '18px 30px 18px 24px', borderTop: `1px solid ${C.line2}`, borderBottom: `1px solid ${C.line2}`, clipPath: `inset(0 ${(1 - bar) * 100}% 0 0)` }}>
         <div style={{ font: `800 34px/1.1 ${F.disp}`, color: '#fff' }}>{name}</div>
         <div style={{ font: `600 20px/1.3 ${F.sans}`, color: C.gold, marginTop: 6 }}>{role}</div>
         <div style={{ font: `700 15px/1 ${F.hud}`, letterSpacing: '.2em', color: C.emer, marginTop: 8, textTransform: 'uppercase' }}>{org}</div>
@@ -53,7 +53,7 @@ export const Subtitles: React.FC<{ cues: SubCue[]; t: number; bottom?: number; m
   cue.words.forEach((w, i) => { const r = cue.lines[i] ?? 0; (rows[r] = rows[r] || []).push(w); });
   return (
     <div style={{ position: 'absolute', left: left ?? 0, right: left !== undefined ? undefined : 0, bottom, display: 'flex', justifyContent: 'center', zIndex: 30, pointerEvents: 'none' }}>
-      <div style={{ maxWidth, padding: '12px 26px', borderRadius: 16, background: 'rgba(4,8,24,.72)', border: '1px solid rgba(242,196,109,.25)', backdropFilter: 'blur(8px)', textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 10}px)` }}>
+      <div style={{ maxWidth, padding: '12px 26px', borderRadius: 16, background: 'rgba(4,8,24,.72)', border: '1px solid rgba(242,196,109,.25)', textAlign: 'center', opacity: p, transform: `translateY(${(1 - p) * 10}px)` }}>
         {rows.map((r, ri) => (
           <div key={ri} style={{ font: `600 38px/1.3 ${F.sans}`, color: '#fff', textShadow: '0 2px 8px rgba(0,0,0,.6)', whiteSpace: 'nowrap' }}>
             {r.map((w, i) => {

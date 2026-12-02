@@ -27,7 +27,7 @@ export const Glass: React.FC<{ children?: React.ReactNode; style?: React.CSSProp
     background: `linear-gradient(160deg,${C.glass2},${C.glass})`,
     border: `1.5px solid ${active ? glow : C.line}`,
     boxShadow: active ? `0 0 44px ${glow}55, inset 0 0 30px ${glow}14, 0 20px 60px rgba(0,0,0,.35)` : '0 20px 60px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.06)',
-    backdropFilter: 'blur(14px)', ...style,
+    ...style,
   }}>
     <div style={{ position: 'absolute', inset: -1, borderRadius: 'inherit', padding: 1, pointerEvents: 'none', opacity: 0.55,
       background: `linear-gradient(130deg,rgba(242,196,109,.7),transparent 35%,transparent 65%,rgba(46,242,176,.6))`,
