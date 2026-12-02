@@ -65,14 +65,17 @@ edl[0]['s'] = 0.0 if edl[0]['s'] < 1.0 else edl[0]['s']
 MAXL = 40
 cues = []; cur = []
 def flush():
-    if not cur: return
-    lines, ln, n = [], 0, 0
-    for w in cur:
-        L = len(w['w']) + 1
-        if n + L > MAXL and n > 0: ln += 1; n = 0
-        lines.append(ln); n += L
-    cues.append({'s': cur[0]['s'], 'e': cur[-1]['e'], 'words': [{'w': w['w'], 's': w['s'], 'e': w['e'], 'k': w['w'].lower().strip(",.?!'‘’").replace('‘', "'") in KEY or any(w['w'].lower().startswith(k) for k in ('rukun', 'wajib', 'miqat', 'tahallul', 'tawaf', 'larangan'))} for w in cur], 'lines': lines})
-    cur.clear()
+    """pecah `cur` kepada cue yang muat MAKSIMUM 2 baris (≤ MAXL aksara sebaris)"""
+    while cur:
+        lines, ln, n, take = [], 0, 0, 0
+        for w in cur:
+            L = len(w['w']) + 1
+            if n + L > MAXL and n > 0:
+                ln += 1; n = 0
+                if ln > 1: break
+            lines.append(ln); n += L; take += 1
+        chunk = cur[:take]; del cur[:take]
+        cues.append({'s': chunk[0]['s'], 'e': chunk[-1]['e'], 'words': [{'w': w['w'], 's': w['s'], 'e': w['e'], 'k': w['w'].lower().strip(",.?!'‘’").replace('‘', "'") in KEY or any(w['w'].lower().startswith(k) for k in ('rukun', 'wajib', 'miqat', 'tahallul', 'tawaf', 'larangan'))} for w in chunk], 'lines': lines})
 for k, w in enumerate(words):
     if cur:
         tot = sum(len(x['w']) + 1 for x in cur) + len(w['w'])
