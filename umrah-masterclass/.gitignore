@@ -1,5 +1,4 @@
 node_modules/
-out/*.png
-out/frames/
+out/
 public/video/
 data/audio16k.wav
