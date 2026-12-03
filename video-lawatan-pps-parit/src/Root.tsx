@@ -28,5 +28,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="LawatanPPS-Sabar" component={LawatanPPS} defaultProps={{ variant: 'sabar' }} durationInFrames={TOTAL_FRAMES} fps={FPS} width={1080} height={1920} />
     {/* Video 3: versi ringkas - hook "Sabar ya" + petikan ucapan sebagai suara latar, lebih banyak B-roll */}
     <Composition id="LawatanPPS-Ringkas" component={LawatanPPS} defaultProps={{ variant: 'ringkas' }} durationInFrames={VARIANTS.ringkas.duration * FPS} fps={FPS} width={1080} height={1920} />
+    {/* Video 4: Khidmat Malaysia @ PPS SK Kota Baru, Kampar - 4 minit, ucapan penuh YB sebagai suara latar */}
+    <Composition id="KhidmatMalaysia" component={LawatanPPS} defaultProps={{ variant: 'khidmat' }} durationInFrames={VARIANTS.khidmat.duration * FPS} fps={FPS} width={1080} height={1920} />
   </>
 );

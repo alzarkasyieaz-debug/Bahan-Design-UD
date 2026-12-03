@@ -2,7 +2,9 @@ import React from 'react';
 import edlAsal from './edl.json';
 import edlSabar from './edl-sabar.json';
 import edlRingkas from './edl-ringkas.json';
+import edlKhidmat from './edl-khidmat.json';
 import transcript from './transcript.json';
+import transcriptKhidmat from './transcript-khidmat.json';
 
 export const FPS = 30;
 export const DURATION = 120;
@@ -61,8 +63,9 @@ export const VARIANTS: Record<string, Edl> = {
   asal: edlAsal as unknown as Edl,
   sabar: edlSabar as unknown as Edl,
   ringkas: edlRingkas as unknown as Edl,
+  khidmat: edlKhidmat as unknown as Edl,
 };
-const TRANSCRIPTS: Record<string, unknown> = { asal: transcript };
+const TRANSCRIPTS: Record<string, unknown> = { asal: transcript, khidmat: transcriptKhidmat };
 
 /* ------------------------------------------------------------------ Sari kata
  * Dibina terus daripada transkrip (Whisper large-v3) ucapan sebenar YB — tiada
@@ -76,7 +79,8 @@ export type Line = { start: number; end: number; words: Word[] };
 const KEYWORDS = [
   'mangsa', 'banjir', '35', 'keluarga', '68', 'orang', 'PPS', 'arahan', 'kesihatan', 'keselamatan',
   'bersih', 'selamat', 'elakkan', 'meranduk', 'air', 'surut', 'berjaga-jagalah', 'berdoa', 'Allah',
-  "Ta'ala", 'diselamatkan', 'sama-samalah', 'Sabar',
+  "Ta'ala", 'diselamatkan', 'sama-samalah', 'Sabar', '34', '14', '17', 'mangsa-mangsa', 'kesihatan',
+  'bersabarlah', 'ujian', 'hikmah', 'tebatan', 'saliran', 'simpatilah', 'kasihanlah', 'segera', 'berpindah', 'kebersihan',
 ];
 const isKey = (w: string) => KEYWORDS.includes(w.replace(/[.,]/g, ''));
 

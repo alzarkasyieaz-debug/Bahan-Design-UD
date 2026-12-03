@@ -1,0 +1,683 @@
+{
+ "fps": 30,
+ "duration": 240,
+ "output": "khidmat-malaysia-sk-kota-baru",
+ "raw": "khidmat",
+ "clipDir": "khidmat",
+ "transcript": "khidmat",
+ "masterSrc": "v01.mp4",
+ "ambient": {
+  "src": "v02.mp4",
+  "in": 0.0,
+  "dur": 14.0
+ },
+ "speechIn": 0.0,
+ "speechOut": 197.4,
+ "speechOffset": 9.0,
+ "_nota": "Khidmat Malaysia @ PPS SK Kota Baru, Kampar - 4 minit. Ucapan PENUH YB (0-197.4 s, v01) sebagai suara latar + 6 syot ke kamera; dipecah hanya pada 3 jeda senyap (39.1, 109.8, 146.8 s) untuk ruang emosi B-roll. in/out = masa dalam v01, at = kedudukan dalam video akhir.",
+ "segments": [
+  {
+   "in": 0.0,
+   "out": 39.1,
+   "at": 9.0
+  },
+  {
+   "in": 39.1,
+   "out": 109.8,
+   "at": 50.1
+  },
+  {
+   "in": 109.8,
+   "out": 146.8,
+   "at": 122.8
+  },
+  {
+   "in": 146.8,
+   "out": 197.4,
+   "at": 162.8
+  }
+ ],
+ "keyPhrases": [
+  {
+   "from": 22.9,
+   "to": 25.8,
+   "big": "34",
+   "small": "MANGSA",
+   "count": true
+  },
+  {
+   "from": 25.8,
+   "to": 27.62,
+   "big": "14",
+   "small": "KELUARGA",
+   "count": true
+  },
+  {
+   "from": 44.98,
+   "to": 48.5,
+   "lines": [
+    "KESELAMATAN",
+    "& KESIHATAN"
+   ]
+  },
+  {
+   "from": 52.02,
+   "to": 56.32,
+   "lines": [
+    "IKUT ARAHAN",
+    "PIHAK BERKENAAN"
+   ]
+  },
+  {
+   "from": 65.58,
+   "to": 70.4,
+   "lines": [
+    "2 MINGGU",
+    "DATANG LAGI BANJIR"
+   ]
+  },
+  {
+   "from": 81.26,
+   "to": 84.38,
+   "lines": [
+    "ELAKKAN",
+    "MERANDUK AIR"
+   ]
+  },
+  {
+   "from": 98.18,
+   "to": 104.26,
+   "lines": [
+    "KEBERSIHAN",
+    "MAKANAN"
+   ]
+  },
+  {
+   "from": 163.04,
+   "to": 168.7,
+   "lines": [
+    "MUDAH-MUDAHAN",
+    "ADA HIKMAH"
+   ]
+  },
+  {
+   "from": 175.78,
+   "to": 180.78,
+   "lines": [
+    "BUAT TEBATAN BANJIR",
+    "PASTIKAN SALIRAN LANCAR"
+   ]
+  },
+  {
+   "from": 199.08,
+   "to": 202.72,
+   "lines": [
+    "KITA SIMPATILAH",
+    "KITA KASIHANLAH"
+   ]
+  },
+  {
+   "from": 205.36,
+   "to": 209.15,
+   "lines": [
+    "AMBIL TINDAKAN",
+    "SEGERA"
+   ]
+  }
+ ],
+ "clips": [
+  {
+   "id": "H1",
+   "src": "v06.mp4",
+   "srcIn": 0.0,
+   "speed": 0.7,
+   "start": 0.0,
+   "end": 4.5,
+   "note": "Ketibaan di perkarangan SK Kota Baru bersama sukarelawan",
+   "fx": "hook"
+  },
+  {
+   "id": "H2",
+   "src": "v16.mp4",
+   "srcIn": 0.0,
+   "speed": 0.7,
+   "start": 4.5,
+   "end": 9.0,
+   "note": "YB melangkah di koridor sekolah",
+   "fx": "hook",
+   "stab": true
+  },
+  {
+   "id": "M1",
+   "src": "master",
+   "srcIn": 0.0,
+   "speed": 1,
+   "start": 9.0,
+   "end": 16.0,
+   "note": "YB ke kamera: salam & 'Petang ini Khidmat Malaysia di SK Kota Baru'",
+   "zoom": [
+    1.02,
+    1.1
+   ]
+  },
+  {
+   "id": "B01",
+   "src": "v02.mp4",
+   "srcIn": 0.0,
+   "speed": 1.0,
+   "start": 16.0,
+   "end": 21.2,
+   "note": "Dewan PPS: mangsa & petugas (SK Kota Baru, Kampar)"
+  },
+  {
+   "id": "B02",
+   "src": "v13.mp4",
+   "srcIn": 0.0,
+   "speed": 0.9,
+   "start": 21.2,
+   "end": 27.0,
+   "note": "Papan maklumat mangsa PPS (34 mangsa, 14 keluarga)"
+  },
+  {
+   "id": "B03",
+   "src": "v02.mp4",
+   "srcIn": 6.0,
+   "speed": 0.9,
+   "start": 27.0,
+   "end": 31.0,
+   "note": "YB mendengar penerangan petugas di dewan"
+  },
+  {
+   "id": "B04",
+   "src": "v17.mp4",
+   "srcIn": 0.0,
+   "speed": 0.9,
+   "start": 31.0,
+   "end": 36.6,
+   "note": "Keluarga mangsa masuk ke bilik darjah PPS membawa barang"
+  },
+  {
+   "id": "M2",
+   "src": "master",
+   "srcIn": 27.6,
+   "speed": 1,
+   "start": 36.6,
+   "end": 43.0,
+   "note": "YB ke kamera: nasihat kepada semua yang terlibat dengan banjir",
+   "zoom": [
+    1.02,
+    1.1
+   ]
+  },
+  {
+   "id": "B05",
+   "src": "v12.mp4",
+   "srcIn": 0.0,
+   "speed": 0.85,
+   "start": 43.0,
+   "end": 47.6,
+   "note": "YB tersenyum menyapa mangsa",
+   "fx": "soft"
+  },
+  {
+   "id": "B06",
+   "src": "v18.mp4",
+   "srcIn": 0.0,
+   "speed": 0.7,
+   "start": 47.6,
+   "end": 50.1,
+   "note": "Ruang emosi: YB di bilik khemah NADMA",
+   "fx": "soft"
+  },
+  {
+   "id": "B07",
+   "src": "v10.mp4",
+   "srcIn": 0.0,
+   "speed": 1.0,
+   "start": 50.1,
+   "end": 56.0,
+   "note": "Taklimat di papan maklumat PPS (ikut arahan)"
+  },
+  {
+   "id": "B08",
+   "src": "v09.mp4",
+   "srcIn": 0.0,
+   "speed": 1.0,
+   "start": 56.0,
+   "end": 62.0,
+   "note": "YB bersama petugas di dewan PPS"
+  },
+  {
+   "id": "B09",
+   "src": "v19.mp4",
+   "srcIn": 0.0,
+   "speed": 0.9,
+   "start": 62.0,
+   "end": 67.0,
+   "note": "Sukarelawan & YB di bilik khemah mangsa"
+  },
+  {
+   "id": "B10",
+   "src": "v02.mp4",
+   "srcIn": 10.5,
+   "speed": 1.0,
+   "start": 67.0,
+   "end": 73.4,
+   "note": "YB berbual dengan penduduk di dewan (14 keluarga)"
+  },
+  {
+   "id": "M3",
+   "src": "master",
+   "srcIn": 62.4,
+   "speed": 1,
+   "start": 73.4,
+   "end": 80.6,
+   "note": "YB ke kamera: 'Yang pentingnya kita kena selamat'",
+   "zoom": [
+    1.02,
+    1.1
+   ]
+  },
+  {
+   "id": "B11",
+   "src": "v08.mp4",
+   "srcIn": 0.0,
+   "speed": 1.0,
+   "start": 80.6,
+   "end": 86.0,
+   "note": "Penduduk menceritakan keadaan kepada YB"
+  },
+  {
+   "id": "B12",
+   "src": "v08.mp4",
+   "srcIn": 5.5,
+   "speed": 1.0,
+   "start": 86.0,
+   "end": 91.0,
+   "note": "YB mendengar dengan teliti"
+  },
+  {
+   "id": "B13",
+   "src": "v15.mp4",
+   "srcIn": 0.0,
+   "speed": 1.0,
+   "start": 91.0,
+   "end": 96.4,
+   "note": "YB bersama warga emas di dewan"
+  },
+  {
+   "id": "B14",
+   "src": "v20.mp4",
+   "srcIn": 0.0,
+   "speed": 0.9,
+   "start": 96.4,
+   "end": 101.5,
+   "note": "Meja makan PPS (kebersihan makanan)"
+  },
+  {
+   "id": "B15",
+   "src": "v21.mp4",
+   "srcIn": 0.0,
+   "speed": 0.9,
+   "start": 101.5,
+   "end": 105.3,
+   "note": "YB bersama petugas di meja makan"
+  },
+  {
+   "id": "B16",
+   "src": "v05.mp4",
+   "srcIn": 0.0,
+   "speed": 0.75,
+   "start": 105.3,
+   "end": 113.2,
+   "note": "Bilik khemah mangsa - tempat tidur sementara (slow-mo)",
+   "fx": "soft"
+  },
+  {
+   "id": "B17",
+   "src": "v12.mp4",
+   "srcIn": 4.2,
+   "speed": 0.8,
+   "start": 113.2,
+   "end": 117.0,
+   "note": "Mangsa membawa bekalan di khemah NADMA",
+   "fx": "soft"
+  },
+  {
+   "id": "B18",
+   "src": "v14.mp4",
+   "srcIn": 3.6,
+   "speed": 0.9,
+   "start": 117.0,
+   "end": 120.8,
+   "note": "YB menyerahkan bekalan kepada penduduk"
+  },
+  {
+   "id": "P1",
+   "src": "p18.jpg",
+   "srcIn": 0.0,
+   "speed": 1,
+   "start": 120.8,
+   "end": 124.5,
+   "note": "Foto: penyerahan bekalan makanan di khemah NADMA",
+   "fx": "soft",
+   "cropX": 0.42
+  },
+  {
+   "id": "B19",
+   "src": "v11.mp4",
+   "srcIn": 0.0,
+   "speed": 1.0,
+   "start": 124.5,
+   "end": 130.0,
+   "note": "YB bersalaman & berterima kasih kepada petugas"
+  },
+  {
+   "id": "B20",
+   "src": "v04.mp4",
+   "srcIn": 0.0,
+   "speed": 1.0,
+   "start": 130.0,
+   "end": 135.0,
+   "note": "Barisan petugas agensi di PPS"
+  },
+  {
+   "id": "B21",
+   "src": "v04.mp4",
+   "srcIn": 5.5,
+   "speed": 1.0,
+   "start": 135.0,
+   "end": 140.0,
+   "note": "Petugas agensi & sukarelawan"
+  },
+  {
+   "id": "B22",
+   "src": "v03.mp4",
+   "srcIn": 0.0,
+   "speed": 1.0,
+   "start": 140.0,
+   "end": 145.5,
+   "note": "YB berbincang dengan pihak sekolah"
+  },
+  {
+   "id": "B23",
+   "src": "v03.mp4",
+   "srcIn": 6.0,
+   "speed": 1.0,
+   "start": 145.5,
+   "end": 150.6,
+   "note": "Perbincangan bersama pihak sekolah"
+  },
+  {
+   "id": "P2",
+   "src": "p05.jpg",
+   "srcIn": 0.0,
+   "speed": 1,
+   "start": 150.6,
+   "end": 152.7,
+   "note": "Foto: YB bersama mangsa banjir",
+   "fx": "soft",
+   "cropX": 0.5
+  },
+  {
+   "id": "M4",
+   "src": "master",
+   "srcIn": 139.7,
+   "speed": 1,
+   "start": 152.7,
+   "end": 156.5,
+   "note": "YB ke kamera: 'Saya mohon supaya kita bersabarlah'",
+   "zoom": [
+    1.02,
+    1.1
+   ]
+  },
+  {
+   "id": "B24",
+   "src": "v05.mp4",
+   "srcIn": 7.0,
+   "speed": 0.75,
+   "start": 156.5,
+   "end": 162.8,
+   "note": "Ruang emosi: petugas di bilik khemah mangsa (slow-mo)",
+   "fx": "soft"
+  },
+  {
+   "id": "B25",
+   "src": "v06.mp4",
+   "srcIn": 4.0,
+   "speed": 0.85,
+   "start": 162.8,
+   "end": 169.2,
+   "note": "YB bersama sukarelawan di perkarangan sekolah"
+  },
+  {
+   "id": "M5",
+   "src": "master",
+   "srcIn": 153.2,
+   "speed": 1,
+   "start": 169.2,
+   "end": 174.7,
+   "note": "YB ke kamera: memohon pihak berkuasa mencari jalan",
+   "zoom": [
+    1.02,
+    1.1
+   ]
+  },
+  {
+   "id": "B26",
+   "src": "v16.mp4",
+   "srcIn": 3.6,
+   "speed": 1.0,
+   "start": 174.7,
+   "end": 177.1,
+   "note": "Meninjau kawasan sekolah",
+   "stab": true
+  },
+  {
+   "id": "P3",
+   "src": "p01.jpg",
+   "srcIn": 0.0,
+   "speed": 1,
+   "start": 177.1,
+   "end": 181.0,
+   "note": "Foto: YB bersama pegawai & penduduk",
+   "cropX": 0.62
+  },
+  {
+   "id": "B27",
+   "src": "v07.mp4",
+   "srcIn": 0.0,
+   "speed": 1.0,
+   "start": 181.0,
+   "end": 186.0,
+   "note": "YB menulis catatan dalam buku pelawat"
+  },
+  {
+   "id": "B28",
+   "src": "v22.mp4",
+   "srcIn": 0.0,
+   "speed": 0.65,
+   "start": 186.0,
+   "end": 190.3,
+   "note": "Catatan buku pelawat (slow-mo)",
+   "fx": "soft"
+  },
+  {
+   "id": "B29",
+   "src": "v10.mp4",
+   "srcIn": 6.4,
+   "speed": 0.9,
+   "start": 190.3,
+   "end": 193.3,
+   "note": "Papan maklumat PPS"
+  },
+  {
+   "id": "B30",
+   "src": "v14.mp4",
+   "srcIn": 0.0,
+   "speed": 1.0,
+   "start": 193.3,
+   "end": 196.9,
+   "note": "Sukarelawan membawa bekalan"
+  },
+  {
+   "id": "P4",
+   "src": "p17.jpg",
+   "srcIn": 0.0,
+   "speed": 1,
+   "start": 196.9,
+   "end": 200.4,
+   "note": "Foto: YB mendengar luahan penduduk",
+   "fx": "soft",
+   "cropX": 0.3
+  },
+  {
+   "id": "B31",
+   "src": "v02.mp4",
+   "srcIn": 17.2,
+   "speed": 0.95,
+   "start": 200.4,
+   "end": 203.8,
+   "note": "Mangsa di dewan PPS",
+   "fx": "soft"
+  },
+  {
+   "id": "B32",
+   "src": "v18.mp4",
+   "srcIn": 2.2,
+   "speed": 0.9,
+   "start": 203.8,
+   "end": 207.2,
+   "note": "YB di bilik khemah NADMA"
+  },
+  {
+   "id": "P5",
+   "src": "p09.jpg",
+   "srcIn": 0.0,
+   "speed": 1,
+   "start": 207.2,
+   "end": 209.3,
+   "note": "Foto: YB bersama petugas APM & penduduk",
+   "cropX": 0.25
+  },
+  {
+   "id": "M6",
+   "src": "master",
+   "srcIn": 193.3,
+   "speed": 1,
+   "start": 209.3,
+   "end": 213.4,
+   "note": "YB ke kamera: 'Terima kasih. Assalamualaikum'",
+   "zoom": [
+    1.02,
+    1.1
+   ]
+  },
+  {
+   "id": "R1",
+   "src": "v11.mp4",
+   "srcIn": 5.8,
+   "speed": 0.7,
+   "start": 213.4,
+   "end": 217.0,
+   "note": "Montaj: salam mesra (slow-mo)",
+   "fx": "soft"
+  },
+  {
+   "id": "R2",
+   "src": "v03.mp4",
+   "srcIn": 11.6,
+   "speed": 0.8,
+   "start": 217.0,
+   "end": 221.0,
+   "note": "Montaj: perbualan mesra (slow-mo)",
+   "fx": "soft"
+  },
+  {
+   "id": "R3",
+   "src": "v09.mp4",
+   "srcIn": 6.5,
+   "speed": 0.75,
+   "start": 221.0,
+   "end": 225.0,
+   "note": "Montaj: YB bersama petugas di dewan (slow-mo)",
+   "fx": "soft"
+  },
+  {
+   "id": "P6",
+   "src": "p20.jpg",
+   "srcIn": 0.0,
+   "speed": 1,
+   "start": 225.0,
+   "end": 228.4,
+   "note": "Foto: YB mendengar penduduk",
+   "fx": "soft",
+   "cropX": 0.55
+  },
+  {
+   "id": "L",
+   "src": "v02.mp4",
+   "srcIn": 0.0,
+   "speed": 0.5,
+   "start": 228.4,
+   "end": 240.0,
+   "note": "Penutup: dewan PPS SK Kota Baru (slow-mo)",
+   "fx": "soft",
+   "stab": true,
+   "last": true
+  }
+ ],
+ "graphics": {
+  "hook": "asal",
+  "hookA": [
+   0.6,
+   4.4
+  ],
+  "hookB": [
+   4.5,
+   8.7
+  ],
+  "hookEnd": 9.0,
+  "lowerThird": [
+   9.6,
+   15.6
+  ],
+  "location": [
+   16.2,
+   21.0
+  ],
+  "locationText": [
+   "PPS SK KOTA BARU",
+   "KAMPAR"
+  ],
+  "doa": [
+   156.6,
+   162.6
+  ],
+  "doaText": [
+   "Bersabarlah dengan sedikit ujian",
+   "yang diberikan oleh Allah Ta'ala"
+  ],
+  "montage": [
+   213.4,
+   228.4
+  ],
+  "closing": 228.4,
+  "tagline": {
+   "a": 230.0,
+   "b": 232.6,
+   "full": 235.2,
+   "fadeOut": 238.6
+  },
+  "chimes": [
+   4.6,
+   230.2,
+   232.7
+  ],
+  "swells": [
+   2.8,
+   228.0
+  ]
+ }
+}
