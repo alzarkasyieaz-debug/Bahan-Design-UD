@@ -224,13 +224,14 @@ def mix():
         piece[:, :f] *= np.linspace(0, 1, f)
         piece[:, -f:] *= np.linspace(1, 0, f)
         add_st(piece, sg["at"], 1.0)
-    amb = load(os.path.join(AUD, "ambien.wav" if not EDL.get("raw") else f"ambien-{EDL['output']}.wav"))
-    amb_at = 4.6 if HOOK else 0.0
-    amb_len = sp_start - amb_at + 2.0
-    amb = amb[:, : int(min(amb.shape[1] / SR, amb_len) * SR)]
-    tl = amb.shape[1] / SR
-    amb = amb * np.interp(np.arange(amb.shape[1]) / SR, [0, 1.2, tl - 2.5, tl], [0, 1, 1, 0])
-    add_st(amb, amb_at, 0.22)
+    if EDL.get("ambient", True) is not False:  # bunyi suasana B-roll (dimatikan jika ambient=false)
+        amb = load(os.path.join(AUD, "ambien.wav" if not EDL.get("raw") else f"ambien-{EDL['output']}.wav"))
+        amb_at = 4.6 if HOOK else 0.0
+        amb_len = sp_start - amb_at + 2.0
+        amb = amb[:, : int(min(amb.shape[1] / SR, amb_len) * SR)]
+        tl = amb.shape[1] / SR
+        amb = amb * np.interp(np.arange(amb.shape[1]) / SR, [0, 1.2, tl - 2.5, tl], [0, 1, 1, 0])
+        add_st(amb, amb_at, 0.22)
     if HOOK:
         # Suara asal YB: "Baik-baik, jumpa lagi. Sabar ya." + gema lembut pada "Sabar ya"
         hk = load(os.path.join(AUD, f"hook-{EDL['output']}.wav"))

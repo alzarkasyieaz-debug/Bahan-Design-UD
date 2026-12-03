@@ -145,7 +145,7 @@ G = {
 edl = {
     "fps": 30, "duration": 240, "output": "khidmat-malaysia-sk-kota-baru",
     "raw": "khidmat", "clipDir": "khidmat", "transcript": "khidmat", "masterSrc": "v01.mp4",
-    "ambient": {"src": "v02.mp4", "in": 0.0, "dur": 14.0},
+    "ambient": False,  # B-roll disenyapkan sepenuhnya: hanya suara YB + muzik
     "speechIn": 0.0, "speechOut": 197.4, "speechOffset": 9.0,
     "_nota": "Khidmat Malaysia @ PPS SK Kota Baru, Kampar - 4 minit. Ucapan PENUH YB (0-197.4 s, v01) sebagai suara latar + 6 syot ke kamera; dipecah hanya pada 3 jeda senyap (39.1, 109.8, 146.8 s) untuk ruang emosi B-roll. in/out = masa dalam v01, at = kedudukan dalam video akhir.",
     "segments": SEGS, "keyPhrases": kp, "clips": clips, "graphics": G,

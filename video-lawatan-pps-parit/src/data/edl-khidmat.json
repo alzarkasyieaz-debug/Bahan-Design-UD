@@ -6,11 +6,7 @@
  "clipDir": "khidmat",
  "transcript": "khidmat",
  "masterSrc": "v01.mp4",
- "ambient": {
-  "src": "v02.mp4",
-  "in": 0.0,
-  "dur": 14.0
- },
+ "ambient": false,
  "speechIn": 0.0,
  "speechOut": 197.4,
  "speechOffset": 9.0,

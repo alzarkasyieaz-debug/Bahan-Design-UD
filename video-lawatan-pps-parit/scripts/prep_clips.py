@@ -108,7 +108,8 @@ def prep_audio():
     run(["ffmpeg", "-v", "error", "-y", "-ss", str(sp_in), "-to", str(sp_out), "-i", os.path.join(RAW, MASTER_SRC),
          "-af", af, "-ar", "48000", "-ac", "2", os.path.join(AUD, SPEECH_WAV)])
     # Bunyi suasana sebenar PPS (dewan/kantin) untuk babak pembukaan & montaj
-    run(["ffmpeg", "-v", "error", "-y", "-ss", str(AMB["in"]), "-t", str(AMB["dur"]), "-i", os.path.join(RAW, AMB["src"]),
+    if AMB is not False:
+      run(["ffmpeg", "-v", "error", "-y", "-ss", str(AMB["in"]), "-t", str(AMB["dur"]), "-i", os.path.join(RAW, AMB["src"]),
          "-af", "highpass=f=120,lowpass=f=6000,afftdn=nf=-30,volume=0.9", "-ar", "48000", "-ac", "2",
          os.path.join(AUD, AMB_WAV)])
     h = EDL.get("hookAudio")
