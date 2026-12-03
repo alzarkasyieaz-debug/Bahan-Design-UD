@@ -186,7 +186,7 @@ export const KeyPhrases: React.FC = () => {
               <div
                 key={i}
                 style={{
-                  fontFamily: DISPLAY, fontWeight: 700, fontSize: l.length > 20 ? 50 : l.length > 18 ? 60 : l.length > 13 ? 76 : 92, lineHeight: 1.12, letterSpacing: '0.04em',
+                  fontFamily: DISPLAY, fontWeight: 700, fontSize: l.length > 20 ? 50 : l.length > 15 ? 60 : l.length > 11 ? 76 : 92, whiteSpace: "nowrap", lineHeight: 1.12, letterSpacing: '0.04em',
                   color: i === (k.lines!.length - 1) ? GOLD_SOFT : '#fff',
                   textShadow: i === (k.lines!.length - 1)
                     ? `0 0 34px ${GOLD}77, 0 4px 12px rgba(0,0,0,0.75)`
