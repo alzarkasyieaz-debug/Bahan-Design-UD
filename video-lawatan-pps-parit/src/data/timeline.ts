@@ -40,6 +40,7 @@ type Graphics = {
   location: number[];
   tagline: { a: number; b: number; full: number; fadeOut: number };
   locationText?: string[];
+  showTagline?: boolean;
   doaText?: string[];
 };
 export type KeyPhrase = { from: number; to: number; lines?: string[]; big?: string; small?: string; count?: boolean };

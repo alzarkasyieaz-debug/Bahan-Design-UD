@@ -667,13 +667,12 @@
    "fadeOut": 238.6
   },
   "chimes": [
-   4.6,
-   230.2,
-   232.7
+   4.6
   ],
   "swells": [
    2.8,
    228.0
-  ]
+  ],
+  "showTagline": false
  }
 }

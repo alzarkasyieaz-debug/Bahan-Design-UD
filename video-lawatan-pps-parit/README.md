@@ -138,7 +138,7 @@ Bahan: folder Drive "Khidmat Malaysia" (v01 = ucapan YB 3:17, v02–v22 B-roll, 
 | 0:00–0:09 | Hook teks "DI SAAT RAKYAT DIUJI… KEPRIHATINAN TERUS DIBERI." atas ketibaan di SK Kota Baru |
 | 0:09–3:33 | **Ucapan PENUH YB** (tiada perkataan dibuang) — suara latar atas B-roll/foto + 6 syot ke kamera; dipecah hanya pada 3 jeda senyap (ruang emosi 2–3 s) |
 | 3:33–3:48 | Montaj tanpa suara (muzik) |
-| 3:50–4:00 | Tagline 3D "PARIT SEJAHTERA · MAKMUR BERSAMA" |
+| 3:48–4:00 | Penutup slow-mo tanpa teks (atas permintaan: tiada tagline), pudar ke hitam |
 
 - B-roll **tanpa audio** — hanya suara YB + muzik asli (disintesis, bebas hak cipta).
 - Pembetulan ejaan transkrip (perlu disemak dengan telinga): perkuasa→berkuasa, Jepam→JPAM, Rela→RELA, tempatan banjir→tebatan banjir, "Tiap saat saya"→"Tak silap saya", "mangsa-mangsa akan datang"→"masa-masa akan datang"; "kelubung" dikekalkan seperti didengar.

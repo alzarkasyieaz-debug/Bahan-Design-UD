@@ -140,7 +140,8 @@ G = {
     # diselaraskan dengan muzik (penutup muzik diikat pada 120 s terakhir: +120 s)
     "montage": [213.4, 228.4], "closing": 228.4,
     "tagline": {"a": 230.0, "b": 232.6, "full": 235.2, "fadeOut": 238.6},
-    "chimes": [4.6, 230.2, 232.7], "swells": [2.8, 228.0],
+    "chimes": [4.6], "swells": [2.8, 228.0],
+    "showTagline": False,  # atas permintaan: tiada teks "Parit Sejahtera Makmur Bersama"
 }
 edl = {
     "fps": 30, "duration": 240, "output": "khidmat-malaysia-sk-kota-baru",

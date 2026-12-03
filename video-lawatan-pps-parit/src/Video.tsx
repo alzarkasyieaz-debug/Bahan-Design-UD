@@ -65,7 +65,8 @@ const Body: React.FC = () => {
   const hookEnd = g.hookEnd;
   const fadeIn = interpolate(t, [0, 0.9], [1, 0], { extrapolateRight: 'clamp' });
   const fadeOut = interpolate(t, [D - 1.6, D - 0.1], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
-  const closingDark = interpolate(t, [g.tagline.a - 0.8, g.tagline.a + 1.0], [0, 0.58], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  const showTag = g.showTagline !== false;
+  const closingDark = !showTag ? 0 : interpolate(t, [g.tagline.a - 0.8, g.tagline.a + 1.0], [0, 0.58], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
   const hookDark = interpolate(t, [0, hookEnd - 0.3, hookEnd + 0.3], [0.28, 0.28, 0], { extrapolateRight: 'clamp' });
   // Soft glow: montaj kemanusiaan & penutup (bersambung jika penutup terus selepas montaj)
   const joined = close0 <= mont1 + 0.2;
@@ -115,7 +116,7 @@ const Body: React.FC = () => {
       <KeyPhrases />
       <DoaQuote />
       <Subtitles hide={t > tl.subsUntil + 0.4} />
-      <Tagline />
+      {showTag && <Tagline />}
 
       <AbsoluteFill style={{ backgroundColor: '#000', opacity: Math.max(fadeIn, fadeOut) }} />
       <Audio src={staticFile(`audio/mix-${tl.edl.output}.wav`)} />
