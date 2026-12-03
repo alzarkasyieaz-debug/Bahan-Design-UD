@@ -210,7 +210,7 @@ def mix():
         pts = sorted(pts)
     duck = env_curve(pts)
     out = music * duck
-    speech = load(os.path.join(AUD, "ucapan.wav"))  # bermula pada EDL speechIn dalam Video Master
+    speech = load(os.path.join(AUD, "ucapan.wav" if not EDL.get("raw") else f"ucapan-{EDL['output']}.wav"))  # bermula pada EDL speechIn dalam Video Master
     def add_st(sig, t, g):
         i = int(t * SR)
         s = sig[:, : N - i]
@@ -224,7 +224,7 @@ def mix():
         piece[:, :f] *= np.linspace(0, 1, f)
         piece[:, -f:] *= np.linspace(1, 0, f)
         add_st(piece, sg["at"], 1.0)
-    amb = load(os.path.join(AUD, "ambien.wav"))
+    amb = load(os.path.join(AUD, "ambien.wav" if not EDL.get("raw") else f"ambien-{EDL['output']}.wav"))
     amb_at = 4.6 if HOOK else 0.0
     amb_len = sp_start - amb_at + 2.0
     amb = amb[:, : int(min(amb.shape[1] / SR, amb_len) * SR)]

@@ -37,7 +37,10 @@ type Graphics = {
   lowerThird: number[];
   location: number[];
   tagline: { a: number; b: number; full: number; fadeOut: number };
+  locationText?: string[];
+  doaText?: string[];
 };
+export type KeyPhrase = { from: number; to: number; lines?: string[]; big?: string; small?: string; count?: boolean };
 export type Segment = { in: number; out: number; at: number };
 export type Edl = {
   duration: number;
@@ -49,6 +52,9 @@ export type Edl = {
   clips: Clip[];
   graphics: Graphics;
   hookWords?: [number, number, string][];
+  transcript?: string;
+  clipDir?: string;
+  keyPhrases?: KeyPhrase[];
 };
 /** asal = hook teks "Di saat rakyat diuji" ; sabar = hook suara asal YB "Sabar ya" */
 export const VARIANTS: Record<string, Edl> = {
@@ -56,6 +62,7 @@ export const VARIANTS: Record<string, Edl> = {
   sabar: edlSabar as unknown as Edl,
   ringkas: edlRingkas as unknown as Edl,
 };
+const TRANSCRIPTS: Record<string, unknown> = { asal: transcript };
 
 /* ------------------------------------------------------------------ Sari kata
  * Dibina terus daripada transkrip (Whisper large-v3) ucapan sebenar YB — tiada
@@ -76,8 +83,9 @@ const isKey = (w: string) => KEYWORDS.includes(w.replace(/[.,]/g, ''));
 type Seg = { start: number; end: number; text: string; words: [number, number, string][] };
 type RawWord = { t: number; e: number; w: string; segEnd?: boolean };
 
+function wordsOf(tr: Seg[]): RawWord[] {
 const rawWords: RawWord[] = [];
-for (const seg of transcript as Seg[]) {
+for (const seg of tr) {
   if (rawWords.length) rawWords[rawWords.length - 1].segEnd = true;
   for (const [s, e, w] of seg.words) {
     const tok = w.trim();
@@ -89,6 +97,8 @@ for (const seg of transcript as Seg[]) {
       rawWords.push({ t: s, e, w: tok });
     }
   }
+}
+return rawWords;
 }
 
 function buildLines(words: RawWord[], offset: number): Line[] {
@@ -117,6 +127,7 @@ function buildLines(words: RawWord[], offset: number): Line[] {
 }
 
 export function makeTimeline(edl: Edl) {
+  const rawWords = wordsOf(TRANSCRIPTS[edl.transcript ?? 'asal'] as Seg[]);
   const OFF = edl.speechOffset; // masa output = masa ucapan + offset (versi ucapan penuh)
   const segs: Segment[] = edl.segments ?? [{ in: edl.speechIn, out: edl.speechOut, at: edl.speechIn + OFF }];
   // Perkataan bagi setiap segmen, dengan masa output sebenar (o)
@@ -139,7 +150,7 @@ export function makeTimeline(edl: Edl) {
   const endOf = (w: string, after = 0) => find(w, after)?.e ?? NaN;
   /* Tipografi kata kunci: setiap teks ialah ungkapan yang BENAR-BENAR disebut oleh YB,
    * masa diikat pada cap masa perkataan sebenar. */
-  const keyPhrases = [
+  const keyPhrases: KeyPhrase[] = edl.keyPhrases ?? [
     { from: firstOf('35'), to: firstOf('lebih') - 0.05, big: '35', small: 'KELUARGA', count: true },
     { from: firstOf('68') - 0.2, to: firstOf('68') + 2.3, big: '68', small: 'ORANG · LEBIH KURANG', count: true },
     { from: firstOf('ikut') - 0.1, to: firstOf('berkuasa') + 0.9, lines: ['IKUT ARAHAN', 'PIHAK BERKUASA'] },

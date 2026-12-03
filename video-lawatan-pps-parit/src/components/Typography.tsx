@@ -130,6 +130,7 @@ export const LowerThird: React.FC<{ from: number; to: number }> = ({ from, to })
 /* ------------------------------------------------------------ Teks lokasi */
 export const LocationTag: React.FC<{ from: number; to: number }> = ({ from, to }) => {
   const t = useT();
+  const loc = useTimeline().g.locationText ?? ['PPS SK TANJUNG BELANJA', 'PARIT'];
   if (t < from || t > to) return null;
   const a = interpolate(t, [from, from + 0.8], [0, 1], { extrapolateRight: 'clamp', easing: ease });
   const out = interpolate(t, [to - 0.5, to], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
@@ -140,11 +141,11 @@ export const LocationTag: React.FC<{ from: number; to: number }> = ({ from, to }
           <path d="M12 0C5.4 0 0 5.2 0 11.7 0 20.5 12 32 12 32s12-11.5 12-20.3C24 5.2 18.6 0 12 0zm0 16.5a4.8 4.8 0 1 1 0-9.6 4.8 4.8 0 0 1 0 9.6z" fill={GOLD} />
         </svg>
         <div style={{ marginTop: 14, fontFamily: SANS, fontWeight: 700, fontSize: 34, letterSpacing: `${0.1 + a * 0.08}em`, color: '#fff', textShadow: SHADOW }}>
-          PPS SK TANJUNG BELANJA
+          {loc[0]}
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: 18, marginTop: 8 }}>
           <div style={{ width: 70 * a, height: 2, background: GOLD }} />
-          <div style={{ fontFamily: SANS, fontWeight: 600, fontSize: 30, letterSpacing: '0.35em', color: GOLD_SOFT, textShadow: SHADOW }}>PARIT</div>
+          <div style={{ fontFamily: SANS, fontWeight: 600, fontSize: 30, letterSpacing: '0.35em', color: GOLD_SOFT, textShadow: SHADOW }}>{loc[1]}</div>
           <div style={{ width: 70 * a, height: 2, background: GOLD }} />
         </div>
       </div>
@@ -206,7 +207,8 @@ export const KeyPhrases: React.FC = () => {
 /* ------------------------------------------------------------ Petikan doa (montaj) */
 export const DoaQuote: React.FC = () => {
   const t = useT();
-  const DOA = useTimeline().doa;
+  const { doa: DOA, g } = useTimeline();
+  const [q1, q2] = g.doaText ?? ['Sama-samalah kita', "berdoa kepada Allah Ta'ala"];
   if (t < DOA.from || t > DOA.to) return null;
   const a = interpolate(t, [DOA.from, DOA.from + 1.0], [0, 1], { extrapolateRight: 'clamp', easing: ease });
   const b = interpolate(t, [DOA.from + 1.6, DOA.from + 2.6], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease });
@@ -223,8 +225,8 @@ export const DoaQuote: React.FC = () => {
             opacity: a, filter: `blur(${(1 - a) * 6}px)`, transform: `translateY(${(1 - a) * 20}px)`,
           }}
         >
-          Sama-samalah kita<br />
-          <span style={{ color: GOLD_SOFT, fontWeight: 600 }}>berdoa kepada Allah Ta'ala</span>
+          {q1}<br />
+          <span style={{ color: GOLD_SOFT, fontWeight: 600 }}>{q2}</span>
         </div>
         <div style={{ marginTop: 30, fontFamily: SANS, fontWeight: 600, fontSize: 28, letterSpacing: '0.3em', color: GOLD_SOFT, opacity: b * 0.9, textShadow: SHADOW }}>
           — YB USTAZ MUHAMMAD ISMI —

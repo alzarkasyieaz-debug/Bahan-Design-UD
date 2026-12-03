@@ -25,6 +25,16 @@ for d in (CLIPS, AUD, TMP):
 EDL_PATH = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "src", "data", "edl.json")
 EDL = json.load(open(EDL_PATH))
 HANDLE = 0.5
+# Projek lain (cth. Khidmat Malaysia): bahan dalam raw/<raw>/, klip ke public/clips/<clipDir>/
+if EDL.get("raw"):
+    RAW = os.path.join(RAW, EDL["raw"])
+if EDL.get("clipDir"):
+    CLIPS = os.path.join(CLIPS, EDL["clipDir"])
+    os.makedirs(CLIPS, exist_ok=True)
+MASTER_SRC = EDL.get("masterSrc", "master.mp4")
+AMB = EDL.get("ambient", {"src": "IMG_3358.MOV", "in": 8, "dur": 9})
+SPEECH_WAV = "ucapan.wav" if not EDL.get("raw") else f"ucapan-{EDL['output']}.wav"
+AMB_WAV = "ambien.wav" if not EDL.get("raw") else f"ambien-{EDL['output']}.wav"
 
 # Gred warna: sedikit muted, kontras lembut, tona kulit hangat, hitam sedikit diangkat (filmic)
 BASE = ("eq=contrast=1.05:saturation={sat}:gamma=0.97:brightness=-0.01,"
@@ -53,14 +63,21 @@ def prep_broll(c):
     sp = c.get("speed", 1.0)
     src_dur = dur_out * sp + 0.15
     src = os.path.join(RAW, c["src"])
-    stage = os.path.join(TMP, f"{c['id']}_s.mp4")
+    if c["src"].lower().endswith(".jpg"):
+        # Foto: skala ke tinggi 1920, potong jalur potret di sekitar subjek (cropX 0..1), gred warna
+        cx = c.get("cropX", 0.5)
+        vf = (f"scale=-2:1920:flags=lanczos,crop=1080:1920:(iw-1080)*{cx}:0,unsharp=5:5:0.4,"
+              + GRADES[c.get("fx")] + ",fps=30")
+        run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", src, "-t", f"{dur_out:.3f}", "-vf", vf] + ENC + [out])
+        return c["id"] + " (foto)"
+    stage =os.path.join(TMP, f"{EDL.get('clipDir', '')}{c['id']}_s.mp4")
     # 1) potong + skala (ffmpeg memutar video potret secara automatik)
     run(["ffmpeg", "-v", "error", "-y", "-ss", str(c["srcIn"]), "-i", src, "-t", f"{src_dur:.3f}",
          "-vf", "scale=1080:1920:flags=lanczos,fps=30", "-c:v", "libx264", "-preset", "fast",
          "-crf", "10", "-pix_fmt", "yuv420p", "-an", stage])
     chain = []
     if c.get("stab"):
-        trf = os.path.join(TMP, f"{c['id']}.trf")
+        trf = os.path.join(TMP, f"{EDL.get('clipDir', '')}{c['id']}.trf")
         run(["ffmpeg", "-v", "error", "-y", "-i", stage, "-vf",
              f"vidstabdetect=shakiness=6:accuracy=12:result={trf}", "-f", "null", "-"])
         chain.append(f"vidstabtransform=input={trf}:smoothing=24:optzoom=1:zoomspeed=0.2:interpol=bicubic,unsharp=5:5:0.5")
@@ -78,7 +95,7 @@ def prep_master():
     if not os.path.exists(out):
         vf = ("scale=1080:1920:flags=lanczos,hqdn3d=1.5:1.5:3:3,unsharp=5:5:0.7:5:5:0.0,"
               + BASE.format(sat=0.84, wr=0.03, wb=-0.03) + ",fps=30")
-        run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(RAW, "master.mp4"), "-vf", vf] + ENC + [out])
+        run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(RAW, MASTER_SRC), "-vf", vf] + ENC + [out])
     return "master"
 
 
@@ -88,12 +105,12 @@ def prep_audio():
           "equalizer=f=200:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.5:g=2.5,"
           "acompressor=threshold=-22dB:ratio=3:attack=8:release=120:makeup=3,"
           f"afade=t=in:st=0:d=0.08,afade=t=out:st={sp_out - sp_in - 0.25:.2f}:d=0.25")
-    run(["ffmpeg", "-v", "error", "-y", "-ss", str(sp_in), "-to", str(sp_out), "-i", os.path.join(RAW, "master.mp4"),
-         "-af", af, "-ar", "48000", "-ac", "2", os.path.join(AUD, "ucapan.wav")])
+    run(["ffmpeg", "-v", "error", "-y", "-ss", str(sp_in), "-to", str(sp_out), "-i", os.path.join(RAW, MASTER_SRC),
+         "-af", af, "-ar", "48000", "-ac", "2", os.path.join(AUD, SPEECH_WAV)])
     # Bunyi suasana sebenar PPS (dewan/kantin) untuk babak pembukaan & montaj
-    run(["ffmpeg", "-v", "error", "-y", "-ss", "8", "-t", "9", "-i", os.path.join(RAW, "IMG_3358.MOV"),
+    run(["ffmpeg", "-v", "error", "-y", "-ss", str(AMB["in"]), "-t", str(AMB["dur"]), "-i", os.path.join(RAW, AMB["src"]),
          "-af", "highpass=f=120,lowpass=f=6000,afftdn=nf=-30,volume=0.9", "-ar", "48000", "-ac", "2",
-         os.path.join(AUD, "ambien.wav")])
+         os.path.join(AUD, AMB_WAV)])
     h = EDL.get("hookAudio")
     if h:  # suara asal YB dari B-roll (hook) - dibersihkan
         run(["ffmpeg", "-v", "error", "-y", "-ss", str(h["in"]), "-to", str(h["out"]), "-i", os.path.join(RAW, h["src"]),

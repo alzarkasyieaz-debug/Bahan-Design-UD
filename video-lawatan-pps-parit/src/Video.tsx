@@ -11,7 +11,8 @@ const DISSOLVE: Record<string, number> = { A2: 16, S1: 12, J1: 18, J2: 18, J3: 1
 const ClipLayer: React.FC<{ c: Clip; index: number }> = ({ c, index }) => {
   const f = useCurrentFrame(); // relatif kepada Sequence
   const { fps } = useVideoConfig();
-  const { speechOffset } = useTimeline();
+  const { speechOffset, edl } = useTimeline();
+  const dir = edl.clipDir ? `${edl.clipDir}/` : '';
   const len = (c.end - c.start) * fps;
   const d = index === 0 ? 1 : DISSOLVE[c.id] ?? 9;
   const opacity = interpolate(f, [0, d], [0, 1], { extrapolateRight: 'clamp' });
@@ -43,7 +44,7 @@ const ClipLayer: React.FC<{ c: Clip; index: number }> = ({ c, index }) => {
     <AbsoluteFill style={{ opacity }}>
       <AbsoluteFill style={{ transform: `scale(${scale + mb * 0.006})`, transformOrigin: origin, filter: mb > 0.05 ? `blur(${mb}px)` : undefined }}>
         <OffthreadVideo
-          src={staticFile(`clips/${isMaster ? 'master' : c.id}.mp4`)}
+          src={staticFile(`clips/${dir}${isMaster ? 'master' : c.id}.mp4`)}
           startFrom={startFrom}
           muted
           style={{ width: 1080, height: 1920, objectFit: 'cover' }}
