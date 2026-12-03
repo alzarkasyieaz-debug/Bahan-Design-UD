@@ -186,7 +186,7 @@ export const KeyPhrases: React.FC = () => {
               <div
                 key={i}
                 style={{
-                  fontFamily: DISPLAY, fontWeight: 700, fontSize: l.length > 13 ? 76 : 92, lineHeight: 1.12, letterSpacing: '0.04em',
+                  fontFamily: DISPLAY, fontWeight: 700, fontSize: l.length > 20 ? 50 : l.length > 18 ? 60 : l.length > 13 ? 76 : 92, lineHeight: 1.12, letterSpacing: '0.04em',
                   color: i === (k.lines!.length - 1) ? GOLD_SOFT : '#fff',
                   textShadow: i === (k.lines!.length - 1)
                     ? `0 0 34px ${GOLD}77, 0 4px 12px rgba(0,0,0,0.75)`
@@ -220,7 +220,7 @@ export const DoaQuote: React.FC = () => {
         <div style={{ fontFamily: SERIF, fontSize: 140, lineHeight: 0.6, color: GOLD, opacity: a * 0.7, height: 70 }}>“</div>
         <div
           style={{
-            fontFamily: SERIF, fontStyle: 'italic', fontWeight: 500, fontSize: 74, lineHeight: 1.2, color: '#fff',
+            fontFamily: SERIF, fontStyle: 'italic', fontWeight: 500, fontSize: Math.max(q1.length, q2.length) > 26 ? 56 : 74, lineHeight: 1.2, color: '#fff',
             textShadow: `0 0 36px rgba(255,220,160,0.35), 0 4px 14px rgba(0,0,0,0.7)`,
             opacity: a, filter: `blur(${(1 - a) * 6}px)`, transform: `translateY(${(1 - a) * 20}px)`,
           }}
