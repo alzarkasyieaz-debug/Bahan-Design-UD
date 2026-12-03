@@ -13,3 +13,5 @@ public/audio/mix-*.wav
 public/audio/hook-*.wav
 __pycache__/
 public/audio/muzik-*.wav
+public/audio/ucapan-*.wav
+public/audio/ambien-*.wav
