@@ -48,7 +48,7 @@ const SceneWrap: React.FC<{ idx: number }> = ({ idx }) => {
 export const DakwahPromo: React.FC<{ withVO: boolean }> = ({ withVO }) => {
   const { fps } = useVideoConfig();
   return (
-    <AbsoluteFill style={{ background: C.emerald900, textTransform: 'capitalize' }}>
+    <AbsoluteFill style={{ background: C.emerald900 }}>
       {TL.scenes.map((s, i) => {
         const from = Math.round(s.start * fps);
         const end = i === TL.scenes.length - 1 ? s.end : s.end + XFADE;

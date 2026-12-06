@@ -121,17 +121,17 @@ export const S1Hook: React.FC = () => {
       <AbsoluteFill style={{ alignItems: 'center' }}>
         <div style={{ position: 'absolute', top: interpolate(t, [3.0, 3.6], [960, 250], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: easeInOut }), width: 960 }}>
           <KineticIn at={0.25} out={5.85} from="tilt">
-            <Text3D size={104} depth={12}>{'Berjam-jam\nIlmu'}</Text3D>
+            <Text3D size={104} depth={12}>{'BERJAM-JAM\nILMU'}</Text3D>
             <Text3D size={84} gold depth={10} style={{ marginTop: 6 }}>
-              {'Disampaikan...'}
+              {'DISAMPAIKAN...'}
             </Text3D>
           </KineticIn>
         </div>
         <div style={{ position: 'absolute', top: 760, width: 980 }}>
           <KineticIn at={6.1} from="zoom">
-            <Text3D size={70} depth={9}>{'Tetapi Berapa\nRamai Yang'}</Text3D>
+            <Text3D size={70} depth={9}>{'TETAPI BERAPA\nRAMAI YANG'}</Text3D>
             <Text3D size={86} gold depth={11} style={{ marginTop: 8 }}>
-              {'Sempat\nMendengarnya?'}
+              {'SEMPAT\nMENDENGARNYA?'}
             </Text3D>
           </KineticIn>
         </div>

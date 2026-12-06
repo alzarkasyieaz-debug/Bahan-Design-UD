@@ -29,6 +29,6 @@ dipotong, diskala dan dipaparkan dalam bingkai mockup. Nama penceramah yang keli
 | `public/audio/music.wav` | Disintesis 100% oleh `scripts/generate_audio.py` (pad, piano, sub bass, dram lembut; tiada vokal; tiada sampel luar) |
 | `public/audio/sfx.wav` | Disintesis 100% (impact, whoosh, klik, notifikasi, pop, riser, shimmer) |
 | `public/audio/vo/*.wav` | Microsoft Edge TTS `ms-MY-OsmanNeural` (suara sintetik, bukan klon). **Semak terma penggunaan komersial**; untuk iklan berbayar disyorkan rakaman pelakon suara atau Azure AI Speech berlesen |
-| Fon **Cinzel** (fon utama, atas arahan pemilik), Amiri (teks Arab); Montserrat tidak lagi dipaparkan | SIL Open Font License 1.1 (pakej `@fontsource`) |
+| Fon Montserrat (teks grafik), **Cinzel (subtitle sahaja, atas arahan pemilik)**, Amiri (teks Arab) | SIL Open Font License 1.1 (pakej `@fontsource`) |
 | Ikon | Dilukis sendiri dalam SVG (`src/components/Icons.tsx`) |
 | Mockup telefon/skrin, corak geometri, partikel | Dilukis dalam kod (tiada aset pihak ketiga) |

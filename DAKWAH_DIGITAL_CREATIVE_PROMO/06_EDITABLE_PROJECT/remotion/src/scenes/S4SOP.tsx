@@ -58,11 +58,11 @@ const PhoneUI: React.FC = () => (
 );
 
 const STEPS = [
-  { t: 'Kuliah / Ceramah', I: IconMic },
-  { t: 'Analisis', I: IconSearch },
-  { t: 'Semakan Rujukan', I: IconShield },
-  { t: 'Video Editing', I: IconCut },
-  { t: 'Klip Video Media Sosial', I: IconPlay },
+  { t: 'KULIAH / CERAMAH', I: IconMic },
+  { t: 'ANALISIS', I: IconSearch },
+  { t: 'SEMAKAN RUJUKAN', I: IconShield },
+  { t: 'VIDEO EDITING', I: IconCut },
+  { t: 'KLIP VIDEO MEDIA SOSIAL', I: IconPlay },
 ];
 
 const Pipeline: React.FC = () => {
@@ -118,10 +118,10 @@ export const S4SOP: React.FC = () => {
       {/* tajuk */}
       <div style={{ position: 'absolute', top: 190, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 22, opacity: tw(t, [12.5, 12.9], [1, 0]) }}>
         <KineticIn at={0.1} from="down">
-          <Chip>{t < 7.2 ? 'Proses Mudah • 2 Bahan Sahaja' : 'Kami Uruskan Prosesnya'}</Chip>
+          <Chip>{t < 7.2 ? 'PROSES MUDAH • 2 BAHAN SAHAJA' : 'KAMI URUSKAN PROSESNYA'}</Chip>
         </KineticIn>
         <KineticIn at={0.35} out={6.9} from="up">
-          <Text3D size={58} depth={8}>{'Anda Hanya Perlu\nBerikan:'}</Text3D>
+          <Text3D size={58} depth={8}>{'ANDA HANYA PERLU\nBERIKAN:'}</Text3D>
         </KineticIn>
       </div>
       {/* fasa 1 */}
@@ -144,8 +144,8 @@ export const S4SOP: React.FC = () => {
           </div>
           <div style={{ position: 'absolute', top: 560, left: 540, right: 60, display: 'flex', flexDirection: 'column', gap: 60, opacity: 1 - phoneOut }}>
             {[
-              { at: 2.2, n: '01', t: 'Rakaman Kuliah Atau Ceramah', s: 'Kuliah • ceramah • forum • podcast', I: IconMic },
-              { at: 5.0, n: '02', t: 'Kitab Atau Bahan Rujukan', s: 'PDF • gambar halaman • nota', I: IconBook },
+              { at: 2.2, n: '01', t: 'RAKAMAN KULIAH ATAU CERAMAH', s: 'Kuliah • ceramah • forum • podcast', I: IconMic },
+              { at: 5.0, n: '02', t: 'KITAB ATAU BAHAN RUJUKAN', s: 'PDF • gambar halaman • nota', I: IconBook },
             ].map((x) => (
               <KineticIn key={x.n} at={x.at} from="right">
                 <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
@@ -180,13 +180,13 @@ export const S4SOP: React.FC = () => {
         <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
           <div style={{ position: 'absolute', top: 430, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 30 }}>
             <KineticIn at={12.9} from="tilt" dur={0.6}>
-              <Text3D size={92} depth={13}>{'Kuliah &\nCeramah Anda,'}</Text3D>
+              <Text3D size={92} depth={13}>{'KULIAH &\nCERAMAH ANDA,'}</Text3D>
             </KineticIn>
             <KineticIn at={14.7} from="zoom" dur={0.6}>
-              <Text3D size={92} gold depth={13}>{'Kami Jadikan\nKlip Video'}</Text3D>
+              <Text3D size={92} gold depth={13}>{'KAMI JADIKAN\nKLIP VIDEO'}</Text3D>
             </KineticIn>
             <KineticIn at={15.9} from="up">
-              <Text3D size={58} depth={8}>{'Untuk Media Sosial.'}</Text3D>
+              <Text3D size={58} depth={8}>{'UNTUK MEDIA SOSIAL.'}</Text3D>
             </KineticIn>
             <KineticIn at={16.6} from="up">
               <div style={{ display: 'flex', gap: 14, alignItems: 'center', fontFamily: FONT, fontWeight: 700, fontSize: 30, color: C.cream }}>

@@ -68,10 +68,10 @@ const Reach: React.FC = () => {
       </div>
       <div style={{ position: 'absolute', top: 1150, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10 }}>
         <KineticIn at={5.0} from="up">
-          <Text3D size={84} depth={11}>Anda Berdakwah.</Text3D>
+          <Text3D size={84} depth={11}>ANDA BERDAKWAH.</Text3D>
         </KineticIn>
         <KineticIn at={6.0} from="zoom">
-          <Text3D size={56} gold depth={8}>{'Kami Uruskan Kandungan\nDigital Anda.'}</Text3D>
+          <Text3D size={56} gold depth={8}>{'KAMI URUSKAN KANDUNGAN\nDIGITAL ANDA.'}</Text3D>
         </KineticIn>
       </div>
     </AbsoluteFill>
@@ -92,13 +92,13 @@ const EndCard: React.FC = () => {
         </KineticIn>
         <GoldLine width={620} progress={tw(t, [a + 0.4, a + 1.2], [0, 1])} />
         <KineticIn at={a + 0.3} from="tilt" dur={0.7}>
-          <Text3D size={92} gold depth={13}>{'Dakwah Digital'}</Text3D>
+          <Text3D size={92} gold depth={13}>{'DAKWAH DIGITAL'}</Text3D>
           <Text3D size={116} depth={14} letterSpacing={2}>
-            Creative
+            CREATIVE
           </Text3D>
         </KineticIn>
         <KineticIn at={a + 0.6} from="up">
-          <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 36, letterSpacing: 12, color: C.goldLight }}>By UD Creative Empire</div>
+          <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 36, letterSpacing: 12, color: C.goldLight }}>BY UD CREATIVE EMPIRE</div>
         </KineticIn>
         <KineticIn at={a + 0.9} from="up">
           <div style={{ fontFamily: FONT, fontWeight: 700, fontStyle: 'italic', fontSize: 34, color: C.cream, marginTop: 10 }}>Ilmu disampaikan, dakwah diperluaskan.</div>
@@ -118,7 +118,7 @@ const EndCard: React.FC = () => {
               boxShadow: '0 0 60px rgba(246,220,150,0.55), 0 20px 50px rgba(0,0,0,0.5)',
             }}
           >
-            Hubungi Kami Sekarang
+            HUBUNGI KAMI SEKARANG
           </div>
         </KineticIn>
         <KineticIn at={a + 1.5} from="up">

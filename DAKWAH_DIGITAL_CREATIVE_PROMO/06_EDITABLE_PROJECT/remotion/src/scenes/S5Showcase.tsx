@@ -14,7 +14,7 @@ type Item = (typeof TL.showcase)[number];
 const Label: React.FC<{ it: Item; dur: number }> = ({ it, dur }) => (
   <div style={{ position: 'absolute', top: 190, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14 }}>
     <KineticIn at={0.1} out={dur - 0.35} from="down">
-      <Chip size={24}>Showcase {it.n}</Chip>
+      <Chip size={24}>SHOWCASE {it.n}</Chip>
     </KineticIn>
     <KineticIn at={0.2} out={dur - 0.35} from="up">
       <Text3D size={62} depth={8}>
@@ -146,11 +146,11 @@ export const S5Showcase: React.FC = () => {
           <EmeraldBG glowY={0.45} pattern={0.08} seed="sci" />
           <div style={{ position: 'absolute', top: 680, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 20 }}>
             <KineticIn at={0.0} out={introEnd - 0.2} from="down" dur={0.3}>
-              <Chip>Portfolio</Chip>
+              <Chip>PORTFOLIO</Chip>
             </KineticIn>
             <KineticIn at={0.05} out={introEnd - 0.2} from="zoom" dur={0.3}>
-              <Text3D size={84} depth={11}>{'Contoh Hasil'}</Text3D>
-              <Text3D size={84} gold depth={11}>{'Kerja Kami'}</Text3D>
+              <Text3D size={84} depth={11}>{'CONTOH HASIL'}</Text3D>
+              <Text3D size={84} gold depth={11}>{'KERJA KAMI'}</Text3D>
             </KineticIn>
           </div>
         </AbsoluteFill>
