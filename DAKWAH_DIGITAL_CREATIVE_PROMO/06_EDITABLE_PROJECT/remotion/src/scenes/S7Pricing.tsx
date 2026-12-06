@@ -87,15 +87,15 @@ export const S7Pricing: React.FC = () => {
             <Text3D size={64} depth={9}>PILIH PAKEJ ANDA</Text3D>
           </KineticIn>
         </div>
-        <div style={{ position: 'absolute', top: 385, left: 55, right: 55, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '44px 30px' }}>
+        <div style={{ position: 'absolute', top: 360, left: 55, right: 55, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '44px 30px' }}>
           {PKG.map((k) => (
             <Card key={k.n} k={k} />
           ))}
         </div>
-        <div style={{ position: 'absolute', top: 1362, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 30, color: C.goldLight, opacity: tw(t, [5.0, 5.4], [0, 1]) }}>
+        <div style={{ position: 'absolute', top: 1318, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 30, color: C.goldLight, opacity: tw(t, [5.0, 5.4], [0, 1]) }}>
           SETIAP PAKEJ TERMASUK COPYWRITING & POSTER
         </div>
-        <div style={{ position: 'absolute', top: 1404, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 600, fontSize: 22, color: C.cream, opacity: tw(t, [5.2, 5.6], [0, 0.85]) }}>
+        <div style={{ position: 'absolute', top: 1360, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 600, fontSize: 22, color: C.cream, opacity: tw(t, [5.2, 5.6], [0, 0.85]) }}>
           Harga pengenalan • Tertakluk kepada sebut harga akhir
         </div>
         <LightSweep at={3.8} dur={1.0} opacity={0.4} />

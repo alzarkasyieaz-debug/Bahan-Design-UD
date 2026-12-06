@@ -34,7 +34,7 @@ export const Subtitles: React.FC<{ top?: number }> = ({ top = 1440 }) => {
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
-          gap: 6,
+          gap: 0,
           opacity: Math.min(pin, pout),
           transform: `translateY(${(1 - pin) * 14}px)`,
         }}
@@ -53,7 +53,7 @@ export const Subtitles: React.FC<{ top?: number }> = ({ top = 1440 }) => {
                     fontFamily: SUB_FONT,
                     fontWeight: 800,
                     fontSize: 50,
-                    lineHeight: 1.25,
+                    lineHeight: 1.05,
                     letterSpacing: 0.5,
                     opacity: spoken ? 1 : 0.55,
                     transform: `scale(${w.k ? 1 + 0.07 * pop : 1})`,

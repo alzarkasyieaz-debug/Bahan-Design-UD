@@ -15,7 +15,7 @@ const LectureEnd: React.FC = () => {
       <AbsoluteFill style={{ transform: `scale(${interpolate(t, [0, 4.4], [1.5, 1.7])})`, transformOrigin: '50% 45%' }}>
         <Clip src="hook_kuliah36.mp4" playbackRate={0.7} style={{ filter: 'brightness(0.7) saturate(0.85) sepia(0.25) contrast(1.05)' }} />
       </AbsoluteFill>
-      <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(2,12,9,0.85) 0%, rgba(2,12,9,0.2) 35%, rgba(2,12,9,0.3) 60%, rgba(2,12,9,0.95) 80%)' }} />
+      <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(2,12,9,0.85) 0%, rgba(2,12,9,0.2) 35%, rgba(2,12,9,0.3) 55%, rgba(2,12,9,0.985) 69%, rgba(2,12,9,1) 100%)' }} />
       <AbsoluteFill style={{ background: `rgba(0,0,0,${dark})` }} />
       {/* ikon mikrofon dimatikan */}
       <div style={{ position: 'absolute', top: 1150, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: tw(t, [1.2, 1.8], [0, 1]) }}>
