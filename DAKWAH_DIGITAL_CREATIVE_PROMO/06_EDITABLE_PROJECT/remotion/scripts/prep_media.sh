@@ -29,3 +29,9 @@ echo "Klip siap dalam $C"
 if [ -f "$SRC/ketenangan.mp4" ]; then
   ffmpeg -v error -y -ss 9.0 -i "$SRC/ketenangan.mp4" -map 0:v:0 -t 4.4 -an -vf "scale=1080:1920" -c:v libx264 -crf 17 -preset slow -pix_fmt yuv420p -r 30 "$C/sc06_infografik_ketenangan.mp4"
 fi
+# Showcase 07 Social Media Branding — video berbeza daripada showcase lain
+ffmpeg -v error -y -ss 18.5 -i "$SRC/newhook.mp4" -t 4.4 -an -vf "scale=1080:1920:flags=lanczos" -c:v libx264 -crf 17 -preset slow -pix_fmt yuv420p -r 30 "$C/sc07_brand_umrahhaji_a.mp4"
+ffmpeg -v error -y -ss 84 -i "$SRC/newhook.mp4" -t 4.4 -an -vf "scale=1080:1920:flags=lanczos" -c:v libx264 -crf 17 -preset slow -pix_fmt yuv420p -r 30 "$C/sc07_brand_umrahhaji_b.mp4"
+if [ -f "$SRC/ketenangan.mp4" ]; then
+  ffmpeg -v error -y -ss 41.0 -i "$SRC/ketenangan.mp4" -t 4.4 -an -vf "scale=1080:1920" -c:v libx264 -crf 17 -preset slow -pix_fmt yuv420p -r 30 "$C/sc07_brand_ketenangan_end.mp4"
+fi
