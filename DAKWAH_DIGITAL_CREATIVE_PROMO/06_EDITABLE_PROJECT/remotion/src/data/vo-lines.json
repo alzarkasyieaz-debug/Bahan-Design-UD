@@ -1,0 +1,149 @@
+[
+ {
+  "id": "vo01",
+  "rate": "+6%",
+  "pitch": "-5Hz",
+  "phrases": [
+   [
+    "Setiap minggu, berjam-jam ilmu disampaikan.",
+    380
+   ],
+   [
+    "Namun, berapa banyak rakaman kuliah yang akhirnya hanya tersimpan, tanpa sempat dikongsikan?",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "vo02",
+  "rate": "+5%",
+  "pitch": "-6Hz",
+  "phrases": [
+   [
+    "Bukan kerana tiada ilmu untuk dikongsikan.",
+    420
+   ],
+   [
+    "Tetapi kerana kesibukan, kekangan masa,",
+    160
+   ],
+   [
+    "dan proses menghasilkan kandungan digital yang memerlukan pelbagai kemahiran.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "vo03",
+  "rate": "+6%",
+  "pitch": "-4Hz",
+  "phrases": [
+   [
+    "Memperkenalkan,",
+    260
+   ],
+   [
+    "Dakwah Digital Creative, by UD Creative Empire.",
+    380
+   ],
+   [
+    "Rakan kreatif anda dalam memperluaskan jangkauan dakwah, melalui kandungan media sosial profesional.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "vo04",
+  "rate": "+8%",
+  "pitch": "-5Hz",
+  "phrases": [
+   [
+    "Caranya sangat mudah.",
+    320
+   ],
+   [
+    "Anda hanya perlu berkongsi link rakaman kuliah, bersama kitab atau bahan rujukan.",
+    340
+   ],
+   [
+    "Kami akan menguruskan analisis, pemilihan intipati, semakan pengisian, dan suntingan video.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "vo04b",
+  "rate": "+0%",
+  "pitch": "-7Hz",
+  "phrases": [
+   [
+    "Hanya kongsi link kuliah.",
+    300
+   ],
+   [
+    "Kami uruskan selebihnya.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "vo06",
+  "rate": "+4%",
+  "pitch": "-6Hz",
+  "phrases": [
+   [
+    "Kami bukan sekadar menyunting video.",
+    380
+   ],
+   [
+    "Kami memahami kepentingan menjaga konteks pengisian, ketepatan rujukan, dan amanah dalam menyampaikan ilmu.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "vo07",
+  "rate": "+8%",
+  "pitch": "-5Hz",
+  "phrases": [
+   [
+    "Pilih pakej yang bersesuaian dengan keperluan anda, bermula serendah tiga ratus sembilan puluh sembilan ringgit sebulan.",
+    340
+   ],
+   [
+    "Anda juga boleh mencuba perkhidmatan kami, melalui pakej percubaan tiga video.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "vo08",
+  "rate": "-4%",
+  "pitch": "-8Hz",
+  "phrases": [
+   [
+    "Kerana kuliah mungkin berakhir, apabila mikrofon dimatikan.",
+    450
+   ],
+   [
+    "Tetapi manfaat ilmu, seharusnya terus mengalir.",
+    0
+   ]
+  ]
+ },
+ {
+  "id": "vo08b",
+  "rate": "+0%",
+  "pitch": "-7Hz",
+  "phrases": [
+   [
+    "Anda fokus berdakwah.",
+    280
+   ],
+   [
+    "Kami membantu memperluaskan jangkauan ilmu anda.",
+    0
+   ]
+  ]
+ }
+]

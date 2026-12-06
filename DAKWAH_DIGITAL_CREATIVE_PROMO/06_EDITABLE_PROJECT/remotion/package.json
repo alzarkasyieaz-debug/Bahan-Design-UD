@@ -1,0 +1,28 @@
+{
+  "name": "dakwah-digital-creative-promo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video promosi 120s 9:16: Dakwah Digital Creative by UD Creative Empire",
+  "scripts": {
+    "prep": "bash scripts/prep_media.sh",
+    "audio": "python3 scripts/generate_audio.py",
+    "vo": "python3 scripts/generate_vo.py",
+    "studio": "remotion studio",
+    "render": "remotion render DakwahPromo out/DAKWAH_DIGITAL_CREATIVE_PROMO_120s.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac --audio-bitrate=192k",
+    "render:novo": "remotion render DakwahPromoNoVO out/DAKWAH_DIGITAL_CREATIVE_PROMO_120s_TANPA_VO.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac --audio-bitrate=192k",
+    "thumbnail": "remotion still Thumbnail out/THUMBNAIL_1080x1920.png"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.542",
+    "@remotion/fonts": "4.0.542",
+    "remotion": "4.0.542",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@fontsource/montserrat": "^5.2.5",
+    "@fontsource/amiri": "^5.2.5",
+    "@types/react": "19.1.0",
+    "typescript": "^5.6.0"
+  }
+}

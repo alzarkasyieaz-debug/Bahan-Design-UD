@@ -1,0 +1,1113 @@
+[
+ {
+  "start": 0.56,
+  "end": 3.369,
+  "vo": "vo01",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Setiap",
+     "s": 0.56,
+     "k": false
+    },
+    {
+     "w": "minggu,",
+     "s": 0.914,
+     "k": false
+    },
+    {
+     "w": "berjam-jam",
+     "s": 1.48,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "ilmu",
+     "s": 2.01,
+     "k": true
+    },
+    {
+     "w": "disampaikan.",
+     "s": 2.388,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 3.649,
+  "end": 6.754,
+  "vo": "vo01",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Namun,",
+     "s": 3.649,
+     "k": false
+    },
+    {
+     "w": "berapa",
+     "s": 4.309,
+     "k": false
+    },
+    {
+     "w": "banyak",
+     "s": 4.628,
+     "k": false
+    },
+    {
+     "w": "rakaman",
+     "s": 4.934,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "kuliah",
+     "s": 5.335,
+     "k": true
+    },
+    {
+     "w": "yang",
+     "s": 5.736,
+     "k": false
+    },
+    {
+     "w": "akhirnya",
+     "s": 5.913,
+     "k": false
+    },
+    {
+     "w": "hanya",
+     "s": 6.467,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 6.774,
+  "end": 9.17,
+  "vo": "vo01",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "tersimpan,",
+     "s": 6.774,
+     "k": false
+    },
+    {
+     "w": "tanpa",
+     "s": 7.54,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "sempat",
+     "s": 7.835,
+     "k": false
+    },
+    {
+     "w": "dikongsikan?",
+     "s": 8.189,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 10.06,
+  "end": 12.715,
+  "vo": "vo02",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Bukan",
+     "s": 10.06,
+     "k": false
+    },
+    {
+     "w": "kerana",
+     "s": 10.465,
+     "k": false
+    },
+    {
+     "w": "tiada",
+     "s": 10.786,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "ilmu",
+     "s": 11.036,
+     "k": true
+    },
+    {
+     "w": "untuk",
+     "s": 11.429,
+     "k": false
+    },
+    {
+     "w": "dikongsikan.",
+     "s": 11.739,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 13.035,
+  "end": 14.467,
+  "vo": "vo02",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Tetapi",
+     "s": 13.035,
+     "k": false
+    },
+    {
+     "w": "kerana",
+     "s": 13.404,
+     "k": false
+    },
+    {
+     "w": "kesibukan,",
+     "s": 13.713,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 14.487,
+  "end": 17.896,
+  "vo": "vo02",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "kekangan",
+     "s": 14.487,
+     "k": false
+    },
+    {
+     "w": "masa,",
+     "s": 14.856,
+     "k": false
+    },
+    {
+     "w": "dan",
+     "s": 15.547,
+     "k": false
+    },
+    {
+     "w": "proses",
+     "s": 15.797,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "menghasilkan",
+     "s": 16.285,
+     "k": false
+    },
+    {
+     "w": "kandungan",
+     "s": 16.988,
+     "k": true
+    },
+    {
+     "w": "digital",
+     "s": 17.416,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 17.916,
+  "end": 20.011,
+  "vo": "vo02",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "yang",
+     "s": 17.916,
+     "k": false
+    },
+    {
+     "w": "memerlukan",
+     "s": 18.083,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "pelbagai",
+     "s": 18.678,
+     "k": false
+    },
+    {
+     "w": "kemahiran.",
+     "s": 19.119,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 21.56,
+  "end": 24.45,
+  "vo": "vo03",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Memperkenalkan,",
+     "s": 21.56,
+     "k": false
+    },
+    {
+     "w": "Dakwah",
+     "s": 22.866,
+     "k": true
+    }
+   ],
+   [
+    {
+     "w": "Digital",
+     "s": 23.291,
+     "k": false
+    },
+    {
+     "w": "Creative,",
+     "s": 23.774,
+     "k": true
+    }
+   ]
+  ]
+ },
+ {
+  "start": 24.47,
+  "end": 26.371,
+  "vo": "vo03",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "by",
+     "s": 24.47,
+     "k": false
+    },
+    {
+     "w": "UD",
+     "s": 24.753,
+     "k": false
+    },
+    {
+     "w": "Creative",
+     "s": 25.083,
+     "k": true
+    },
+    {
+     "w": "Empire.",
+     "s": 25.531,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 26.651,
+  "end": 29.955,
+  "vo": "vo03",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Rakan",
+     "s": 26.651,
+     "k": false
+    },
+    {
+     "w": "kreatif",
+     "s": 27.099,
+     "k": true
+    },
+    {
+     "w": "anda",
+     "s": 27.5,
+     "k": false
+    },
+    {
+     "w": "dalam",
+     "s": 27.901,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "memperluaskan",
+     "s": 28.125,
+     "k": false
+    },
+    {
+     "w": "jangkauan",
+     "s": 28.797,
+     "k": true
+    },
+    {
+     "w": "dakwah,",
+     "s": 29.292,
+     "k": true
+    }
+   ]
+  ]
+ },
+ {
+  "start": 29.976,
+  "end": 32.514,
+  "vo": "vo03",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "melalui",
+     "s": 29.976,
+     "k": false
+    },
+    {
+     "w": "kandungan",
+     "s": 30.401,
+     "k": true
+    },
+    {
+     "w": "media",
+     "s": 30.837,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "sosial",
+     "s": 31.191,
+     "k": false
+    },
+    {
+     "w": "profesional.",
+     "s": 31.604,
+     "k": true
+    }
+   ]
+  ]
+ },
+ {
+  "start": 33.06,
+  "end": 34.421,
+  "vo": "vo04",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Caranya",
+     "s": 33.06,
+     "k": false
+    },
+    {
+     "w": "sangat",
+     "s": 33.454,
+     "k": false
+    },
+    {
+     "w": "mudah.",
+     "s": 33.743,
+     "k": true
+    }
+   ]
+  ]
+ },
+ {
+  "start": 34.641,
+  "end": 37.318,
+  "vo": "vo04",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Anda",
+     "s": 34.641,
+     "k": false
+    },
+    {
+     "w": "hanya",
+     "s": 34.942,
+     "k": false
+    },
+    {
+     "w": "perlu",
+     "s": 35.266,
+     "k": false
+    },
+    {
+     "w": "berkongsi",
+     "s": 35.544,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "link",
+     "s": 36.053,
+     "k": true
+    },
+    {
+     "w": "rakaman",
+     "s": 36.273,
+     "k": false
+    },
+    {
+     "w": "kuliah,",
+     "s": 36.69,
+     "k": true
+    }
+   ]
+  ]
+ },
+ {
+  "start": 37.338,
+  "end": 39.44,
+  "vo": "vo04",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "bersama",
+     "s": 37.338,
+     "k": false
+    },
+    {
+     "w": "kitab",
+     "s": 37.731,
+     "k": true
+    },
+    {
+     "w": "atau",
+     "s": 38.102,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "bahan",
+     "s": 38.368,
+     "k": false
+    },
+    {
+     "w": "rujukan.",
+     "s": 38.646,
+     "k": true
+    }
+   ]
+  ]
+ },
+ {
+  "start": 39.68,
+  "end": 41.662,
+  "vo": "vo04",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Kami",
+     "s": 39.68,
+     "k": false
+    },
+    {
+     "w": "akan",
+     "s": 39.969,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "menguruskan",
+     "s": 40.235,
+     "k": false
+    },
+    {
+     "w": "analisis,",
+     "s": 40.779,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 41.682,
+  "end": 44.046,
+  "vo": "vo04",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "pemilihan",
+     "s": 41.682,
+     "k": false
+    },
+    {
+     "w": "intipati,",
+     "s": 42.122,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "semakan",
+     "s": 42.967,
+     "k": false
+    },
+    {
+     "w": "pengisian,",
+     "s": 43.372,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 44.066,
+  "end": 45.404,
+  "vo": "vo04",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "dan",
+     "s": 44.066,
+     "k": false
+    },
+    {
+     "w": "suntingan",
+     "s": 44.286,
+     "k": false
+    },
+    {
+     "w": "video.",
+     "s": 44.726,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 46.06,
+  "end": 47.772,
+  "vo": "vo04b",
+  "hide": true,
+  "lines": [
+   [
+    {
+     "w": "Hanya",
+     "s": 46.06,
+     "k": false
+    },
+    {
+     "w": "kongsi",
+     "s": 46.397,
+     "k": false
+    },
+    {
+     "w": "link",
+     "s": 46.847,
+     "k": true
+    },
+    {
+     "w": "kuliah.",
+     "s": 47.035,
+     "k": true
+    }
+   ]
+  ]
+ },
+ {
+  "start": 47.973,
+  "end": 49.647,
+  "vo": "vo04b",
+  "hide": true,
+  "lines": [
+   [
+    {
+     "w": "Kami",
+     "s": 47.973,
+     "k": false
+    },
+    {
+     "w": "uruskan",
+     "s": 48.248,
+     "k": false
+    },
+    {
+     "w": "selebihnya.",
+     "s": 48.798,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 79.06,
+  "end": 81.221,
+  "vo": "vo06",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Kami",
+     "s": 79.06,
+     "k": false
+    },
+    {
+     "w": "bukan",
+     "s": 79.348,
+     "k": false
+    },
+    {
+     "w": "sekadar",
+     "s": 79.637,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "menyunting",
+     "s": 80.058,
+     "k": false
+    },
+    {
+     "w": "video.",
+     "s": 80.538,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 81.501,
+  "end": 84.438,
+  "vo": "vo06",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Kami",
+     "s": 81.501,
+     "k": false
+    },
+    {
+     "w": "memahami",
+     "s": 81.814,
+     "k": false
+    },
+    {
+     "w": "kepentingan",
+     "s": 82.258,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "menjaga",
+     "s": 82.823,
+     "k": false
+    },
+    {
+     "w": "konteks",
+     "s": 83.22,
+     "k": true
+    },
+    {
+     "w": "pengisian,",
+     "s": 83.701,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 84.458,
+  "end": 87.845,
+  "vo": "vo06",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "ketepatan",
+     "s": 84.458,
+     "k": false
+    },
+    {
+     "w": "rujukan,",
+     "s": 84.939,
+     "k": true
+    },
+    {
+     "w": "dan",
+     "s": 85.66,
+     "k": false
+    },
+    {
+     "w": "amanah",
+     "s": 85.864,
+     "k": true
+    }
+   ],
+   [
+    {
+     "w": "dalam",
+     "s": 86.369,
+     "k": false
+    },
+    {
+     "w": "menyampaikan",
+     "s": 86.597,
+     "k": false
+    },
+    {
+     "w": "ilmu.",
+     "s": 87.15,
+     "k": true
+    }
+   ]
+  ]
+ },
+ {
+  "start": 90.46,
+  "end": 93.256,
+  "vo": "vo07",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Pilih",
+     "s": 90.46,
+     "k": false
+    },
+    {
+     "w": "pakej",
+     "s": 90.761,
+     "k": false
+    },
+    {
+     "w": "yang",
+     "s": 91.212,
+     "k": false
+    },
+    {
+     "w": "bersesuaian",
+     "s": 91.409,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "dengan",
+     "s": 92.011,
+     "k": false
+    },
+    {
+     "w": "keperluan",
+     "s": 92.254,
+     "k": false
+    },
+    {
+     "w": "anda,",
+     "s": 92.648,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 93.284,
+  "end": 96.786,
+  "vo": "vo07",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "bermula",
+     "s": 93.284,
+     "k": false
+    },
+    {
+     "w": "serendah",
+     "s": 93.666,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "RM399",
+     "s": 94.141,
+     "k": true
+    },
+    {
+     "w": "sebulan.",
+     "s": 96.016,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 97.026,
+  "end": 99.383,
+  "vo": "vo07",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Anda",
+     "s": 97.026,
+     "k": false
+    },
+    {
+     "w": "juga",
+     "s": 97.339,
+     "k": false
+    },
+    {
+     "w": "boleh",
+     "s": 97.582,
+     "k": false
+    },
+    {
+     "w": "mencuba",
+     "s": 97.848,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "perkhidmatan",
+     "s": 98.242,
+     "k": false
+    },
+    {
+     "w": "kami,",
+     "s": 98.82,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 99.411,
+  "end": 101.721,
+  "vo": "vo07",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "melalui",
+     "s": 99.411,
+     "k": false
+    },
+    {
+     "w": "pakej",
+     "s": 99.839,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "percubaan",
+     "s": 100.256,
+     "k": true
+    },
+    {
+     "w": "3 video.",
+     "s": 100.788,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 105.56,
+  "end": 107.454,
+  "vo": "vo08",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Kerana",
+     "s": 105.56,
+     "k": false
+    },
+    {
+     "w": "kuliah",
+     "s": 105.938,
+     "k": true
+    }
+   ],
+   [
+    {
+     "w": "mungkin",
+     "s": 106.315,
+     "k": false
+    },
+    {
+     "w": "berakhir,",
+     "s": 106.732,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 107.474,
+  "end": 109.495,
+  "vo": "vo08",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "apabila",
+     "s": 107.474,
+     "k": false
+    },
+    {
+     "w": "mikrofon",
+     "s": 107.956,
+     "k": false
+    },
+    {
+     "w": "dimatikan.",
+     "s": 108.555,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 109.845,
+  "end": 113.129,
+  "vo": "vo08",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Tetapi",
+     "s": 109.845,
+     "k": false
+    },
+    {
+     "w": "manfaat",
+     "s": 110.275,
+     "k": false
+    },
+    {
+     "w": "ilmu,",
+     "s": 110.73,
+     "k": true
+    }
+   ],
+   [
+    {
+     "w": "seharusnya",
+     "s": 111.381,
+     "k": false
+    },
+    {
+     "w": "terus",
+     "s": 112.032,
+     "k": false
+    },
+    {
+     "w": "mengalir.",
+     "s": 112.371,
+     "k": true
+    }
+   ]
+  ]
+ },
+ {
+  "start": 113.66,
+  "end": 115.31,
+  "vo": "vo08b",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Anda",
+     "s": 113.66,
+     "k": false
+    },
+    {
+     "w": "fokus",
+     "s": 113.935,
+     "k": false
+    },
+    {
+     "w": "berdakwah.",
+     "s": 114.397,
+     "k": true
+    }
+   ]
+  ]
+ },
+ {
+  "start": 115.49,
+  "end": 118.59,
+  "vo": "vo08b",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "Kami",
+     "s": 115.49,
+     "k": false
+    },
+    {
+     "w": "membantu",
+     "s": 115.803,
+     "k": false
+    },
+    {
+     "w": "memperluaskan",
+     "s": 116.303,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "jangkauan",
+     "s": 117.028,
+     "k": true
+    },
+    {
+     "w": "ilmu",
+     "s": 117.553,
+     "k": true
+    },
+    {
+     "w": "anda.",
+     "s": 117.915,
+     "k": false
+    }
+   ]
+  ]
+ }
+]
