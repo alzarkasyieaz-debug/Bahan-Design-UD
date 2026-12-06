@@ -7,13 +7,14 @@ import { IconPlay } from '../components/Icons';
  * 01:30–01:45  Pakej & harga — SUMBER: Proposal_Dakwah_Digital_Creative.pdf (ms. 6–7, 12) dan poster rasmi.
  * Harga DIKEMAS KINI oleh pemilik (06/12/2026): Lite RM250/5 video, Active RM450/12, Pro RM750/20 (disyorkan), Elite RM1,000/30, Trial RM150/3 video.
  * Bilangan video & skop kekal seperti proposal.
+ * Had rakaman DIKEMAS KINI oleh pemilik: maksimum 1–3 rakaman video setiap pakej (Lite 1, Active 2, Pro 3, Elite 3).
  * Ditambah atas arahan pemilik: setiap pakej (termasuk percubaan) merangkumi copywriting & poster bagi setiap video.
  */
 const PKG = [
-  { n: 'DAKWAH LITE', p: 'RM250', v: '5 video pendek', d: '1 rakaman • maks. 1 jam', at: 1.4 },
-  { n: 'DAKWAH ACTIVE', p: 'RM450', v: '12 video pendek', d: '2 rakaman • maks. 3 jam', at: 2.2 },
-  { n: 'DAKWAH PRO', p: 'RM750', v: '20 video pendek', d: '4 rakaman • maks. 5 jam', at: 3.0, pro: true },
-  { n: 'DAKWAH ELITE', p: 'RM1,000', v: '30 video pendek', d: '8 rakaman • maks. 8 jam', at: 4.6 },
+  { n: 'DAKWAH LITE', p: 'RM250', v: '5 video pendek', d: 'Maks. 1 rakaman video', at: 1.4 },
+  { n: 'DAKWAH ACTIVE', p: 'RM450', v: '12 video pendek', d: 'Maks. 2 rakaman video', at: 2.2 },
+  { n: 'DAKWAH PRO', p: 'RM750', v: '20 video pendek', d: 'Maks. 3 rakaman video', at: 3.0, pro: true },
+  { n: 'DAKWAH ELITE', p: 'RM1,000', v: '30 video pendek', d: 'Maks. 3 rakaman video', at: 4.6 },
 ];
 
 const Card: React.FC<{ k: (typeof PKG)[number] }> = ({ k }) => {
