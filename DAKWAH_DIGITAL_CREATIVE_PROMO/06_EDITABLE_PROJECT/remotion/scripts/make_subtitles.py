@@ -13,8 +13,8 @@ LINES = {l["id"]: l for l in json.load(open(os.path.join(ROOT, "src/data/vo-line
 TIM = json.load(open(os.path.join(ROOT, "src/data/vo-timing.json")))
 
 KEYWORDS = {"ilmu", "dakwah", "amanah", "kreatif", "profesional", "jangkauan", "link", "kuliah", "mudah",
-            "rm399", "rujukan", "kitab", "kandungan", "berdakwah", "mengalir", "percubaan", "creative", "konteks"}
-DISPLAY_SUBS = [("tiga ratus sembilan puluh sembilan ringgit", "RM399"), ("tiga video", "3 video")]
+            "rm250", "rujukan", "kitab", "kandungan", "berdakwah", "mengalir", "percubaan", "creative", "konteks"}
+DISPLAY_SUBS = [("dua ratus lima puluh ringgit", "RM250"), ("tiga video", "3 video")]
 MAX_CHARS = 30  # aksara maksimum setiap baris (2 baris setiap kad)
 
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
@@ -33,7 +33,7 @@ def timed_tokens(line_id):
         if st is None:  # tiada padanan (cth. tanda baca sahaja) — guna masa sebelumnya
             st = en = out[-1][1] if out else 0
         out.append([st, en, tok])
-    # gantian paparan (cth. nombor -> RM399)
+    # gantian paparan (cth. nombor -> RM250)
     for spoken, shown in DISPLAY_SUBS:
         n = len(spoken.split())
         i = 0

@@ -16,7 +16,7 @@ serta rantaian “studio” (EQ hangat, de-esser, kompresor, ruang akustik ringa
 | vo04b | 00:45.5 | Mesej utama | **Kuliah atau ceramah anda,** *(jeda)* kami jadikan klip video, yang sesuai dijadikan kandungan di media sosial. | Perlahan, penekanan |
 | — | 00:52.4–01:18.5 | Showcase | *(tiada suara — muzik sahaja)* | — |
 | vo06 | 01:19.0 | Kelebihan | Kami bukan sekadar menyunting video. *(jeda)* Kami memahami kepentingan menjaga konteks pengisian, ketepatan rujukan, dan **amanah** dalam menyampaikan ilmu. | Berautoriti |
-| vo07 | 01:30.4 | Pakej | Pilih pakej yang bersesuaian dengan keperluan anda, bermula serendah RM399 *(dibaca: tiga ratus sembilan puluh sembilan ringgit)* sebulan. *(jeda)* Anda juga boleh mencuba perkhidmatan kami, melalui pakej percubaan tiga video. | Mesra, jelas |
+| vo07 | 01:30.4 | Pakej | Pilih pakej yang bersesuaian dengan keperluan anda, bermula serendah RM250 *(dibaca: dua ratus lima puluh ringgit)* sebulan. *(jeda)* Anda juga boleh mencuba perkhidmatan kami, melalui pakej percubaan tiga video. | Mesra, jelas |
 | vo08 | 01:45.5 | Penutup | Kerana kuliah mungkin berakhir, apabila mikrofon dimatikan. *(jeda panjang)* Tetapi manfaat ilmu, seharusnya terus mengalir. | Mendalam, perlahan |
 | vo08b | 01:53.6 | CTA | Anda fokus **berdakwah**. *(jeda)* Kami membantu memperluaskan **jangkauan ilmu** anda. | Hangat, menutup |
 

@@ -16,11 +16,11 @@
 - Konsep: Modern Islamic premium — zamrud gelap, emas metalik, krim; corak bintang 8 penjuru minimal; teks 3D (extrusion).
 - **Showcase (00:52.4–01:18.5) tanpa suara** atas arahan pemilik: 6 kategori menggunakan 3 video sebenar daripada Google Drive, audio asal dimatikan.
 - VO: suara lelaki neural **sintetik** (bukan klon individu) dengan phrasing, jeda nafas dan pemprosesan studio supaya lebih natural.
-- Harga & pakej tepat seperti proposal (Lite RM399/5, Active RM799/12, Pro RM1,499/20 disyorkan, Elite RM2,499/30, Trial RM199/3).
+- Harga **dikemas kini oleh pemilik** (menggantikan harga proposal): Lite RM250/5 video, Active RM450/12, Pro RM750/20 (disyorkan), Elite RM1,000/30, Percubaan RM150/3 video. Bilangan video & skop kekal seperti proposal.
 
 ## Batasan / tindakan pemilik
 1. **Maklumat hubungan** (WhatsApp/laman web/QR) tiada dalam Drive → end card hanya “HUBUNGI KAMI SEKARANG”. Tambah dalam `S8Closing.tsx`.
-2. Poster rasmi dalam Showcase 06 masih memaparkan ayat lama “Hanya kongsi link kuliah” (ia poster asal, tidak diubah).
+2. Poster rasmi **tidak lagi dipaparkan** dalam video kerana memaparkan harga & mesej lama; poster perlu dikemas kini sebelum digunakan bersama iklan ini.
 3. Logo diekstrak daripada poster (tiada fail logo berasingan) — gantikan `public/img/ud-logo.png` dengan fail rasmi jika ada.
 4. Suara TTS: semak terma penggunaan komersial; untuk iklan berbayar disyorkan rakaman suara manusia (lihat skrip VO).
 5. Tiada rakaman mentah → perbandingan before/after sebenar tidak dibuat.

@@ -5,13 +5,14 @@ import { IconPlay } from '../components/Icons';
 
 /**
  * 01:30–01:45  Pakej & harga — SUMBER: Proposal_Dakwah_Digital_Creative.pdf (ms. 6–7, 12) dan poster rasmi.
- * Lite RM399/5 video, Active RM799/12, Pro RM1,499/20 (disyorkan), Elite RM2,499/30, Trial RM199/3 video.
+ * Harga DIKEMAS KINI oleh pemilik (06/12/2026): Lite RM250/5 video, Active RM450/12, Pro RM750/20 (disyorkan), Elite RM1,000/30, Trial RM150/3 video.
+ * Bilangan video & skop kekal seperti proposal.
  */
 const PKG = [
-  { n: 'DAKWAH LITE', p: 'RM399', v: '5 video pendek', d: '1 rakaman • maks. 1 jam', at: 1.4 },
-  { n: 'DAKWAH ACTIVE', p: 'RM799', v: '12 video pendek', d: '2 rakaman • maks. 3 jam', at: 2.2 },
-  { n: 'DAKWAH PRO', p: 'RM1,499', v: '20 video pendek', d: '4 rakaman • maks. 5 jam', at: 3.0, pro: true },
-  { n: 'DAKWAH ELITE', p: 'RM2,499', v: '30 video pendek', d: '8 rakaman • maks. 8 jam', at: 4.6 },
+  { n: 'DAKWAH LITE', p: 'RM250', v: '5 video pendek', d: '1 rakaman • maks. 1 jam', at: 1.4 },
+  { n: 'DAKWAH ACTIVE', p: 'RM450', v: '12 video pendek', d: '2 rakaman • maks. 3 jam', at: 2.2 },
+  { n: 'DAKWAH PRO', p: 'RM750', v: '20 video pendek', d: '4 rakaman • maks. 5 jam', at: 3.0, pro: true },
+  { n: 'DAKWAH ELITE', p: 'RM1,000', v: '30 video pendek', d: '8 rakaman • maks. 8 jam', at: 4.6 },
 ];
 
 const Card: React.FC<{ k: (typeof PKG)[number] }> = ({ k }) => {
@@ -111,7 +112,7 @@ export const S7Pricing: React.FC = () => {
               <Text3D size={92} depth={12}>3 VIDEO</Text3D>
               <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 40, color: C.cream, letterSpacing: 6 }}>HANYA</div>
               <Text3D size={170} gold depth={18} letterSpacing={-4}>
-                RM199
+                RM150
               </Text3D>
               <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 28, color: C.goldLight, textAlign: 'center', lineHeight: 1.35, marginTop: 6 }}>
                 Bayaran sekali sahaja

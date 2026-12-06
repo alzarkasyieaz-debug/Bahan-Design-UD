@@ -36,7 +36,7 @@ export const Thumbnail: React.FC = () => (
         DAKWAH DIGITAL CREATIVE
       </div>
       <Chip gold={false} size={28}>
-        PAKEJ DARI RM399 / BULAN
+        PAKEJ DARI RM250 / BULAN
       </Chip>
     </div>
   </AbsoluteFill>

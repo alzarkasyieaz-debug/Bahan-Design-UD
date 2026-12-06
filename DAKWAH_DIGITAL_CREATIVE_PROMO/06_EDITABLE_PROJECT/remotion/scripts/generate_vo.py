@@ -86,9 +86,14 @@ async def line(l, tmp):
 
 
 async def main():
-    res = {}
+    import sys
+    only = set(sys.argv[1:])  # cth: python generate_vo.py vo07  (jana semula baris tertentu sahaja)
+    tp = os.path.join(ROOT, "src/data/vo-timing.json")
+    res = json.load(open(tp)) if only and os.path.exists(tp) else {}
     with tempfile.TemporaryDirectory() as tmp:
         for l in LINES:
+            if only and l["id"] not in only:
+                continue
             res[l["id"]] = await line(l, tmp)
             r = res[l["id"]]
             print(f"{l['id']}: ucapan {r['speech_end']:.2f}s, {len(r['words'])} perkataan")

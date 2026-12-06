@@ -830,7 +830,7 @@
  },
  {
   "start": 90.46,
-  "end": 93.256,
+  "end": 93.245,
   "vo": "vo07",
   "hide": false,
   "lines": [
@@ -864,118 +864,118 @@
     },
     {
      "w": "keperluan",
-     "s": 92.254,
+     "s": 92.242,
      "k": false
     },
     {
      "w": "anda,",
-     "s": 92.648,
+     "s": 92.636,
      "k": false
     }
    ]
   ]
  },
  {
-  "start": 93.284,
-  "end": 96.786,
+  "start": 93.273,
+  "end": 96.242,
   "vo": "vo07",
   "hide": false,
   "lines": [
    [
     {
      "w": "bermula",
-     "s": 93.284,
+     "s": 93.273,
      "k": false
     },
     {
      "w": "serendah",
-     "s": 93.666,
+     "s": 93.643,
      "k": false
     }
    ],
    [
     {
-     "w": "RM399",
-     "s": 94.141,
+     "w": "RM250",
+     "s": 94.106,
      "k": true
     },
     {
      "w": "sebulan.",
-     "s": 96.016,
+     "s": 95.472,
      "k": false
     }
    ]
   ]
  },
  {
-  "start": 97.026,
-  "end": 99.383,
+  "start": 96.482,
+  "end": 98.839,
   "vo": "vo07",
   "hide": false,
   "lines": [
    [
     {
      "w": "Anda",
-     "s": 97.026,
+     "s": 96.482,
      "k": false
     },
     {
      "w": "juga",
-     "s": 97.339,
+     "s": 96.795,
      "k": false
     },
     {
      "w": "boleh",
-     "s": 97.582,
+     "s": 97.038,
      "k": false
     },
     {
      "w": "mencuba",
-     "s": 97.848,
+     "s": 97.304,
      "k": false
     }
    ],
    [
     {
      "w": "perkhidmatan",
-     "s": 98.242,
+     "s": 97.698,
      "k": false
     },
     {
      "w": "kami,",
-     "s": 98.82,
+     "s": 98.276,
      "k": false
     }
    ]
   ]
  },
  {
-  "start": 99.411,
-  "end": 101.721,
+  "start": 98.867,
+  "end": 101.177,
   "vo": "vo07",
   "hide": false,
   "lines": [
    [
     {
      "w": "melalui",
-     "s": 99.411,
+     "s": 98.867,
      "k": false
     },
     {
      "w": "pakej",
-     "s": 99.839,
+     "s": 99.295,
      "k": false
     }
    ],
    [
     {
      "w": "percubaan",
-     "s": 100.256,
+     "s": 99.712,
      "k": true
     },
     {
      "w": "3 video.",
-     "s": 100.788,
+     "s": 100.244,
      "k": false
     }
    ]

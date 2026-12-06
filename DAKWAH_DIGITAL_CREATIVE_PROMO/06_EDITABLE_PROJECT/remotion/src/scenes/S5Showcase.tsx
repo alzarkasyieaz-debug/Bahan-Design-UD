@@ -1,5 +1,5 @@
 import React from 'react';
-import { AbsoluteFill, Img, Sequence, interpolate, staticFile, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Sequence, interpolate, useVideoConfig } from 'remotion';
 import { C, Chip, EmeraldBG, StarPattern, Particles, FONT, KineticIn, Text3D, tw, useT, easeOut, easeIn, LightSweep } from '../components/core';
 import { BlurFill, Clip, Phone, Screen } from '../components/Devices';
 import TL from '../data/timeline.json';
@@ -126,7 +126,7 @@ const Multi: React.FC<{ it: Item }> = ({ it }) => {
       <AbsoluteFill style={{ opacity: m.o, transform: `translateX(${m.x}px) scale(${interpolate(t, [0, it.dur], [0.96, 1.02])})`, filter: m.blur > 0.4 ? `blur(${m.blur}px)` : undefined }}>
         {card(0, <Clip src="sc06_branding_kuliah36.mp4" />)}
         {card(2, <Clip src="sc06_branding_kuliah27.mp4" />)}
-        {card(1, <Img src={staticFile('img/poster-dakwah-digital.png')} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />)}
+        {card(1, <Clip src="hook_kuliah27.mp4" />)}
       </AbsoluteFill>
       <LightSweep at={1.0} dur={1.2} opacity={0.4} />
       <Label it={it} dur={it.dur} />
