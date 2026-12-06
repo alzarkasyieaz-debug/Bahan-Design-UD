@@ -1,6 +1,6 @@
 import React from 'react';
 import { AbsoluteFill, Sequence, interpolate, useVideoConfig } from 'remotion';
-import { C, Chip, EmeraldBG, StarPattern, Particles, FONT, KineticIn, Text3D, tw, useT, easeOut, easeIn, LightSweep } from '../components/core';
+import { C, Chip, EmeraldBG, StarPattern, Particles, FONT, GOLD_GRAD, KineticIn, Text3D, tw, useT, easeOut, easeIn, LightSweep } from '../components/core';
 import { BlurFill, Clip, Phone, Screen } from '../components/Devices';
 import TL from '../data/timeline.json';
 
@@ -124,9 +124,17 @@ const Multi: React.FC<{ it: Item }> = ({ it }) => {
     <AbsoluteFill>
       <EmeraldBG pattern={0.07} particles={30} seed="multi" glowY={0.55} />
       <AbsoluteFill style={{ opacity: m.o, transform: `translateX(${m.x}px) scale(${interpolate(t, [0, it.dur], [0.96, 1.02])})`, filter: m.blur > 0.4 ? `blur(${m.blur}px)` : undefined }}>
-        {/* Video berbeza daripada showcase lain (arahan pemilik): siri Umrah & Haji (2 episod) + kad penutup berjenama Ketenangan */}
+        {/* Video berbeza daripada showcase lain (arahan pemilik): Umrah & Haji, kad penutup Ketenangan, Kuliah Dhuha */}
         {card(0, <Clip src="sc07_brand_umrahhaji_a.mp4" />)}
-        {card(2, <Clip src="sc07_brand_umrahhaji_b.mp4" />)}
+        {card(
+          2,
+          <>
+            <Clip src="sc07_brand_kuliahdhuha.mp4" />
+            <div style={{ position: 'absolute', top: 70, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
+              <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 30, letterSpacing: 1, padding: '8px 18px', borderRadius: 12, background: GOLD_GRAD, color: C.emerald900, boxShadow: '0 6px 18px rgba(0,0,0,0.45)' }}>KULIAH DHUHA</div>
+            </div>
+          </>,
+        )}
         {card(1, <Clip src="sc07_brand_ketenangan_end.mp4" />)}
       </AbsoluteFill>
       <LightSweep at={1.0} dur={1.2} opacity={0.4} />
