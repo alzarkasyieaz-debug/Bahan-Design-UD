@@ -30,12 +30,12 @@
    "id": 5,
    "name": "Showcase",
    "start": 52.4,
-   "end": 78.5
+   "end": 80.0
   },
   {
    "id": 6,
    "name": "Kelebihan",
-   "start": 78.5,
+   "start": 80.0,
    "end": 90.0
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "id": "vo06",
-   "at": 79.0
+   "at": 80.4
   },
   {
    "id": "vo07",
@@ -97,8 +97,8 @@
    "sub": "Subtitle dinamik & penekanan kata kunci",
    "clip": "sc01_subtitle_kuliah36.mp4",
    "kind": "portrait",
-   "start": 53.4,
-   "dur": 4.2
+   "start": 53.3,
+   "dur": 3.8
   },
   {
    "n": "02",
@@ -106,8 +106,8 @@
    "sub": "Pembukaan sinematik, cahaya & warna",
    "clip": "sc02_cinematic_umrah.mp4",
    "kind": "landscape",
-   "start": 57.6,
-   "dur": 4.2
+   "start": 57.1,
+   "dur": 3.8
   },
   {
    "n": "03",
@@ -115,8 +115,8 @@
    "sub": "Tajuk & teks animasi mengikut isi",
    "clip": "sc03_typography_umrah.mp4",
    "kind": "landscape",
-   "start": 61.8,
-   "dur": 4.2
+   "start": 60.9,
+   "dur": 3.8
   },
   {
    "n": "04",
@@ -124,8 +124,8 @@
    "sub": "Infografik & grafik penerangan ilmu",
    "clip": "sc04_edu_umrah_saie.mp4",
    "kind": "landscape",
-   "start": 66.0,
-   "dur": 4.2
+   "start": 64.7,
+   "dur": 3.8
   },
   {
    "n": "05",
@@ -133,17 +133,26 @@
    "sub": "Petikan utuh + kad teks Arab & terjemahan",
    "clip": "sc05_highlight_kuliah27.mp4",
    "kind": "portrait",
-   "start": 70.2,
-   "dur": 4.2
+   "start": 68.5,
+   "dur": 3.8
   },
   {
    "n": "06",
+   "title": "MOTION INFOGRAFIK",
+   "sub": "Nasihat ringkas dalam kad animasi",
+   "clip": "sc06_infografik_ketenangan.mp4",
+   "kind": "portrait",
+   "start": 72.3,
+   "dur": 3.8
+  },
+  {
+   "n": "07",
    "title": "SOCIAL MEDIA BRANDING",
    "sub": "Identiti siri yang konsisten setiap episod",
    "clip": "multi",
    "kind": "multi",
-   "start": 74.4,
-   "dur": 4.1
+   "start": 76.1,
+   "dur": 3.9
   }
  ],
  "sfx": [
@@ -277,67 +286,67 @@
   ],
   [
    "whoosh",
-   53.3
+   57.0
   ],
   [
    "whoosh",
-   57.5
+   60.8
   ],
   [
    "whoosh",
-   61.699999999999996
+   64.60000000000001
   ],
   [
    "whoosh",
-   65.9
+   68.4
   ],
   [
    "whoosh",
-   70.10000000000001
+   72.2
   ],
   [
    "whoosh",
-   74.30000000000001
+   76.0
   ],
   [
    "whoosh",
-   78.4
+   79.9
   ],
   [
    "pop",
-   79.3
+   80.8
   ],
   [
    "pop",
-   80.0
+   81.5
   ],
   [
    "pop",
-   80.7
+   82.2
   ],
   [
    "pop",
-   81.4
+   82.9
   ],
   [
    "pop",
-   82.1
+   83.6
   ],
   [
    "pop",
-   82.8
+   84.3
   ],
   [
    "pop",
-   83.5
+   85.0
   ],
   [
    "pop",
-   84.2
+   85.7
   ],
   [
    "impact",
-   85.6
+   87.1
   ],
   [
    "whoosh",

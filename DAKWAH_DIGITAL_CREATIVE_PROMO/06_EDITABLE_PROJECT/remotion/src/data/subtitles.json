@@ -703,126 +703,126 @@
   ]
  },
  {
-  "start": 79.06,
-  "end": 81.221,
+  "start": 80.46,
+  "end": 82.621,
   "vo": "vo06",
   "hide": false,
   "lines": [
    [
     {
      "w": "Kami",
-     "s": 79.06,
+     "s": 80.46,
      "k": false
     },
     {
      "w": "bukan",
-     "s": 79.348,
+     "s": 80.748,
      "k": false
     },
     {
      "w": "sekadar",
-     "s": 79.637,
+     "s": 81.037,
      "k": false
     }
    ],
    [
     {
      "w": "menyunting",
-     "s": 80.058,
+     "s": 81.458,
      "k": false
     },
     {
      "w": "video.",
-     "s": 80.538,
+     "s": 81.938,
      "k": false
     }
    ]
   ]
  },
  {
-  "start": 81.501,
-  "end": 84.438,
+  "start": 82.901,
+  "end": 85.838,
   "vo": "vo06",
   "hide": false,
   "lines": [
    [
     {
      "w": "Kami",
-     "s": 81.501,
+     "s": 82.901,
      "k": false
     },
     {
      "w": "memahami",
-     "s": 81.814,
+     "s": 83.214,
      "k": false
     },
     {
      "w": "kepentingan",
-     "s": 82.258,
+     "s": 83.658,
      "k": false
     }
    ],
    [
     {
      "w": "menjaga",
-     "s": 82.823,
+     "s": 84.223,
      "k": false
     },
     {
      "w": "konteks",
-     "s": 83.22,
+     "s": 84.62,
      "k": true
     },
     {
      "w": "pengisian,",
-     "s": 83.701,
+     "s": 85.101,
      "k": false
     }
    ]
   ]
  },
  {
-  "start": 84.458,
-  "end": 87.845,
+  "start": 85.858,
+  "end": 89.245,
   "vo": "vo06",
   "hide": false,
   "lines": [
    [
     {
      "w": "ketepatan",
-     "s": 84.458,
+     "s": 85.858,
      "k": false
     },
     {
      "w": "rujukan,",
-     "s": 84.939,
+     "s": 86.339,
      "k": true
     },
     {
      "w": "dan",
-     "s": 85.66,
+     "s": 87.06,
      "k": false
     },
     {
      "w": "amanah",
-     "s": 85.864,
+     "s": 87.264,
      "k": true
     }
    ],
    [
     {
      "w": "dalam",
-     "s": 86.369,
+     "s": 87.769,
      "k": false
     },
     {
      "w": "menyampaikan",
-     "s": 86.597,
+     "s": 87.997,
      "k": false
     },
     {
      "w": "ilmu.",
-     "s": 87.15,
+     "s": 88.55,
      "k": true
     }
    ]

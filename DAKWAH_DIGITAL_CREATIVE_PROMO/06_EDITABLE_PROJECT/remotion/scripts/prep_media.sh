@@ -25,3 +25,7 @@ ffmpeg -v error -y -ss 2.4 -i "$SRC/newhook.mp4" -t 2.2 -an -vf "scale=1080:1920
 ffmpeg -v error -y -ss 13.3 -i "$SRC/newhook.mp4" -t 2.4 -an -vf "scale=1080:1920:flags=lanczos" -c:v libx264 -crf 16 -preset slow -pix_fmt yuv420p -r 30 "$C/hook_new_b.mp4"
 ffmpeg -v error -y -ss 4.0 -i "$SRC/newhook.mp4" -frames:v 1 -vf scale=1080:1920:flags=lanczos -q:v 3 "$C/../img/thumb-newhook.jpg"
 echo "Klip siap dalam $C"
+# Showcase 06 (video baharu): letak sebagai ketenangan.mp4 dalam folder sumber
+if [ -f "$SRC/ketenangan.mp4" ]; then
+  ffmpeg -v error -y -ss 9.0 -i "$SRC/ketenangan.mp4" -map 0:v:0 -t 4.4 -an -vf "scale=1080:1920" -c:v libx264 -crf 17 -preset slow -pix_fmt yuv420p -r 30 "$C/sc06_infografik_ketenangan.mp4"
+fi

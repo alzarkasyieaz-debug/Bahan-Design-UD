@@ -145,10 +145,10 @@ export const S5Showcase: React.FC = () => {
         <AbsoluteFill>
           <EmeraldBG glowY={0.45} pattern={0.08} seed="sci" />
           <div style={{ position: 'absolute', top: 680, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 20 }}>
-            <KineticIn at={0.05} out={introEnd - 0.25} from="down">
+            <KineticIn at={0.0} out={introEnd - 0.2} from="down" dur={0.3}>
               <Chip>PORTFOLIO</Chip>
             </KineticIn>
-            <KineticIn at={0.15} out={introEnd - 0.25} from="zoom">
+            <KineticIn at={0.05} out={introEnd - 0.2} from="zoom" dur={0.3}>
               <Text3D size={84} depth={11}>{'CONTOH HASIL'}</Text3D>
               <Text3D size={84} gold depth={11}>{'KERJA KAMI'}</Text3D>
             </KineticIn>

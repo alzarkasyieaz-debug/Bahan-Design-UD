@@ -14,7 +14,7 @@
 
 ## Keputusan kreatif utama
 - Konsep: Modern Islamic premium — zamrud gelap, emas metalik, krim; corak bintang 8 penjuru minimal; teks 3D (extrusion).
-- **Showcase (00:52.4–01:18.5) tanpa suara** atas arahan pemilik: 6 kategori menggunakan 3 video sebenar daripada Google Drive, audio asal dimatikan.
+- **Showcase (00:52.4–01:20.0) tanpa suara** atas arahan pemilik: 7 contoh menggunakan 4 video hasil kerja sebenar daripada Google Drive, audio asal dimatikan.
 - VO: suara lelaki neural **sintetik** (bukan klon individu) dengan phrasing, jeda nafas dan pemprosesan studio supaya lebih natural.
 - Harga **dikemas kini oleh pemilik** (menggantikan harga proposal): Lite RM250/5 video, Active RM450/12, Pro RM750/20 (disyorkan), Elite RM1,000/30, Percubaan RM150/3 video. Bilangan video & skop kekal seperti proposal.
 
