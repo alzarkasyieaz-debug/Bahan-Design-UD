@@ -22,7 +22,7 @@ export const Thumbnail: React.FC = () => (
     <div style={{ position: 'absolute', top: 1020, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
       <div style={{ transform: 'rotate(-6deg) translateX(-120px)' }}>
         <Phone width={250}>
-          <Img src={staticFile('img/thumb-kuliah36.jpg')} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+          <Img src={staticFile('img/thumb-newhook.jpg')} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
         </Phone>
       </div>
       <div style={{ position: 'absolute', transform: 'rotate(6deg) translateX(120px) translateY(30px)' }}>

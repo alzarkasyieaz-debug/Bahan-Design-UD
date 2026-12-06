@@ -4,7 +4,7 @@ Masa = masa output video. Timecode sumber merujuk fail asal dalam Google Drive (
 
 | Masa | Babak | Visual / shot | Teks skrin (3D / kinetik) | Motion / transition | Audio |
 |---|---|---|---|---|---|
-| 00:00.0–00:03.4 | 1 Hook | Rakaman kuliah sebenar (KULIAH 27 @00:00.2, KULIAH 36 @00:30) — zoom sinematik 1.5→1.7×, gred gelap; penunjuk **REC** dengan pemasa berjalan | **BERJAM-JAM ILMU / DISAMPAIKAN...** | Tilt-in 3D, potongan pantas pada 00:01.7 | Impact, tick, VO vo01 |
+| 00:00.0–00:03.4 | 1 Hook | **Video baharu pemilik** (`7499c446-….MP4` @00:02.4 dan @00:13.3) — close-up wajah penceramah di separuh atas, zoom perlahan 1.1→1.18×, gred gelap, tanpa audio; penunjuk **REC** dengan pemasa berjalan | **BERJAM-JAM ILMU / DISAMPAIKAN...** (di bawah wajah, kemudian naik ke atas pada 00:03.0) | Tilt-in 3D, potongan pantas pada 00:01.7 | Impact, tick, VO vo01 |
 | 00:03.2–00:06.6 | 1 Hook | 6 kad folder rakaman “belum disunting” jatuh berlapis + garis masa video panjang yang bergerak | (tajuk kekal) | Drop + rotate, timeline scroll | Whoosh, klik digital |
 | 00:06.1–00:09.6 | 1 Hook | Folder malap | **TETAPI BERAPA RAMAI YANG / SEMPAT MENDENGARNYA?** | Zoom-in 3D | Impact lembut |
 | 00:09.6–00:20.8 | 2 Masalah | **Split screen**: atas — rakaman Umrah (@00:40) hitam-putih “RAKAMAN KULIAH • BELUM DIKONGSI”; bawah — 5 kad cabaran dengan ikon animasi | TIADA MASA EDIT VIDEO • SUKAR MEMILIH INTIPATI • TIDAK SEMPAT MENULIS KAPSYEN • KANDUNGAN TIDAK KONSISTEN • TERLALU BANYAK RAKAMAN TERSIMPAN | Slide-in bergilir setiap 1.9 s, kad aktif bercahaya | Klik ×5, riser, VO vo02 |

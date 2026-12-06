@@ -24,4 +24,5 @@
 3. Logo diekstrak daripada poster (tiada fail logo berasingan) — gantikan `public/img/ud-logo.png` dengan fail rasmi jika ada.
 4. Suara TTS: semak terma penggunaan komersial; untuk iklan berbayar disyorkan rakaman suara manusia (lihat skrip VO).
 5. Tiada rakaman mentah → perbandingan before/after sebenar tidak dibuat.
-6. Pastikan izin penggunaan petikan video penceramah (YB Ustaz Muhammad Ismi Mat Taib, Ustaz Zulhafeez Ahmad Zahidi Al-Hafiz) untuk tujuan promosi.
+6. Pastikan izin penggunaan petikan video penceramah (YB Ustaz Muhammad Ismi Mat Taib, Ustaz Zulhafeez Ahmad Zahidi Al-Hafiz, dan penceramah dalam video pembukaan baharu — akaun @NakSeeHeart) untuk tujuan promosi.
+7. Video pembukaan baharu bersaiz 720×1280 dan di-upscale ke 1080×1920; ketajaman sedikit rendah berbanding klip lain.

@@ -4,35 +4,36 @@ import { C, EmeraldBG, FONT, KineticIn, Text3D, tw, useT, easeOut, easeInOut, gl
 import { Clip } from '../components/Devices';
 import { IconFolder, IconPlay } from '../components/Icons';
 
-/** 00:00–00:09.6  Hook: suasana kuliah sebenar -> timbunan rakaman belum disunting */
+/** 00:00–00:09.6  Hook: rakaman ceramah sebenar (video baharu pemilik) -> timbunan rakaman belum disunting */
 const FILES = ['KULIAH_DHUHA_01.MP4', 'KULIAH_MAGHRIB_02.MP4', 'TAZKIRAH_JUMAAT.MP4', 'PENGAJIAN_KITAB_03.MP4', 'FORUM_PERDANA.MP4', 'KULIAH_SUBUH_04.MP4'];
 const DUR = ['1:24:10', '2:05:42', '0:48:19', '1:37:55', '2:21:03', '1:12:36'];
 
 const Footage: React.FC = () => {
   const t = useT();
-  const zoom = interpolate(t, [0, 3.4], [1.5, 1.66]);
+  const zoom = interpolate(t, [0, 3.4], [1.1, 1.18]);
   const o = tw(t, [3.0, 3.6], [1, 0]);
   return (
     <AbsoluteFill style={{ opacity: o }}>
+      {/* Rakaman pembukaan: video baharu pemilik (Google Drive 7499c446-….MP4), tanpa audio */}
       <Sequence durationInFrames={52}>
-        <AbsoluteFill style={{ transform: `scale(${zoom})`, transformOrigin: '50% 43%' }}>
-          <Clip src="hook_kuliah27.mp4" style={{ filter: 'brightness(0.62) saturate(0.75) contrast(1.1)' }} />
+        <AbsoluteFill style={{ transform: `translateY(-250px) scale(${zoom})`, transformOrigin: '50% 50%' }}>
+          <Clip src="hook_new_a.mp4" style={{ filter: 'brightness(0.66) saturate(0.8) contrast(1.08)' }} />
         </AbsoluteFill>
       </Sequence>
       <Sequence from={52}>
-        <AbsoluteFill style={{ transform: `scale(${zoom * 1.12}) translateX(-20px)`, transformOrigin: '50% 47%' }}>
-          <Clip src="hook_kuliah36.mp4" style={{ filter: 'brightness(0.58) saturate(0.7) contrast(1.1)' }} />
+        <AbsoluteFill style={{ transform: `translateY(-230px) scale(${zoom * 1.02})`, transformOrigin: '50% 50%' }}>
+          <Clip src="hook_new_b.mp4" style={{ filter: 'brightness(0.62) saturate(0.78) contrast(1.08)' }} />
         </AbsoluteFill>
       </Sequence>
       <AbsoluteFill
         style={{
           background:
-            'linear-gradient(180deg, rgba(2,12,9,0.92) 0%, rgba(2,12,9,0.55) 26%, rgba(2,12,9,0.1) 45%, rgba(2,12,9,0.35) 62%, rgba(2,12,9,0.96) 78%)',
+            'linear-gradient(180deg, rgba(2,12,9,0.98) 0%, rgba(2,12,9,0.95) 5%, rgba(2,12,9,0.05) 15%, rgba(2,12,9,0.12) 38%, rgba(2,12,9,0.8) 48%, rgba(2,12,9,0.97) 58%)',
         }}
       />
       {/* penunjuk rakaman panjang */}
-      <div style={{ position: 'absolute', top: 1180, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontFamily: FONT, fontWeight: 700, fontSize: 40, color: C.white }}>
+      <div style={{ position: 'absolute', top: 200, left: 80, right: 0, display: 'flex', justifyContent: 'flex-start' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontFamily: FONT, fontWeight: 700, fontSize: 36, color: C.white, padding: '10px 22px', borderRadius: 12, background: 'rgba(2,12,9,0.55)' }}>
           <div style={{ width: 22, height: 22, borderRadius: 22, background: '#e5484d', opacity: 0.5 + 0.5 * Math.round(Math.sin(t * 6) * 0.5 + 0.5) }} />
           REC&nbsp;
           <span style={{ fontVariantNumeric: 'tabular-nums', color: C.goldLight }}>
@@ -118,7 +119,7 @@ export const S1Hook: React.FC = () => {
       <Footage />
       <FileStack />
       <AbsoluteFill style={{ alignItems: 'center' }}>
-        <div style={{ position: 'absolute', top: 250, width: 960 }}>
+        <div style={{ position: 'absolute', top: interpolate(t, [3.0, 3.6], [960, 250], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: easeInOut }), width: 960 }}>
           <KineticIn at={0.25} out={5.85} from="tilt">
             <Text3D size={104} depth={12}>{'BERJAM-JAM\nILMU'}</Text3D>
             <Text3D size={84} gold depth={10} style={{ marginTop: 6 }}>
