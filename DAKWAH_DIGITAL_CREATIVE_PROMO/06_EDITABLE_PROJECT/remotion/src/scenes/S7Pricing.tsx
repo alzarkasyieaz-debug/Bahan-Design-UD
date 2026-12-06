@@ -7,6 +7,7 @@ import { IconPlay } from '../components/Icons';
  * 01:30–01:45  Pakej & harga — SUMBER: Proposal_Dakwah_Digital_Creative.pdf (ms. 6–7, 12) dan poster rasmi.
  * Harga DIKEMAS KINI oleh pemilik (06/12/2026): Lite RM250/5 video, Active RM450/12, Pro RM750/20 (disyorkan), Elite RM1,000/30, Trial RM150/3 video.
  * Bilangan video & skop kekal seperti proposal.
+ * Ditambah atas arahan pemilik: setiap pakej (termasuk percubaan) merangkumi copywriting & poster bagi setiap video.
  */
 const PKG = [
   { n: 'DAKWAH LITE', p: 'RM250', v: '5 video pendek', d: '1 rakaman • maks. 1 jam', at: 1.4 },
@@ -23,7 +24,7 @@ const Card: React.FC<{ k: (typeof PKG)[number] }> = ({ k }) => {
     <div
       style={{
         position: 'relative',
-        height: 400,
+        height: 440,
         borderRadius: 28,
         padding: 4,
         background: k.pro ? GOLD_GRAD : 'linear-gradient(160deg, rgba(217,178,95,0.8), rgba(217,178,95,0.2))',
@@ -61,6 +62,9 @@ const Card: React.FC<{ k: (typeof PKG)[number] }> = ({ k }) => {
           <IconPlay size={36} color={k.pro ? C.emerald700 : C.goldLight} stroke={4} /> {k.v}
         </div>
         <div style={{ fontWeight: 600, fontSize: 21, color: k.pro ? C.emerald700 : C.gold, marginTop: 4 }}>{k.d}</div>
+        <div style={{ marginTop: 10, padding: '7px 16px', borderRadius: 999, fontWeight: 800, fontSize: 19, letterSpacing: 0.5, background: k.pro ? C.emerald700 : 'rgba(217,178,95,0.18)', color: k.pro ? C.goldLight : C.goldLight, border: k.pro ? 'none' : `1.5px solid ${C.gold}` }}>
+          + Copywriting & Poster setiap video
+        </div>
       </div>
     </div>
   );
@@ -82,12 +86,15 @@ export const S7Pricing: React.FC = () => {
             <Text3D size={64} depth={9}>PILIH PAKEJ ANDA</Text3D>
           </KineticIn>
         </div>
-        <div style={{ position: 'absolute', top: 420, left: 55, right: 55, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '44px 30px' }}>
+        <div style={{ position: 'absolute', top: 385, left: 55, right: 55, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '44px 30px' }}>
           {PKG.map((k) => (
             <Card key={k.n} k={k} />
           ))}
         </div>
-        <div style={{ position: 'absolute', top: 1300, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 600, fontSize: 24, color: C.cream, opacity: tw(t, [5.2, 5.6], [0, 0.85]) }}>
+        <div style={{ position: 'absolute', top: 1362, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 30, color: C.goldLight, opacity: tw(t, [5.0, 5.4], [0, 1]) }}>
+          SETIAP PAKEJ TERMASUK COPYWRITING & POSTER
+        </div>
+        <div style={{ position: 'absolute', top: 1404, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 600, fontSize: 22, color: C.cream, opacity: tw(t, [5.2, 5.6], [0, 0.85]) }}>
           Harga pengenalan • Tertakluk kepada sebut harga akhir
         </div>
         <LightSweep at={3.8} dur={1.0} opacity={0.4} />
@@ -117,7 +124,8 @@ export const S7Pricing: React.FC = () => {
               <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 28, color: C.goldLight, textAlign: 'center', lineHeight: 1.35, marginTop: 6 }}>
                 Bayaran sekali sahaja
                 <br />
-                <span style={{ color: C.cream, fontWeight: 600, fontSize: 24 }}>3 video 30–90 saat • subtitle & headline • 3 thumbnail</span>
+                <span style={{ color: C.cream, fontWeight: 600, fontSize: 24 }}>3 video 30–90 saat • subtitle & headline
+                <br />+ copywriting & poster setiap video</span>
               </div>
             </div>
           </div>
