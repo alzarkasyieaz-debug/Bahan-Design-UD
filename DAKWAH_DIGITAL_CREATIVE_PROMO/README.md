@@ -1,0 +1,27 @@
+# DAKWAH DIGITAL CREATIVE — Video Promosi 120 s (9:16)
+
+**Mesej utama:** *Kuliah atau ceramah anda, kami jadikan klip video yang sesuai dijadikan kandungan media sosial.*
+
+| Folder | Kandungan | Status |
+|---|---|---|
+| `01_FINAL_VIDEO/` | `DAKWAH_DIGITAL_CREATIVE_PROMO_120s_1080x1920.mp4` — dengan VO, subtitle, muzik & SFX | ✅ 120.0 s, 1080×1920, 30 fps, H.264 High yuv420p, AAC 48 kHz 192k, -15 LUFS / -1.4 dBTP |
+| `02_VIDEO_ALTERNATIVE/` | `..._TANPA_VO_1080x1920.mp4` — tanpa VO & subtitle VO (muzik, SFX, teks skrin kekal) | ✅ spesifikasi sama |
+| `03_THUMBNAIL/` | Thumbnail PNG 1080×1920 | ✅ |
+| `04_SUBTITLE/` | SRT Bahasa Malaysia (pemasaan perkataan sebenar VO) | ✅ |
+| `05_SCRIPT_STORYBOARD/` | Skrip VO akhir + storyboard bertimestamp | ✅ |
+| `06_EDITABLE_PROJECT/` | Projek Remotion (React) + skrip VO/audio/subtitle/finalize | ✅ |
+| `07_ASSETS/` | Senarai aset & sumber, lesen, bahan yang tiada | ✅ |
+
+## Keputusan kreatif utama
+- Konsep: Modern Islamic premium — zamrud gelap, emas metalik, krim; corak bintang 8 penjuru minimal; teks 3D (extrusion).
+- **Showcase (00:52.4–01:18.5) tanpa suara** atas arahan pemilik: 6 kategori menggunakan 3 video sebenar daripada Google Drive, audio asal dimatikan.
+- VO: suara lelaki neural **sintetik** (bukan klon individu) dengan phrasing, jeda nafas dan pemprosesan studio supaya lebih natural.
+- Harga & pakej tepat seperti proposal (Lite RM399/5, Active RM799/12, Pro RM1,499/20 disyorkan, Elite RM2,499/30, Trial RM199/3).
+
+## Batasan / tindakan pemilik
+1. **Maklumat hubungan** (WhatsApp/laman web/QR) tiada dalam Drive → end card hanya “HUBUNGI KAMI SEKARANG”. Tambah dalam `S8Closing.tsx`.
+2. Poster rasmi dalam Showcase 06 masih memaparkan ayat lama “Hanya kongsi link kuliah” (ia poster asal, tidak diubah).
+3. Logo diekstrak daripada poster (tiada fail logo berasingan) — gantikan `public/img/ud-logo.png` dengan fail rasmi jika ada.
+4. Suara TTS: semak terma penggunaan komersial; untuk iklan berbayar disyorkan rakaman suara manusia (lihat skrip VO).
+5. Tiada rakaman mentah → perbandingan before/after sebenar tidak dibuat.
+6. Pastikan izin penggunaan petikan video penceramah (YB Ustaz Muhammad Ismi Mat Taib, Ustaz Zulhafeez Ahmad Zahidi Al-Hafiz) untuk tujuan promosi.
