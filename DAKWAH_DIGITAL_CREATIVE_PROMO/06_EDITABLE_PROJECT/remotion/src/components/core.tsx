@@ -16,7 +16,7 @@ export const C = {
   black: '#020806',
 };
 export const GOLD_GRAD = 'linear-gradient(180deg, #fff1c2 0%, #f1cf7c 38%, #c99a43 62%, #f3d98f 100%)';
-export const FONT = "'Montserrat', sans-serif";
+export const FONT = "'Cinzel', serif";
 export const FONT_AR = "'Amiri', serif";
 
 /* ------------------------------------------------------------------ MASA */
@@ -39,7 +39,7 @@ export const tw = (t: number, inR: [number, number], outR: [number, number], eas
 export const life = (t: number, a: number, b: number, fin = 0.35, fout = 0.3) =>
   Math.min(tw(t, [a, a + fin], [0, 1]), tw(t, [b - fout, b], [1, 0], easeIn));
 
-/* ------------------------------------------------------------------ LATAR */
+/* ------------------------------------------------------------------ Latar */
 /** Corak geometri Islamik (bintang 8 penjuru) — minimal */
 export const StarPattern: React.FC<{ opacity?: number; size?: number; drift?: number; color?: string }> = ({
   opacity = 0.07,
@@ -213,7 +213,7 @@ export const Text3D: React.FC<{
     fontSize: size,
     lineHeight,
     letterSpacing,
-    textTransform: 'uppercase',
+    textTransform: 'none',
     textAlign: 'center',
     whiteSpace: 'pre-line',
   };

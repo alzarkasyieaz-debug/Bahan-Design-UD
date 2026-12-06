@@ -47,22 +47,22 @@ export const S3Brand: React.FC = () => {
       </div>
       <div style={{ position: 'absolute', top: 400, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
         <KineticIn at={0.9} from="down">
-          <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 30, letterSpacing: 14, color: C.cream }}>MEMPERKENALKAN</div>
+          <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 30, letterSpacing: 14, color: C.cream }}>Memperkenalkan</div>
         </KineticIn>
       </div>
       <div style={{ position: 'absolute', top: 690, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
         <KineticIn at={3.2} from="tilt" dur={0.7}>
           <Text3D size={100} gold depth={14}>
-            {'DAKWAH\nDIGITAL'}
+            {'Dakwah\nDigital'}
           </Text3D>
         </KineticIn>
         <KineticIn at={3.6} from="zoom" dur={0.7}>
           <Text3D size={124} depth={14} letterSpacing={2}>
-            CREATIVE
+            Creative
           </Text3D>
         </KineticIn>
         <KineticIn at={4.3} from="up">
-          <div style={{ marginTop: 22, fontFamily: FONT, fontWeight: 800, fontSize: 38, letterSpacing: 12, color: C.goldLight }}>BY UD CREATIVE EMPIRE</div>
+          <div style={{ marginTop: 22, fontFamily: FONT, fontWeight: 800, fontSize: 38, letterSpacing: 12, color: C.goldLight }}>By UD Creative Empire</div>
         </KineticIn>
       </div>
       <LightSweep at={1.7} dur={1.0} />
@@ -72,9 +72,9 @@ export const S3Brand: React.FC = () => {
         <GoldLine width={560} progress={tw(t, [6.9, 7.7], [0, 1])} />
         <KineticIn at={7.1} from="up">
           <div style={{ fontFamily: FONT, fontWeight: 800, fontStyle: 'italic', fontSize: 46, color: C.cream, textAlign: 'center', lineHeight: 1.25 }}>
-            ILMU DISAMPAIKAN,
+            Ilmu Disampaikan,
             <br />
-            <span style={{ color: C.goldLight }}>DAKWAH DIPERLUASKAN.</span>
+            <span style={{ color: C.goldLight }}>Dakwah Diperluaskan.</span>
           </div>
         </KineticIn>
         <GoldLine width={560} progress={tw(t, [7.3, 8.1], [0, 1])} />

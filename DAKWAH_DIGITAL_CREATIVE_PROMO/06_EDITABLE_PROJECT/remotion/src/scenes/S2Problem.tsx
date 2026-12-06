@@ -6,11 +6,11 @@ import { IconCalendar, IconClock, IconFolder, IconPen, IconSearch } from '../com
 
 /** 00:09.6–00:20.8  Masalah: split screen (rakaman vs cabaran) + ikon animasi */
 const ITEMS = [
-  { t: 'TIADA MASA EDIT VIDEO', I: IconClock },
-  { t: 'SUKAR MEMILIH INTIPATI', I: IconSearch },
-  { t: 'TIDAK SEMPAT MENULIS KAPSYEN', I: IconPen },
-  { t: 'KANDUNGAN TIDAK KONSISTEN', I: IconCalendar },
-  { t: 'TERLALU BANYAK RAKAMAN TERSIMPAN', I: IconFolder },
+  { t: 'Tiada Masa Edit Video', I: IconClock },
+  { t: 'Sukar Memilih Intipati', I: IconSearch },
+  { t: 'Tidak Sempat Menulis Kapsyen', I: IconPen },
+  { t: 'Kandungan Tidak Konsisten', I: IconCalendar },
+  { t: 'Terlalu Banyak Rakaman Tersimpan', I: IconFolder },
 ];
 
 export const S2Problem: React.FC = () => {
@@ -21,7 +21,7 @@ export const S2Problem: React.FC = () => {
       <EmeraldBG pattern={0.05} glowY={0.6} seed="s2" />
       <div style={{ position: 'absolute', top: 190, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
         <KineticIn at={0.1} from="down">
-          <Chip>CABARAN PENDAKWAH HARI INI</Chip>
+          <Chip>Cabaran Pendakwah Hari Ini</Chip>
         </KineticIn>
       </div>
       {/* panel atas: rakaman sebenar (separuh skrin) */}
@@ -44,7 +44,7 @@ export const S2Problem: React.FC = () => {
         </div>
         <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(0,0,0,0) 50%, rgba(0,0,0,0.75) 100%)' }} />
         <div style={{ position: 'absolute', left: 28, bottom: 24, fontFamily: FONT, fontWeight: 800, fontSize: 30, color: C.cream, letterSpacing: 2 }}>
-          RAKAMAN KULIAH • BELUM DIKONGSI
+          Rakaman Kuliah • Belum Dikongsi
         </div>
       </div>
       {/* senarai cabaran */}

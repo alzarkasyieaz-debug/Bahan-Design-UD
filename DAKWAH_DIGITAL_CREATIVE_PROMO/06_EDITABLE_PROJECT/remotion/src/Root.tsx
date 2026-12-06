@@ -9,7 +9,9 @@ import TL from './data/timeline.json';
 const h = delayRender('Memuatkan fon');
 const M = (w: string, style = 'normal') =>
   loadFont({ family: 'Montserrat', url: staticFile(`fonts/montserrat-latin-${w}-${style}.woff2`), weight: w, style });
+const CZ = (w: string) => loadFont({ family: 'Cinzel', url: staticFile(`fonts/cinzel-latin-${w}-normal.woff2`), weight: w });
 Promise.all([
+  CZ('400'), CZ('500'), CZ('600'), CZ('700'), CZ('800'), CZ('900'),
   M('500'), M('600'), M('700'), M('800'), M('900'), M('700', 'italic'), M('800', 'italic'), M('900', 'italic'),
   loadFont({ family: 'Amiri', url: staticFile('fonts/amiri-arabic-400-normal.woff2'), weight: '400' }),
   loadFont({ family: 'Amiri', url: staticFile('fonts/amiri-arabic-700-normal.woff2'), weight: '700' }),

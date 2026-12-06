@@ -11,10 +11,10 @@ import { IconPlay } from '../components/Icons';
  * Ditambah atas arahan pemilik: setiap pakej (termasuk percubaan) merangkumi copywriting & poster bagi setiap video.
  */
 const PKG = [
-  { n: 'DAKWAH LITE', p: 'RM250', v: '5 video pendek', d: 'Maks. 1 rakaman video', at: 1.4 },
-  { n: 'DAKWAH ACTIVE', p: 'RM450', v: '12 video pendek', d: 'Maks. 2 rakaman video', at: 2.2 },
-  { n: 'DAKWAH PRO', p: 'RM750', v: '20 video pendek', d: 'Maks. 3 rakaman video', at: 3.0, pro: true },
-  { n: 'DAKWAH ELITE', p: 'RM1,000', v: '30 video pendek', d: 'Maks. 3 rakaman video', at: 4.6 },
+  { n: 'Dakwah Lite', p: 'RM250', v: '5 video pendek', d: 'Maks. 1 rakaman video', at: 1.4 },
+  { n: 'Dakwah Active', p: 'RM450', v: '12 video pendek', d: 'Maks. 2 rakaman video', at: 2.2 },
+  { n: 'Dakwah Pro', p: 'RM750', v: '20 video pendek', d: 'Maks. 3 rakaman video', at: 3.0, pro: true },
+  { n: 'Dakwah Elite', p: 'RM1,000', v: '30 video pendek', d: 'Maks. 3 rakaman video', at: 4.6 },
 ];
 
 const Card: React.FC<{ k: (typeof PKG)[number] }> = ({ k }) => {
@@ -38,7 +38,7 @@ const Card: React.FC<{ k: (typeof PKG)[number] }> = ({ k }) => {
       {k.pro && (
         <div style={{ position: 'absolute', top: -24, left: 0, right: 0, display: 'flex', justifyContent: 'center', zIndex: 3 }}>
           <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 21, letterSpacing: 2, padding: '9px 20px', borderRadius: 999, background: C.emerald800, color: C.goldLight, border: `2px solid ${C.goldLight}` }}>
-            ★ PAKEJ DISYORKAN
+            ★ Pakej Disyorkan
           </div>
         </div>
       )}
@@ -81,10 +81,10 @@ export const S7Pricing: React.FC = () => {
       <AbsoluteFill style={{ opacity: 1 - gridOut, transform: `translateY(${-gridOut * 120}px) scale(${1 - gridOut * 0.15})` }}>
         <div style={{ position: 'absolute', top: 190, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18 }}>
           <KineticIn at={0.1} from="down">
-            <Chip>PAKEJ LANGGANAN BULANAN</Chip>
+            <Chip>Pakej Langganan Bulanan</Chip>
           </KineticIn>
           <KineticIn at={0.3} from="up">
-            <Text3D size={64} depth={9}>PILIH PAKEJ ANDA</Text3D>
+            <Text3D size={64} depth={9}>Pilih Pakej Anda</Text3D>
           </KineticIn>
         </div>
         <div style={{ position: 'absolute', top: 385, left: 55, right: 55, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '44px 30px' }}>
@@ -93,7 +93,7 @@ export const S7Pricing: React.FC = () => {
           ))}
         </div>
         <div style={{ position: 'absolute', top: 1362, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 30, color: C.goldLight, opacity: tw(t, [5.0, 5.4], [0, 1]) }}>
-          SETIAP PAKEJ TERMASUK COPYWRITING & POSTER
+          Setiap Pakej Termasuk Copywriting & Poster
         </div>
         <div style={{ position: 'absolute', top: 1404, left: 0, right: 0, textAlign: 'center', fontFamily: FONT, fontWeight: 600, fontSize: 22, color: C.cream, opacity: tw(t, [5.2, 5.6], [0, 0.85]) }}>
           Harga pengenalan • Tertakluk kepada sebut harga akhir
@@ -116,9 +116,9 @@ export const S7Pricing: React.FC = () => {
             }}
           >
             <div style={{ borderRadius: 36, background: 'linear-gradient(170deg, #0f5139 0%, #04140f 100%)', padding: '56px 40px 50px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16 }}>
-              <Chip size={28}>PAKEJ PERCUBAAN</Chip>
-              <Text3D size={92} depth={12}>3 VIDEO</Text3D>
-              <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 40, color: C.cream, letterSpacing: 6 }}>HANYA</div>
+              <Chip size={28}>Pakej Percubaan</Chip>
+              <Text3D size={92} depth={12}>3 Video</Text3D>
+              <div style={{ fontFamily: FONT, fontWeight: 800, fontSize: 40, color: C.cream, letterSpacing: 6 }}>Hanya</div>
               <Text3D size={170} gold depth={18} letterSpacing={-4}>
                 RM150
               </Text3D>

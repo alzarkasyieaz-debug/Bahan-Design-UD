@@ -24,10 +24,10 @@ export const S6Value: React.FC = () => {
       <AbsoluteFill style={{ opacity: gridOut, transform: `scale(${1 - (1 - gridOut) * 0.08})` }}>
         <div style={{ position: 'absolute', top: 190, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 20 }}>
           <KineticIn at={0.1} from="down">
-            <Chip>KELEBIHAN PERKHIDMATAN</Chip>
+            <Chip>Kelebihan Perkhidmatan</Chip>
           </KineticIn>
           <KineticIn at={0.25} from="up">
-            <Text3D size={56} depth={8}>{'LEBIH DARIPADA\nSEKADAR SUNTINGAN'}</Text3D>
+            <Text3D size={56} depth={8}>{'Lebih Daripada\nSekadar Suntingan'}</Text3D>
           </KineticIn>
         </div>
         <div style={{ position: 'absolute', top: 470, left: 60, right: 60, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 22 }}>
@@ -62,10 +62,10 @@ export const S6Value: React.FC = () => {
         <AbsoluteFill>
           <div style={{ position: 'absolute', top: 620, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26 }}>
             <KineticIn at={7.1} from="tilt" dur={0.6}>
-              <Text3D size={96} depth={13}>{'KREATIVITI\nDIGITAL.'}</Text3D>
+              <Text3D size={96} depth={13}>{'Kreativiti\nDigital.'}</Text3D>
             </KineticIn>
             <KineticIn at={7.7} from="zoom" dur={0.6}>
-              <Text3D size={112} gold depth={15}>{'AMANAH\nILMU.'}</Text3D>
+              <Text3D size={112} gold depth={15}>{'Amanah\nIlmu.'}</Text3D>
             </KineticIn>
           </div>
           <LightSweep at={7.9} dur={1.1} />
