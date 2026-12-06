@@ -438,228 +438,265 @@
   ]
  },
  {
-  "start": 34.641,
-  "end": 37.318,
+  "start": 34.621,
+  "end": 37.472,
   "vo": "vo04",
   "hide": false,
   "lines": [
    [
     {
-     "w": "Anda",
-     "s": 34.641,
+     "w": "Berikan",
+     "s": 34.621,
      "k": false
     },
     {
-     "w": "hanya",
-     "s": 34.942,
+     "w": "sahaja",
+     "s": 35.026,
      "k": false
     },
     {
-     "w": "perlu",
-     "s": 35.266,
-     "k": false
-    },
-    {
-     "w": "berkongsi",
-     "s": 35.544,
+     "w": "rakaman",
+     "s": 35.397,
      "k": false
     }
    ],
    [
     {
-     "w": "link",
-     "s": 36.053,
+     "w": "kuliah",
+     "s": 35.802,
      "k": true
     },
     {
-     "w": "rakaman",
-     "s": 36.273,
+     "w": "atau",
+     "s": 36.23,
      "k": false
     },
     {
-     "w": "kuliah,",
-     "s": 36.69,
-     "k": true
+     "w": "ceramah",
+     "s": 36.519,
+     "k": false
+    },
+    {
+     "w": "anda,",
+     "s": 36.89,
+     "k": false
     }
    ]
   ]
  },
  {
-  "start": 37.338,
-  "end": 39.44,
+  "start": 37.492,
+  "end": 39.582,
   "vo": "vo04",
   "hide": false,
   "lines": [
    [
     {
      "w": "bersama",
-     "s": 37.338,
+     "s": 37.492,
      "k": false
     },
     {
      "w": "kitab",
-     "s": 37.731,
+     "s": 37.885,
      "k": true
     },
     {
      "w": "atau",
-     "s": 38.102,
+     "s": 38.244,
      "k": false
     }
    ],
    [
     {
      "w": "bahan",
-     "s": 38.368,
+     "s": 38.51,
      "k": false
     },
     {
      "w": "rujukan.",
-     "s": 38.646,
+     "s": 38.788,
      "k": true
     }
    ]
   ]
  },
  {
-  "start": 39.68,
-  "end": 41.662,
+  "start": 39.802,
+  "end": 42.768,
   "vo": "vo04",
   "hide": false,
   "lines": [
    [
     {
      "w": "Kami",
-     "s": 39.68,
-     "k": false
-    },
-    {
-     "w": "akan",
-     "s": 39.969,
-     "k": false
-    }
-   ],
-   [
-    {
-     "w": "menguruskan",
-     "s": 40.235,
-     "k": false
-    },
-    {
-     "w": "analisis,",
-     "s": 40.779,
-     "k": false
-    }
-   ]
-  ]
- },
- {
-  "start": 41.682,
-  "end": 44.046,
-  "vo": "vo04",
-  "hide": false,
-  "lines": [
-   [
-    {
-     "w": "pemilihan",
-     "s": 41.682,
-     "k": false
-    },
-    {
-     "w": "intipati,",
-     "s": 42.122,
-     "k": false
-    }
-   ],
-   [
-    {
-     "w": "semakan",
-     "s": 42.967,
-     "k": false
-    },
-    {
-     "w": "pengisian,",
-     "s": 43.372,
-     "k": false
-    }
-   ]
-  ]
- },
- {
-  "start": 44.066,
-  "end": 45.404,
-  "vo": "vo04",
-  "hide": false,
-  "lines": [
-   [
-    {
-     "w": "dan",
-     "s": 44.066,
-     "k": false
-    },
-    {
-     "w": "suntingan",
-     "s": 44.286,
-     "k": false
-    },
-    {
-     "w": "video.",
-     "s": 44.726,
-     "k": false
-    }
-   ]
-  ]
- },
- {
-  "start": 46.06,
-  "end": 47.772,
-  "vo": "vo04b",
-  "hide": true,
-  "lines": [
-   [
-    {
-     "w": "Hanya",
-     "s": 46.06,
-     "k": false
-    },
-    {
-     "w": "kongsi",
-     "s": 46.397,
-     "k": false
-    },
-    {
-     "w": "link",
-     "s": 46.847,
-     "k": true
-    },
-    {
-     "w": "kuliah.",
-     "s": 47.035,
-     "k": true
-    }
-   ]
-  ]
- },
- {
-  "start": 47.973,
-  "end": 49.647,
-  "vo": "vo04b",
-  "hide": true,
-  "lines": [
-   [
-    {
-     "w": "Kami",
-     "s": 47.973,
+     "s": 39.802,
      "k": false
     },
     {
      "w": "uruskan",
-     "s": 48.248,
+     "s": 40.068,
      "k": false
     },
     {
-     "w": "selebihnya.",
-     "s": 48.798,
+     "w": "analisis,",
+     "s": 40.6,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "pemilihan",
+     "s": 41.503,
+     "k": false
+    },
+    {
+     "w": "intipati,",
+     "s": 41.931,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 42.788,
+  "end": 45.249,
+  "vo": "vo04",
+  "hide": false,
+  "lines": [
+   [
+    {
+     "w": "semakan",
+     "s": 42.788,
+     "k": false
+    },
+    {
+     "w": "pengisian,",
+     "s": 43.193,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "dan",
+     "s": 43.911,
+     "k": false
+    },
+    {
+     "w": "suntingan",
+     "s": 44.119,
+     "k": false
+    },
+    {
+     "w": "video.",
+     "s": 44.57,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 45.56,
+  "end": 47.428,
+  "vo": "vo04b",
+  "hide": true,
+  "lines": [
+   [
+    {
+     "w": "Kuliah",
+     "s": 45.56,
+     "k": true
+    },
+    {
+     "w": "atau",
+     "s": 46.013,
+     "k": false
+    },
+    {
+     "w": "ceramah",
+     "s": 46.344,
+     "k": false
+    },
+    {
+     "w": "anda,",
+     "s": 46.773,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 47.588,
+  "end": 49.32,
+  "vo": "vo04b",
+  "hide": true,
+  "lines": [
+   [
+    {
+     "w": "kami",
+     "s": 47.588,
+     "k": false
+    },
+    {
+     "w": "jadikan",
+     "s": 47.894,
+     "k": false
+    },
+    {
+     "w": "klip",
+     "s": 48.372,
+     "k": false
+    },
+    {
+     "w": "video,",
+     "s": 48.605,
+     "k": false
+    }
+   ]
+  ]
+ },
+ {
+  "start": 49.352,
+  "end": 52.225,
+  "vo": "vo04b",
+  "hide": true,
+  "lines": [
+   [
+    {
+     "w": "yang",
+     "s": 49.352,
+     "k": false
+    },
+    {
+     "w": "sesuai",
+     "s": 49.548,
+     "k": false
+    },
+    {
+     "w": "dijadikan",
+     "s": 49.99,
+     "k": false
+    }
+   ],
+   [
+    {
+     "w": "kandungan",
+     "s": 50.578,
+     "k": true
+    },
+    {
+     "w": "di",
+     "s": 51.068,
+     "k": false
+    },
+    {
+     "w": "media",
+     "s": 51.203,
+     "k": false
+    },
+    {
+     "w": "sosial.",
+     "s": 51.521,
      "k": false
     }
    ]

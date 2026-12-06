@@ -1,43 +1,395 @@
 {
-  "fps": 30,
-  "duration": 120,
-  "scenes": [
-    {"id": 1, "name": "Hook", "start": 0, "end": 9.6},
-    {"id": 2, "name": "Masalah", "start": 9.6, "end": 20.8},
-    {"id": 3, "name": "Brand reveal", "start": 20.8, "end": 32.6},
-    {"id": 4, "name": "SOP mudah", "start": 32.6, "end": 50.0},
-    {"id": 5, "name": "Showcase", "start": 50.0, "end": 78.5},
-    {"id": 6, "name": "Kelebihan", "start": 78.5, "end": 90.0},
-    {"id": 7, "name": "Pakej & harga", "start": 90.0, "end": 105.0},
-    {"id": 8, "name": "Penutup & CTA", "start": 105.0, "end": 120.0}
+ "fps": 30,
+ "duration": 120,
+ "scenes": [
+  {
+   "id": 1,
+   "name": "Hook",
+   "start": 0,
+   "end": 9.6
+  },
+  {
+   "id": 2,
+   "name": "Masalah",
+   "start": 9.6,
+   "end": 20.8
+  },
+  {
+   "id": 3,
+   "name": "Brand reveal",
+   "start": 20.8,
+   "end": 32.6
+  },
+  {
+   "id": 4,
+   "name": "SOP mudah",
+   "start": 32.6,
+   "end": 52.4
+  },
+  {
+   "id": 5,
+   "name": "Showcase",
+   "start": 52.4,
+   "end": 78.5
+  },
+  {
+   "id": 6,
+   "name": "Kelebihan",
+   "start": 78.5,
+   "end": 90.0
+  },
+  {
+   "id": 7,
+   "name": "Pakej & harga",
+   "start": 90.0,
+   "end": 105.0
+  },
+  {
+   "id": 8,
+   "name": "Penutup & CTA",
+   "start": 105.0,
+   "end": 120.0
+  }
+ ],
+ "vo": [
+  {
+   "id": "vo01",
+   "at": 0.5
+  },
+  {
+   "id": "vo02",
+   "at": 10.0
+  },
+  {
+   "id": "vo03",
+   "at": 21.5
+  },
+  {
+   "id": "vo04",
+   "at": 33.0
+  },
+  {
+   "id": "vo04b",
+   "at": 45.5,
+   "hideSubtitle": true
+  },
+  {
+   "id": "vo06",
+   "at": 79.0
+  },
+  {
+   "id": "vo07",
+   "at": 90.4
+  },
+  {
+   "id": "vo08",
+   "at": 105.5
+  },
+  {
+   "id": "vo08b",
+   "at": 113.6
+  }
+ ],
+ "showcase": [
+  {
+   "n": "01",
+   "title": "DYNAMIC SUBTITLE",
+   "sub": "Subtitle dinamik & penekanan kata kunci",
+   "clip": "sc01_subtitle_kuliah36.mp4",
+   "kind": "portrait",
+   "start": 53.4,
+   "dur": 4.2
+  },
+  {
+   "n": "02",
+   "title": "CINEMATIC DAKWAH",
+   "sub": "Pembukaan sinematik, cahaya & warna",
+   "clip": "sc02_cinematic_umrah.mp4",
+   "kind": "landscape",
+   "start": 57.6,
+   "dur": 4.2
+  },
+  {
+   "n": "03",
+   "title": "MOTION TYPOGRAPHY",
+   "sub": "Tajuk & teks animasi mengikut isi",
+   "clip": "sc03_typography_umrah.mp4",
+   "kind": "landscape",
+   "start": 61.8,
+   "dur": 4.2
+  },
+  {
+   "n": "04",
+   "title": "EDUCATIONAL CONTENT",
+   "sub": "Infografik & grafik penerangan ilmu",
+   "clip": "sc04_edu_umrah_saie.mp4",
+   "kind": "landscape",
+   "start": 66.0,
+   "dur": 4.2
+  },
+  {
+   "n": "05",
+   "title": "CERAMAH HIGHLIGHTS",
+   "sub": "Petikan utuh + kad teks Arab & terjemahan",
+   "clip": "sc05_highlight_kuliah27.mp4",
+   "kind": "portrait",
+   "start": 70.2,
+   "dur": 4.2
+  },
+  {
+   "n": "06",
+   "title": "SOCIAL MEDIA BRANDING",
+   "sub": "Identiti siri & poster yang konsisten",
+   "clip": "multi",
+   "kind": "multi",
+   "start": 74.4,
+   "dur": 4.1
+  }
+ ],
+ "sfx": [
+  [
+   "impact",
+   0.25
   ],
-  "vo": [
-    {"id": "vo01", "at": 0.5},
-    {"id": "vo02", "at": 10.0},
-    {"id": "vo03", "at": 21.5},
-    {"id": "vo04", "at": 33.0},
-    {"id": "vo04b", "at": 46.0, "hideSubtitle": true},
-    {"id": "vo06", "at": 79.0},
-    {"id": "vo07", "at": 90.4},
-    {"id": "vo08", "at": 105.5},
-    {"id": "vo08b", "at": 113.6}
+  [
+   "tick",
+   1.6
   ],
-  "showcase": [
-    {"n": "01", "title": "DYNAMIC SUBTITLE", "sub": "Subtitle dinamik & penekanan kata kunci", "clip": "sc01_subtitle_kuliah36.mp4", "kind": "portrait", "start": 51.3, "dur": 4.5},
-    {"n": "02", "title": "CINEMATIC DAKWAH", "sub": "Pembukaan sinematik, cahaya & warna", "clip": "sc02_cinematic_umrah.mp4", "kind": "landscape", "start": 55.8, "dur": 4.4},
-    {"n": "03", "title": "MOTION TYPOGRAPHY", "sub": "Tajuk & teks animasi mengikut isi", "clip": "sc03_typography_umrah.mp4", "kind": "landscape", "start": 60.2, "dur": 4.4},
-    {"n": "04", "title": "EDUCATIONAL CONTENT", "sub": "Infografik & grafik penerangan ilmu", "clip": "sc04_edu_umrah_saie.mp4", "kind": "landscape", "start": 64.6, "dur": 4.8},
-    {"n": "05", "title": "CERAMAH HIGHLIGHTS", "sub": "Petikan utuh + kad teks Arab & terjemahan", "clip": "sc05_highlight_kuliah27.mp4", "kind": "portrait", "start": 69.4, "dur": 4.6},
-    {"n": "06", "title": "SOCIAL MEDIA BRANDING", "sub": "Identiti siri & poster yang konsisten", "clip": "multi", "kind": "multi", "start": 74.0, "dur": 4.5}
+  [
+   "whoosh",
+   3.2
   ],
-  "sfx": [
-    ["impact", 0.25], ["tick", 1.6], ["whoosh", 3.2], ["click", 3.9], ["click", 4.3], ["click", 4.7], ["impact_soft", 6.1],
-    ["whoosh", 9.5], ["click", 10.7], ["click", 12.6], ["click", 14.5], ["click", 16.4], ["click", 18.3],
-    ["riser", 18.6], ["impact", 20.8], ["shimmer", 22.4], ["impact_soft", 24.2], ["whoosh", 28.0],
-    ["whoosh", 32.5], ["notif", 35.6], ["notif", 38.8], ["whoosh", 41.0], ["click", 41.9], ["click", 42.8], ["click", 43.7], ["click", 44.6], ["click", 45.5], ["impact", 46.0], ["impact_soft", 47.7],
-    ["riser", 48.2], ["impact", 50.0], ["whoosh", 51.2], ["whoosh", 55.7], ["whoosh", 60.1], ["whoosh", 64.5], ["whoosh", 69.3], ["whoosh", 73.9],
-    ["whoosh", 78.4], ["pop", 79.3], ["pop", 80.0], ["pop", 80.7], ["pop", 81.4], ["pop", 82.1], ["pop", 82.8], ["pop", 83.5], ["pop", 84.2], ["impact", 85.6],
-    ["whoosh", 89.9], ["pop", 91.4], ["pop", 92.2], ["pop", 93.0], ["shimmer", 93.8], ["pop", 94.6], ["whoosh", 99.6], ["impact_soft", 100.2],
-    ["whoosh", 104.9], ["impact_soft", 109.0], ["impact_soft", 111.0], ["shimmer", 113.4], ["impact", 113.6]
+  [
+   "click",
+   3.9
+  ],
+  [
+   "click",
+   4.3
+  ],
+  [
+   "click",
+   4.7
+  ],
+  [
+   "impact_soft",
+   6.1
+  ],
+  [
+   "whoosh",
+   9.5
+  ],
+  [
+   "click",
+   10.7
+  ],
+  [
+   "click",
+   12.6
+  ],
+  [
+   "click",
+   14.5
+  ],
+  [
+   "click",
+   16.4
+  ],
+  [
+   "click",
+   18.3
+  ],
+  [
+   "riser",
+   18.6
+  ],
+  [
+   "impact",
+   20.8
+  ],
+  [
+   "shimmer",
+   22.4
+  ],
+  [
+   "impact_soft",
+   24.2
+  ],
+  [
+   "whoosh",
+   28.0
+  ],
+  [
+   "whoosh",
+   32.5
+  ],
+  [
+   "notif",
+   34.8
+  ],
+  [
+   "notif",
+   37.6
+  ],
+  [
+   "whoosh",
+   39.4
+  ],
+  [
+   "click",
+   40.2
+  ],
+  [
+   "click",
+   41.0
+  ],
+  [
+   "click",
+   41.8
+  ],
+  [
+   "click",
+   42.6
+  ],
+  [
+   "click",
+   43.4
+  ],
+  [
+   "impact",
+   45.5
+  ],
+  [
+   "impact_soft",
+   47.4
+  ],
+  [
+   "shimmer",
+   48.3
+  ],
+  [
+   "riser",
+   50.6
+  ],
+  [
+   "impact",
+   52.4
+  ],
+  [
+   "whoosh",
+   53.3
+  ],
+  [
+   "whoosh",
+   57.5
+  ],
+  [
+   "whoosh",
+   61.699999999999996
+  ],
+  [
+   "whoosh",
+   65.9
+  ],
+  [
+   "whoosh",
+   70.10000000000001
+  ],
+  [
+   "whoosh",
+   74.30000000000001
+  ],
+  [
+   "whoosh",
+   78.4
+  ],
+  [
+   "pop",
+   79.3
+  ],
+  [
+   "pop",
+   80.0
+  ],
+  [
+   "pop",
+   80.7
+  ],
+  [
+   "pop",
+   81.4
+  ],
+  [
+   "pop",
+   82.1
+  ],
+  [
+   "pop",
+   82.8
+  ],
+  [
+   "pop",
+   83.5
+  ],
+  [
+   "pop",
+   84.2
+  ],
+  [
+   "impact",
+   85.6
+  ],
+  [
+   "whoosh",
+   89.9
+  ],
+  [
+   "pop",
+   91.4
+  ],
+  [
+   "pop",
+   92.2
+  ],
+  [
+   "pop",
+   93.0
+  ],
+  [
+   "shimmer",
+   93.8
+  ],
+  [
+   "pop",
+   94.6
+  ],
+  [
+   "whoosh",
+   99.6
+  ],
+  [
+   "impact_soft",
+   100.2
+  ],
+  [
+   "whoosh",
+   104.9
+  ],
+  [
+   "impact_soft",
+   109.0
+  ],
+  [
+   "impact_soft",
+   111.0
+  ],
+  [
+   "shimmer",
+   113.4
+  ],
+  [
+   "impact",
+   113.6
   ]
+ ]
 }

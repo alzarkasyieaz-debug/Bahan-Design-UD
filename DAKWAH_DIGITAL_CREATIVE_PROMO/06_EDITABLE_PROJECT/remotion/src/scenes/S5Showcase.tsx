@@ -8,7 +8,7 @@ import TL from '../data/timeline.json';
  * 00:50.0–01:18.5  Showcase contoh video SEBENAR daripada Google Drive.
  * Mengikut arahan pemilik: bahagian ini TANPA suara (tiada VO, audio asal dimatikan) — visual + muzik sahaja.
  */
-const SCENE_START = 50.0;
+const SCENE_START = TL.scenes[4].start;
 type Item = (typeof TL.showcase)[number];
 
 const Label: React.FC<{ it: Item; dur: number }> = ({ it, dur }) => (

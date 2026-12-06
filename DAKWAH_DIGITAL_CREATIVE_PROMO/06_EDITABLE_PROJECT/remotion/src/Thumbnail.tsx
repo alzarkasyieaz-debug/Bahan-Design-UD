@@ -11,24 +11,27 @@ export const Thumbnail: React.FC = () => (
       <Logo width={560} />
     </div>
     <div style={{ position: 'absolute', top: 330, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4 }}>
-      <Text3D size={118} depth={14}>{'HANYA KONGSI\nLINK KULIAH.'}</Text3D>
-      <Text3D size={118} gold depth={14} style={{ marginTop: 8 }}>
-        {'KAMI URUSKAN\nSELEBIHNYA.'}
+      <Text3D size={100} depth={13}>{'KULIAH & CERAMAH\nANDA,'}</Text3D>
+      <Text3D size={100} gold depth={13} style={{ marginTop: 8 }}>
+        {'KAMI JADIKAN\nKLIP VIDEO'}
+      </Text3D>
+      <Text3D size={58} depth={8} style={{ marginTop: 8 }}>
+        {'UNTUK MEDIA SOSIAL'}
       </Text3D>
     </div>
-    <div style={{ position: 'absolute', top: 920, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
-      <div style={{ transform: 'rotate(-6deg) translateX(-150px)' }}>
-        <Phone width={330}>
+    <div style={{ position: 'absolute', top: 1020, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
+      <div style={{ transform: 'rotate(-6deg) translateX(-120px)' }}>
+        <Phone width={250}>
           <Img src={staticFile('img/thumb-kuliah36.jpg')} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
         </Phone>
       </div>
-      <div style={{ position: 'absolute', transform: 'rotate(6deg) translateX(150px) translateY(40px)' }}>
-        <Phone width={330}>
+      <div style={{ position: 'absolute', transform: 'rotate(6deg) translateX(120px) translateY(30px)' }}>
+        <Phone width={250}>
           <Img src={staticFile('img/thumb-kuliah27.jpg')} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
         </Phone>
       </div>
     </div>
-    <div style={{ position: 'absolute', top: 1420, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18 }}>
+    <div style={{ position: 'absolute', top: 1610, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18 }}>
       <div style={{ padding: '22px 46px', borderRadius: 999, background: GOLD_GRAD, fontFamily: FONT, fontWeight: 900, fontSize: 46, color: '#1d1404', boxShadow: '0 0 60px rgba(246,220,150,0.5)' }}>
         DAKWAH DIGITAL CREATIVE
       </div>

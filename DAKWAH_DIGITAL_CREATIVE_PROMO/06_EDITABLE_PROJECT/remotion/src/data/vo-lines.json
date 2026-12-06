@@ -59,29 +59,29 @@
   "phrases": [
    [
     "Caranya sangat mudah.",
+    300
+   ],
+   [
+    "Berikan sahaja rakaman kuliah atau ceramah anda, bersama kitab atau bahan rujukan.",
     320
    ],
    [
-    "Anda hanya perlu berkongsi link rakaman kuliah, bersama kitab atau bahan rujukan.",
-    340
-   ],
-   [
-    "Kami akan menguruskan analisis, pemilihan intipati, semakan pengisian, dan suntingan video.",
+    "Kami uruskan analisis, pemilihan intipati, semakan pengisian, dan suntingan video.",
     0
    ]
   ]
  },
  {
   "id": "vo04b",
-  "rate": "+0%",
+  "rate": "+2%",
   "pitch": "-7Hz",
   "phrases": [
    [
-    "Hanya kongsi link kuliah.",
-    300
+    "Kuliah atau ceramah anda,",
+    260
    ],
    [
-    "Kami uruskan selebihnya.",
+    "kami jadikan klip video, yang sesuai dijadikan kandungan di media sosial.",
     0
    ]
   ]

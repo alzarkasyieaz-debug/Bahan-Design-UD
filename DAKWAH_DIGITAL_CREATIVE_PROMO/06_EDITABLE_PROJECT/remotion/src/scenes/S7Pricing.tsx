@@ -8,10 +8,10 @@ import { IconPlay } from '../components/Icons';
  * Lite RM399/5 video, Active RM799/12, Pro RM1,499/20 (disyorkan), Elite RM2,499/30, Trial RM199/3 video.
  */
 const PKG = [
-  { n: 'DAKWAH LITE', p: 'RM399', v: '5 video pendek', d: '1 link / 1 jam sumber', at: 1.4 },
-  { n: 'DAKWAH ACTIVE', p: 'RM799', v: '12 video pendek', d: '2 link / 3 jam sumber', at: 2.2 },
-  { n: 'DAKWAH PRO', p: 'RM1,499', v: '20 video pendek', d: '4 link / 5 jam sumber', at: 3.0, pro: true },
-  { n: 'DAKWAH ELITE', p: 'RM2,499', v: '30 video pendek', d: '8 link / 8 jam sumber', at: 4.6 },
+  { n: 'DAKWAH LITE', p: 'RM399', v: '5 video pendek', d: '1 rakaman • maks. 1 jam', at: 1.4 },
+  { n: 'DAKWAH ACTIVE', p: 'RM799', v: '12 video pendek', d: '2 rakaman • maks. 3 jam', at: 2.2 },
+  { n: 'DAKWAH PRO', p: 'RM1,499', v: '20 video pendek', d: '4 rakaman • maks. 5 jam', at: 3.0, pro: true },
+  { n: 'DAKWAH ELITE', p: 'RM2,499', v: '30 video pendek', d: '8 rakaman • maks. 8 jam', at: 4.6 },
 ];
 
 const Card: React.FC<{ k: (typeof PKG)[number] }> = ({ k }) => {
