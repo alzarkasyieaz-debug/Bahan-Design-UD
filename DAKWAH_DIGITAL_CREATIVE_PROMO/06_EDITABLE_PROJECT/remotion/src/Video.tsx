@@ -12,6 +12,7 @@ import { S5Showcase } from './scenes/S5Showcase';
 import { S6Value } from './scenes/S6Value';
 import { S7Pricing } from './scenes/S7Pricing';
 import { S8Closing } from './scenes/S8Closing';
+import { Cover } from './Cover';
 
 const SCENES = [S1Hook, S2Problem, S3Brand, S4SOP, S5Showcase, S6Value, S7Pricing, S8Closing];
 const XFADE = 0.3; // peralihan silang (saat)
@@ -45,6 +46,15 @@ const SceneWrap: React.FC<{ idx: number }> = ({ idx }) => {
   );
 };
 
+const CoverIntro: React.FC = () => {
+  const t = useT();
+  return (
+    <AbsoluteFill style={{ opacity: tw(t, [0.8, 1.15], [1, 0]), transform: `scale(${1 + 0.04 * tw(t, [0.8, 1.15], [0, 1])})` }}>
+      <Cover />
+    </AbsoluteFill>
+  );
+};
+
 export const DakwahPromo: React.FC<{ withVO: boolean }> = ({ withVO }) => {
   const { fps } = useVideoConfig();
   return (
@@ -60,6 +70,10 @@ export const DakwahPromo: React.FC<{ withVO: boolean }> = ({ withVO }) => {
       })}
       {withVO && <Subtitles />}
       <Grain opacity={0.05} />
+      {/* Cover video sebagai bingkai pembukaan (arahan pemilik): pegun 0.8 s, pudar ke hook 0.8–1.15 s */}
+      <Sequence from={0} durationInFrames={Math.round(1.15 * fps)} name="Cover">
+        <CoverIntro />
+      </Sequence>
 
       {/* AUDIO */}
       <Audio src={staticFile('audio/music.wav')} volume={(f) => musicVolume(f / fps, withVO)} />

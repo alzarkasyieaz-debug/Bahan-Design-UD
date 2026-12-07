@@ -6,7 +6,7 @@
 |---|---|---|
 | `01_FINAL_VIDEO/` | `DAKWAH_DIGITAL_CREATIVE_PROMO_120s_1080x1920.mp4` — dengan VO, subtitle, muzik & SFX | ✅ 120.0 s, 1080×1920, 30 fps, H.264 High yuv420p, AAC 48 kHz 192k, -15 LUFS / -1.4 dBTP |
 | `02_VIDEO_ALTERNATIVE/` | `..._TANPA_VO_1080x1920.mp4` — tanpa VO & subtitle VO (muzik, SFX, teks skrin kekal) | ✅ spesifikasi sama |
-| `03_THUMBNAIL/` | Thumbnail 1080×1920 (PNG + JPG): mesej utama, 3 contoh hasil kerja, lencana “Dari RM250 / bulan”, TEMPAH SEGERA (SLOT TERHAD), 019-400 9726. **Cover video** (teks minimum, selamat untuk potongan grid 3:4): `COVER_VIDEO_9x16_1080x1920` untuk TikTok/Reels/Shorts dan `COVER_VIDEO_16x9_1280x720` untuk YouTube/Facebook (PNG + JPG). Cover 9:16 dimasukkan sebagai gambar muka depan (cover art) dalam kedua-dua fail MP4 | ✅ |
+| `03_THUMBNAIL/` | Thumbnail 1080×1920 (PNG + JPG): mesej utama, 3 contoh hasil kerja, lencana “Dari RM250 / bulan”, TEMPAH SEGERA (SLOT TERHAD), 019-400 9726. **Cover video** (teks minimum, selamat untuk potongan grid 3:4): `COVER_VIDEO_9x16_1080x1920` untuk TikTok/Reels/Shorts dan `COVER_VIDEO_16x9_1280x720` untuk YouTube/Facebook (PNG + JPG). Cover 9:16 **dimasukkan terus dalam video** sebagai bingkai pembukaan (00:00–00:00.8, pudar ke hook hingga 00:01.15) dan sebagai cover art dalam kedua-dua fail MP4 | ✅ |
 | `04_SUBTITLE/` | SRT Bahasa Malaysia (pemasaan perkataan sebenar VO) | ✅ |
 | `05_SCRIPT_STORYBOARD/` | Skrip VO akhir + storyboard bertimestamp | ✅ |
 | `06_EDITABLE_PROJECT/` | Projek Remotion (React) + skrip VO/audio/subtitle/finalize | ✅ |
