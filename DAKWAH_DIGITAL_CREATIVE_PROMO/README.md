@@ -6,7 +6,7 @@
 |---|---|---|
 | `01_FINAL_VIDEO/` | `DAKWAH_DIGITAL_CREATIVE_PROMO_120s_1080x1920.mp4` — dengan VO, subtitle, muzik & SFX | ✅ 120.0 s, 1080×1920, 30 fps, H.264 High yuv420p, AAC 48 kHz 192k, -15 LUFS / -1.4 dBTP |
 | `02_VIDEO_ALTERNATIVE/` | `..._TANPA_VO_1080x1920.mp4` — tanpa VO & subtitle VO (muzik, SFX, teks skrin kekal) | ✅ spesifikasi sama |
-| `03_THUMBNAIL/` | Thumbnail PNG 1080×1920 | ✅ |
+| `03_THUMBNAIL/` | Thumbnail 1080×1920 (PNG + JPG): mesej utama, 3 contoh hasil kerja, lencana “Dari RM250 / bulan”, TEMPAH SEGERA (SLOT TERHAD), 019-400 9726. Turut dimasukkan sebagai gambar muka depan (cover art) dalam kedua-dua fail MP4 | ✅ |
 | `04_SUBTITLE/` | SRT Bahasa Malaysia (pemasaan perkataan sebenar VO) | ✅ |
 | `05_SCRIPT_STORYBOARD/` | Skrip VO akhir + storyboard bertimestamp | ✅ |
 | `06_EDITABLE_PROJECT/` | Projek Remotion (React) + skrip VO/audio/subtitle/finalize | ✅ |
