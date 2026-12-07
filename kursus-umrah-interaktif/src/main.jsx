@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback } from "react";
 import { createRoot } from "react-dom/client";
 import { RMContext, NavContext } from "./common.jsx";
-import { SLIDES, CHAPTERS, SIMS } from "./slides.jsx";
+import { SLIDES, CHAPTERS, SIMS, INFO } from "./slides.jsx";
 
 function useScale() {
   const calc = () => Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
@@ -33,9 +33,10 @@ function App() {
   const [idx, setIdx] = useState(0);
   const [menu, setMenu] = useState(false);
   const [notes, setNotes] = useState(false);
+  const [info, setInfo] = useState(-1);
   const [rm, setRm] = useState(() => { try { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) { return false; } });
   const N = SLIDES.length;
-  const go = useCallback((i) => { setIdx(Math.max(0, Math.min(N - 1, i))); setMenu(false); }, [N]);
+  const go = useCallback((i) => { setIdx(Math.max(0, Math.min(N - 1, i))); setMenu(false); setInfo(-1); }, [N]);
   const goId = useCallback((id) => go(SLIDES.findIndex((s) => s.id === id)), [go]);
   const goCh = useCallback((c) => go(SLIDES.findIndex((s) => s.ch === c)), [go]);
 
@@ -45,7 +46,7 @@ function App() {
       if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA")) return;
       if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); go(idx + 1); }
       else if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); go(idx - 1); }
-      else if (e.key === "Escape") { setMenu(false); setNotes(false); }
+      else if (e.key === "Escape") { setMenu(false); setNotes(false); setInfo(-1); }
     };
     window.addEventListener("keydown", k);
     return () => window.removeEventListener("keydown", k);
@@ -58,7 +59,9 @@ function App() {
     } catch (e) { /* ditolak oleh pelayar */ }
   };
 
-  const sl = SLIDES[idx];
+  const base = SLIDES[idx];
+  const infos = INFO(base.id);
+  const sl = info >= 0 && infos[info] ? infos[info] : base;
   const Body = sl.body;
   const ch = CHAPTERS.find((c) => c.id === sl.ch);
   const left = (window.innerWidth - 1920 * scale) / 2, top = (window.innerHeight - 1080 * scale) / 2;
@@ -69,7 +72,14 @@ function App() {
       <NavContext.Provider value={{ go, goId, goCh }}>
         <div className={"stage" + (rm ? " rm" : "")} style={{ transform: `translate(${left}px,${top}px) scale(${scale})` }}>
           <Rosette cls="r1" /><Rosette cls="r2" />
-          <section key={sl.id} className="slide fade" aria-label={sl.title}><Body /></section>
+          {sl !== base && (
+            <div className="infobar" role="note">
+              <span>＋ Info tambahan · {sl.title}</span>
+              {infos.length > 1 && infos.map((e, i) => <button key={e.id} className="btn sm" style={{ marginLeft: i ? 0 : "auto" }} aria-pressed={i === info} onClick={() => setInfo(i)}>{i + 1}</button>)}
+              <button className="btn sm gold" onClick={() => setInfo(-1)}>↩ Kembali ke slaid</button>
+            </div>
+          )}
+          <section key={sl.id} className={"slide fade" + (sl !== base ? " info" : "")} aria-label={sl.title}><Body /></section>
           <div className="prog" style={{ width: ((idx + 1) / N) * 100 + "%" }} />
           {menu && (
             <div className="ovl" onClick={(e) => e.target === e.currentTarget && setMenu(false)}>
@@ -82,7 +92,7 @@ function App() {
                   {CHAPTERS.map((c) => (
                     <div key={c.id} className="ch">
                       <b>{c.name}</b>{c.pg && <span className="t22 mut">Modul hlm. {c.pg}</span>}
-                      {SLIDES.map((s, i) => s.ch === c.id && <button key={s.id} className={i === idx ? "cur" : ""} onClick={() => go(i)}>{s.sim ? "▶ " : ""}{s.title}</button>)}
+                      {SLIDES.map((s, i) => s.ch === c.id && <button key={s.id} className={i === idx ? "cur" : ""} onClick={() => go(i)}>{s.sim ? "▶ " : ""}{s.title}{INFO(s.id).length ? " ＋" : ""}</button>)}
                     </div>
                   ))}
                 </div>
@@ -105,7 +115,8 @@ function App() {
             <button className="btn" onClick={() => go(idx - 1)} disabled={idx === 0}>‹ Sebelumnya</button>
             <span className="cnt" aria-live="polite">{idx + 1} / {N}</span>
             <button className="btn pri" onClick={() => go(idx + 1)} disabled={idx === N - 1}>Seterusnya ›</button>
-            <span className="ttl">{ch ? ch.name : ""} · {sl.title}</span>
+            <span className="ttl">{ch ? ch.name : ""} · {base.title}</span>
+            {infos.length > 0 && <button className="btn gold" aria-pressed={info >= 0} onClick={() => { setInfo(info >= 0 ? -1 : 0); setMenu(false); }}>{info >= 0 ? "↩ Kembali" : "＋ Info tambahan"}</button>}
             <button className="btn" aria-pressed={menu} onClick={() => { setMenu(!menu); setNotes(false); }}>☰ Menu Bab</button>
             <button className="btn" aria-pressed={notes} onClick={() => { setNotes(!notes); setMenu(false); }}>Nota Pembimbing</button>
             <button className="btn" aria-pressed={rm} onClick={() => setRm(!rm)}>Kurangkan gerakan</button>

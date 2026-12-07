@@ -382,12 +382,5 @@ function JenisDam() {
   </>);
 }
 
-export const SLIDES = (() => {
-  const out = [];
-  for (const s of BASE) {
-    EXTRA.filter((e) => e.before === s.id).forEach((e) => out.push(e));
-    out.push(s);
-    EXTRA.filter((e) => e.after === s.id).forEach((e) => out.push(e));
-  }
-  return out;
-})();
+export const SLIDES = BASE;
+export const INFO = (id) => EXTRA.filter((e) => e.parent === id);

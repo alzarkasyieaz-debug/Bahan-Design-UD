@@ -95,6 +95,9 @@ table.t td{padding:11px 18px;border-bottom:1.5px solid var(--line)}
 .nav .ttl{flex:1;font-size:22px;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .prog{position:absolute;left:0;bottom:107px;height:6px;background:linear-gradient(90deg,var(--em),var(--gold));box-shadow:0 0 12px var(--gold);transition:width .3s;z-index:31}
 /* overlays */
+.infobar{position:absolute;left:0;right:0;top:0;z-index:5;display:flex;align-items:center;gap:16px;padding:10px 60px;background:linear-gradient(90deg,var(--em2),#0f5a46);color:#fff;font:700 24px/1.2 "Reem Kufi",var(--sans);border-bottom:3px solid var(--gold)}
+.infobar .btn{margin-left:auto}
+.slide.info{padding-top:84px}
 .ovl{position:absolute;inset:0 0 104px 0;background:rgba(10,30,24,.55);z-index:20;display:flex}
 .menu{margin:30px auto;width:1760px;background:var(--bg);border-radius:26px;padding:32px 40px;display:flex;flex-direction:column;gap:22px;overflow:auto}
 .menu .ch{background:var(--paper);border:2px solid var(--line);border-radius:18px;padding:16px 20px;display:flex;flex-direction:column;gap:8px}
@@ -149,11 +152,6 @@ table.t td{padding:11px 18px;border-bottom:1.5px solid var(--line)}
 .slot.ok{border-color:var(--ok);background:var(--okL)}.slot.no{border-color:var(--bad);background:var(--badL)}
 .shave{animation:shave 2.4s ease forwards}@keyframes shave{from{opacity:1}to{opacity:.08}}
 .razor{animation:razor 2.4s ease both}@keyframes razor{0%{transform:translate(0,0)}35%{transform:translate(-300px,140px)}70%{transform:translate(-140px,300px)}100%{transform:translate(0,0);opacity:0}}
-.divider{flex:1;display:flex;align-items:center;gap:70px;position:relative}
-.div-ros{position:absolute;left:-60px;top:50%;width:640px;height:640px;transform:translateY(-50%);animation:spin 200s linear infinite;pointer-events:none}
-.rm .div-ros{animation:none}
-.div-n{position:relative;flex:none;width:420px;text-align:center;font:700 300px/1 "Reem Kufi",var(--sans);color:var(--em2);text-shadow:0 0 40px rgba(184,134,42,.45),0 0 2px var(--gold)}
-.div-head{font:700 38px/1.3 "Reem Kufi",var(--sans);color:var(--goldD);text-transform:uppercase;letter-spacing:.03em;border-left:6px solid var(--gold);padding-left:20px}
 .tl{display:flex;flex-direction:column;gap:8px;border-left:4px solid var(--gold);padding-left:24px;position:relative}
 .tl-i{position:relative;display:flex;flex-direction:column;background:rgba(255,253,247,.92);border:2px solid var(--line);border-radius:6px 16px 6px 16px;padding:8px 16px}
 .tl-i::before{content:"";position:absolute;left:-37px;top:16px;width:18px;height:18px;background:var(--gold);transform:rotate(45deg);box-shadow:0 0 10px rgba(184,134,42,.7)}

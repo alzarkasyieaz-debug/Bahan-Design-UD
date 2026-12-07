@@ -24,45 +24,10 @@ function SalahBetul({ rows, size = 25 }) {
   );
 }
 
-function Divider({ n, name, pg, heads, isi }) {
-  return (
-    <div className="divider">
-      <svg className="div-ros" viewBox="-300 -300 600 600" aria-hidden="true">
-        <g fill="none" stroke="#b8862a" strokeWidth="2">
-          {[90, 150, 210, 270].map((r, i) => (
-            <g key={r} strokeOpacity={0.5 - i * 0.1}>
-              {[0, 22.5, 45, 67.5].map((a) => <rect key={a} x={-r * 0.707} y={-r * 0.707} width={r * 1.414} height={r * 1.414} transform={`rotate(${a})`} />)}
-            </g>
-          ))}
-        </g>
-      </svg>
-      <div className="div-n">{n}</div>
-      <div style={{ display: "flex", flexDirection: "column", gap: 20, maxWidth: 1050 }}>
-        <span className="chip" style={{ alignSelf: "flex-start" }}>Bab {n}{pg ? " · Modul hlm. " + pg : ""}</span>
-        <h1 style={{ fontSize: 76 }}>{name}</h1>
-        {heads.map((h) => <p key={h} className="div-head">{h}</p>)}
-        <p className="t30 mut">{isi}</p>
-      </div>
-    </div>
-  );
-}
-
 const D = (o) => o;
 export const EXTRA = [
-  /* Pembuka bab — tajuk paparan daripada lampiran hlm. 32 */
-  D({ before: "b1-pengenalan", id: "d1", ch: 1, title: "Pembuka Bab 1", body: () => <Divider n="1" name="Mengenali Ibadah Umrah" pg="3–5" heads={["Kenali rukun, sempurnakan ibadah"]} isi="Pengertian, hukum, waktu, rukun dan wajib umrah." />,
-    notes: { t: "Tajuk paparan modul 1. Tanya: 'Siapa pernah mendengar perkataan rukun dan wajib? Apa bezanya?' Jawapan akan ditemui dalam bab ini.", hlm: "3, 32" } }),
-  D({ before: "b2-ilmu", id: "d2", ch: 2, title: "Pembuka Bab 2", body: () => <Divider n="2" name="Persediaan Sebelum Berangkat" pg="6–10" heads={["Sebelum kaki melangkah, biarkan hati kembali kepada Allah"]} isi="Ilmu, rohani, fizikal, mental, pakaian dan adab." />,
-    notes: { t: "Petikan modul: 'Sebelum menyusun pakaian ke dalam beg, susunlah kembali kehidupan.'", hlm: "6, 9, 32" } }),
-  D({ before: "b3-ihram", id: "d3", ch: 3, title: "Pembuka Bab 3", body: () => <Divider n="3" name="Ihram dan Miqat" pg="11–15" heads={["Ihram bukan sekadar kain putih"]} isi="Niat, miqat, talbiah, larangan ihram dan tindakan jika terlanggar." />,
-    notes: { t: "Hubungkan dengan soalan pembukaan. Petikan modul: 'Ihram mengajar kita membatasi kehendak diri demi ketaatan kepada Allah.'", hlm: "11, 13, 32" } }),
-  D({ before: "b4-teras", id: "d4", ch: 4, title: "Pembuka Bab 4", body: () => <Divider n="4" name="Tawaf, Saie dan Tahallul" pg="16–23" heads={["Tujuh pusingan, satu tujuan: mencari keredaan Allah", "Bermula di Safa, berakhir di Marwah"]} isi="Syarat sah, tatacara, kesalahan dan pembetulan." />,
-    notes: { t: "Bab amali. Minta peserta yang membawa kain ihram bersedia untuk demonstrasi.", hlm: "16, 32" } }),
-  D({ before: "b5-pengenalan", id: "d5", ch: 5, title: "Pembuka Bab 5", body: () => <Divider n="5" name="Dam dan Perkara yang Menyebabkan Dam" pg="24–28" heads={["Dam bukan sekadar denda, ia tanggungjawab ibadah"]} isi="Jenis, sebab, kadar dan cara menunaikan." />,
-    notes: { t: "Tekankan: dam bukan alasan untuk melanggar; kes individu dirujuk kepada pembimbing.", hlm: "24, 32" } }),
-
   /* Bab 1 */
-  D({ after: "b1-pengenalan", id: "b1-fadilat", ch: 1, title: "Fadilat dan syarat sah", body: () => (<>
+  D({ parent: "b1-pengenalan", id: "b1-fadilat", ch: 1, title: "Fadilat dan syarat sah", body: () => (<>
     <Top chip="Bab 1 · Mengenali Ibadah Umrah" pg="3, 5" />
     <h1>Fadilat umrah dan syarat sahnya</h1>
     <Ar ar="الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا" m="Umrah ke umrah yang berikutnya menjadi penghapus dosa antara kedua-duanya." s="Riwayat al-Bukhari dan Muslim" />
@@ -76,7 +41,7 @@ export const EXTRA = [
   </>), notes: { t: "Bezakan syarat wajib (siapa yang diwajibkan) dengan syarat sah (apa yang menjadikan umrah sah).", soalan: "Adakah wuduk syarat untuk berniat ihram?", jawapan: "Tidak. Suci daripada hadas diperlukan ketika tawaf.", hlm: "3, 5" } }),
 
   /* Bab 2 */
-  D({ after: "b2-ilmu", id: "b2-kepentingan", ch: 2, title: "Kepentingan ilmu", body: () => (<>
+  D({ parent: "b2-ilmu", id: "b2-kepentingan", ch: 2, title: "Kepentingan ilmu", body: () => (<>
     <Top chip="Bab 2 · Persediaan Sebelum Berangkat" pg="6" />
     <h1>Mengapa perlu belajar sebelum berangkat?</h1>
     <div className="grid g2" style={{ flex: 1 }}>
@@ -85,7 +50,7 @@ export const EXTRA = [
       ))}
     </div>
   </>), notes: { t: "Tanya audiens: antara empat ini, yang mana paling anda perlukan? Gunakan jawapan untuk memberi fokus sesi.", soalan: "Apakah contoh 'situasi khas' bagi jemaah wanita?", jawapan: "Haid dan nifas: boleh berniat ihram, tawaf ditangguhkan sehingga suci.", hlm: "6" } }),
-  D({ after: "b2-adab", id: "b2-garismasa", ch: 2, title: "Garis masa dan kesilapan", body: () => (<>
+  D({ parent: "b2-adab", id: "b2-garismasa", ch: 2, title: "Garis masa dan kesilapan", body: () => (<>
     <Top chip="Bab 2 · Persediaan Sebelum Berangkat" pg="9–10" />
     <h2>Garis masa persediaan dan kesilapan yang perlu dielakkan</h2>
     <div className="grid" style={{ gridTemplateColumns: "minmax(0,0.9fr) minmax(0,1.1fr)", gap: 26, flex: 1, minHeight: 0 }}>
@@ -99,7 +64,7 @@ export const EXTRA = [
   </>), notes: { t: "Garis masa ialah cadangan. Urusan kesihatan, visa dan vaksinasi mungkin memerlukan masa lebih panjang; semak dengan agensi dan pihak berkuasa.", soalan: "Bilakah sebaiknya simulasi ibadah dibuat?", jawapan: "Sekitar 7 hari sebelum berangkat (dan lebih awal melalui kursus).", hlm: "9–10" } }),
 
   /* Bab 3 */
-  D({ after: "b3-niat", id: "b3-bersyarat", ch: 3, title: "Niat bersyarat dan kesalahan lazim", body: () => (<>
+  D({ parent: "b3-niat", id: "b3-bersyarat", ch: 3, title: "Niat bersyarat dan kesalahan lazim", body: () => (<>
     <Top chip="Bab 3 · Ihram dan Miqat" pg="12–13" />
     <h2>Kesalahan lazim ketika dalam ihram</h2>
     <div className="grid" style={{ gridTemplateColumns: "minmax(0,1.25fr) minmax(0,1fr)", gap: 26 }}>
@@ -110,7 +75,7 @@ export const EXTRA = [
       </div>
     </div>
   </>), notes: { t: "Bacakan setiap kesalahan, minta audiens menyebut pembetulan, kemudian klik. Wanita haid atau nifas boleh berniat ihram; tawaf ditangguhkan sehingga suci.", soalan: "Jika kain ihram kotor, perlukah berniat semula selepas menukarnya?", jawapan: "Tidak. Boleh menukar kain tanpa mengulangi niat.", hlm: "12–13" } }),
-  D({ after: "b3-larangan", id: "b3-boleh", ch: 3, title: "Boleh atau tidak?", body: () => {
+  D({ parent: "b3-larangan", id: "b3-boleh", ch: 3, title: "Boleh atau tidak?", body: () => {
     const ITEMS = [["Mandi dan menukar kain ihram", 1], ["Memakai jam dan cermin mata", 1], ["Memakai minyak wangi pada badan", 0], ["Menggunakan payung", 1], ["Memakai tali pinggang dan beg", 1], ["Memotong kuku yang panjang", 0], ["Makan ubat yang diperlukan", 1], ["Menggunakan telefon", 1], ["Lelaki memakai kopiah", 0], ["Sabun tanpa wangian untuk kebersihan", 1]];
     const [ans, setAns] = useState({});
     return (<>
@@ -136,7 +101,7 @@ export const EXTRA = [
   }, notes: { t: "Bacakan item, audiens jawab serentak 'boleh' atau 'tidak', kemudian klik. Perkara dibenarkan (hlm. 15): mandi, menukar kain, tidur, jam, cermin mata, tali pinggang, beg, payung, makan, minum, ubat, telefon.", soalan: "Bolehkah memakai tali pinggang berjahit?", jawapan: "Boleh.", hlm: "14–15" } }),
 
   /* Bab 4 */
-  D({ after: "sim-tawaf", id: "b4-tawaf-lepas", ch: 4, title: "Bacaan dan kesalahan tawaf", body: () => (<>
+  D({ parent: "sim-tawaf", id: "b4-tawaf-lepas", ch: 4, title: "Bacaan dan kesalahan tawaf", body: () => (<>
     <Top chip="Bab 4 · Tawaf" pg="17–18" />
     <h2>Bacaan, selepas tawaf dan kesalahan lazim</h2>
     <div className="grid" style={{ gridTemplateColumns: "minmax(0,1fr) minmax(0,1.1fr)", gap: 26 }}>
@@ -148,7 +113,7 @@ export const EXTRA = [
     </div>
     <div className="note" style={{ fontSize: 22 }}>Boleh berhenti untuk solat, berehat atau mengambil wuduk, kemudian sambung dari kedudukan yang sah. Tiada doa wajib untuk setiap pusingan.</div>
   </>), notes: { t: "Pimpin bacaan Rabbana atina bersama. Lafaz niat tawaf ialah panduan, bukan syarat sah.", soalan: "Jika wuduk terbatal pada pusingan keempat, apa tindakan?", jawapan: "Berhenti, ambil wuduk, sambung dari kedudukan yang sah.", hlm: "17–18" } }),
-  D({ after: "sim-saie", id: "b4-safa", ch: 4, title: "Zikir di Safa dan kesalahan saie", body: () => (<>
+  D({ parent: "sim-saie", id: "b4-safa", ch: 4, title: "Zikir di Safa dan kesalahan saie", body: () => (<>
     <Top chip="Bab 4 · Saie" pg="19–21" />
     <h2>Di Bukit Safa: ayat, zikir dan doa</h2>
     <div className="grid g2">
@@ -159,7 +124,7 @@ export const EXTRA = [
       m="Tiada Tuhan selain Allah Yang Esa, tiada sekutu bagi-Nya. Milik-Nya kerajaan dan pujian, dan Dia Maha Berkuasa atas segala sesuatu. Dia menunaikan janji-Nya, menolong hamba-Nya dan mengalahkan golongan bersekutu dengan kekuasaan-Nya sendiri." s="Riwayat Muslim, hadis Jabir RA · sunat diulang tiga kali dengan doa di antaranya" />
     <div className="note" style={{ fontSize: 22 }}>Boleh berehat, minum zamzam atau kembali ke hotel selepas tawaf sebelum saie jika perlu. Kerusi roda dibenarkan. Wanita yang didatangi haid selepas tawaf yang sah boleh bersaie dan bertahallul.</div>
   </>), notes: { t: "Hadap kiblat jika mampu, bertakbir, bertahlil dan berdoa. Kesalahan saie: saie sebelum tawaf sah, bermula di Marwah, berpatah balik terlalu awal, kiraan kurang tujuh, menganggap batal wuduk membatalkan saie, bergunting sebelum saie lengkap.", soalan: "Adakah ada solat sunat khusus selepas saie?", jawapan: "Tiada.", hlm: "19–21" } }),
-  D({ after: "sim-tahallul", id: "b4-tahallul-banding", ch: 4, title: "Tahallul umrah dan haji", body: () => (<>
+  D({ parent: "sim-tahallul", id: "b4-tahallul-banding", ch: 4, title: "Tahallul umrah dan haji", body: () => (<>
     <Top chip="Bab 4 · Tahallul" pg="22–23" />
     <h2>Tahallul: keluar daripada ihram</h2>
     <Ar ar="مُحَلِّقِينَ رُءُوسَكُمْ وَمُقَصِّرِينَ لَا تَخَافُونَ" size={40} m="Dengan mencukur kepala kamu dan memendekkan rambut kamu, sedang kamu tidak merasa takut." s="Surah al-Fath: 27" />
@@ -171,7 +136,7 @@ export const EXTRA = [
   </>), notes: { t: "Orang yang menggunting tidak disyaratkan telah bertahallul dahulu jika orang yang digunting sudah sampai waktu tahallul. Wuduk, lafaz khusus dan tempat tertentu tidak disyaratkan.", soalan: "Bolehkah dua jemaah yang sudah selesai saie saling menggunting?", jawapan: "Boleh, kedua-duanya sudah sampai waktu tahallul.", hlm: "22–23" } }),
 
   /* Bab 5 */
-  D({ after: "b5-kes", id: "b5-fidyah", ch: 5, title: "Kadar fidyah dan ihsar", body: () => (<>
+  D({ parent: "b5-kes", id: "b5-fidyah", ch: 5, title: "Kadar fidyah dan ihsar", body: () => (<>
     <Top chip="Bab 5 · Dam" pg="26–27" />
     <h2>Kadar fidyah rambut atau kuku</h2>
     <div className="grid g3">
@@ -184,7 +149,7 @@ export const EXTRA = [
       <div className="card"><div className="k">Dam ihsar</div><p className="t26">Jika terhalang dengan halangan yang diiktiraf: sembelihan di tempat halangan dan tahallul mengikut hukum. Jangan tamatkan ihram sendiri hanya kerana sakit atau jadual berubah.</p></div>
     </div>
   </>), notes: { t: "Masa, tempat dan bilangan pelanggaran berulang perlu diperiksa oleh pembimbing [R4, R8].", soalan: "Terpotong dua kuku kerana terlupa: kadar asas?", jawapan: "Dua cupak makanan.", hlm: "26–27" } }),
-  D({ after: "b5-tunai", id: "b5-rekod", ch: 5, title: "Rekod pengurusan dam", body: () => (<>
+  D({ parent: "b5-tunai", id: "b5-rekod", ch: 5, title: "Rekod pengurusan dam", body: () => (<>
     <Top chip="Bab 5 · SOP" pg="31" />
     <h2>Borang rekod pengurusan dam jemaah</h2>
     <div className="grid" style={{ gridTemplateColumns: "minmax(0,1.2fr) minmax(0,1fr)", gap: 26 }}>
