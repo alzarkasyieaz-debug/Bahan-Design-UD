@@ -10,6 +10,24 @@ function useScale() {
   return s;
 }
 
+function Rosette({ cls }) {
+  const rings = [60, 110, 165, 225, 290];
+  return (
+    <svg className={"ros " + cls} viewBox="-350 -350 700 700" aria-hidden="true">
+      <g fill="none" strokeWidth="1.6">
+        {rings.map((r, i) => (
+          <g key={r} stroke={i % 2 ? "#0d6b53" : "#b8862a"} strokeOpacity={i % 2 ? 0.16 : 0.28}>
+            {[0, 45].concat(i > 1 ? [22.5, 67.5] : []).map((a) => <rect key={a} x={-r * 0.707} y={-r * 0.707} width={r * 1.414} height={r * 1.414} transform={`rotate(${a})`} />)}
+            <circle r={r * 0.55} />
+          </g>
+        ))}
+        {Array.from({ length: 16 }, (_, i) => <line key={i} x1="0" y1="0" x2="0" y2="-330" stroke="#b8862a" strokeOpacity=".12" transform={`rotate(${i * 22.5})`} />)}
+        <circle r="330" stroke="#b8862a" strokeOpacity=".3" strokeDasharray="2 10" />
+      </g>
+    </svg>
+  );
+}
+
 function App() {
   const scale = useScale();
   const [idx, setIdx] = useState(0);
@@ -50,6 +68,7 @@ function App() {
     <RMContext.Provider value={rm}>
       <NavContext.Provider value={{ go, goId, goCh }}>
         <div className={"stage" + (rm ? " rm" : "")} style={{ transform: `translate(${left}px,${top}px) scale(${scale})` }}>
+          <Rosette cls="r1" /><Rosette cls="r2" />
           <section key={sl.id} className="slide fade" aria-label={sl.title}><Body /></section>
           <div className="prog" style={{ width: ((idx + 1) / N) * 100 + "%" }} />
           {menu && (

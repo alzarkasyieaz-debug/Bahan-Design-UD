@@ -43,15 +43,17 @@ function Opening() {
         </Reveal>
       </div>
       <svg viewBox="0 0 520 600" role="img" aria-label="Dua helai kain ihram terlipat di bilik hotel" style={{ width: "100%" }}>
-        <rect x="40" y="40" width="440" height="520" rx="30" fill="#fffdf7" stroke="#d9d2c0" strokeWidth="4" />
-        <rect x="320" y="90" width="120" height="250" rx="10" fill="#e7f0ec" stroke="#9fd1bd" strokeWidth="4" />
-        <circle cx="340" cy="220" r="8" fill="#b8862a" />
-        <text x="380" y="78" textAnchor="middle" fontSize="22" fill="#4a5953">bilik hotel</text>
+        <path d="M30,580 L30,250 Q30,90 260,20 Q490,90 490,250 L490,580Z" fill="#b8862a" fillOpacity=".1" stroke="#b8862a" strokeWidth="3" />
+        <path d="M46,566 L46,256 Q46,110 260,40 Q474,110 474,256 L474,566Z" fill="#fffdf7" stroke="#0d6b53" strokeWidth="3" />
+        <g fill="none" stroke="#b8862a" strokeOpacity=".5" strokeWidth="2" transform="translate(260,120)"><rect x="-22" y="-22" width="44" height="44" /><rect x="-22" y="-22" width="44" height="44" transform="rotate(45)" /><circle r="9" /></g>
+        <rect x="320" y="170" width="120" height="180" rx="10" fill="#e7f0ec" stroke="#9fd1bd" strokeWidth="4" />
+        <circle cx="340" cy="265" r="8" fill="#b8862a" />
+        <text x="380" y="160" textAnchor="middle" fontSize="22" fill="#4a5953">bilik hotel</text>
         <rect x="80" y="420" width="360" height="70" rx="12" fill="#fdfcf7" stroke="#b9c2bb" strokeWidth="4" />
         <rect x="100" y="360" width="320" height="64" rx="12" fill="#fdfcf7" stroke="#b9c2bb" strokeWidth="4" />
         <text x="260" y="400" textAnchor="middle" fontSize="24" fontWeight="900" fill="#0d6b53">rida'</text>
         <text x="260" y="463" textAnchor="middle" fontSize="24" fontWeight="900" fill="#0d6b53">izar</text>
-        <text x="150" y="190" fontSize="120" fontWeight="900" fill="#b8862a">?</text>
+        <text x="120" y="320" fontSize="120" fontWeight="900" fill="#b8862a">?</text>
         <text x="260" y="540" textAnchor="middle" fontSize="24" fill="#4a5953">kain sudah dipakai… niat?</text>
       </svg>
     </div>
