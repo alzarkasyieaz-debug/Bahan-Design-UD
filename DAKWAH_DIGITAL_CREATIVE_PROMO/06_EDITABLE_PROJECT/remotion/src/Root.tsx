@@ -3,6 +3,7 @@ import { Composition, continueRender, delayRender, staticFile } from 'remotion';
 import { loadFont } from '@remotion/fonts';
 import { DakwahPromo } from './Video';
 import { Thumbnail } from './Thumbnail';
+import { Cover, CoverWide } from './Cover';
 import TL from './data/timeline.json';
 
 // Fon tempatan (SIL Open Font License) — tiada muat turun semasa render
@@ -24,5 +25,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="DakwahPromo" component={DakwahPromo} defaultProps={{ withVO: true }} durationInFrames={FRAMES} fps={TL.fps} width={1080} height={1920} />
     <Composition id="DakwahPromoNoVO" component={DakwahPromo} defaultProps={{ withVO: false }} durationInFrames={FRAMES} fps={TL.fps} width={1080} height={1920} />
     <Composition id="Thumbnail" component={Thumbnail} durationInFrames={1} fps={TL.fps} width={1080} height={1920} />
+    <Composition id="Cover" component={Cover} durationInFrames={1} fps={TL.fps} width={1080} height={1920} />
+    <Composition id="CoverWide" component={CoverWide} durationInFrames={1} fps={TL.fps} width={1280} height={720} />
   </>
 );
