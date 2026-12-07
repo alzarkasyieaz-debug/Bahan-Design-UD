@@ -26,7 +26,7 @@ Masa = masa output video. Timecode sumber merujuk fail asal dalam Google Drive (
 | 01:39.6–01:45.0 | 7 Pakej | Kad percubaan emas | PAKEJ PERCUBAAN • **3 VIDEO HANYA RM150** • Bayaran sekali sahaja • + copywriting & poster setiap video | Zoom-rotate, light sweep | Whoosh, impact lembut |
 | 01:45.0–01:49.4 | 8 Penutup | KULIAH 36 @00:30 gerak perlahan 0.7×, gred hangat → gelap; ikon mikrofon dimatikan | — | Push-in, fade | Piano emosi, VO vo08 |
 | 01:49.0–01:53.4 | 8 Penutup | Ilustrasi jangkauan: telefon tengah + 8 telefon tersebar dengan garis cahaya (**gambaran potensi, bukan statistik**) | **ANDA BERDAKWAH. / KAMI URUSKAN KANDUNGAN DIGITAL ANDA.** | Spread, dash flow | Impact lembut |
-| 01:53.4–02:00.0 | 8 End card | Logo rasmi, tajuk, tagline, butang, slogan korporat (≥6 s boleh dibaca) | DAKWAH DIGITAL CREATIVE • BY UD CREATIVE EMPIRE • *Ilmu disampaikan, dakwah diperluaskan.* • **HUBUNGI KAMI SEKARANG** • *Empowering People Through Technology, Creativity & Practical Skills.* | Zoom, button pulse, light sweep | Shimmer, impact, VO vo08b, akord akhir |
+| 01:53.4–02:00.0 | 8 End card | Logo rasmi, tajuk, tagline, butang, slogan korporat (≥6 s boleh dibaca) | DAKWAH DIGITAL CREATIVE • BY UD CREATIVE EMPIRE • *Ilmu disampaikan, dakwah diperluaskan.* • **TEMPAH SEGERA ( SLOT TERHAD )** • ☎ **019-400 9726** (diberikan pemilik) | Zoom, button pulse, light sweep | Shimmer, impact, VO vo08b, akord akhir |
 
 ## Safe zone
 Teks penting diletakkan antara y≈190–1400 px dan x≈55–1025 px. Subtitle VO pada y≈1440–1560. Bahagian bawah ±360 px (kapsyen & butang TikTok/Reels/Shorts) dibiarkan bebas teks penting.

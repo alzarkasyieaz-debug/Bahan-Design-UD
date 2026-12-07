@@ -2,7 +2,7 @@ import React from 'react';
 import { AbsoluteFill, interpolate, random } from 'remotion';
 import { C, EmeraldBG, FONT, KineticIn, LightSweep, Text3D, tw, useT, easeInOut, easeOut, back, Vignette, GOLD_GRAD } from '../components/core';
 import { Clip, GoldLine, Logo, Phone } from '../components/Devices';
-import { IconMic } from '../components/Icons';
+import { IconMic, IconPhone } from '../components/Icons';
 
 /** 01:45–02:00  Penutup emosi + CTA. Visual jangkauan ialah ILUSTRASI potensi, bukan statistik. */
 
@@ -103,29 +103,28 @@ const EndCard: React.FC = () => {
         <KineticIn at={a + 0.9} from="up">
           <div style={{ fontFamily: FONT, fontWeight: 700, fontStyle: 'italic', fontSize: 34, color: C.cream, marginTop: 10 }}>Ilmu disampaikan, dakwah diperluaskan.</div>
         </KineticIn>
-        <KineticIn at={a + 1.1} from="zoom" style={{ marginTop: 26 }}>
+        <KineticIn at={a + 1.1} from="zoom" style={{ marginTop: 22 }}>
           <div
             style={{
               transform: `scale(${pulse})`,
-              padding: '30px 64px',
+              padding: '24px 70px 22px',
               borderRadius: 999,
               background: GOLD_GRAD,
               fontFamily: FONT,
-              fontWeight: 900,
-              fontSize: 48,
-              letterSpacing: 2,
               color: '#1d1404',
+              textAlign: 'center',
               boxShadow: '0 0 60px rgba(246,220,150,0.55), 0 20px 50px rgba(0,0,0,0.5)',
             }}
           >
-            HUBUNGI KAMI SEKARANG
+            <div style={{ fontWeight: 900, fontSize: 54, letterSpacing: 2, lineHeight: 1 }}>TEMPAH SEGERA</div>
+            <div style={{ fontWeight: 800, fontSize: 26, letterSpacing: 6, marginTop: 8, color: C.emerald800 }}>( SLOT TERHAD )</div>
           </div>
         </KineticIn>
-        <KineticIn at={a + 1.5} from="up">
-          <div style={{ fontFamily: FONT, fontWeight: 500, fontStyle: 'italic', fontSize: 27, color: C.cream, textAlign: 'center', lineHeight: 1.4, marginTop: 24, opacity: 0.92 }}>
-            Empowering People Through Technology,
-            <br />
-            Creativity & Practical Skills.
+        {/* No. telefon diberikan oleh pemilik (07/12/2026) */}
+        <KineticIn at={a + 1.4} from="up" style={{ marginTop: 8 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 18, padding: '14px 36px', borderRadius: 22, border: `2px solid ${C.gold}`, background: 'rgba(2,12,9,0.55)' }}>
+            <IconPhone size={54} color={C.goldLight} stroke={4} />
+            <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 64, letterSpacing: 2, color: C.white, lineHeight: 1 }}>019-400 9726</div>
           </div>
         </KineticIn>
       </div>
