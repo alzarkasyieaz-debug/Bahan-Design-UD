@@ -5,6 +5,7 @@ import { SimIhram } from "./sim-ihram.jsx";
 import { SimTawaf } from "./sim-tawaf.jsx";
 import { SimSaie } from "./sim-saie.jsx";
 import { SimTahallul } from "./sim-tahallul.jsx";
+import { EXTRA } from "./extra.jsx";
 
 export const CHAPTERS = [
   { id: 0, name: "Pembukaan" },
@@ -81,7 +82,7 @@ function Peta() {
 }
 
 const S = (o) => o;
-export const SLIDES = [
+const BASE = [
   S({ id: "buka", ch: 0, title: "Soalan pembukaan", body: () => <Opening />,
     notes: { t: "Mulakan tanpa salam panjang: paparkan soalan, beri 30–45 saat untuk audiens berbincang dengan jiran. Minta angkat tangan untuk 'Ya' dan 'Belum' sebelum klik.", soalan: "Bila sebenarnya seseorang mula berada dalam ihram?", jawapan: "Apabila berniat ihram. Memakai kain hanyalah persediaan.", hlm: "5, 11" } }),
   S({ id: "peta", ch: 0, title: "Peta kursus", body: () => <Peta />,
@@ -349,7 +350,7 @@ export const SLIDES = [
     const { goId } = useNav();
     return (<>
       <Top chip="Bab 6 · Penutup" />
-      <h1>Tujuh pusingan, satu tujuan: mencari keredaan Allah</h1>
+      <h1>Semoga Allah menerima umrah kita</h1>
       <Ar ar="اللَّهُمَّ تَقَبَّلْ مِنَّا عُمْرَتَنَا وَاغْفِرْ لَنَا ذُنُوبَنَا" m="Ya Allah, terimalah umrah kami dan ampunilah dosa-dosa kami." s="Contoh doa umum; bukan lafaz wajib" />
       <div className="grid g4">
         {SIMS.map((s) => <button key={s.id} className="simbtn" onClick={() => goId(s.id)}><b>{s.t}</b><span>{s.d}</span></button>)}
@@ -380,3 +381,13 @@ function JenisDam() {
     <div className="note" style={{ fontSize: 23 }}>Jangan memilih kaedah dam mengikut kemudahan semata-mata. Pastikan kategori dan hukum melalui pembimbing.</div>
   </>);
 }
+
+export const SLIDES = (() => {
+  const out = [];
+  for (const s of BASE) {
+    EXTRA.filter((e) => e.before === s.id).forEach((e) => out.push(e));
+    out.push(s);
+    EXTRA.filter((e) => e.after === s.id).forEach((e) => out.push(e));
+  }
+  return out;
+})();
