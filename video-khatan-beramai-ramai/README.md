@@ -3,7 +3,7 @@
 **Lokasi:** Masjid Bandar Universiti, Seri Iskandar
 **Watak utama:** YB Ustaz Ismi, Ahli Parlimen Parit
 **Durasi akhir:** 2:10.3 (0.8 s frame cover + 129.5 s edit), 30 fps
-**Tajuk cadangan:** *HADIR BUKAN SEKADAR MERASMIKAN, TETAPI MENYANTUNI DENGAN HATI.*
+**Tajuk:** *HADIR MENYANTUNI DENGAN HATI*
 
 > MP4 akhir **tidak** disimpan dalam repo ini (repo awam; video memaparkan kanak-kanak).
 > Fail MP4 diserahkan terus kepada pemilik. Footage asal kekal di Google Drive.
@@ -47,7 +47,7 @@ Jika ada rakaman ucapan YB, hantar dan Segmen 3 boleh diganti dengan petikan seb
 | 0:00–0:11 | Opening Hook | 5191 (YB ketawa bersama peserta berkaca mata), 5208, 5101, 5099 | Piano lembut masuk | Tajuk 3D: DEKAT DENGAN RAKYAT, / MESRA DENGAN / GENERASI MASA DEPAN + Program & lokasi |
 | 0:11–0:33 | 01 Menyantuni Masyarakat | Video ketibaan 5041 (slow-mo), bersalaman 5042/5044/5043, bersama keluarga 5054/5057/5058 | Strings masuk | Label bab, lower third YB USTAZ ISMI · Ahli Parlimen Parit |
 | 0:32–1:10 | 02 Momen Mesra & Spontan | Video 5087 (menyantuni peserta berbaring), siri 5088–5091 (peserta melutut menerima beg), **video 5145 dengan dialog asal**, 5188/5189 | Muzik di-duck: −5 dB (5087), −15 dB (5145) | Sari kata BM 0:53–1:05 |
-| 1:09–1:39 | 03 Nilai Sebuah Kehadiran | 5179 & 5178 (YB mengusap kepala peserta), bapa & anak 5203/5205/5206, 5224–5226 | Puncak emosi muzik + melodi | Kinetic editorial 3D: HADIR / BUKAN SEKADAR MERASMIKAN, → TETAPI / MENYANTUNI / DENGAN HATI. |
+| 1:09–1:39 | 03 Nilai Sebuah Kehadiran | 5179 & 5178 (YB mengusap kepala peserta), bapa & anak 5203/5205/5206, 5224–5226 | Puncak emosi muzik + melodi | Kinetic editorial 3D: HADIR / MENYANTUNI / DENGAN HATI (masuk berperingkat) |
 | 1:39–2:09 | 04 Penghargaan & Penutup | Penyerahan beg 5093/5096/5098, bersalaman 5214/5215, 5204, **5192 (YB tersenyum bersama peserta)**, 5207 | Resolve, fade out | Mesej penutup editorial + kad identiti YB USTAZ ISMI · Ahli Parlimen Parit |
 
 EDL lengkap (frame-accurate) ada dalam `scripts/timeline.py`.
@@ -55,7 +55,7 @@ EDL lengkap (frame-accurate) ada dalam `scripts/timeline.py`.
 ## 3. Cover / thumbnail
 
 Foto terpilih: **IMG_5191** — YB ketawa mesra sambil menyerahkan beg kepada peserta berkaca mata (ekspresi paling spontan & hangat).
-Teks cover: **HADIR** / BUKAN SEKADAR MERASMIKAN, / TETAPI MENYANTUNI / DENGAN HATI + badge YB USTAZ ISMI · Ahli Parlimen Parit + program & lokasi.
+Teks cover: **HADIR** / MENYANTUNI / DENGAN HATI + badge YB USTAZ ISMI · Ahli Parlimen Parit + program & lokasi.
 Cover juga dimasukkan ke dalam video: dipaparkan 0.8 s pada permulaan (dissolve 0.4 s ke edit) supaya platform boleh memilihnya sebagai thumbnail, dan dibenam sebagai cover art MP4. Audio dianjak 0.8 s mengikutnya — sari kata SRT perlu dianjak +0.8 s jika dimuat naik berasingan (fail SRT dalam repo sudah dianjak).
 
 ## 4. Gaya teknikal

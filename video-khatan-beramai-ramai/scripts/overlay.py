@@ -257,14 +257,10 @@ ELS += [Chapter(11.8, 15.4, '01', 'MENYANTUNI MASYARAKAT'), Chapter(33.0, 36.6, 
 # --- Lower third on arrival
 ELS.append(LowerThird(14.2, 18.8, 'YB USTAZ ISMI', 'Ahli Parlimen Parit'))
 # --- Segment 3 kinetic editorial (NOT a quote)
-ELS.append(Block(74.2, 81.2, Y(.74, .5), [
+ELS.append(Block(75.0, 88.6, Y(.74, .5), [
     ('HADIR', CINZEL[900], 190, 'gold3d', 0),
-    ('BUKAN SEKADAR', CINZEL[700], 70, 'white3d', .7),
-    ('MERASMIKAN,', CINZEL[700], 70, 'white3d', 1.0)]))
-ELS.append(Block(81.6, 88.6, Y(.74, .5), [
-    ('TETAPI', CINZEL[700], 70, 'white3d', 0),
-    ('MENYANTUNI', CINZEL[900], 128, 'gold3d', .45),
-    ('DENGAN HATI.', CINZEL[900], 104, 'gold3d', 1.1)]))
+    ('MENYANTUNI', CINZEL[900], 128, 'white3d', 1.2),
+    ('DENGAN HATI', CINZEL[900], 112, 'gold3d', 2.4)], sweep_at=2.6))
 # --- Closing editorial message (on IMG_5192)
 ELS.append(Block(114.4, 122.9, Y(.76, .5), [
     ('KEPIMPINAN BUKAN SEKADAR', CINZEL[900], 64, 'white3d', 0),

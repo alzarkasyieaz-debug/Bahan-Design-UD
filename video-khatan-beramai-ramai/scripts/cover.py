@@ -43,9 +43,8 @@ def title_block(fr, cx, cy, colw, scale=1.0):
     O.COLW = colw; O.S = scale
     b = O.Block(0, 99, cy, [
         ('HADIR', O.CINZEL[900], 200, 'gold3d', 0),
-        ('BUKAN SEKADAR MERASMIKAN,', O.CINZEL[900], 64, 'white3d', 0),
-        ('TETAPI MENYANTUNI', O.CINZEL[900], 92, 'gold3d', 0),
-        ('DENGAN HATI', O.CINZEL[900], 92, 'gold3d', 0)], cx=cx, scrim=False, sweep_at=None, colw=colw, track_in=0)
+        ('MENYANTUNI', O.CINZEL[900], 132, 'white3d', 0),
+        ('DENGAN HATI', O.CINZEL[900], 116, 'gold3d', 0)], cx=cx, scrim=False, sweep_at=None, colw=colw, track_in=0)
     b.draw(fr, 5.0)
 
 def foot(fr, cx, y, size=30, split=False):
