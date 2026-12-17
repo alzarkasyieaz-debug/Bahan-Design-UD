@@ -1,0 +1,164 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSec": 175,
+  "voice": "ms-MY-OsmanNeural",
+  "voiceNote": "Suara narator sintetik Microsoft Neural (ms-MY, lelaki). Bukan suara YB. Boleh diganti dengan rakaman narator profesional — letak fail di public/audio/vo/scene-XX.mp3 dan jalankan semula `npm run vo -- --timing-only`.",
+  "scenes": [
+    {
+      "id": 1,
+      "key": "opening",
+      "start": 0,
+      "end": 10,
+      "voDelay": 1.8,
+      "rate": "+2%",
+      "title": "Pembukaan Sinematik",
+      "vo": "Menelusuri rekod perkhidmatan Ahli Parlimen Parit, daripada isu masyarakat setempat hingga perbahasan di Dewan Rakyat.",
+      "source": "Sempadan peta: DOSM / data.gov.my"
+    },
+    {
+      "id": 2,
+      "key": "dewan",
+      "start": 10,
+      "end": 25,
+      "voDelay": 1.0,
+      "rate": "-2%",
+      "title": "Rekod Dewan Rakyat",
+      "vo": "Sejak dipilih pada November 2022, Muhammad Ismi Mat Taib telah mengemukakan soalan, menyertai perbahasan rang undang-undang serta membangkitkan pelbagai isu pembangunan dan kebajikan.",
+      "source": "Indeks Election.my berdasarkan Hansard, sehingga 30 November 2026"
+    },
+    {
+      "id": 3,
+      "key": "pertanian",
+      "start": 25,
+      "end": 43,
+      "voDelay": 0.8,
+      "rate": "+0%",
+      "title": "Pertanian, Pesawah & Keterjaminan Makanan",
+      "vo": "Dalam perbahasan Belanjawan 2027, beliau mengetengahkan contoh pesawah di Bota Kiri yang mengalami potongan pemutuan sebanyak 72 peratus, selain meminta pengezonan jelapang padi dan penambahbaikan pengairan disegerakan.",
+      "source": "Hansard Dewan Rakyat, 13 Oktober 2026"
+    },
+    {
+      "id": 4,
+      "key": "banjir",
+      "start": 43,
+      "end": 56,
+      "voDelay": 0.4,
+      "rate": "+12%",
+      "title": "Banjir & Infrastruktur",
+      "vo": "Masalah banjir berulang turut dibangkitkan, termasuk kejadian yang menyebabkan 195 penduduk dipindahkan. Antara perkara yang diminta ialah penyelesaian saliran dan mitigasi banjir jangka panjang.",
+      "source": "Hansard Dewan Rakyat, 5 November 2026"
+    },
+    {
+      "id": 5,
+      "key": "orangasli",
+      "start": 56,
+      "end": 68,
+      "voDelay": 0.6,
+      "rate": "+3%",
+      "title": "Pembangunan Masyarakat Orang Asli",
+      "vo": "Keperluan kemudahan asas di empat perkampungan Orang Asli turut dibawa ke Dewan Rakyat, termasuk jalan, bekalan air, lampu jalan dan perincian peruntukan pembangunan.",
+      "source": "Hansard Dewan Rakyat, 5 November 2026"
+    },
+    {
+      "id": 6,
+      "key": "kesihatan",
+      "start": 68,
+      "end": 80,
+      "voDelay": 0.6,
+      "rate": "+3%",
+      "title": "Kesihatan & Kemudahan Perubatan",
+      "vo": "Dalam sektor kesihatan, persoalan mengenai pengoperasian Hospital Changkat Melintang, kekurangan petugas dan keperluan kemudahan kesihatan yang lebih sesuai turut dikemukakan.",
+      "source": "Rekod perbahasan Dewan Rakyat & laporan media 2025 (infografik Siri 4/8)"
+    },
+    {
+      "id": 7,
+      "key": "nelayan",
+      "start": 80,
+      "end": 92,
+      "voDelay": 0.4,
+      "rate": "+8%",
+      "title": "Kebajikan Nelayan Darat",
+      "vo": "Bagi nelayan darat, beliau mencadangkan kenaikan elaun sara hidup daripada 250 kepada 350 ringgit sebulan, penambahan kuota penerima serta subsidi bahan api.",
+      "source": "Hansard Dewan Rakyat, 14 Oktober 2025"
+    },
+    {
+      "id": 8,
+      "key": "perumahan",
+      "start": 92,
+      "end": 102,
+      "voDelay": 0.4,
+      "rate": "+12%",
+      "title": "Perumahan Mampu Milik",
+      "vo": "Dalam isu perumahan, beliau mencadangkan kuota 40 peratus rumah berharga bawah 200 ribu ringgit serta peluasan akses pembiayaan di luar bandar.",
+      "source": "Hansard Dewan Rakyat, 13 Oktober 2026"
+    },
+    {
+      "id": 9,
+      "key": "masjid",
+      "start": 102,
+      "end": 112,
+      "voDelay": 0.3,
+      "rate": "+12%",
+      "title": "Pembinaan Masjid Al-Ghufraniah",
+      "vo": "Pembinaan Masjid Al-Ghufraniah, Titi Gantung, turut dibangkitkan berulang kali, melibatkan keperluan pembiayaan tambahan berdasarkan anggaran yang dikemukakan.",
+      "source": "Hansard Dewan Rakyat, 13 Oktober 2026"
+    },
+    {
+      "id": 10,
+      "key": "belia",
+      "start": 112,
+      "end": 128,
+      "voDelay": 0.6,
+      "rate": "+0%",
+      "title": "Belia, TVET & Ekonomi Digital",
+      "vo": "Pembangunan belia turut menjadi persoalan di Dewan Rakyat, melibatkan TVET, peluang pekerjaan, keusahawanan digital dan pertanian moden. Kementerian kemudian memberikan data pelaksanaan program berkaitan.",
+      "source": "Jawapan Kementerian Belia dan Sukan, Hansard Dewan Rakyat, 26 November 2026"
+    },
+    {
+      "id": 11,
+      "key": "nasional",
+      "start": 128,
+      "end": 138,
+      "voDelay": 0.5,
+      "rate": "+2%",
+      "title": "Isu Nasional & Dasar Negara",
+      "vo": "Penglibatan beliau turut merangkumi persoalan dasar nasional, pendidikan, ekonomi, keselamatan, tadbir urus dan kemudahan digital.",
+      "source": "Hansard Dewan Rakyat (pelbagai tarikh) — keratan media sebenar perlu dibekalkan"
+    },
+    {
+      "id": 12,
+      "key": "program",
+      "start": 138,
+      "end": 158,
+      "voDelay": 1.0,
+      "rate": "-2%",
+      "title": "Program Kemasyarakatan & Kebajikan",
+      "vo": "Di peringkat kawasan, rekod program merangkumi bantuan banjir, kebajikan, pendidikan, aktiviti keagamaan serta program kemasyarakatan yang dilaksanakan bersama pelbagai organisasi dan agensi.",
+      "source": "Dokumentasi program (foto & rekod asal perlu dibekalkan)"
+    },
+    {
+      "id": 13,
+      "key": "dashboard",
+      "start": 158,
+      "end": 168,
+      "voDelay": 0.2,
+      "rate": "+12%",
+      "title": "Dashboard Rekod Khidmat",
+      "vo": "Setiap isu boleh didokumentasikan mengikut peringkat, daripada pertanyaan dan perbahasan sehingga jawapan kementerian serta status pelaksanaan yang dapat disahkan.",
+      "source": "Rangka dokumentasi status — tiada isu ditanda selesai tanpa dokumen pengesahan"
+    },
+    {
+      "id": 14,
+      "key": "closing",
+      "start": 168,
+      "end": 175,
+      "voDelay": -0.75,
+      "rate": "+20%",
+      "title": "Penutup",
+      "vo": "Parlimen Parit, dokumentasi penglibatan, isu masyarakat dan tindakan susulan sepanjang 2022 hingga 2026.",
+      "source": "Hansard Dewan Rakyat, laporan kementerian dan dokumentasi program masyarakat"
+    }
+  ]
+}
