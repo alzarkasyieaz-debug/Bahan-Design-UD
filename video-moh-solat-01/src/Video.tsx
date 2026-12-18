@@ -22,7 +22,7 @@ import {
   pop,
   rise,
 } from './components';
-import { AYAT, MAKSUD, NASIHAT } from './content';
+import { POSTERS, PosterContext, pad2, usePoster } from './content';
 
 type SceneProps = { dur: number };
 
@@ -136,8 +136,9 @@ const SceneLogo: React.FC<SceneProps> = ({ dur }) => {
 /* ---------- Babak 2: Siri & tajuk ---------- */
 const SceneTitle: React.FC<SceneProps> = ({ dur }) => {
   const f = useCurrentFrame();
-  const words1 = 'Perintah mendirikan solat'.split(' ');
-  const words2 = 'dan rukuk bersama'.split(' ');
+  const P = usePoster();
+  const words1 = P.title[0].split(' ');
+  const words2 = P.title[1].split(' ');
   const badge = pop(f, 22, 9);
   return (
     <AbsoluteFill style={{ opacity: fadeIO(f, dur, 10, 12) }}>
@@ -146,7 +147,7 @@ const SceneTitle: React.FC<SceneProps> = ({ dur }) => {
           10 Ayat al-Quran Tentang Solat
         </GreenPill>
         <GoldPill size={40} style={{ transform: `scale(${badge})` }}>
-          Poster 1/10
+          Poster {P.no}/10
         </GoldPill>
       </div>
       <div style={{ position: 'absolute', top: 700, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
@@ -163,7 +164,7 @@ const SceneTitle: React.FC<SceneProps> = ({ dur }) => {
         </Banner>
       </div>
       <div style={{ position: 'absolute', top: 1110, left: 0, right: 0, textAlign: 'center', ...rise(f, 90, 30) }}>
-        <div style={{ fontFamily: FONT.sans, fontWeight: 500, fontSize: 36, color: C.ink, letterSpacing: 6 }}>SURAH AL-BAQARAH · AYAT 43</div>
+        <div style={{ fontFamily: FONT.sans, fontWeight: 500, fontSize: 36, color: C.ink, letterSpacing: 6 }}>{P.ref.toUpperCase().replace(', ', ' · ')}</div>
       </div>
     </AbsoluteFill>
   );
@@ -176,13 +177,15 @@ const SceneAyat: React.FC<SceneProps> = ({ dur }) => {
   const START = 22;
   const STEP = 26;
   let idx = 0;
+  const P = usePoster();
+  const AYAT = P.ayat;
   const allIn = START + AYAT.flat().length * STEP;
   const glow = interpolate(f, [allIn, allIn + 30], [0, 1], clamp) * (0.6 + 0.4 * Math.sin(f / 10));
   return (
     <AbsoluteFill style={{ opacity: fadeIO(f, dur, 1, 14) }}>
       <div style={{ position: 'absolute', top: 400, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
         <GreenPill size={38} italic={false} style={rise(f, 4, 30)}>
-          Perintah mendirikan solat dan rukuk bersama
+          {P.title.join(' ')}
         </GreenPill>
       </div>
       <div
@@ -200,7 +203,7 @@ const SceneAyat: React.FC<SceneProps> = ({ dur }) => {
           </div>
           <div style={{ position: 'absolute', top: 140, left: 30, right: 30, direction: 'rtl', textAlign: 'center' }}>
             {AYAT.map((line, li) => (
-              <div key={li} style={{ fontFamily: FONT.arab, fontSize: 92, lineHeight: 2.15, color: C.ink, whiteSpace: 'nowrap' }}>
+              <div key={li} style={{ fontFamily: FONT.arab, fontSize: P.ayatSize, lineHeight: 2.15, color: C.ink, whiteSpace: 'nowrap' }}>
                 {line.map((w, wi) => {
                   const d = START + idx++ * STEP;
                   const p = interpolate(f - d, [0, 20], [0, 1], { ...clamp, easing: easeOut });
@@ -216,7 +219,15 @@ const SceneAyat: React.FC<SceneProps> = ({ dur }) => {
                         textShadow: `0 0 ${24 * glow}px rgba(231,191,77,${0.9 * glow})`,
                       }}
                     >
-                      {w}
+                      {w.endsWith('\u06DA') ? (
+                        <>
+                          {w.slice(0, -1)}
+                          {/* tanda waqaf: diletakkan rapat di atas hujung perkataan */}
+                          <span style={{ display: 'inline-block', transform: 'translateY(0.5em)', marginRight: '-0.1em' }}>{'\u00A0\u06DA'}</span>
+                        </>
+                      ) : (
+                        w
+                      )}
                     </span>
                   );
                 })}
@@ -228,7 +239,7 @@ const SceneAyat: React.FC<SceneProps> = ({ dur }) => {
           </div>
           <div style={{ position: 'absolute', top: 700, left: 0, right: 0, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 20, ...rise(f, allIn + 20, 40) }}>
             <Rosette size={56} spin={-f} />
-            <GreenPill size={42}>Surah al-Baqarah, ayat 43</GreenPill>
+            <GreenPill size={42}>{P.ref}</GreenPill>
             <Rosette size={56} spin={f} />
           </div>
         </ArchCard>
@@ -240,6 +251,7 @@ const SceneAyat: React.FC<SceneProps> = ({ dur }) => {
 /* ---------- Babak 4: Maksud ---------- */
 const SceneMaksud: React.FC<SceneProps> = ({ dur }) => {
   const f = useCurrentFrame();
+  const P = usePoster();
   const label = pop(f, 6, 10);
   return (
     <AbsoluteFill style={{ opacity: fadeIO(f, dur, 12, 14) }}>
@@ -262,11 +274,11 @@ const SceneMaksud: React.FC<SceneProps> = ({ dur }) => {
         </div>
       </div>
       <div style={{ position: 'absolute', top: 700, left: 70, right: 70, textAlign: 'center' }}>
-        {MAKSUD.map((line, i) => {
+        {P.maksud.map((line, i) => {
           const d = 22 + i * 26;
           const hl = interpolate(f - d, [14, 34], [0, 100], { ...clamp, easing: easeOut });
           return (
-            <div key={i} style={{ fontFamily: FONT.serif, fontStyle: 'italic', fontWeight: 700, fontSize: 70, lineHeight: 1.5, color: C.ink, ...rise(f, d, 60, 16) }}>
+            <div key={i} style={{ fontFamily: FONT.serif, fontStyle: 'italic', fontWeight: 700, fontSize: P.maksudSize, lineHeight: 1.5, color: C.ink, ...rise(f, d, 60, 16) }}>
               {line.pre}
               {line.key ? (
                 <span
@@ -287,7 +299,7 @@ const SceneMaksud: React.FC<SceneProps> = ({ dur }) => {
         })}
       </div>
       <div style={{ position: 'absolute', top: 1300, left: 0, right: 0, display: 'flex', justifyContent: 'center', ...rise(f, 140, 30) }}>
-        <GreenPill size={38}>Surah al-Baqarah, ayat 43</GreenPill>
+        <GreenPill size={38}>{P.ref}</GreenPill>
       </div>
     </AbsoluteFill>
   );
@@ -303,6 +315,28 @@ const Icon: React.FC<{ kind: string; f: number }> = ({ kind, f }) => {
         <line x1={0} y1={0} x2={0} y2={-30} {...stroke} transform={`rotate(${f * 6})`} />
         <line x1={0} y1={0} x2={22} y2={0} {...stroke} transform={`rotate(${f * 0.5})`} />
         <circle r={5} fill={C.goldLight} />
+      </svg>
+    );
+  if (kind === 'bulan')
+    return (
+      <svg viewBox="-60 -60 120 120" width={150} height={150}>
+        <path d="M14 -44 A46 46 0 1 0 14 44 A36 36 0 1 1 14 -44 Z" {...stroke} />
+        <path d="M30 -16 l5 11 12 1 -9 8 3 12 -11 -6 -11 6 3 -12 -9 -8 12 -1 Z" fill={C.goldLight} opacity={0.6 + 0.4 * Math.sin(f / 6)} />
+      </svg>
+    );
+  if (kind === 'hati')
+    return (
+      <svg viewBox="-60 -60 120 120" width={150} height={150}>
+        <path d="M0 40 C-60 0 -40 -50 0 -22 C40 -50 60 0 0 40 Z" {...stroke} transform={`scale(${1 + Math.max(0, Math.sin(f / 5)) * 0.08})`} />
+        <path d="M-34 0 L-14 0 L-6 -14 L4 14 L12 0 L34 0" {...stroke} strokeWidth={5} />
+      </svg>
+    );
+  if (kind === 'doa')
+    return (
+      <svg viewBox="-60 -60 120 120" width={150} height={150}>
+        <path d="M-8 44 L-8 4 Q-10 -30 -30 -40 Q-42 -20 -34 10 L-30 44" {...stroke} />
+        <path d="M8 44 L8 4 Q10 -30 30 -40 Q42 -20 34 10 L30 44" {...stroke} />
+        <circle cy={-48} r={6} fill={C.goldLight} opacity={0.5 + 0.5 * Math.sin(f / 6)} />
       </svg>
     );
   if (kind === 'jemaah')
@@ -335,6 +369,7 @@ const Icon: React.FC<{ kind: string; f: number }> = ({ kind, f }) => {
 /* ---------- Babak 5: Nasihat solat ---------- */
 const SceneNasihat: React.FC<SceneProps> = ({ dur }) => {
   const f = useCurrentFrame();
+  const NASIHAT = usePoster().nasihat;
   const per = Math.floor(dur / NASIHAT.length);
   const cur = Math.min(NASIHAT.length - 1, Math.floor(f / per));
   return (
@@ -389,7 +424,7 @@ const SceneNasihat: React.FC<SceneProps> = ({ dur }) => {
                 >
                   {String(i + 1).padStart(2, '0')}
                 </div>
-                <div style={{ fontFamily: FONT.serif, fontWeight: 800, fontSize: 66, color: C.goldLight, lineHeight: 1.1, ...rise(lf, 10, 30, 14) }}>{n.title}</div>
+                <div style={{ fontFamily: FONT.serif, fontWeight: 800, fontSize: n.title.length > 18 ? 54 : 66, color: C.goldLight, lineHeight: 1.1, ...rise(lf, 10, 30, 14) }}>{n.title}</div>
               </div>
               <div style={{ display: 'flex', justifyContent: 'center', margin: '34px 0 18px', ...rise(lf, 16, 30, 14) }}>
                 <Icon kind={n.icon} f={lf} />
@@ -491,7 +526,7 @@ const SceneEnd: React.FC<SceneProps> = ({ dur }) => {
         <GoldPill size={38}>Moh Solat, Parit! Jaga Waktu, Hidupkan Jemaah.</GoldPill>
       </div>
       <div style={{ position: 'absolute', top: 1270, left: 0, right: 0, textAlign: 'center', ...rise(f, 34, 20) }}>
-        <div style={{ fontFamily: FONT.sans, fontWeight: 700, fontSize: 34, letterSpacing: 8, color: C.ink }}>KAWASAN PARIT · POSTER 1/10</div>
+        <div style={{ fontFamily: FONT.sans, fontWeight: 700, fontSize: 34, letterSpacing: 8, color: C.ink }}>KAWASAN PARIT · POSTER {usePoster().no}/10</div>
       </div>
       <Watak height={520} f={f + 200} style={{ left: 790, top: 1920 - 520 + interpolate(f, [20, 40], [520, 0], { ...clamp, easing: easeOut }) }} />
     </AbsoluteFill>
@@ -510,7 +545,17 @@ const SCENE_LIST: [keyof typeof SCENES, React.FC<SceneProps>][] = [
   ['end', SceneEnd],
 ];
 
-export const MohSolat01: React.FC = () => {
+export const MohSolatVideo: React.FC<{ posterNo: number }> = ({ posterNo }) => {
+  const P = POSTERS.find((x) => x.no === posterNo) ?? POSTERS[0];
+  return (
+    <PosterContext.Provider value={P}>
+      <MohSolatInner />
+    </PosterContext.Provider>
+  );
+};
+
+const MohSolatInner: React.FC = () => {
+  const P = usePoster();
   const f = useCurrentFrame();
   const [hStart] = SCENES.title;
   const [hEnd] = SCENES.end;
@@ -535,7 +580,7 @@ export const MohSolat01: React.FC = () => {
         — Hayati ayat, jaga solat, hidupkan jemaah. —
       </div>
       <Audio src={staticFile('audio/latar.wav')} volume={(fr) => interpolate(fr, [0, 20, s(63), s(65)], [0, 0.4, 0.4, 0], clamp)} />
-      <Audio src={staticFile('audio/sfx.wav')} volume={0.6} />
+      <Audio src={staticFile(`audio/sfx-${pad2(P.no)}.wav`)} volume={0.6} />
     </AbsoluteFill>
   );
 };

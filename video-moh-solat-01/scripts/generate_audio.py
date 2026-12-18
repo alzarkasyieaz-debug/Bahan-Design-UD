@@ -3,7 +3,7 @@
 Penjana audio asli (100% disintesis secara prosedur — tiada sampel berhak cipta).
 
   public/audio/latar.wav – pad ambien lembut (tanpa melodi/perkusi), 65 s
-  public/audio/sfx.wav   – whoosh & kilauan (chime) pada setiap peralihan babak
+  public/audio/sfx-NN.wav – whoosh & kilauan (chime) pada setiap peralihan babak, satu fail bagi setiap poster
 
 Keperluan: pip install numpy scipy      Jalankan: python3 scripts/generate_audio.py
 """
@@ -106,11 +106,6 @@ for at in (6.6, 11.8, 24.3, 32.2, 50.3, 56.1):
 for at in (36.3, 40.8, 45.3):  # pertukaran kad nasihat
     add(sfx, whoosh(0.6), OFF + at, 0.35, 0.4)
     add(sfx, chime(88), OFF + at + 0.3, 0.3, -0.3)
-# kilauan kecil setiap perkataan ayat (babak 3: 11 s + 22/30 + n*26/30)
-for i in range(7):
-    add(sfx, chime(93 + (i % 3) * 2, 1.2), OFF + 11 + (22 + i * 26) / 30, 0.15, -0.5 + i / 6)
-
-
 def save(name, x):
     x = x / max(1e-9, np.max(np.abs(x))) * 0.89  # ~ -1 dBFS puncak
     wavfile.write(os.path.join(OUT, name), SR, (x.T * 32767).astype(np.int16))
@@ -118,4 +113,12 @@ def save(name, x):
 
 
 save("latar.wav", pad * 0.6)
-save("sfx.wav", sfx)
+
+# Satu fail SFX bagi setiap poster: kilauan kecil ikut bilangan perkataan ayat
+# (babak ayat bermula OFF + 11 s; perkataan ke-n muncul pada (22 + n*26)/30 s)
+WORDS = {1: 7, 2: 8}
+for no, count in WORDS.items():
+    buf = sfx.copy()
+    for i in range(count):
+        add(buf, chime(93 + (i % 3) * 2, 1.2), OFF + 11 + (22 + i * 26) / 30, 0.15, -0.5 + i / max(1, count - 1))
+    save(f"sfx-{no:02d}.wav", buf)

@@ -2,11 +2,12 @@
   "name": "video-moh-solat-01",
   "version": "1.0.0",
   "private": true,
-  "description": "Video motion graphics 60s Kempen Moh Solat - Poster 1/10 (al-Baqarah 2:43) + nasihat solat",
+  "description": "Video motion graphics 65 s Kempen Moh Solat - siri 10 Ayat al-Quran Tentang Solat (satu komposisi bagi setiap poster)",
   "scripts": {
     "audio": "python3 scripts/generate_audio.py",
     "studio": "remotion studio",
-    "render": "remotion render MohSolat01 out/moh-solat-01-albaqarah-43.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac",
+    "render:01": "remotion render MohSolat01 out/moh-solat-01-albaqarah-43.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac",
+    "render:02": "remotion render MohSolat02 out/moh-solat-02-albaqarah-45.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac",
     "still": "remotion still MohSolat01 out/preview.png --frame=60"
   },
   "dependencies": {

@@ -1,8 +1,9 @@
 import React from 'react';
 import { Composition, continueRender, delayRender, staticFile } from 'remotion';
 import { loadFont } from '@remotion/fonts';
-import { MohSolat01 } from './Video';
+import { MohSolatVideo } from './Video';
 import { FPS, TOTAL } from './timeline';
+import { POSTERS, pad2 } from './content';
 
 // Fon tempatan (SIL Open Font License) — tiada muat turun semasa render
 const fontHandle = delayRender('Memuatkan fon');
@@ -14,6 +15,20 @@ Promise.all([
   loadFont({ family: 'Inter', url: staticFile('fonts/inter-latin-700-normal.woff2'), weight: '700' }),
 ]).then(() => continueRender(fontHandle));
 
+// Satu komposisi bagi setiap poster: MohSolat01, MohSolat02, ...
 export const RemotionRoot: React.FC = () => (
-  <Composition id="MohSolat01" component={MohSolat01} durationInFrames={TOTAL} fps={FPS} width={1080} height={1920} />
+  <>
+    {POSTERS.map((p) => (
+      <Composition
+        key={p.no}
+        id={`MohSolat${pad2(p.no)}`}
+        component={MohSolatVideo}
+        defaultProps={{ posterNo: p.no }}
+        durationInFrames={TOTAL}
+        fps={FPS}
+        width={1080}
+        height={1920}
+      />
+    ))}
+  </>
 );

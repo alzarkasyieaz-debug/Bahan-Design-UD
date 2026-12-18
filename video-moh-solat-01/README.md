@@ -1,4 +1,20 @@
-# Kempen Moh Solat — Poster 1/10: Perintah mendirikan solat dan rukuk bersama
+# Kempen Moh Solat — siri "10 Ayat al-Quran Tentang Solat"
+
+| Poster | Tajuk | Ayat | Komposisi | Hasil render |
+|---|---|---|---|---|
+| 1/10 | Perintah mendirikan solat dan rukuk bersama | al-Baqarah 43 | `MohSolat01` | `out/moh-solat-01-albaqarah-43.mp4` |
+| 2/10 | Memohon pertolongan dengan sabar dan solat | al-Baqarah 45 | `MohSolat02` | `out/moh-solat-02-albaqarah-45.mp4` |
+
+**Menambah poster baharu:** tambah satu objek `Poster` dalam `src/content.ts` (tajuk, rujukan, ayat mengikut perkataan,
+maksud, 4 nasihat bersumber) dan masukkan ke `POSTERS`; tambah bilangan perkataan ayat dalam `WORDS` di
+`scripts/generate_audio.py`, jalankan `npm run audio`, kemudian render komposisi `MohSolatNN`.
+
+Nasihat Poster 2/10: Surah al-Mu'minun 1–2 (khusyuk), hadis riwayat Abu Daud ("Wahai Bilal, dirikanlah solat…"),
+Surah al-Baqarah 153 (sabar & solat), Surah ar-Ra'd 28 (hati tenang).
+
+---
+
+## Poster 1/10: Perintah mendirikan solat dan rukuk bersama
 
 Video animasi + motion graphics, **65 saat, 1080×1920 (9:16), 30 fps, H.264 + AAC**, dibina dengan [Remotion](https://www.remotion.dev/).
 Sumber: poster *Kempen Moh Solat – 10 Ayat al-Quran Tentang Solat (Poster 1/10)*, Surah al-Baqarah ayat 43.
@@ -25,7 +41,7 @@ Logo kecil + nama kempen kekal di atas (babak 2–6).
 3. **Ajak Keluarga**: Surah Taha, ayat 132
 4. **Benteng Diri**: Surah al-'Ankabut, ayat 45
 
-Semua teks dalam `src/content.ts`; pemasaan dalam `src/timeline.ts`.
+Semua teks (setiap poster) dalam `src/content.ts`; pemasaan dalam `src/timeline.ts`.
 
 ## Render
 
@@ -34,7 +50,8 @@ cd video-moh-solat-01
 npm install
 python3 -m pip install numpy scipy        # untuk audio sahaja
 npm run audio                             # jana semula latar.wav & sfx.wav (pilihan)
-npm run render                            # -> out/moh-solat-01-albaqarah-43.mp4
+npm run render:01                         # -> out/moh-solat-01-albaqarah-43.mp4
+npm run render:02                         # -> out/moh-solat-02-albaqarah-45.mp4
 # Tanpa internet untuk Chrome Headless Shell: tambah --browser-executable=/path/ke/chromium
 ```
 
