@@ -150,9 +150,9 @@ const SceneTitle: React.FC<SceneProps> = ({ dur }) => {
         </GoldPill>
       </div>
       <div style={{ position: 'absolute', top: 700, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}>
-        <Banner width={960} style={{ transform: `scaleX(${interpolate(f, [26, 44], [0.2, 1], { ...clamp, easing: easeOut })})`, opacity: interpolate(f, [26, 36], [0, 1], clamp) }}>
+        <Banner width={960} style={{ padding: '34px 30px', transform: `scaleX(${interpolate(f, [26, 44], [0.2, 1], { ...clamp, easing: easeOut })})`, opacity: interpolate(f, [26, 36], [0, 1], clamp) }}>
           {[words1, words2].map((ws, li) => (
-            <div key={li} style={{ fontFamily: FONT.serif, fontWeight: 800, fontSize: 76, lineHeight: 1.22, color: C.goldLight, whiteSpace: 'nowrap' }}>
+            <div key={li} style={{ fontFamily: FONT.serif, fontWeight: 800, fontSize: 66, lineHeight: 1.25, color: C.goldLight, whiteSpace: 'nowrap' }}>
               {ws.map((w, i) => (
                 <span key={i} style={{ display: 'inline-block', margin: '0 10px', ...rise(f, 42 + (li * 3 + i) * 6, 50, 14) }}>
                   {w}
