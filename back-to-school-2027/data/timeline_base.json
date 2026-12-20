@@ -291,37 +291,23 @@
  "shots": [
   {
    "t0": 0.0,
-   "t1": 3.2,
+   "t1": 3.8,
    "kind": "video",
    "src": "TK",
    "tin": 0.3,
    "speed": 1.0,
    "cy": null,
    "move": "push",
-   "note": "Hook: original crowd 'Satu, dua, tiga... Terima kasih YB!'",
+   "note": "Hook: original crowd count 'Satu, dua, tiga...' straight into 'Terima kasih YB!' (nothing else)",
    "fx": []
   },
   {
-   "t0": 3.2,
-   "t1": 6.6,
-   "kind": "video",
-   "src": "TK",
-   "tin": 3.45,
-   "speed": 0.5,
-   "cy": null,
-   "move": "push",
-   "note": "Slow-motion continuation of audience after the shout",
-   "fx": [
-    "slowmo"
-   ]
-  },
-  {
-   "t0": 6.6,
+   "t0": 3.8,
    "t1": 10.2,
    "kind": "video",
    "src": "A6231",
    "tin": 0.2,
-   "speed": 0.6,
+   "speed": 0.5,
    "cy": 0.47,
    "move": "push",
    "note": "Child & father in audience (faces to camera)",

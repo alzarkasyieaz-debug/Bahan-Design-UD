@@ -71,9 +71,8 @@ def shot(t0, t1, kind, src=None, tin=0.0, speed=1.0, cy=None, move="push", note=
     S.append(dict(t0=t0, t1=t1, kind=kind, src=src, tin=tin, speed=speed, cy=cy, move=move, note=note, fx=fx or []))
 
 # 1. OPENING HOOK
-shot(0.0, 3.2,  "video", "TK", 0.30, 1.0, None, "push", "Hook: original crowd 'Satu, dua, tiga... Terima kasih YB!'")
-shot(3.2, 6.6,  "video", "TK", 3.45, 0.5, None, "push", "Slow-motion continuation of audience after the shout", ["slowmo"])
-shot(6.6, 10.2, "video", "A6231", 0.20, 0.6, 0.47, "push", "Child & father in audience (faces to camera)", ["slowmo"])
+shot(0.0, 3.8,  "video", "TK", 0.30, 1.0, None, "push", "Hook: original crowd count 'Satu, dua, tiga...' straight into 'Terima kasih YB!' (nothing else)")
+shot(3.8, 10.2, "video", "A6231", 0.20, 0.5, 0.47, "push", "Child & father in audience (faces to camera)", ["slowmo"])
 # 2. TITLE SEQUENCE (venue, preparation, participants)
 shot(10.2, 12.9, "photo", "IMG_6222.JPG", None, 1.0, None, "right", "Registration: children and parents queueing (faces to camera)")
 shot(12.9, 15.4, "video", "V6281", 4.2, 1.0, 0.30, "push", "Rows of school bags ready, guests seated")

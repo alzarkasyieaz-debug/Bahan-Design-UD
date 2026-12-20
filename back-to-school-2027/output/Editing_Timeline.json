@@ -68,52 +68,36 @@
    "id": 0,
    "section": "1. Opening hook — 'Terima kasih YB!' + editorial lines",
    "timeline_in": 0.0,
-   "timeline_out": 3.2,
-   "duration": 3.2,
+   "timeline_out": 3.8,
+   "duration": 3.8,
    "type": "B-roll",
    "source": "Terima Kasih YB.MOV",
-   "description": "Hook: original crowd 'Satu, dua, tiga... Terima kasih YB!'",
+   "description": "Hook: original crowd count 'Satu, dua, tiga...' straight into 'Terima kasih YB!' (nothing else)",
    "camera_move": "push",
    "transition_in": "cut",
    "source_in": 0.3,
-   "source_out": 3.5,
+   "source_out": 4.1,
    "speed": 1.0,
    "reframe": "full frame 16:9"
   },
   {
    "id": 1,
    "section": "1. Opening hook — 'Terima kasih YB!' + editorial lines",
-   "timeline_in": 3.2,
-   "timeline_out": 6.6,
-   "duration": 3.4,
-   "type": "B-roll",
-   "source": "Terima Kasih YB.MOV",
-   "description": "Slow-motion continuation of audience after the shout",
-   "camera_move": "push",
-   "transition_in": "cut",
-   "source_in": 3.45,
-   "source_out": 5.15,
-   "speed": 0.5,
-   "reframe": "full frame 16:9"
-  },
-  {
-   "id": 2,
-   "section": "1. Opening hook — 'Terima kasih YB!' + editorial lines",
-   "timeline_in": 6.6,
+   "timeline_in": 3.8,
    "timeline_out": 10.2,
-   "duration": 3.6,
+   "duration": 6.4,
    "type": "B-roll",
    "source": "B-Roll/IMG_6231.MOV",
    "description": "Child & father in audience (faces to camera)",
    "camera_move": "push",
-   "transition_in": "cut",
+   "transition_in": "cross dissolve 0.60s",
    "source_in": 0.2,
-   "source_out": 2.36,
-   "speed": 0.6,
+   "source_out": 3.4,
+   "speed": 0.5,
    "reframe": "16:9 crop, top at 0.470 of height"
   },
   {
-   "id": 3,
+   "id": 2,
    "section": "2. Cinematic title sequence",
    "timeline_in": 10.2,
    "timeline_out": 12.9,
@@ -125,7 +109,7 @@
    "transition_in": "cross dissolve 0.60s"
   },
   {
-   "id": 4,
+   "id": 3,
    "section": "2. Cinematic title sequence",
    "timeline_in": 12.9,
    "timeline_out": 15.4,
@@ -141,7 +125,7 @@
    "reframe": "16:9 crop, top at 0.300 of height"
   },
   {
-   "id": 5,
+   "id": 4,
    "section": "2. Cinematic title sequence",
    "timeline_in": 15.4,
    "timeline_out": 19.9,
@@ -157,7 +141,7 @@
    "reframe": "16:9 crop, top at 0.450 of height"
   },
   {
-   "id": 6,
+   "id": 5,
    "section": "3. Speech: meraikan anak-anak / kasih sayang / adab & akhlak",
    "timeline_in": 19.9,
    "timeline_out": 25.2,
@@ -173,7 +157,7 @@
    "reframe": "16:9 crop, top at 0.085 of height"
   },
   {
-   "id": 7,
+   "id": 6,
    "section": "3. Speech: meraikan anak-anak / kasih sayang / adab & akhlak",
    "timeline_in": 25.2,
    "timeline_out": 28.6,
@@ -189,7 +173,7 @@
    "reframe": "16:9 crop, top at 0.400 of height"
   },
   {
-   "id": 8,
+   "id": 7,
    "section": "3. Speech: meraikan anak-anak / kasih sayang / adab & akhlak",
    "timeline_in": 28.6,
    "timeline_out": 32.4,
@@ -205,7 +189,7 @@
    "reframe": "16:9 crop, top at 0.500 of height"
   },
   {
-   "id": 9,
+   "id": 8,
    "section": "3. Speech: meraikan anak-anak / kasih sayang / adab & akhlak",
    "timeline_in": 32.4,
    "timeline_out": 36.0,
@@ -221,7 +205,7 @@
    "reframe": "16:9 crop, top at 0.420 of height"
   },
   {
-   "id": 10,
+   "id": 9,
    "section": "3. Speech: meraikan anak-anak / kasih sayang / adab & akhlak",
    "timeline_in": 36.0,
    "timeline_out": 40.0,
@@ -233,7 +217,7 @@
    "transition_in": "cross dissolve 0.45s"
   },
   {
-   "id": 11,
+   "id": 10,
    "section": "3. Speech: meraikan anak-anak / kasih sayang / adab & akhlak",
    "timeline_in": 40.0,
    "timeline_out": 43.4,
@@ -249,7 +233,7 @@
    "reframe": "portrait in frame over soft blurred fill"
   },
   {
-   "id": 12,
+   "id": 11,
    "section": "3. Speech: meraikan anak-anak / kasih sayang / adab & akhlak",
    "timeline_in": 43.4,
    "timeline_out": 46.0,
@@ -261,7 +245,7 @@
    "transition_in": "cross dissolve 0.45s"
   },
   {
-   "id": 13,
+   "id": 12,
    "section": "4. Speech: maksud hadis — adab yang mulia",
    "timeline_in": 46.0,
    "timeline_out": 49.28,
@@ -277,7 +261,7 @@
    "reframe": "16:9 crop, top at 0.085 of height"
   },
   {
-   "id": 14,
+   "id": 13,
    "section": "4. Speech: maksud hadis — adab yang mulia",
    "timeline_in": 49.28,
    "timeline_out": 53.2,
@@ -293,7 +277,7 @@
    "reframe": "portrait in frame over soft blurred fill"
   },
   {
-   "id": 15,
+   "id": 14,
    "section": "4. Speech: maksud hadis — adab yang mulia",
    "timeline_in": 53.2,
    "timeline_out": 56.8,
@@ -305,7 +289,7 @@
    "transition_in": "cross dissolve 0.45s"
   },
   {
-   "id": 16,
+   "id": 15,
    "section": "4. Speech: maksud hadis — adab yang mulia",
    "timeline_in": 56.8,
    "timeline_out": 60.2,
@@ -321,7 +305,7 @@
    "reframe": "portrait in frame over soft blurred fill"
   },
   {
-   "id": 17,
+   "id": 16,
    "section": "4. Speech: maksud hadis — adab yang mulia",
    "timeline_in": 60.2,
    "timeline_out": 63.4,
@@ -333,7 +317,7 @@
    "transition_in": "cross dissolve 0.45s"
   },
   {
-   "id": 18,
+   "id": 17,
    "section": "4. Speech: maksud hadis — adab yang mulia",
    "timeline_in": 63.4,
    "timeline_out": 70.6,
@@ -349,7 +333,7 @@
    "reframe": "16:9 crop, top at 0.085 of height"
   },
   {
-   "id": 19,
+   "id": 18,
    "section": "5. Distribution + counter 'Sekitar 100 penerima'",
    "timeline_in": 70.6,
    "timeline_out": 72.8,
@@ -365,7 +349,7 @@
    "reframe": "portrait in frame over soft blurred fill"
   },
   {
-   "id": 20,
+   "id": 19,
    "section": "5. Distribution + counter 'Sekitar 100 penerima'",
    "timeline_in": 72.8,
    "timeline_out": 74.9,
@@ -381,7 +365,7 @@
    "reframe": "portrait in frame over soft blurred fill"
   },
   {
-   "id": 21,
+   "id": 20,
    "section": "5. Distribution + counter 'Sekitar 100 penerima'",
    "timeline_in": 74.9,
    "timeline_out": 76.8,
@@ -397,7 +381,7 @@
    "reframe": "portrait in frame over soft blurred fill"
   },
   {
-   "id": 22,
+   "id": 21,
    "section": "5. Distribution + counter 'Sekitar 100 penerima'",
    "timeline_in": 76.8,
    "timeline_out": 78.6,
@@ -409,7 +393,7 @@
    "transition_in": "cross dissolve 0.45s"
   },
   {
-   "id": 23,
+   "id": 22,
    "section": "6. Speech: kecemerlangan & contoh kejayaan",
    "timeline_in": 78.6,
    "timeline_out": 83.4,
@@ -425,7 +409,7 @@
    "reframe": "16:9 crop, top at 0.085 of height"
   },
   {
-   "id": 24,
+   "id": 23,
    "section": "6. Speech: kecemerlangan & contoh kejayaan",
    "timeline_in": 83.4,
    "timeline_out": 88.1,
@@ -441,7 +425,7 @@
    "reframe": "16:9 crop, top at 0.480 of height"
   },
   {
-   "id": 25,
+   "id": 24,
    "section": "6. Speech: kecemerlangan & contoh kejayaan",
    "timeline_in": 88.1,
    "timeline_out": 91.4,
@@ -457,7 +441,7 @@
    "reframe": "16:9 crop, top at 0.450 of height"
   },
   {
-   "id": 26,
+   "id": 25,
    "section": "6. Speech: kecemerlangan & contoh kejayaan",
    "timeline_in": 91.4,
    "timeline_out": 95.8,
@@ -473,7 +457,7 @@
    "reframe": "16:9 crop, top at 0.470 of height"
   },
   {
-   "id": 27,
+   "id": 26,
    "section": "6. Speech: kecemerlangan & contoh kejayaan",
    "timeline_in": 95.8,
    "timeline_out": 100.07,
@@ -489,7 +473,7 @@
    "reframe": "16:9 crop, top at 0.500 of height"
   },
   {
-   "id": 28,
+   "id": 27,
    "section": "6. Speech: kecemerlangan & contoh kejayaan",
    "timeline_in": 100.07,
    "timeline_out": 106.6,
@@ -505,7 +489,7 @@
    "reframe": "16:9 crop, top at 0.085 of height"
   },
   {
-   "id": 29,
+   "id": 28,
    "section": "7. Speech: selamat kembali ke sekolah",
    "timeline_in": 106.6,
    "timeline_out": 110.2,
@@ -521,7 +505,7 @@
    "reframe": "portrait in frame over soft blurred fill"
   },
   {
-   "id": 30,
+   "id": 29,
    "section": "7. Speech: selamat kembali ke sekolah",
    "timeline_in": 110.2,
    "timeline_out": 113.4,
@@ -537,7 +521,7 @@
    "reframe": "portrait in frame over soft blurred fill"
   },
   {
-   "id": 31,
+   "id": 30,
    "section": "7. Speech: selamat kembali ke sekolah",
    "timeline_in": 113.4,
    "timeline_out": 116.2,
@@ -549,7 +533,7 @@
    "transition_in": "cross dissolve 0.45s"
   },
   {
-   "id": 32,
+   "id": 31,
    "section": "8. Emotional climax: harapan, pecahkan tradisi",
    "timeline_in": 116.2,
    "timeline_out": 121.5,
@@ -565,7 +549,7 @@
    "reframe": "16:9 crop, top at 0.085 of height"
   },
   {
-   "id": 33,
+   "id": 32,
    "section": "8. Emotional climax: harapan, pecahkan tradisi",
    "timeline_in": 121.5,
    "timeline_out": 125.1,
@@ -581,7 +565,7 @@
    "reframe": "portrait in frame over soft blurred fill"
   },
   {
-   "id": 34,
+   "id": 33,
    "section": "8. Emotional climax: harapan, pecahkan tradisi",
    "timeline_in": 125.1,
    "timeline_out": 130.2,
@@ -597,7 +581,7 @@
    "reframe": "16:9 crop, top at 0.085 of height"
   },
   {
-   "id": 35,
+   "id": 34,
    "section": "8. Emotional climax: harapan, pecahkan tradisi",
    "timeline_in": 130.2,
    "timeline_out": 133.6,
@@ -613,7 +597,7 @@
    "reframe": "portrait in frame over soft blurred fill"
   },
   {
-   "id": 36,
+   "id": 35,
    "section": "8. Emotional climax: harapan, pecahkan tradisi",
    "timeline_in": 133.6,
    "timeline_out": 136.8,
@@ -625,7 +609,7 @@
    "transition_in": "cross dissolve 0.45s"
   },
   {
-   "id": 37,
+   "id": 36,
    "section": "8. Emotional climax: harapan, pecahkan tradisi",
    "timeline_in": 136.8,
    "timeline_out": 139.8,
@@ -641,7 +625,7 @@
    "reframe": "portrait in frame over soft blurred fill"
   },
   {
-   "id": 38,
+   "id": 37,
    "section": "8. Emotional climax: harapan, pecahkan tradisi",
    "timeline_in": 139.8,
    "timeline_out": 142.6,
@@ -653,7 +637,7 @@
    "transition_in": "cross dissolve 0.45s"
   },
   {
-   "id": 39,
+   "id": 38,
    "section": "9. Editorial message",
    "timeline_in": 142.6,
    "timeline_out": 146.8,
@@ -669,7 +653,7 @@
    "reframe": "portrait in frame over soft blurred fill"
   },
   {
-   "id": 40,
+   "id": 39,
    "section": "9. Editorial message",
    "timeline_in": 146.8,
    "timeline_out": 151.0,
@@ -681,7 +665,7 @@
    "transition_in": "cross dissolve 0.45s"
   },
   {
-   "id": 41,
+   "id": 40,
    "section": "10. Ending excerpt",
    "timeline_in": 151.0,
    "timeline_out": 155.2,
@@ -697,7 +681,7 @@
    "reframe": "16:9 crop, top at 0.085 of height"
   },
   {
-   "id": 42,
+   "id": 41,
    "section": "10. Ending excerpt",
    "timeline_in": 155.2,
    "timeline_out": 158.8,
@@ -709,7 +693,7 @@
    "transition_in": "cross dissolve 0.45s"
   },
   {
-   "id": 43,
+   "id": 42,
    "section": "11. Closing + reprise + fade to black",
    "timeline_in": 158.8,
    "timeline_out": 162.0,
@@ -721,7 +705,7 @@
    "transition_in": "cross dissolve 0.60s"
   },
   {
-   "id": 44,
+   "id": 43,
    "section": "11. Closing + reprise + fade to black",
    "timeline_in": 162.0,
    "timeline_out": 165.0,
@@ -733,7 +717,7 @@
    "transition_in": "cross dissolve 0.45s"
   },
   {
-   "id": 45,
+   "id": 44,
    "section": "11. Closing + reprise + fade to black",
    "timeline_in": 165.0,
    "timeline_out": 169.0,
@@ -1147,7 +1131,7 @@
  "motion_graphics": {
   "editorial_open": [
    {
-    "t0": 3.5,
+    "t0": 4.1,
     "t1": 6.55,
     "text": "Bagi kita, mungkin sekadar sebuah sumbangan…"
    },

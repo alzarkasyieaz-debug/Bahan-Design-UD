@@ -70,7 +70,7 @@ for k in KW: k["t"] = o(k["src"])
 ROLES = [dict(t=o(304.75), text="DOKTOR"), dict(t=o(305.09), text="PAKAR"), dict(t=o(306.65), text="ENGINEER"),
          dict(t=o(307.83), text="LAWYER"), dict(t=o(308.85), text="CIKGU")]
 cues = dict(
-  editorial_open=[dict(t0=3.5, t1=6.55, text="Bagi kita, mungkin sekadar sebuah sumbangan…"),
+  editorial_open=[dict(t0=4.1, t1=6.55, text="Bagi kita, mungkin sekadar sebuah sumbangan…"),
                   dict(t0=6.75, t1=10.1, text="Tetapi bagi mereka, ia membawa sebuah harapan.")],
   title=dict(t0=10.2, t1=19.6),
   lower_third=dict(t0=20.2, t1=25.0, name="YB USTAZ MUHAMMAD ISMI MAT TAIB", role="Ahli Parlimen Parit"),
@@ -86,11 +86,10 @@ cues = dict(
   fade_out=dict(t0=168.6, t1=170.0),
 )
 # transitions: dissolve into photos, into/out of section boundaries; hard (motivated) cuts elsewhere
-SECTION_STARTS = {3.2, 10.2, 70.6, 142.6, 151.0, 158.8, 165.0}
+SECTION_STARTS = {3.8, 10.2, 70.6, 142.6, 151.0, 158.8, 165.0}
 for i, s in enumerate(base["shots"]):
     s["id"] = i
     s["xin"] = 0.0 if i == 0 else (0.6 if s["t0"] in SECTION_STARTS else (0.45 if s["kind"] == "photo" or base["shots"][i-1]["kind"] == "photo" else 0.0))
-    if s["t0"] == 3.2: s["xin"] = 0.0   # continuous action, speed ramp only
     s["file"] = f"photos/{os.path.splitext(s['src'])[0]}.jpg" if s["kind"] == "photo" else f"shots/{i:02d}.mp4"
     meta = os.path.join(ROOT, "public", "shots", f"{i:02d}.mp4.json")
     s["head"] = json.load(open(meta))["head"] if os.path.exists(meta) else 0.5

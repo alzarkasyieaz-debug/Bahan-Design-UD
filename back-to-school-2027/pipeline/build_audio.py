@@ -40,14 +40,18 @@ for p in TL["pieces"]:
 amb = np.zeros((N, 2), np.float32)
 tk = os.path.join(SRC, TL["sources"]["TK"])
 NAT = "highpass=f=70,afftdn=nf=-30,acompressor=threshold=-18dB:ratio=2.5:makeup=1.5"
-place(amb, load(tk, 0.30, 5.5, NAT), 0.0, 1.0, 0.01, 1.8)            # hook: crowd count-in + "Terima kasih YB!"
+place(amb, load(tk, 0.30, 4.2, NAT), 0.0, 1.0, 0.01, 0.5)            # hook: crowd count-in + "Terima kasih YB!"
 place(amb, load(tk, 0.90, 4.6, NAT), 165.0, 0.95, 0.05, 1.2)        # reprise at the end
 hall = os.path.join(SRC, "B-Roll/IMG_6266.MOV"); hall2 = os.path.join(SRC, "B-Roll/IMG_6255.MOV")
 room = np.concatenate([load(hall, 0, 7.3, NAT), load(hall2, 0, 23.0, NAT)])
 for t0, t1, g in [(10.2, 19.6, 0.22), (70.4, 78.4, 0.30), (142.4, 151.2, 0.16), (158.8, 165.2, 0.16)]:
     seg = room[: int((t1 - t0) * SR)].copy(); place(amb, seg, t0, g, 0.8, 0.8)
 
-music = load(os.path.join(B, "music.wav"))
+# MUSIC_FILE: optional licensed track supplied by the client (replaces the original score);
+# MUSIC_OFFSET: seconds into that track where the video starts.
+MF = os.environ.get("MUSIC_FILE")
+music = load(MF, float(os.environ.get("MUSIC_OFFSET", "0"))) if MF else load(os.path.join(B, "music.wav"))
+if MF: music[: int(0.5 * SR)] *= np.linspace(0, 1, int(0.5 * SR))[:, None]
 music = np.pad(music, ((0, max(0, N - len(music))), (0, 0)))[:N]
 # automatic music levelling + ducking: measure the score's own level (3 s RMS) and steer it toward a target
 # curve: close to the voice level where the edit breathes, ~17 dB under YB's voice while he speaks
