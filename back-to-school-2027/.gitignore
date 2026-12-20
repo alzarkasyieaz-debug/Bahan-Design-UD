@@ -5,3 +5,5 @@ public/photos/
 public/audio/
 # source media is never committed (7.9 GB) — set MEDIA_DIR to the downloaded Drive folder
 __pycache__/
+public/shots_v/
+public/photos_v/

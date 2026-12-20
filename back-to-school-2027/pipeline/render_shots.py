@@ -7,8 +7,11 @@ from PIL import Image, ImageOps
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.environ.get("MEDIA_DIR", "/home/user/media_src/BTS Parit")
 TL = json.load(open(os.path.join(ROOT, "data", "timeline_base.json")))
-OUT = os.path.join(ROOT, "public", "shots"); PH = os.path.join(ROOT, "public", "photos")
-STILL = os.path.join(ROOT, "build", "stills")
+# PORTRAIT=1 renders the 9:16 (1080x1920) version into public/shots_v and public/photos_v
+PORTRAIT = os.environ.get("PORTRAIT") == "1"
+V = "_v" if PORTRAIT else ""
+OUT = os.path.join(ROOT, "public", "shots" + V); PH = os.path.join(ROOT, "public", "photos" + V)
+STILL = os.path.join(ROOT, "build", "stills" + V)
 HANDLE = 0.5
 for d in (OUT, PH, STILL): os.makedirs(d, exist_ok=True)
 
@@ -27,7 +30,19 @@ def probe(path):
     n, d = s["r_frame_rate"].split("/")
     return w, h, float(n) / float(d)
 
+def reframe_v(w, h, cy, cx=0.5):
+    """9:16 framing. Portrait sources are used full-frame (native framing, nobody cropped out);
+    the A-roll gets a gentle 1.15x push-in towards the speaker's face; landscape sources are cut to 9:16 at cx."""
+    if w < h:
+        if cy is not None and cy >= 0 and cy < 0.2:   # A-roll medium close-up
+            cw = int(w / 1.15) // 2 * 2; ch = int(cw * 16 / 9) // 2 * 2
+            return f"crop={cw}:{ch}:{(w - cw) // 2}:{int(h * 0.02) // 2 * 2},scale=1080:1920:flags=lanczos"
+        return "scale=1080:1920:flags=lanczos,setsar=1"
+    cw = int(h * 9 / 16) // 2 * 2; x = int(min(max(cx * w - cw / 2, 0), w - cw)) // 2 * 2
+    return f"crop={cw}:{h}:{x}:0,scale=1080:1920:flags=lanczos"
+
 def reframe(w, h, cy):
+    if PORTRAIT: return reframe_v(w, h, cy)
     if w >= h:  # landscape already 16:9
         return "scale=1920:1080:flags=lanczos"
     if cy is not None and cy < 0:  # "fill": full portrait frame over a soft blurred, darkened copy (nobody cropped out)
@@ -39,7 +54,15 @@ def reframe(w, h, cy):
 
 def photo(name, i):
     im = ImageOps.exif_transpose(Image.open(os.path.join(SRC, name))).convert("RGB")
-    W, H = im.size; th = int(W * 9 / 16)
+    W, H = im.size
+    if PORTRAIT:
+        tw = int(H * 9 / 16)
+        if tw <= W: x = (W - tw) // 2; im = im.crop((x, 0, x + tw, H))
+        else: th = int(W * 16 / 9); y = int((H - th) * 0.4); im = im.crop((0, y, W, y + th))
+        im = im.resize((1350, 2400), Image.LANCZOS)
+        out = os.path.join(PH, os.path.splitext(name)[0] + ".jpg"); im.save(out, quality=92)
+        return out
+    th = int(W * 9 / 16)
     if th <= H: y = int((H - th) * 0.45); im = im.crop((0, y, W, y + th))
     else: tw = int(H * 16 / 9); x = (W - tw) // 2; im = im.crop((x, 0, x + tw, H))
     im = im.resize((2400, 1350), Image.LANCZOS)
@@ -50,7 +73,7 @@ def render(i, s, stills=False):
     dur = s["t1"] - s["t0"]
     if s["kind"] == "photo":
         p = photo(s["src"], i)
-        if stills: Image.open(p).resize((640, 360)).save(os.path.join(STILL, f"{i:02d}_photo.jpg"))
+        if stills: Image.open(p).resize((360, 640) if PORTRAIT else (640, 360)).save(os.path.join(STILL, f"{i:02d}_photo.jpg"))
         return
     path = os.path.join(SRC, TL["sources"][s["src"]])
     w, h, fps = probe(path)
@@ -60,7 +83,7 @@ def render(i, s, stills=False):
         for k, f in enumerate((0.05, 0.5, 0.95)):
             t = s["tin"] + srcdur * f
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.3f}", "-i", path, "-frames:v", "1",
-                            "-vf", vf + ",scale=640:360", os.path.join(STILL, f"{i:02d}_{k}.jpg")], check=True)
+                            "-vf", vf + (",scale=360:640" if PORTRAIT else ",scale=640:360"), os.path.join(STILL, f"{i:02d}_{k}.jpg")], check=True)
         return
     chain = [vf, GRADE]
     if s["speed"] < 0.999 or abs(fps - 30) > 0.5:
