@@ -1,0 +1,1391 @@
+{
+ "fps": 30,
+ "duration": 170.0,
+ "sources": {
+  "SP": "Ucapan YB .mp4",
+  "TK": "Terima Kasih YB.MOV",
+  "A6270": "IMG_6270.MOV",
+  "A6231": "B-Roll/IMG_6231.MOV",
+  "A6232": "B-Roll/IMG_6232.MOV",
+  "A6255": "B-Roll/IMG_6255.MOV",
+  "A6254": "B-Roll/IMG_6254.MOV",
+  "H6253": "B-Roll/IMG_6253.MOV",
+  "H6266": "B-Roll/IMG_6266.MOV",
+  "H6269": "B-Roll/IMG_6269.MOV",
+  "V6258": "B-Roll/IMG_6258.MOV",
+  "V6265": "B-Roll/IMG_6265.MOV",
+  "V6281": "IMG_6281.MOV",
+  "Y6246": "IMG_6246.MOV",
+  "R0802": "B-Roll/VID_20261220_140802.mp4",
+  "R0821": "B-Roll/VID_20261220_140821.mp4",
+  "D1": "B-Roll/VID_20261220_152757.mp4",
+  "D2": "B-Roll/VID_20261220_153052.mp4",
+  "D3": "B-Roll/VID_20261220_152135.mp4"
+ },
+ "blocks": [
+  {
+   "id": "B1",
+   "at": 19.0,
+   "theme": "Meraikan anak-anak",
+   "parts": [
+    [
+     58.48,
+     71.61
+    ]
+   ],
+   "end": 32.13
+  },
+  {
+   "id": "B2",
+   "at": 32.6,
+   "theme": "Kasih sayang & didikan",
+   "parts": [
+    [
+     75.38,
+     88.71
+    ]
+   ],
+   "end": 45.93
+  },
+  {
+   "id": "B3",
+   "at": 46.2,
+   "theme": "Adab: pemberian terbaik",
+   "parts": [
+    [
+     88.5,
+     91.4
+    ],
+    [
+     97.48,
+     118.05
+    ]
+   ],
+   "end": 69.67
+  },
+  {
+   "id": "B4",
+   "at": 78.0,
+   "theme": "Sasarkan kecemerlangan",
+   "parts": [
+    [
+     268.15,
+     277.84
+    ]
+   ],
+   "end": 87.69
+  },
+  {
+   "id": "B5",
+   "at": 88.3,
+   "theme": "Contoh kejayaan di Parit",
+   "parts": [
+    [
+     299.23,
+     300.68
+    ],
+    [
+     301.95,
+     312.27
+    ],
+    [
+     316.97,
+     323.37
+    ]
+   ],
+   "end": 106.47
+  },
+  {
+   "id": "B6",
+   "at": 106.6,
+   "theme": "Selamat kembali ke sekolah",
+   "parts": [
+    [
+     324.77,
+     327.4
+    ],
+    [
+     329.3,
+     331.3
+    ],
+    [
+     331.85,
+     336.14
+    ]
+   ],
+   "end": 115.52
+  },
+  {
+   "id": "B7",
+   "at": 115.6,
+   "theme": "Harapan & masa depan",
+   "parts": [
+    [
+     379.64,
+     385.5
+    ],
+    [
+     387.6,
+     391.09
+    ],
+    [
+     391.5,
+     397.36
+    ],
+    [
+     405.96,
+     411.22
+    ],
+    [
+     411.7,
+     414.2
+    ],
+    [
+     414.88,
+     417.56
+    ]
+   ],
+   "end": 141.25
+  },
+  {
+   "id": "B8",
+   "at": 151.0,
+   "theme": "Penutup ucapan",
+   "parts": [
+    [
+     546.92,
+     554.66
+    ]
+   ],
+   "end": 158.74
+  }
+ ],
+ "pieces": [
+  {
+   "block": "B1",
+   "out_in": 19.0,
+   "out_out": 32.13,
+   "src_in": 58.48,
+   "src_out": 71.61
+  },
+  {
+   "block": "B2",
+   "out_in": 32.6,
+   "out_out": 45.93,
+   "src_in": 75.38,
+   "src_out": 88.71
+  },
+  {
+   "block": "B3",
+   "out_in": 46.2,
+   "out_out": 49.1,
+   "src_in": 88.5,
+   "src_out": 91.4
+  },
+  {
+   "block": "B3",
+   "out_in": 49.1,
+   "out_out": 69.67,
+   "src_in": 97.48,
+   "src_out": 118.05
+  },
+  {
+   "block": "B4",
+   "out_in": 78.0,
+   "out_out": 87.69,
+   "src_in": 268.15,
+   "src_out": 277.84
+  },
+  {
+   "block": "B5",
+   "out_in": 88.3,
+   "out_out": 89.75,
+   "src_in": 299.23,
+   "src_out": 300.68
+  },
+  {
+   "block": "B5",
+   "out_in": 89.75,
+   "out_out": 100.07,
+   "src_in": 301.95,
+   "src_out": 312.27
+  },
+  {
+   "block": "B5",
+   "out_in": 100.07,
+   "out_out": 106.47,
+   "src_in": 316.97,
+   "src_out": 323.37
+  },
+  {
+   "block": "B6",
+   "out_in": 106.6,
+   "out_out": 109.23,
+   "src_in": 324.77,
+   "src_out": 327.4
+  },
+  {
+   "block": "B6",
+   "out_in": 109.23,
+   "out_out": 111.23,
+   "src_in": 329.3,
+   "src_out": 331.3
+  },
+  {
+   "block": "B6",
+   "out_in": 111.23,
+   "out_out": 115.52,
+   "src_in": 331.85,
+   "src_out": 336.14
+  },
+  {
+   "block": "B7",
+   "out_in": 115.6,
+   "out_out": 121.46,
+   "src_in": 379.64,
+   "src_out": 385.5
+  },
+  {
+   "block": "B7",
+   "out_in": 121.46,
+   "out_out": 124.95,
+   "src_in": 387.6,
+   "src_out": 391.09
+  },
+  {
+   "block": "B7",
+   "out_in": 124.95,
+   "out_out": 130.81,
+   "src_in": 391.5,
+   "src_out": 397.36
+  },
+  {
+   "block": "B7",
+   "out_in": 130.81,
+   "out_out": 136.07,
+   "src_in": 405.96,
+   "src_out": 411.22
+  },
+  {
+   "block": "B7",
+   "out_in": 136.07,
+   "out_out": 138.57,
+   "src_in": 411.7,
+   "src_out": 414.2
+  },
+  {
+   "block": "B7",
+   "out_in": 138.57,
+   "out_out": 141.25,
+   "src_in": 414.88,
+   "src_out": 417.56
+  },
+  {
+   "block": "B8",
+   "out_in": 151.0,
+   "out_out": 158.74,
+   "src_in": 546.92,
+   "src_out": 554.66
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 3.2,
+   "kind": "video",
+   "src": "TK",
+   "tin": 0.3,
+   "speed": 1.0,
+   "cy": null,
+   "move": "push",
+   "note": "Hook: original crowd 'Satu, dua, tiga... Terima kasih YB!'",
+   "fx": [],
+   "id": 0,
+   "xin": 0.0,
+   "file": "shots/00.mp4",
+   "head": 0.3
+  },
+  {
+   "t0": 3.2,
+   "t1": 6.6,
+   "kind": "video",
+   "src": "TK",
+   "tin": 3.45,
+   "speed": 0.5,
+   "cy": null,
+   "move": "push",
+   "note": "Slow-motion continuation of audience after the shout",
+   "fx": [
+    "slowmo"
+   ],
+   "id": 1,
+   "xin": 0.0,
+   "file": "shots/01.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 6.6,
+   "t1": 10.2,
+   "kind": "video",
+   "src": "A6231",
+   "tin": 0.2,
+   "speed": 0.6,
+   "cy": 0.47,
+   "move": "push",
+   "note": "Child & father in audience (faces to camera)",
+   "fx": [
+    "slowmo"
+   ],
+   "id": 2,
+   "xin": 0.0,
+   "file": "shots/02.mp4",
+   "head": 0.333
+  },
+  {
+   "t0": 10.2,
+   "t1": 12.9,
+   "kind": "photo",
+   "src": "IMG_6222.JPG",
+   "tin": null,
+   "speed": 1.0,
+   "cy": null,
+   "move": "right",
+   "note": "Registration: children and parents queueing (faces to camera)",
+   "fx": [],
+   "id": 3,
+   "xin": 0.6,
+   "file": "photos/IMG_6222.jpg",
+   "head": 0.5
+  },
+  {
+   "t0": 12.9,
+   "t1": 15.4,
+   "kind": "video",
+   "src": "V6281",
+   "tin": 4.2,
+   "speed": 1.0,
+   "cy": 0.3,
+   "move": "push",
+   "note": "Rows of school bags ready, guests seated",
+   "fx": [],
+   "id": 4,
+   "xin": 0.45,
+   "file": "shots/04.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 15.4,
+   "t1": 19.9,
+   "kind": "video",
+   "src": "H6269",
+   "tin": 11.0,
+   "speed": 1.0,
+   "cy": 0.45,
+   "move": "left",
+   "note": "Full hall - beneficiaries and parents",
+   "fx": [],
+   "id": 5,
+   "xin": 0.0,
+   "file": "shots/05.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 19.9,
+   "t1": 25.2,
+   "kind": "aroll",
+   "src": "SP",
+   "tin": 59.38,
+   "speed": 1.0,
+   "cy": 0.085,
+   "move": "push",
+   "note": "A-roll YB + lower third",
+   "fx": [],
+   "id": 6,
+   "xin": 0.0,
+   "file": "shots/06.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 25.2,
+   "t1": 28.6,
+   "kind": "sync6270",
+   "src": "A6270",
+   "tin": 3.09,
+   "speed": 1.0,
+   "cy": 0.4,
+   "move": "right",
+   "note": "Audience listening (synced to speech)",
+   "fx": [],
+   "id": 7,
+   "xin": 0.0,
+   "file": "shots/07.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 28.6,
+   "t1": 32.4,
+   "kind": "video",
+   "src": "A6255",
+   "tin": 6.5,
+   "speed": 1.0,
+   "cy": 0.5,
+   "move": "push",
+   "note": "Mothers and children listening",
+   "fx": [],
+   "id": 8,
+   "xin": 0.0,
+   "file": "shots/08.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 32.4,
+   "t1": 36.0,
+   "kind": "video",
+   "src": "A6270",
+   "tin": 8.5,
+   "speed": 1.0,
+   "cy": 0.42,
+   "move": "left",
+   "note": "Parents and children in audience",
+   "fx": [],
+   "id": 9,
+   "xin": 0.0,
+   "file": "shots/09.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 36.0,
+   "t1": 40.0,
+   "kind": "photo",
+   "src": "IMG_6363.JPG",
+   "tin": null,
+   "speed": 1.0,
+   "cy": null,
+   "move": "push",
+   "note": "Father carrying daughter receiving bag",
+   "fx": [],
+   "id": 10,
+   "xin": 0.45,
+   "file": "photos/IMG_6363.jpg",
+   "head": 0.5
+  },
+  {
+   "t0": 40.0,
+   "t1": 43.4,
+   "kind": "video",
+   "src": "D1",
+   "tin": 66.0,
+   "speed": 1.0,
+   "cy": -1,
+   "move": "push",
+   "note": "Boy with hat, mother beside him, receiving bag",
+   "fx": [],
+   "id": 11,
+   "xin": 0.45,
+   "file": "shots/11.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 43.4,
+   "t1": 46.0,
+   "kind": "photo",
+   "src": "IMG_6352.JPG",
+   "tin": null,
+   "speed": 1.0,
+   "cy": null,
+   "move": "push",
+   "note": "Mother and son receiving bag from YB",
+   "fx": [],
+   "id": 12,
+   "xin": 0.45,
+   "file": "photos/IMG_6352.jpg",
+   "head": 0.5
+  },
+  {
+   "t0": 46.0,
+   "t1": 49.28,
+   "kind": "aroll",
+   "src": "SP",
+   "tin": 88.3,
+   "speed": 1.0,
+   "cy": 0.085,
+   "move": "push",
+   "note": "A-roll: 'Nabi SAW bersabda'",
+   "fx": [],
+   "id": 13,
+   "xin": 0.45,
+   "file": "shots/13.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 49.28,
+   "t1": 53.2,
+   "kind": "video",
+   "src": "D2",
+   "tin": 141.0,
+   "speed": 1.0,
+   "cy": -1,
+   "move": "push",
+   "note": "Mother and son receiving bag",
+   "fx": [],
+   "id": 14,
+   "xin": 0.0,
+   "file": "shots/14.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 53.2,
+   "t1": 56.8,
+   "kind": "photo",
+   "src": "IMG_6403.JPG",
+   "tin": null,
+   "speed": 1.0,
+   "cy": null,
+   "move": "push",
+   "note": "Mother and son with bag",
+   "fx": [],
+   "id": 15,
+   "xin": 0.45,
+   "file": "photos/IMG_6403.jpg",
+   "head": 0.5
+  },
+  {
+   "t0": 56.8,
+   "t1": 60.2,
+   "kind": "video",
+   "src": "D1",
+   "tin": 104.5,
+   "speed": 1.0,
+   "cy": -1,
+   "move": "push",
+   "note": "Mother with son in red",
+   "fx": [],
+   "id": 16,
+   "xin": 0.45,
+   "file": "shots/16.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 60.2,
+   "t1": 63.4,
+   "kind": "photo",
+   "src": "IMG_6411.JPG",
+   "tin": null,
+   "speed": 1.0,
+   "cy": null,
+   "move": "left",
+   "note": "Mother and daughters",
+   "fx": [],
+   "id": 17,
+   "xin": 0.45,
+   "file": "photos/IMG_6411.jpg",
+   "head": 0.5
+  },
+  {
+   "t0": 63.4,
+   "t1": 70.6,
+   "kind": "aroll",
+   "src": "SP",
+   "tin": 111.78,
+   "speed": 1.0,
+   "cy": 0.085,
+   "move": "push",
+   "note": "A-roll: 'pemberian yang terbaik'",
+   "fx": [],
+   "id": 18,
+   "xin": 0.45,
+   "file": "shots/18.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 70.6,
+   "t1": 72.8,
+   "kind": "video",
+   "src": "D2",
+   "tin": 16.0,
+   "speed": 1.0,
+   "cy": -1,
+   "move": "push",
+   "note": "Boy in yellow receiving bag",
+   "fx": [],
+   "id": 19,
+   "xin": 0.6,
+   "file": "shots/19.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 72.8,
+   "t1": 74.9,
+   "kind": "video",
+   "src": "D1",
+   "tin": 17.0,
+   "speed": 1.0,
+   "cy": -1,
+   "move": "push",
+   "note": "Young girl receiving bag",
+   "fx": [],
+   "id": 20,
+   "xin": 0.0,
+   "file": "shots/20.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 74.9,
+   "t1": 76.8,
+   "kind": "video",
+   "src": "D2",
+   "tin": 41.0,
+   "speed": 1.0,
+   "cy": -1,
+   "move": "push",
+   "note": "Father and son",
+   "fx": [],
+   "id": 21,
+   "xin": 0.0,
+   "file": "shots/21.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 76.8,
+   "t1": 78.6,
+   "kind": "photo",
+   "src": "IMG_6458.JPG",
+   "tin": null,
+   "speed": 1.0,
+   "cy": null,
+   "move": "push",
+   "note": "Family photo with bag",
+   "fx": [],
+   "id": 22,
+   "xin": 0.45,
+   "file": "photos/IMG_6458.jpg",
+   "head": 0.5
+  },
+  {
+   "t0": 78.6,
+   "t1": 83.4,
+   "kind": "aroll",
+   "src": "SP",
+   "tin": 268.75,
+   "speed": 1.0,
+   "cy": 0.085,
+   "move": "push",
+   "note": "A-roll: 'belajarlah sampai jadi pakar, sampai cemerlang'",
+   "fx": [],
+   "id": 23,
+   "xin": 0.45,
+   "file": "shots/23.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 83.4,
+   "t1": 88.1,
+   "kind": "video",
+   "src": "A6255",
+   "tin": 14.0,
+   "speed": 0.75,
+   "cy": 0.48,
+   "move": "right",
+   "note": "Children in audience",
+   "fx": [
+    "slowmo"
+   ],
+   "id": 24,
+   "xin": 0.0,
+   "file": "shots/24.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 88.1,
+   "t1": 91.4,
+   "kind": "video",
+   "src": "H6266",
+   "tin": 0.3,
+   "speed": 1.0,
+   "cy": 0.45,
+   "move": "right",
+   "note": "Hall full of families",
+   "fx": [],
+   "id": 25,
+   "xin": 0.0,
+   "file": "shots/25.mp4",
+   "head": 0.3
+  },
+  {
+   "t0": 91.4,
+   "t1": 95.8,
+   "kind": "video",
+   "src": "A6231",
+   "tin": 3.0,
+   "speed": 1.0,
+   "cy": 0.47,
+   "move": "push",
+   "note": "Children and parents listening",
+   "fx": [],
+   "id": 26,
+   "xin": 0.0,
+   "file": "shots/26.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 95.8,
+   "t1": 100.07,
+   "kind": "video",
+   "src": "A6254",
+   "tin": 2.0,
+   "speed": 1.0,
+   "cy": 0.5,
+   "move": "left",
+   "note": "Audience",
+   "fx": [],
+   "id": 27,
+   "xin": 0.0,
+   "file": "shots/27.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 100.07,
+   "t1": 106.6,
+   "kind": "aroll",
+   "src": "SP",
+   "tin": 316.97,
+   "speed": 1.0,
+   "cy": 0.085,
+   "move": "push",
+   "note": "A-roll: 'kita pun boleh berjaya'",
+   "fx": [],
+   "id": 28,
+   "xin": 0.0,
+   "file": "shots/28.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 106.6,
+   "t1": 110.2,
+   "kind": "video",
+   "src": "D1",
+   "tin": 72.0,
+   "speed": 1.0,
+   "cy": -1,
+   "move": "push",
+   "note": "Boy with hat and mother, smiling",
+   "fx": [],
+   "id": 29,
+   "xin": 0.0,
+   "file": "shots/29.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 110.2,
+   "t1": 113.4,
+   "kind": "video",
+   "src": "D1",
+   "tin": 6.5,
+   "speed": 1.0,
+   "cy": -1,
+   "move": "push",
+   "note": "Girl receiving bag",
+   "fx": [],
+   "id": 30,
+   "xin": 0.0,
+   "file": "shots/30.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 113.4,
+   "t1": 116.2,
+   "kind": "photo",
+   "src": "IMG_6390.JPG",
+   "tin": null,
+   "speed": 1.0,
+   "cy": null,
+   "move": "push",
+   "note": "Children with bags",
+   "fx": [],
+   "id": 31,
+   "xin": 0.45,
+   "file": "photos/IMG_6390.jpg",
+   "head": 0.5
+  },
+  {
+   "t0": 116.2,
+   "t1": 121.5,
+   "kind": "aroll",
+   "src": "SP",
+   "tin": 380.24,
+   "speed": 1.0,
+   "cy": 0.085,
+   "move": "push",
+   "note": "A-roll: 'besarlah harapan saya'",
+   "fx": [],
+   "id": 32,
+   "xin": 0.45,
+   "file": "shots/32.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 121.5,
+   "t1": 125.1,
+   "kind": "video",
+   "src": "D2",
+   "tin": 212.5,
+   "speed": 0.7,
+   "cy": -1,
+   "move": "push",
+   "note": "Father carrying daughter",
+   "fx": [
+    "slowmo"
+   ],
+   "id": 33,
+   "xin": 0.0,
+   "file": "shots/33.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 125.1,
+   "t1": 130.2,
+   "kind": "aroll",
+   "src": "SP",
+   "tin": 391.65,
+   "speed": 1.0,
+   "cy": 0.085,
+   "move": "push",
+   "note": "A-roll: 'pecahkan tradisi keluarga kita'",
+   "fx": [],
+   "id": 34,
+   "xin": 0.0,
+   "file": "shots/34.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 130.2,
+   "t1": 133.6,
+   "kind": "video",
+   "src": "D1",
+   "tin": 132.0,
+   "speed": 1.0,
+   "cy": -1,
+   "move": "push",
+   "note": "Boy in black receiving bag",
+   "fx": [],
+   "id": 35,
+   "xin": 0.0,
+   "file": "shots/35.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 133.6,
+   "t1": 136.8,
+   "kind": "photo",
+   "src": "IMG_6445.JPG",
+   "tin": null,
+   "speed": 1.0,
+   "cy": null,
+   "move": "push",
+   "note": "Father, child and YB",
+   "fx": [],
+   "id": 36,
+   "xin": 0.45,
+   "file": "photos/IMG_6445.jpg",
+   "head": 0.5
+  },
+  {
+   "t0": 136.8,
+   "t1": 139.8,
+   "kind": "video",
+   "src": "D2",
+   "tin": 120.0,
+   "speed": 1.0,
+   "cy": -1,
+   "move": "push",
+   "note": "Mother and son receiving bag",
+   "fx": [],
+   "id": 37,
+   "xin": 0.45,
+   "file": "shots/37.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 139.8,
+   "t1": 142.6,
+   "kind": "photo",
+   "src": "IMG_6449.JPG",
+   "tin": null,
+   "speed": 1.0,
+   "cy": null,
+   "move": "left",
+   "note": "Family with bag",
+   "fx": [],
+   "id": 38,
+   "xin": 0.45,
+   "file": "photos/IMG_6449.jpg",
+   "head": 0.5
+  },
+  {
+   "t0": 142.6,
+   "t1": 146.8,
+   "kind": "video",
+   "src": "D2",
+   "tin": 17.0,
+   "speed": 0.5,
+   "cy": -1,
+   "move": "push",
+   "note": "Slow motion: boy in yellow & mother",
+   "fx": [
+    "slowmo"
+   ],
+   "id": 39,
+   "xin": 0.6,
+   "file": "shots/39.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 146.8,
+   "t1": 151.0,
+   "kind": "photo",
+   "src": "IMG_6457.JPG",
+   "tin": null,
+   "speed": 1.0,
+   "cy": null,
+   "move": "pull",
+   "note": "Family with YB",
+   "fx": [],
+   "id": 40,
+   "xin": 0.45,
+   "file": "photos/IMG_6457.jpg",
+   "head": 0.5
+  },
+  {
+   "t0": 151.0,
+   "t1": 155.2,
+   "kind": "aroll",
+   "src": "SP",
+   "tin": 546.92,
+   "speed": 1.0,
+   "cy": 0.085,
+   "move": "push",
+   "note": "A-roll: 'kejayaan dan kecemerlangan kepada anak-anak'",
+   "fx": [],
+   "id": 41,
+   "xin": 0.6,
+   "file": "shots/41.mp4",
+   "head": 0.5
+  },
+  {
+   "t0": 155.2,
+   "t1": 158.8,
+   "kind": "photo",
+   "src": "IMG_6350.JPG",
+   "tin": null,
+   "speed": 1.0,
+   "cy": null,
+   "move": "push",
+   "note": "Child receiving bag from YB",
+   "fx": [],
+   "id": 42,
+   "xin": 0.45,
+   "file": "photos/IMG_6350.jpg",
+   "head": 0.5
+  },
+  {
+   "t0": 158.8,
+   "t1": 162.0,
+   "kind": "photo",
+   "src": "IMG_6425.JPG",
+   "tin": null,
+   "speed": 1.0,
+   "cy": null,
+   "move": "push",
+   "note": "Closing montage",
+   "fx": [],
+   "id": 43,
+   "xin": 0.6,
+   "file": "photos/IMG_6425.jpg",
+   "head": 0.5
+  },
+  {
+   "t0": 162.0,
+   "t1": 165.0,
+   "kind": "photo",
+   "src": "IMG_6428.JPG",
+   "tin": null,
+   "speed": 1.0,
+   "cy": null,
+   "move": "push",
+   "note": "Closing montage",
+   "fx": [],
+   "id": 44,
+   "xin": 0.45,
+   "file": "photos/IMG_6428.jpg",
+   "head": 0.5
+  },
+  {
+   "t0": 165.0,
+   "t1": 169.0,
+   "kind": "video",
+   "src": "TK",
+   "tin": 0.9,
+   "speed": 1.0,
+   "cy": null,
+   "move": "pull",
+   "note": "Reprise: 'Terima kasih YB!'",
+   "fx": [],
+   "id": 45,
+   "xin": 0.6,
+   "file": "shots/45.mp4",
+   "head": 0.5
+  }
+ ],
+ "subtitles": [
+  {
+   "t0": 0.45,
+   "t1": 1.35,
+   "text": "Satu, dua, tiga…",
+   "who": "Hadirin"
+  },
+  {
+   "t0": 1.45,
+   "t1": 3.3,
+   "text": "“Terima kasih YB!”",
+   "who": "Hadirin"
+  },
+  {
+   "t0": 19.12,
+   "t1": 22.74,
+   "text": "Syukur, kita dapat bertemu pada petang ini",
+   "who": "YB"
+  },
+  {
+   "t0": 22.78,
+   "t1": 27.78,
+   "text": "untuk sama-sama kita meraikan anak-anak kita\nyang akan masuk ke sekolah",
+   "who": "YB"
+  },
+  {
+   "t0": 27.82,
+   "t1": 32.09,
+   "text": "tak lama lagi, dan masih lagi\ndalam tempoh bercuti.",
+   "who": "YB"
+  },
+  {
+   "t0": 32.64,
+   "t1": 36.38,
+   "text": "Untuk mari sama-sama kita ambil kesempatan cuti ini",
+   "who": "YB"
+  },
+  {
+   "t0": 36.42,
+   "t1": 40.76,
+   "text": "untuk kita berikan belaian *kasih sayang*\npada anak kita",
+   "who": "YB"
+  },
+  {
+   "t0": 40.8,
+   "t1": 45.74,
+   "text": "dengan sebaik-baik didikan,\n*adab dan akhlak* pada mereka.",
+   "who": "YB"
+  },
+  {
+   "t0": 45.78,
+   "t1": 49.23,
+   "text": "Nabi SAW bersabda…",
+   "who": "YB"
+  },
+  {
+   "t0": 49.4,
+   "t1": 54.0,
+   "text": "“Tidak ada satu pemberian yang diberikan\noleh seorang ayah",
+   "who": "YB"
+  },
+  {
+   "t0": 54.04,
+   "t1": 59.34,
+   "text": "kepada anaknya, daripada pemberian-pemberian\nyang diberikan,",
+   "who": "YB"
+  },
+  {
+   "t0": 59.38,
+   "t1": 63.61,
+   "text": "yang lebih baik daripada memberikan\n*adab yang mulia*.”",
+   "who": "YB"
+  },
+  {
+   "t0": 64.5,
+   "t1": 69.61,
+   "text": "Jadi, memberikan adab yang mulia kepada anak-anak\nadalah *pemberian yang terbaik*.",
+   "who": "YB"
+  },
+  {
+   "t0": 78.23,
+   "t1": 81.82000000000001,
+   "text": "Kita target, kita sasarkan pencapaian baik",
+   "who": "YB"
+  },
+  {
+   "t0": 82.29,
+   "t1": 87.68,
+   "text": "anak-anak kita. Belajarlah sampai jadi *pakar*,\nsampai *cemerlang*.",
+   "who": "YB"
+  },
+  {
+   "t0": 88.51,
+   "t1": 91.71,
+   "text": "Orang Parit ramai yang jadi pandai,",
+   "who": "YB"
+  },
+  {
+   "t0": 91.75,
+   "t1": 97.05,
+   "text": "yang jadi doktor, pakar, yang jadi *engineer*,\nyang jadi *lawyer*, yang jadi cikgu.",
+   "who": "YB"
+  },
+  {
+   "t0": 97.09,
+   "t1": 100.10000000000001,
+   "text": "Ramai contoh-contoh dah ada\ndi depan mata kita.",
+   "who": "YB"
+  },
+  {
+   "t0": 100.31,
+   "t1": 106.4,
+   "text": "Dan ini juga bukti bahawa *kita pun boleh berjaya*\nsebagaimana orang lain berjaya.",
+   "who": "YB"
+  },
+  {
+   "t0": 106.8,
+   "t1": 109.29,
+   "text": "Saya juga mengambil kesempatan untuk",
+   "who": "YB"
+  },
+  {
+   "t0": 109.45,
+   "t1": 112.4,
+   "text": "mengucapkan *selamat kembali ke sekolah*",
+   "who": "YB"
+  },
+  {
+   "t0": 112.44,
+   "t1": 115.53,
+   "text": "pada adik-adik, anak-anak,\ndan pada sesi akan datang.",
+   "who": "YB"
+  },
+  {
+   "t0": 115.64,
+   "t1": 121.48,
+   "text": "Besarlah *harapan* saya supaya anak-anak semua\ndapat belajar bersungguh-sungguh.",
+   "who": "YB"
+  },
+  {
+   "t0": 121.52,
+   "t1": 124.95,
+   "text": "*Pecahkan tradisi* keluarga kita",
+   "who": "YB"
+  },
+  {
+   "t0": 125.11,
+   "t1": 130.78,
+   "text": "yang sebelum ini tak berjaya,\nyang sebelum ini kurang berkemampuan.",
+   "who": "YB"
+  },
+  {
+   "t0": 130.95,
+   "t1": 136.08,
+   "text": "Bila kita kurang kemampuan,\nbanyak benda yang kita tak boleh buat.",
+   "who": "YB"
+  },
+  {
+   "t0": 136.23,
+   "t1": 141.18,
+   "text": "Bila kita ada kemampuan,\n*banyak perkara yang boleh kita lakukan*.",
+   "who": "YB"
+  },
+  {
+   "t0": 151.14,
+   "t1": 153.56,
+   "text": "Saya sentiasa fikirkan bagaimana",
+   "who": "YB"
+  },
+  {
+   "t0": 153.6,
+   "t1": 158.87,
+   "text": "nak bagi kemudahan, keselesaan, *kejayaan*\ndan *kecemerlangan* kepada anak-anak.",
+   "who": "YB"
+  },
+  {
+   "t0": 165.55,
+   "t1": 167.6,
+   "text": "“Terima kasih YB!”",
+   "who": "Hadirin"
+  }
+ ],
+ "cues": {
+  "editorial_open": [
+   {
+    "t0": 3.5,
+    "t1": 6.55,
+    "text": "Bagi kita, mungkin sekadar sebuah sumbangan…"
+   },
+   {
+    "t0": 6.75,
+    "t1": 10.1,
+    "text": "Tetapi bagi mereka, ia membawa sebuah harapan."
+   }
+  ],
+  "title": {
+   "t0": 10.2,
+   "t1": 19.6
+  },
+  "lower_third": {
+   "t0": 20.2,
+   "t1": 25.0,
+   "name": "YB USTAZ MUHAMMAD ISMI MAT TAIB",
+   "role": "Ahli Parlimen Parit"
+  },
+  "location": {
+   "t0": 12.9,
+   "t1": 17.2,
+   "text": "Pondok Darul Mubarak, Kampung Selboh"
+  },
+  "counter": {
+   "t0": 71.0,
+   "t1": 78.2,
+   "value": 100,
+   "prefix": "SEKITAR",
+   "label": "PENERIMA",
+   "sub": "Sumbangan Kembali Ke Sekolah 2027"
+  },
+  "keywords": [
+   {
+    "src": 81.96,
+    "text": "KASIH SAYANG",
+    "sub": null,
+    "dur": 2.4,
+    "pos": "right",
+    "t": 39.18
+   },
+   {
+    "src": 85.98,
+    "text": "ADAB & AKHLAK",
+    "sub": null,
+    "dur": 2.6,
+    "pos": "left",
+    "t": 43.2
+   },
+   {
+    "src": 110.66,
+    "text": "ADAB YANG MULIA",
+    "sub": "maksud hadis yang disampaikan YB",
+    "dur": 3.2,
+    "pos": "center",
+    "t": 62.28
+   },
+   {
+    "src": 116.48,
+    "text": "PEMBERIAN TERBAIK",
+    "sub": null,
+    "dur": 2.4,
+    "pos": "right",
+    "t": 68.1
+   },
+   {
+    "src": 275.28,
+    "text": "PAKAR",
+    "sub": null,
+    "dur": 1.4,
+    "pos": "left",
+    "t": 85.13
+   },
+   {
+    "src": 276.94,
+    "text": "CEMERLANG",
+    "sub": null,
+    "dur": 2.2,
+    "pos": "right",
+    "t": 86.79
+   },
+   {
+    "src": 381.06,
+    "text": "HARAPAN",
+    "sub": null,
+    "dur": 2.6,
+    "pos": "right",
+    "t": 117.02
+   },
+   {
+    "src": 387.66,
+    "text": "PECAHKAN TRADISI",
+    "sub": null,
+    "dur": 2.8,
+    "pos": "left",
+    "t": 121.52
+   },
+   {
+    "src": 552.0,
+    "text": "KEJAYAAN",
+    "sub": "& kecemerlangan",
+    "dur": 2.6,
+    "pos": "right",
+    "t": 156.08
+   }
+  ],
+  "roles": {
+   "items": [
+    {
+     "t": 92.55,
+     "text": "DOKTOR"
+    },
+    {
+     "t": 92.89,
+     "text": "PAKAR"
+    },
+    {
+     "t": 94.45,
+     "text": "ENGINEER"
+    },
+    {
+     "t": 95.63,
+     "text": "LAWYER"
+    },
+    {
+     "t": 96.65,
+     "text": "CIKGU"
+    }
+   ],
+   "t1": 97.4
+  },
+  "berjaya": {
+   "t": 102.85,
+   "dur": 3.2,
+   "text": "KITA PUN BOLEH BERJAYA"
+  },
+  "selamat": {
+   "t": 110.69,
+   "dur": 4.6,
+   "text": "SELAMAT KEMBALI KE SEKOLAH"
+  },
+  "editorial_climax": [
+   {
+    "t0": 142.7,
+    "t1": 146.75,
+    "text": "Setiap anak berhak mempunyai peluang\nuntuk melangkah lebih jauh."
+   },
+   {
+    "t0": 146.95,
+    "t1": 150.9,
+    "text": "Kerana pendidikan adalah permulaan\nkepada sebuah masa depan."
+   }
+  ],
+  "closing": {
+   "t0": 158.8,
+   "t1": 165.0
+  },
+  "endcard": {
+   "t0": 165.0,
+   "t1": 170.0
+  },
+  "fade_out": {
+   "t0": 168.6,
+   "t1": 170.0
+  }
+ }
+}

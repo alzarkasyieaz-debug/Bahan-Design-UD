@@ -1,0 +1,1317 @@
+{
+ "project": "Langkah Pertama Menuju Impian — Sumbangan Kembali Ke Sekolah 2027",
+ "format": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_s": 170.0
+ },
+ "sections": [
+  {
+   "t0": 0,
+   "t1": 10.2,
+   "name": "1. Opening hook — 'Terima kasih YB!' + editorial lines"
+  },
+  {
+   "t0": 10.2,
+   "t1": 19.6,
+   "name": "2. Cinematic title sequence"
+  },
+  {
+   "t0": 19.6,
+   "t1": 46.0,
+   "name": "3. Speech: meraikan anak-anak / kasih sayang / adab & akhlak"
+  },
+  {
+   "t0": 46.0,
+   "t1": 70.6,
+   "name": "4. Speech: maksud hadis — adab yang mulia"
+  },
+  {
+   "t0": 70.6,
+   "t1": 78.6,
+   "name": "5. Distribution + counter 'Sekitar 100 penerima'"
+  },
+  {
+   "t0": 78.6,
+   "t1": 106.6,
+   "name": "6. Speech: kecemerlangan & contoh kejayaan"
+  },
+  {
+   "t0": 106.6,
+   "t1": 116.2,
+   "name": "7. Speech: selamat kembali ke sekolah"
+  },
+  {
+   "t0": 116.2,
+   "t1": 142.6,
+   "name": "8. Emotional climax: harapan, pecahkan tradisi"
+  },
+  {
+   "t0": 142.6,
+   "t1": 151.0,
+   "name": "9. Editorial message"
+  },
+  {
+   "t0": 151.0,
+   "t1": 158.8,
+   "name": "10. Ending excerpt"
+  },
+  {
+   "t0": 158.8,
+   "t1": 170.0,
+   "name": "11. Closing + reprise + fade to black"
+  }
+ ],
+ "video_track": [
+  {
+   "id": 0,
+   "section": "1. Opening hook — 'Terima kasih YB!' + editorial lines",
+   "timeline_in": 0.0,
+   "timeline_out": 3.2,
+   "duration": 3.2,
+   "type": "B-roll",
+   "source": "Terima Kasih YB.MOV",
+   "description": "Hook: original crowd 'Satu, dua, tiga... Terima kasih YB!'",
+   "camera_move": "push",
+   "transition_in": "cut",
+   "source_in": 0.3,
+   "source_out": 3.5,
+   "speed": 1.0,
+   "reframe": "full frame 16:9"
+  },
+  {
+   "id": 1,
+   "section": "1. Opening hook — 'Terima kasih YB!' + editorial lines",
+   "timeline_in": 3.2,
+   "timeline_out": 6.6,
+   "duration": 3.4,
+   "type": "B-roll",
+   "source": "Terima Kasih YB.MOV",
+   "description": "Slow-motion continuation of audience after the shout",
+   "camera_move": "push",
+   "transition_in": "cut",
+   "source_in": 3.45,
+   "source_out": 5.15,
+   "speed": 0.5,
+   "reframe": "full frame 16:9"
+  },
+  {
+   "id": 2,
+   "section": "1. Opening hook — 'Terima kasih YB!' + editorial lines",
+   "timeline_in": 6.6,
+   "timeline_out": 10.2,
+   "duration": 3.6,
+   "type": "B-roll",
+   "source": "B-Roll/IMG_6231.MOV",
+   "description": "Child & father in audience (faces to camera)",
+   "camera_move": "push",
+   "transition_in": "cut",
+   "source_in": 0.2,
+   "source_out": 2.36,
+   "speed": 0.6,
+   "reframe": "16:9 crop, top at 0.470 of height"
+  },
+  {
+   "id": 3,
+   "section": "2. Cinematic title sequence",
+   "timeline_in": 10.2,
+   "timeline_out": 12.9,
+   "duration": 2.7,
+   "type": "Photo (Ken Burns)",
+   "source": "IMG_6222.JPG",
+   "description": "Registration: children and parents queueing (faces to camera)",
+   "camera_move": "right",
+   "transition_in": "cross dissolve 0.60s"
+  },
+  {
+   "id": 4,
+   "section": "2. Cinematic title sequence",
+   "timeline_in": 12.9,
+   "timeline_out": 15.4,
+   "duration": 2.5,
+   "type": "B-roll",
+   "source": "IMG_6281.MOV",
+   "description": "Rows of school bags ready, guests seated",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s",
+   "source_in": 4.2,
+   "source_out": 6.7,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.300 of height"
+  },
+  {
+   "id": 5,
+   "section": "2. Cinematic title sequence",
+   "timeline_in": 15.4,
+   "timeline_out": 19.9,
+   "duration": 4.5,
+   "type": "B-roll",
+   "source": "B-Roll/IMG_6269.MOV",
+   "description": "Full hall - beneficiaries and parents",
+   "camera_move": "left",
+   "transition_in": "cut",
+   "source_in": 11.0,
+   "source_out": 15.5,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.450 of height"
+  },
+  {
+   "id": 6,
+   "section": "3. Speech: meraikan anak-anak / kasih sayang / adab & akhlak",
+   "timeline_in": 19.9,
+   "timeline_out": 25.2,
+   "duration": 5.3,
+   "type": "A-roll (YB speech, lip-sync)",
+   "source": "Ucapan YB .mp4",
+   "description": "A-roll YB + lower third",
+   "camera_move": "push",
+   "transition_in": "cut",
+   "source_in": 59.38,
+   "source_out": 64.68,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.085 of height"
+  },
+  {
+   "id": 7,
+   "section": "3. Speech: meraikan anak-anak / kasih sayang / adab & akhlak",
+   "timeline_in": 25.2,
+   "timeline_out": 28.6,
+   "duration": 3.4,
+   "type": "B-roll (audience, synced to speech)",
+   "source": "IMG_6270.MOV",
+   "description": "Audience listening (synced to speech)",
+   "camera_move": "right",
+   "transition_in": "cut",
+   "source_in": 3.09,
+   "source_out": 6.49,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.400 of height"
+  },
+  {
+   "id": 8,
+   "section": "3. Speech: meraikan anak-anak / kasih sayang / adab & akhlak",
+   "timeline_in": 28.6,
+   "timeline_out": 32.4,
+   "duration": 3.8,
+   "type": "B-roll",
+   "source": "B-Roll/IMG_6255.MOV",
+   "description": "Mothers and children listening",
+   "camera_move": "push",
+   "transition_in": "cut",
+   "source_in": 6.5,
+   "source_out": 10.3,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.500 of height"
+  },
+  {
+   "id": 9,
+   "section": "3. Speech: meraikan anak-anak / kasih sayang / adab & akhlak",
+   "timeline_in": 32.4,
+   "timeline_out": 36.0,
+   "duration": 3.6,
+   "type": "B-roll",
+   "source": "IMG_6270.MOV",
+   "description": "Parents and children in audience",
+   "camera_move": "left",
+   "transition_in": "cut",
+   "source_in": 8.5,
+   "source_out": 12.1,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.420 of height"
+  },
+  {
+   "id": 10,
+   "section": "3. Speech: meraikan anak-anak / kasih sayang / adab & akhlak",
+   "timeline_in": 36.0,
+   "timeline_out": 40.0,
+   "duration": 4.0,
+   "type": "Photo (Ken Burns)",
+   "source": "IMG_6363.JPG",
+   "description": "Father carrying daughter receiving bag",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s"
+  },
+  {
+   "id": 11,
+   "section": "3. Speech: meraikan anak-anak / kasih sayang / adab & akhlak",
+   "timeline_in": 40.0,
+   "timeline_out": 43.4,
+   "duration": 3.4,
+   "type": "B-roll",
+   "source": "B-Roll/VID_20261220_152757.mp4",
+   "description": "Boy with hat, mother beside him, receiving bag",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s",
+   "source_in": 66.0,
+   "source_out": 69.4,
+   "speed": 1.0,
+   "reframe": "portrait in frame over soft blurred fill"
+  },
+  {
+   "id": 12,
+   "section": "3. Speech: meraikan anak-anak / kasih sayang / adab & akhlak",
+   "timeline_in": 43.4,
+   "timeline_out": 46.0,
+   "duration": 2.6,
+   "type": "Photo (Ken Burns)",
+   "source": "IMG_6352.JPG",
+   "description": "Mother and son receiving bag from YB",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s"
+  },
+  {
+   "id": 13,
+   "section": "4. Speech: maksud hadis — adab yang mulia",
+   "timeline_in": 46.0,
+   "timeline_out": 49.28,
+   "duration": 3.28,
+   "type": "A-roll (YB speech, lip-sync)",
+   "source": "Ucapan YB .mp4",
+   "description": "A-roll: 'Nabi SAW bersabda'",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s",
+   "source_in": 88.3,
+   "source_out": 91.58,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.085 of height"
+  },
+  {
+   "id": 14,
+   "section": "4. Speech: maksud hadis — adab yang mulia",
+   "timeline_in": 49.28,
+   "timeline_out": 53.2,
+   "duration": 3.92,
+   "type": "B-roll",
+   "source": "B-Roll/VID_20261220_153052.mp4",
+   "description": "Mother and son receiving bag",
+   "camera_move": "push",
+   "transition_in": "cut",
+   "source_in": 141.0,
+   "source_out": 144.92,
+   "speed": 1.0,
+   "reframe": "portrait in frame over soft blurred fill"
+  },
+  {
+   "id": 15,
+   "section": "4. Speech: maksud hadis — adab yang mulia",
+   "timeline_in": 53.2,
+   "timeline_out": 56.8,
+   "duration": 3.6,
+   "type": "Photo (Ken Burns)",
+   "source": "IMG_6403.JPG",
+   "description": "Mother and son with bag",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s"
+  },
+  {
+   "id": 16,
+   "section": "4. Speech: maksud hadis — adab yang mulia",
+   "timeline_in": 56.8,
+   "timeline_out": 60.2,
+   "duration": 3.4,
+   "type": "B-roll",
+   "source": "B-Roll/VID_20261220_152757.mp4",
+   "description": "Mother with son in red",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s",
+   "source_in": 104.5,
+   "source_out": 107.9,
+   "speed": 1.0,
+   "reframe": "portrait in frame over soft blurred fill"
+  },
+  {
+   "id": 17,
+   "section": "4. Speech: maksud hadis — adab yang mulia",
+   "timeline_in": 60.2,
+   "timeline_out": 63.4,
+   "duration": 3.2,
+   "type": "Photo (Ken Burns)",
+   "source": "IMG_6411.JPG",
+   "description": "Mother and daughters",
+   "camera_move": "left",
+   "transition_in": "cross dissolve 0.45s"
+  },
+  {
+   "id": 18,
+   "section": "4. Speech: maksud hadis — adab yang mulia",
+   "timeline_in": 63.4,
+   "timeline_out": 70.6,
+   "duration": 7.2,
+   "type": "A-roll (YB speech, lip-sync)",
+   "source": "Ucapan YB .mp4",
+   "description": "A-roll: 'pemberian yang terbaik'",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s",
+   "source_in": 111.78,
+   "source_out": 118.98,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.085 of height"
+  },
+  {
+   "id": 19,
+   "section": "5. Distribution + counter 'Sekitar 100 penerima'",
+   "timeline_in": 70.6,
+   "timeline_out": 72.8,
+   "duration": 2.2,
+   "type": "B-roll",
+   "source": "B-Roll/VID_20261220_153052.mp4",
+   "description": "Boy in yellow receiving bag",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.60s",
+   "source_in": 16.0,
+   "source_out": 18.2,
+   "speed": 1.0,
+   "reframe": "portrait in frame over soft blurred fill"
+  },
+  {
+   "id": 20,
+   "section": "5. Distribution + counter 'Sekitar 100 penerima'",
+   "timeline_in": 72.8,
+   "timeline_out": 74.9,
+   "duration": 2.1,
+   "type": "B-roll",
+   "source": "B-Roll/VID_20261220_152757.mp4",
+   "description": "Young girl receiving bag",
+   "camera_move": "push",
+   "transition_in": "cut",
+   "source_in": 17.0,
+   "source_out": 19.1,
+   "speed": 1.0,
+   "reframe": "portrait in frame over soft blurred fill"
+  },
+  {
+   "id": 21,
+   "section": "5. Distribution + counter 'Sekitar 100 penerima'",
+   "timeline_in": 74.9,
+   "timeline_out": 76.8,
+   "duration": 1.9,
+   "type": "B-roll",
+   "source": "B-Roll/VID_20261220_153052.mp4",
+   "description": "Father and son",
+   "camera_move": "push",
+   "transition_in": "cut",
+   "source_in": 41.0,
+   "source_out": 42.9,
+   "speed": 1.0,
+   "reframe": "portrait in frame over soft blurred fill"
+  },
+  {
+   "id": 22,
+   "section": "5. Distribution + counter 'Sekitar 100 penerima'",
+   "timeline_in": 76.8,
+   "timeline_out": 78.6,
+   "duration": 1.8,
+   "type": "Photo (Ken Burns)",
+   "source": "IMG_6458.JPG",
+   "description": "Family photo with bag",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s"
+  },
+  {
+   "id": 23,
+   "section": "6. Speech: kecemerlangan & contoh kejayaan",
+   "timeline_in": 78.6,
+   "timeline_out": 83.4,
+   "duration": 4.8,
+   "type": "A-roll (YB speech, lip-sync)",
+   "source": "Ucapan YB .mp4",
+   "description": "A-roll: 'belajarlah sampai jadi pakar, sampai cemerlang'",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s",
+   "source_in": 268.75,
+   "source_out": 273.55,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.085 of height"
+  },
+  {
+   "id": 24,
+   "section": "6. Speech: kecemerlangan & contoh kejayaan",
+   "timeline_in": 83.4,
+   "timeline_out": 88.1,
+   "duration": 4.7,
+   "type": "B-roll",
+   "source": "B-Roll/IMG_6255.MOV",
+   "description": "Children in audience",
+   "camera_move": "right",
+   "transition_in": "cut",
+   "source_in": 14.0,
+   "source_out": 17.525,
+   "speed": 0.75,
+   "reframe": "16:9 crop, top at 0.480 of height"
+  },
+  {
+   "id": 25,
+   "section": "6. Speech: kecemerlangan & contoh kejayaan",
+   "timeline_in": 88.1,
+   "timeline_out": 91.4,
+   "duration": 3.3,
+   "type": "B-roll",
+   "source": "B-Roll/IMG_6266.MOV",
+   "description": "Hall full of families",
+   "camera_move": "right",
+   "transition_in": "cut",
+   "source_in": 0.3,
+   "source_out": 3.6,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.450 of height"
+  },
+  {
+   "id": 26,
+   "section": "6. Speech: kecemerlangan & contoh kejayaan",
+   "timeline_in": 91.4,
+   "timeline_out": 95.8,
+   "duration": 4.4,
+   "type": "B-roll",
+   "source": "B-Roll/IMG_6231.MOV",
+   "description": "Children and parents listening",
+   "camera_move": "push",
+   "transition_in": "cut",
+   "source_in": 3.0,
+   "source_out": 7.4,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.470 of height"
+  },
+  {
+   "id": 27,
+   "section": "6. Speech: kecemerlangan & contoh kejayaan",
+   "timeline_in": 95.8,
+   "timeline_out": 100.07,
+   "duration": 4.27,
+   "type": "B-roll",
+   "source": "B-Roll/IMG_6254.MOV",
+   "description": "Audience",
+   "camera_move": "left",
+   "transition_in": "cut",
+   "source_in": 2.0,
+   "source_out": 6.27,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.500 of height"
+  },
+  {
+   "id": 28,
+   "section": "6. Speech: kecemerlangan & contoh kejayaan",
+   "timeline_in": 100.07,
+   "timeline_out": 106.6,
+   "duration": 6.53,
+   "type": "A-roll (YB speech, lip-sync)",
+   "source": "Ucapan YB .mp4",
+   "description": "A-roll: 'kita pun boleh berjaya'",
+   "camera_move": "push",
+   "transition_in": "cut",
+   "source_in": 316.97,
+   "source_out": 323.5,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.085 of height"
+  },
+  {
+   "id": 29,
+   "section": "7. Speech: selamat kembali ke sekolah",
+   "timeline_in": 106.6,
+   "timeline_out": 110.2,
+   "duration": 3.6,
+   "type": "B-roll",
+   "source": "B-Roll/VID_20261220_152757.mp4",
+   "description": "Boy with hat and mother, smiling",
+   "camera_move": "push",
+   "transition_in": "cut",
+   "source_in": 72.0,
+   "source_out": 75.6,
+   "speed": 1.0,
+   "reframe": "portrait in frame over soft blurred fill"
+  },
+  {
+   "id": 30,
+   "section": "7. Speech: selamat kembali ke sekolah",
+   "timeline_in": 110.2,
+   "timeline_out": 113.4,
+   "duration": 3.2,
+   "type": "B-roll",
+   "source": "B-Roll/VID_20261220_152757.mp4",
+   "description": "Girl receiving bag",
+   "camera_move": "push",
+   "transition_in": "cut",
+   "source_in": 6.5,
+   "source_out": 9.7,
+   "speed": 1.0,
+   "reframe": "portrait in frame over soft blurred fill"
+  },
+  {
+   "id": 31,
+   "section": "7. Speech: selamat kembali ke sekolah",
+   "timeline_in": 113.4,
+   "timeline_out": 116.2,
+   "duration": 2.8,
+   "type": "Photo (Ken Burns)",
+   "source": "IMG_6390.JPG",
+   "description": "Children with bags",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s"
+  },
+  {
+   "id": 32,
+   "section": "8. Emotional climax: harapan, pecahkan tradisi",
+   "timeline_in": 116.2,
+   "timeline_out": 121.5,
+   "duration": 5.3,
+   "type": "A-roll (YB speech, lip-sync)",
+   "source": "Ucapan YB .mp4",
+   "description": "A-roll: 'besarlah harapan saya'",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s",
+   "source_in": 380.24,
+   "source_out": 385.54,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.085 of height"
+  },
+  {
+   "id": 33,
+   "section": "8. Emotional climax: harapan, pecahkan tradisi",
+   "timeline_in": 121.5,
+   "timeline_out": 125.1,
+   "duration": 3.6,
+   "type": "B-roll",
+   "source": "B-Roll/VID_20261220_153052.mp4",
+   "description": "Father carrying daughter",
+   "camera_move": "push",
+   "transition_in": "cut",
+   "source_in": 212.5,
+   "source_out": 215.02,
+   "speed": 0.7,
+   "reframe": "portrait in frame over soft blurred fill"
+  },
+  {
+   "id": 34,
+   "section": "8. Emotional climax: harapan, pecahkan tradisi",
+   "timeline_in": 125.1,
+   "timeline_out": 130.2,
+   "duration": 5.1,
+   "type": "A-roll (YB speech, lip-sync)",
+   "source": "Ucapan YB .mp4",
+   "description": "A-roll: 'pecahkan tradisi keluarga kita'",
+   "camera_move": "push",
+   "transition_in": "cut",
+   "source_in": 391.65,
+   "source_out": 396.75,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.085 of height"
+  },
+  {
+   "id": 35,
+   "section": "8. Emotional climax: harapan, pecahkan tradisi",
+   "timeline_in": 130.2,
+   "timeline_out": 133.6,
+   "duration": 3.4,
+   "type": "B-roll",
+   "source": "B-Roll/VID_20261220_152757.mp4",
+   "description": "Boy in black receiving bag",
+   "camera_move": "push",
+   "transition_in": "cut",
+   "source_in": 132.0,
+   "source_out": 135.4,
+   "speed": 1.0,
+   "reframe": "portrait in frame over soft blurred fill"
+  },
+  {
+   "id": 36,
+   "section": "8. Emotional climax: harapan, pecahkan tradisi",
+   "timeline_in": 133.6,
+   "timeline_out": 136.8,
+   "duration": 3.2,
+   "type": "Photo (Ken Burns)",
+   "source": "IMG_6445.JPG",
+   "description": "Father, child and YB",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s"
+  },
+  {
+   "id": 37,
+   "section": "8. Emotional climax: harapan, pecahkan tradisi",
+   "timeline_in": 136.8,
+   "timeline_out": 139.8,
+   "duration": 3.0,
+   "type": "B-roll",
+   "source": "B-Roll/VID_20261220_153052.mp4",
+   "description": "Mother and son receiving bag",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s",
+   "source_in": 120.0,
+   "source_out": 123.0,
+   "speed": 1.0,
+   "reframe": "portrait in frame over soft blurred fill"
+  },
+  {
+   "id": 38,
+   "section": "8. Emotional climax: harapan, pecahkan tradisi",
+   "timeline_in": 139.8,
+   "timeline_out": 142.6,
+   "duration": 2.8,
+   "type": "Photo (Ken Burns)",
+   "source": "IMG_6449.JPG",
+   "description": "Family with bag",
+   "camera_move": "left",
+   "transition_in": "cross dissolve 0.45s"
+  },
+  {
+   "id": 39,
+   "section": "9. Editorial message",
+   "timeline_in": 142.6,
+   "timeline_out": 146.8,
+   "duration": 4.2,
+   "type": "B-roll",
+   "source": "B-Roll/VID_20261220_153052.mp4",
+   "description": "Slow motion: boy in yellow & mother",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.60s",
+   "source_in": 17.0,
+   "source_out": 19.1,
+   "speed": 0.5,
+   "reframe": "portrait in frame over soft blurred fill"
+  },
+  {
+   "id": 40,
+   "section": "9. Editorial message",
+   "timeline_in": 146.8,
+   "timeline_out": 151.0,
+   "duration": 4.2,
+   "type": "Photo (Ken Burns)",
+   "source": "IMG_6457.JPG",
+   "description": "Family with YB",
+   "camera_move": "pull",
+   "transition_in": "cross dissolve 0.45s"
+  },
+  {
+   "id": 41,
+   "section": "10. Ending excerpt",
+   "timeline_in": 151.0,
+   "timeline_out": 155.2,
+   "duration": 4.2,
+   "type": "A-roll (YB speech, lip-sync)",
+   "source": "Ucapan YB .mp4",
+   "description": "A-roll: 'kejayaan dan kecemerlangan kepada anak-anak'",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.60s",
+   "source_in": 546.92,
+   "source_out": 551.12,
+   "speed": 1.0,
+   "reframe": "16:9 crop, top at 0.085 of height"
+  },
+  {
+   "id": 42,
+   "section": "10. Ending excerpt",
+   "timeline_in": 155.2,
+   "timeline_out": 158.8,
+   "duration": 3.6,
+   "type": "Photo (Ken Burns)",
+   "source": "IMG_6350.JPG",
+   "description": "Child receiving bag from YB",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s"
+  },
+  {
+   "id": 43,
+   "section": "11. Closing + reprise + fade to black",
+   "timeline_in": 158.8,
+   "timeline_out": 162.0,
+   "duration": 3.2,
+   "type": "Photo (Ken Burns)",
+   "source": "IMG_6425.JPG",
+   "description": "Closing montage",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.60s"
+  },
+  {
+   "id": 44,
+   "section": "11. Closing + reprise + fade to black",
+   "timeline_in": 162.0,
+   "timeline_out": 165.0,
+   "duration": 3.0,
+   "type": "Photo (Ken Burns)",
+   "source": "IMG_6428.JPG",
+   "description": "Closing montage",
+   "camera_move": "push",
+   "transition_in": "cross dissolve 0.45s"
+  },
+  {
+   "id": 45,
+   "section": "11. Closing + reprise + fade to black",
+   "timeline_in": 165.0,
+   "timeline_out": 169.0,
+   "duration": 4.0,
+   "type": "B-roll",
+   "source": "Terima Kasih YB.MOV",
+   "description": "Reprise: 'Terima kasih YB!'",
+   "camera_move": "pull",
+   "transition_in": "cross dissolve 0.60s",
+   "source_in": 0.9,
+   "source_out": 4.9,
+   "speed": 1.0,
+   "reframe": "full frame 16:9"
+  }
+ ],
+ "audio": {
+  "speech": [
+   {
+    "block": "B1",
+    "timeline_in": 19.0,
+    "timeline_out": 32.13,
+    "source": "Ucapan YB .mp4",
+    "source_in": 58.48,
+    "source_out": 71.61
+   },
+   {
+    "block": "B2",
+    "timeline_in": 32.6,
+    "timeline_out": 45.93,
+    "source": "Ucapan YB .mp4",
+    "source_in": 75.38,
+    "source_out": 88.71
+   },
+   {
+    "block": "B3",
+    "timeline_in": 46.2,
+    "timeline_out": 49.1,
+    "source": "Ucapan YB .mp4",
+    "source_in": 88.5,
+    "source_out": 91.4
+   },
+   {
+    "block": "B3",
+    "timeline_in": 49.1,
+    "timeline_out": 69.67,
+    "source": "Ucapan YB .mp4",
+    "source_in": 97.48,
+    "source_out": 118.05
+   },
+   {
+    "block": "B4",
+    "timeline_in": 78.0,
+    "timeline_out": 87.69,
+    "source": "Ucapan YB .mp4",
+    "source_in": 268.15,
+    "source_out": 277.84
+   },
+   {
+    "block": "B5",
+    "timeline_in": 88.3,
+    "timeline_out": 89.75,
+    "source": "Ucapan YB .mp4",
+    "source_in": 299.23,
+    "source_out": 300.68
+   },
+   {
+    "block": "B5",
+    "timeline_in": 89.75,
+    "timeline_out": 100.07,
+    "source": "Ucapan YB .mp4",
+    "source_in": 301.95,
+    "source_out": 312.27
+   },
+   {
+    "block": "B5",
+    "timeline_in": 100.07,
+    "timeline_out": 106.47,
+    "source": "Ucapan YB .mp4",
+    "source_in": 316.97,
+    "source_out": 323.37
+   },
+   {
+    "block": "B6",
+    "timeline_in": 106.6,
+    "timeline_out": 109.23,
+    "source": "Ucapan YB .mp4",
+    "source_in": 324.77,
+    "source_out": 327.4
+   },
+   {
+    "block": "B6",
+    "timeline_in": 109.23,
+    "timeline_out": 111.23,
+    "source": "Ucapan YB .mp4",
+    "source_in": 329.3,
+    "source_out": 331.3
+   },
+   {
+    "block": "B6",
+    "timeline_in": 111.23,
+    "timeline_out": 115.52,
+    "source": "Ucapan YB .mp4",
+    "source_in": 331.85,
+    "source_out": 336.14
+   },
+   {
+    "block": "B7",
+    "timeline_in": 115.6,
+    "timeline_out": 121.46,
+    "source": "Ucapan YB .mp4",
+    "source_in": 379.64,
+    "source_out": 385.5
+   },
+   {
+    "block": "B7",
+    "timeline_in": 121.46,
+    "timeline_out": 124.95,
+    "source": "Ucapan YB .mp4",
+    "source_in": 387.6,
+    "source_out": 391.09
+   },
+   {
+    "block": "B7",
+    "timeline_in": 124.95,
+    "timeline_out": 130.81,
+    "source": "Ucapan YB .mp4",
+    "source_in": 391.5,
+    "source_out": 397.36
+   },
+   {
+    "block": "B7",
+    "timeline_in": 130.81,
+    "timeline_out": 136.07,
+    "source": "Ucapan YB .mp4",
+    "source_in": 405.96,
+    "source_out": 411.22
+   },
+   {
+    "block": "B7",
+    "timeline_in": 136.07,
+    "timeline_out": 138.57,
+    "source": "Ucapan YB .mp4",
+    "source_in": 411.7,
+    "source_out": 414.2
+   },
+   {
+    "block": "B7",
+    "timeline_in": 138.57,
+    "timeline_out": 141.25,
+    "source": "Ucapan YB .mp4",
+    "source_in": 414.88,
+    "source_out": 417.56
+   },
+   {
+    "block": "B8",
+    "timeline_in": 151.0,
+    "timeline_out": 158.74,
+    "source": "Ucapan YB .mp4",
+    "source_in": 546.92,
+    "source_out": 554.66
+   }
+  ],
+  "natural_sound": [
+   {
+    "timeline_in": 0.0,
+    "timeline_out": 5.5,
+    "source": "Terima Kasih YB.MOV",
+    "source_in": 0.3,
+    "note": "crowd count-in + 'Terima kasih YB!'"
+   },
+   {
+    "timeline_in": 165.0,
+    "timeline_out": 169.6,
+    "source": "Terima Kasih YB.MOV",
+    "source_in": 0.9,
+    "note": "reprise"
+   },
+   {
+    "note": "hall ambience bed from B-Roll/IMG_6266.MOV + IMG_6255.MOV under 10.2-19.6, 70.4-78.4, 142.4-151.2, 158.8-165.2 s"
+   }
+  ],
+  "music": {
+   "file": "build/music.wav (original score, pipeline/compose_music.py)",
+   "sections": [
+    {
+     "t0": 0,
+     "t1": 10.2,
+     "cue": "soft emotional piano"
+    },
+    {
+     "t0": 10.2,
+     "t1": 19.5,
+     "cue": "atmospheric strings enter"
+    },
+    {
+     "t0": 19.5,
+     "t1": 70.0,
+     "cue": "minimal bed under speech (ducked)"
+    },
+    {
+     "t0": 70.0,
+     "t1": 78.0,
+     "cue": "inspirational build (distribution)"
+    },
+    {
+     "t0": 78.0,
+     "t1": 115.5,
+     "cue": "minimal bed under speech"
+    },
+    {
+     "t0": 115.5,
+     "t1": 142.4,
+     "cue": "warm orchestral progression (climax)"
+    },
+    {
+     "t0": 142.4,
+     "t1": 151.0,
+     "cue": "emotional peak under editorial lines"
+    },
+    {
+     "t0": 151.0,
+     "t1": 172.0,
+     "cue": "gentle piano resolution"
+    }
+   ]
+  },
+  "loudness_target": "-14 LUFS integrated, true peak <= -1 dBTP"
+ },
+ "subtitles": [
+  {
+   "timeline_in": 0.45,
+   "timeline_out": 1.35,
+   "speaker": "Hadirin",
+   "text": "Satu, dua, tiga…"
+  },
+  {
+   "timeline_in": 1.45,
+   "timeline_out": 3.3,
+   "speaker": "Hadirin",
+   "text": "“Terima kasih YB!”"
+  },
+  {
+   "timeline_in": 19.12,
+   "timeline_out": 22.74,
+   "speaker": "YB",
+   "text": "Syukur, kita dapat bertemu pada petang ini"
+  },
+  {
+   "timeline_in": 22.78,
+   "timeline_out": 27.78,
+   "speaker": "YB",
+   "text": "untuk sama-sama kita meraikan anak-anak kita\nyang akan masuk ke sekolah"
+  },
+  {
+   "timeline_in": 27.82,
+   "timeline_out": 32.09,
+   "speaker": "YB",
+   "text": "tak lama lagi, dan masih lagi\ndalam tempoh bercuti."
+  },
+  {
+   "timeline_in": 32.64,
+   "timeline_out": 36.38,
+   "speaker": "YB",
+   "text": "Untuk mari sama-sama kita ambil kesempatan cuti ini"
+  },
+  {
+   "timeline_in": 36.42,
+   "timeline_out": 40.76,
+   "speaker": "YB",
+   "text": "untuk kita berikan belaian kasih sayang\npada anak kita"
+  },
+  {
+   "timeline_in": 40.8,
+   "timeline_out": 45.74,
+   "speaker": "YB",
+   "text": "dengan sebaik-baik didikan,\nadab dan akhlak pada mereka."
+  },
+  {
+   "timeline_in": 45.78,
+   "timeline_out": 49.23,
+   "speaker": "YB",
+   "text": "Nabi SAW bersabda…"
+  },
+  {
+   "timeline_in": 49.4,
+   "timeline_out": 54.0,
+   "speaker": "YB",
+   "text": "“Tidak ada satu pemberian yang diberikan\noleh seorang ayah"
+  },
+  {
+   "timeline_in": 54.04,
+   "timeline_out": 59.34,
+   "speaker": "YB",
+   "text": "kepada anaknya, daripada pemberian-pemberian\nyang diberikan,"
+  },
+  {
+   "timeline_in": 59.38,
+   "timeline_out": 63.61,
+   "speaker": "YB",
+   "text": "yang lebih baik daripada memberikan\nadab yang mulia.”"
+  },
+  {
+   "timeline_in": 64.5,
+   "timeline_out": 69.61,
+   "speaker": "YB",
+   "text": "Jadi, memberikan adab yang mulia kepada anak-anak\nadalah pemberian yang terbaik."
+  },
+  {
+   "timeline_in": 78.23,
+   "timeline_out": 81.82000000000001,
+   "speaker": "YB",
+   "text": "Kita target, kita sasarkan pencapaian baik"
+  },
+  {
+   "timeline_in": 82.29,
+   "timeline_out": 87.68,
+   "speaker": "YB",
+   "text": "anak-anak kita. Belajarlah sampai jadi pakar,\nsampai cemerlang."
+  },
+  {
+   "timeline_in": 88.51,
+   "timeline_out": 91.71,
+   "speaker": "YB",
+   "text": "Orang Parit ramai yang jadi pandai,"
+  },
+  {
+   "timeline_in": 91.75,
+   "timeline_out": 97.05,
+   "speaker": "YB",
+   "text": "yang jadi doktor, pakar, yang jadi engineer,\nyang jadi lawyer, yang jadi cikgu."
+  },
+  {
+   "timeline_in": 97.09,
+   "timeline_out": 100.10000000000001,
+   "speaker": "YB",
+   "text": "Ramai contoh-contoh dah ada\ndi depan mata kita."
+  },
+  {
+   "timeline_in": 100.31,
+   "timeline_out": 106.4,
+   "speaker": "YB",
+   "text": "Dan ini juga bukti bahawa kita pun boleh berjaya\nsebagaimana orang lain berjaya."
+  },
+  {
+   "timeline_in": 106.8,
+   "timeline_out": 109.29,
+   "speaker": "YB",
+   "text": "Saya juga mengambil kesempatan untuk"
+  },
+  {
+   "timeline_in": 109.45,
+   "timeline_out": 112.4,
+   "speaker": "YB",
+   "text": "mengucapkan selamat kembali ke sekolah"
+  },
+  {
+   "timeline_in": 112.44,
+   "timeline_out": 115.53,
+   "speaker": "YB",
+   "text": "pada adik-adik, anak-anak,\ndan pada sesi akan datang."
+  },
+  {
+   "timeline_in": 115.64,
+   "timeline_out": 121.48,
+   "speaker": "YB",
+   "text": "Besarlah harapan saya supaya anak-anak semua\ndapat belajar bersungguh-sungguh."
+  },
+  {
+   "timeline_in": 121.52,
+   "timeline_out": 124.95,
+   "speaker": "YB",
+   "text": "Pecahkan tradisi keluarga kita"
+  },
+  {
+   "timeline_in": 125.11,
+   "timeline_out": 130.78,
+   "speaker": "YB",
+   "text": "yang sebelum ini tak berjaya,\nyang sebelum ini kurang berkemampuan."
+  },
+  {
+   "timeline_in": 130.95,
+   "timeline_out": 136.08,
+   "speaker": "YB",
+   "text": "Bila kita kurang kemampuan,\nbanyak benda yang kita tak boleh buat."
+  },
+  {
+   "timeline_in": 136.23,
+   "timeline_out": 141.18,
+   "speaker": "YB",
+   "text": "Bila kita ada kemampuan,\nbanyak perkara yang boleh kita lakukan."
+  },
+  {
+   "timeline_in": 151.14,
+   "timeline_out": 153.56,
+   "speaker": "YB",
+   "text": "Saya sentiasa fikirkan bagaimana"
+  },
+  {
+   "timeline_in": 153.6,
+   "timeline_out": 158.87,
+   "speaker": "YB",
+   "text": "nak bagi kemudahan, keselesaan, kejayaan\ndan kecemerlangan kepada anak-anak."
+  },
+  {
+   "timeline_in": 165.55,
+   "timeline_out": 167.6,
+   "speaker": "Hadirin",
+   "text": "“Terima kasih YB!”"
+  }
+ ],
+ "motion_graphics": {
+  "editorial_open": [
+   {
+    "t0": 3.5,
+    "t1": 6.55,
+    "text": "Bagi kita, mungkin sekadar sebuah sumbangan…"
+   },
+   {
+    "t0": 6.75,
+    "t1": 10.1,
+    "text": "Tetapi bagi mereka, ia membawa sebuah harapan."
+   }
+  ],
+  "title": {
+   "t0": 10.2,
+   "t1": 19.6
+  },
+  "lower_third": {
+   "t0": 20.2,
+   "t1": 25.0,
+   "name": "YB USTAZ MUHAMMAD ISMI MAT TAIB",
+   "role": "Ahli Parlimen Parit"
+  },
+  "location": {
+   "t0": 12.9,
+   "t1": 17.2,
+   "text": "Pondok Darul Mubarak, Kampung Selboh"
+  },
+  "counter": {
+   "t0": 71.0,
+   "t1": 78.2,
+   "value": 100,
+   "prefix": "SEKITAR",
+   "label": "PENERIMA",
+   "sub": "Sumbangan Kembali Ke Sekolah 2027"
+  },
+  "keywords": [
+   {
+    "src": 81.96,
+    "text": "KASIH SAYANG",
+    "sub": null,
+    "dur": 2.4,
+    "pos": "right",
+    "t": 39.18
+   },
+   {
+    "src": 85.98,
+    "text": "ADAB & AKHLAK",
+    "sub": null,
+    "dur": 2.6,
+    "pos": "left",
+    "t": 43.2
+   },
+   {
+    "src": 110.66,
+    "text": "ADAB YANG MULIA",
+    "sub": "maksud hadis yang disampaikan YB",
+    "dur": 3.2,
+    "pos": "center",
+    "t": 62.28
+   },
+   {
+    "src": 116.48,
+    "text": "PEMBERIAN TERBAIK",
+    "sub": null,
+    "dur": 2.4,
+    "pos": "right",
+    "t": 68.1
+   },
+   {
+    "src": 275.28,
+    "text": "PAKAR",
+    "sub": null,
+    "dur": 1.4,
+    "pos": "left",
+    "t": 85.13
+   },
+   {
+    "src": 276.94,
+    "text": "CEMERLANG",
+    "sub": null,
+    "dur": 2.2,
+    "pos": "right",
+    "t": 86.79
+   },
+   {
+    "src": 381.06,
+    "text": "HARAPAN",
+    "sub": null,
+    "dur": 2.6,
+    "pos": "right",
+    "t": 117.02
+   },
+   {
+    "src": 387.66,
+    "text": "PECAHKAN TRADISI",
+    "sub": null,
+    "dur": 2.8,
+    "pos": "left",
+    "t": 121.52
+   },
+   {
+    "src": 552.0,
+    "text": "KEJAYAAN",
+    "sub": "& kecemerlangan",
+    "dur": 2.6,
+    "pos": "right",
+    "t": 156.08
+   }
+  ],
+  "roles": {
+   "items": [
+    {
+     "t": 92.55,
+     "text": "DOKTOR"
+    },
+    {
+     "t": 92.89,
+     "text": "PAKAR"
+    },
+    {
+     "t": 94.45,
+     "text": "ENGINEER"
+    },
+    {
+     "t": 95.63,
+     "text": "LAWYER"
+    },
+    {
+     "t": 96.65,
+     "text": "CIKGU"
+    }
+   ],
+   "t1": 97.4
+  },
+  "berjaya": {
+   "t": 102.85,
+   "dur": 3.2,
+   "text": "KITA PUN BOLEH BERJAYA"
+  },
+  "selamat": {
+   "t": 110.69,
+   "dur": 4.6,
+   "text": "SELAMAT KEMBALI KE SEKOLAH"
+  },
+  "editorial_climax": [
+   {
+    "t0": 142.7,
+    "t1": 146.75,
+    "text": "Setiap anak berhak mempunyai peluang\nuntuk melangkah lebih jauh."
+   },
+   {
+    "t0": 146.95,
+    "t1": 150.9,
+    "text": "Kerana pendidikan adalah permulaan\nkepada sebuah masa depan."
+   }
+  ],
+  "closing": {
+   "t0": 158.8,
+   "t1": 165.0
+  },
+  "endcard": {
+   "t0": 165.0,
+   "t1": 170.0
+  },
+  "fade_out": {
+   "t0": 168.6,
+   "t1": 170.0
+  }
+ }
+}
