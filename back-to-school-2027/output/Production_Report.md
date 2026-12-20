@@ -18,7 +18,7 @@ Master berkadar bit tinggi (~8.8 Mbps, 187 MB) disimpan setempat di `build/Back_
 
 | Masa | Bahagian | Isi |
 |---|---|---|
-| 0:00–0:10 | Opening Hook | Rakaman asal "Satu, dua, tiga… Terima kasih YB!" (dalam 1 s pertama), kemudian dua baris editorial |
+| 0:00–0:10 | Opening Hook | Rakaman asal "Satu, dua, tiga…" terus ke "Terima kasih YB!" sahaja (0–3.8 s), kemudian dua baris editorial |
 | 0:10–0:19.6 | Cinematic Title | LANGKAH PERTAMA / Menuju Impian / tajuk program / DUN Belanja · Parlimen Parit / tarikh / lokasi — emerald + emas champagne, corak geometri Islam, partikel |
 | 0:19.9–1:10 | Ucapan I | Pembukaan, kasih sayang, adab & akhlak, hadis (terjemahan dipaparkan sebagai petikan YB) |
 | 1:10–1:18 | Counter | "SEKITAR 100 PENERIMA" (dilabel anggaran) |
