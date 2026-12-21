@@ -291,22 +291,22 @@
  "shots": [
   {
    "t0": 0.0,
-   "t1": 3.8,
+   "t1": 2.4,
    "kind": "video",
    "src": "TK",
-   "tin": 0.3,
+   "tin": 1.85,
    "speed": 1.0,
    "cy": null,
    "move": "push",
-   "note": "Hook: original crowd count 'Satu, dua, tiga...' straight into 'Terima kasih YB!' (nothing else)",
+   "note": "Hook: original crowd shout 'Terima kasih YB!' only (count-in cut)",
    "fx": [],
    "id": 0,
    "xin": 0.0,
    "file": "shots/00.mp4",
-   "head": 0.3
+   "head": 0.5
   },
   {
-   "t0": 3.8,
+   "t0": 2.4,
    "t1": 10.2,
    "kind": "video",
    "src": "A6231",
@@ -1006,7 +1006,7 @@
    "t1": 169.0,
    "kind": "video",
    "src": "TK",
-   "tin": 0.9,
+   "tin": 1.85,
    "speed": 1.0,
    "cy": null,
    "move": "pull",
@@ -1020,14 +1020,8 @@
  ],
  "subtitles": [
   {
-   "t0": 0.45,
-   "t1": 1.35,
-   "text": "Satu, dua, tiga…",
-   "who": "Hadirin"
-  },
-  {
-   "t0": 1.45,
-   "t1": 3.3,
+   "t0": 0.1,
+   "t1": 2.2,
    "text": "“Terima kasih YB!”",
    "who": "Hadirin"
   },
@@ -1194,8 +1188,292 @@
    "who": "YB"
   },
   {
-   "t0": 165.55,
-   "t1": 167.6,
+   "t0": 165.1,
+   "t1": 167.3,
+   "text": "“Terima kasih YB!”",
+   "who": "Hadirin"
+  }
+ ],
+ "subtitles_v": [
+  {
+   "t0": 0.1,
+   "t1": 2.2,
+   "text": "“Terima kasih YB!”",
+   "who": "Hadirin"
+  },
+  {
+   "t0": 19.12,
+   "t1": 22.74,
+   "text": "Syukur, kita dapat bertemu pada petang ini",
+   "who": "YB"
+  },
+  {
+   "t0": 22.78,
+   "t1": 25.923,
+   "text": "untuk sama-sama kita meraikan anak-anak kita",
+   "who": "YB"
+  },
+  {
+   "t0": 25.923,
+   "t1": 27.78,
+   "text": "yang akan masuk ke sekolah",
+   "who": "YB"
+  },
+  {
+   "t0": 27.82,
+   "t1": 30.297,
+   "text": "tak lama lagi, dan masih lagi",
+   "who": "YB"
+  },
+  {
+   "t0": 30.297,
+   "t1": 32.09,
+   "text": "dalam tempoh bercuti.",
+   "who": "YB"
+  },
+  {
+   "t0": 32.64,
+   "t1": 36.38,
+   "text": "Untuk mari sama-sama kita ambil kesempatan cuti ini",
+   "who": "YB"
+  },
+  {
+   "t0": 36.42,
+   "t1": 39.614,
+   "text": "untuk kita berikan belaian *kasih sayang*",
+   "who": "YB"
+  },
+  {
+   "t0": 39.614,
+   "t1": 40.76,
+   "text": "pada anak kita",
+   "who": "YB"
+  },
+  {
+   "t0": 40.8,
+   "t1": 43.225,
+   "text": "dengan sebaik-baik didikan,",
+   "who": "YB"
+  },
+  {
+   "t0": 43.225,
+   "t1": 45.74,
+   "text": "*adab dan akhlak* pada mereka.",
+   "who": "YB"
+  },
+  {
+   "t0": 45.78,
+   "t1": 49.23,
+   "text": "Nabi SAW bersabda…",
+   "who": "YB"
+  },
+  {
+   "t0": 49.4,
+   "t1": 52.628,
+   "text": "“Tidak ada satu pemberian yang diberikan",
+   "who": "YB"
+  },
+  {
+   "t0": 52.628,
+   "t1": 54.0,
+   "text": "oleh seorang ayah",
+   "who": "YB"
+  },
+  {
+   "t0": 54.04,
+   "t1": 57.993,
+   "text": "kepada anaknya, daripada pemberian-pemberian",
+   "who": "YB"
+  },
+  {
+   "t0": 57.993,
+   "t1": 59.34,
+   "text": "yang diberikan,",
+   "who": "YB"
+  },
+  {
+   "t0": 59.38,
+   "t1": 62.227,
+   "text": "yang lebih baik daripada memberikan",
+   "who": "YB"
+  },
+  {
+   "t0": 62.227,
+   "t1": 63.61,
+   "text": "*adab yang mulia*.”",
+   "who": "YB"
+  },
+  {
+   "t0": 64.5,
+   "t1": 67.669,
+   "text": "Jadi, memberikan adab yang mulia kepada anak-anak",
+   "who": "YB"
+  },
+  {
+   "t0": 67.669,
+   "t1": 69.61,
+   "text": "adalah *pemberian yang terbaik*.",
+   "who": "YB"
+  },
+  {
+   "t0": 78.23,
+   "t1": 81.82000000000001,
+   "text": "Kita target, kita sasarkan pencapaian baik",
+   "who": "YB"
+  },
+  {
+   "t0": 82.29,
+   "t1": 86.202,
+   "text": "anak-anak kita. Belajarlah sampai jadi *pakar*,",
+   "who": "YB"
+  },
+  {
+   "t0": 86.202,
+   "t1": 87.68,
+   "text": "sampai *cemerlang*.",
+   "who": "YB"
+  },
+  {
+   "t0": 88.51,
+   "t1": 91.71,
+   "text": "Orang Parit ramai yang jadi pandai,",
+   "who": "YB"
+  },
+  {
+   "t0": 91.75,
+   "t1": 94.74,
+   "text": "yang jadi doktor, pakar, yang jadi *engineer*,",
+   "who": "YB"
+  },
+  {
+   "t0": 94.74,
+   "t1": 97.05,
+   "text": "yang jadi *lawyer*, yang jadi cikgu.",
+   "who": "YB"
+  },
+  {
+   "t0": 97.09,
+   "t1": 98.857,
+   "text": "Ramai contoh-contoh dah ada",
+   "who": "YB"
+  },
+  {
+   "t0": 98.857,
+   "t1": 100.1,
+   "text": "di depan mata kita.",
+   "who": "YB"
+  },
+  {
+   "t0": 100.31,
+   "t1": 104.01,
+   "text": "Dan ini juga bukti bahawa *kita pun boleh berjaya*",
+   "who": "YB"
+  },
+  {
+   "t0": 104.01,
+   "t1": 106.4,
+   "text": "sebagaimana orang lain berjaya.",
+   "who": "YB"
+  },
+  {
+   "t0": 106.8,
+   "t1": 109.29,
+   "text": "Saya juga mengambil kesempatan untuk",
+   "who": "YB"
+  },
+  {
+   "t0": 109.45,
+   "t1": 112.4,
+   "text": "mengucapkan *selamat kembali ke sekolah*",
+   "who": "YB"
+  },
+  {
+   "t0": 112.44,
+   "t1": 113.985,
+   "text": "pada adik-adik, anak-anak,",
+   "who": "YB"
+  },
+  {
+   "t0": 113.985,
+   "t1": 115.53,
+   "text": "dan pada sesi akan datang.",
+   "who": "YB"
+  },
+  {
+   "t0": 115.64,
+   "t1": 118.977,
+   "text": "Besarlah *harapan* saya supaya anak-anak semua",
+   "who": "YB"
+  },
+  {
+   "t0": 118.977,
+   "t1": 121.48,
+   "text": "dapat belajar bersungguh-sungguh.",
+   "who": "YB"
+  },
+  {
+   "t0": 121.52,
+   "t1": 124.95,
+   "text": "*Pecahkan tradisi* keluarga kita",
+   "who": "YB"
+  },
+  {
+   "t0": 125.11,
+   "t1": 127.601,
+   "text": "yang sebelum ini tak berjaya,",
+   "who": "YB"
+  },
+  {
+   "t0": 127.601,
+   "t1": 130.78,
+   "text": "yang sebelum ini kurang berkemampuan.",
+   "who": "YB"
+  },
+  {
+   "t0": 130.95,
+   "t1": 133.081,
+   "text": "Bila kita kurang kemampuan,",
+   "who": "YB"
+  },
+  {
+   "t0": 133.081,
+   "t1": 136.08,
+   "text": "banyak benda yang kita tak boleh buat.",
+   "who": "YB"
+  },
+  {
+   "t0": 136.23,
+   "t1": 138.116,
+   "text": "Bila kita ada kemampuan,",
+   "who": "YB"
+  },
+  {
+   "t0": 138.116,
+   "t1": 141.18,
+   "text": "*banyak perkara yang boleh kita lakukan*.",
+   "who": "YB"
+  },
+  {
+   "t0": 151.14,
+   "t1": 153.56,
+   "text": "Saya sentiasa fikirkan bagaimana",
+   "who": "YB"
+  },
+  {
+   "t0": 153.6,
+   "t1": 156.411,
+   "text": "nak bagi kemudahan, keselesaan, *kejayaan*",
+   "who": "YB"
+  },
+  {
+   "t0": 156.411,
+   "t1": 158.87,
+   "text": "dan *kecemerlangan* kepada anak-anak.",
+   "who": "YB"
+  },
+  {
+   "t0": 165.1,
+   "t1": 167.3,
    "text": "“Terima kasih YB!”",
    "who": "Hadirin"
   }
@@ -1203,7 +1481,7 @@
  "cues": {
   "editorial_open": [
    {
-    "t0": 4.1,
+    "t0": 2.9,
     "t1": 6.55,
     "text": "Bagi kita, mungkin sekadar sebuah sumbangan…"
    },

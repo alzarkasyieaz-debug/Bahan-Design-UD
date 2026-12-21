@@ -45,9 +45,8 @@ subs = []
 for a, z, txt in SUBS_SRC:
     subs.append(dict(t0=o(a), t1=o(z) + 0.15, text=txt, who="YB"))
 # authentic crowd line (original hook audio, not YB)
-subs.insert(0, dict(t0=0.45, t1=1.35, text="Satu, dua, tiga…", who="Hadirin"))
-subs.insert(1, dict(t0=1.45, t1=3.3, text="“Terima kasih YB!”", who="Hadirin"))
-subs.append(dict(t0=165.55, t1=167.6, text="“Terima kasih YB!”", who="Hadirin"))
+subs.insert(0, dict(t0=0.1, t1=2.2, text="“Terima kasih YB!”", who="Hadirin"))
+subs.append(dict(t0=165.1, t1=167.3, text="“Terima kasih YB!”", who="Hadirin"))
 # tidy: no overlaps, minimum 1.0 s on screen
 subs.sort(key=lambda s: s["t0"])
 for a, b in zip(subs, subs[1:]):
@@ -70,7 +69,7 @@ for k in KW: k["t"] = o(k["src"])
 ROLES = [dict(t=o(304.75), text="DOKTOR"), dict(t=o(305.09), text="PAKAR"), dict(t=o(306.65), text="ENGINEER"),
          dict(t=o(307.83), text="LAWYER"), dict(t=o(308.85), text="CIKGU")]
 cues = dict(
-  editorial_open=[dict(t0=4.1, t1=6.55, text="Bagi kita, mungkin sekadar sebuah sumbangan…"),
+  editorial_open=[dict(t0=2.9, t1=6.55, text="Bagi kita, mungkin sekadar sebuah sumbangan…"),
                   dict(t0=6.75, t1=10.1, text="Tetapi bagi mereka, ia membawa sebuah harapan.")],
   title=dict(t0=10.2, t1=19.6),
   lower_third=dict(t0=20.2, t1=25.0, name="YB USTAZ MUHAMMAD ISMI MAT TAIB", role="Ahli Parlimen Parit"),
@@ -86,14 +85,23 @@ cues = dict(
   fade_out=dict(t0=168.6, t1=170.0),
 )
 # transitions: dissolve into photos, into/out of section boundaries; hard (motivated) cuts elsewhere
-SECTION_STARTS = {3.8, 10.2, 70.6, 142.6, 151.0, 158.8, 165.0}
+SECTION_STARTS = {2.4, 10.2, 70.6, 142.6, 151.0, 158.8, 165.0}
 for i, s in enumerate(base["shots"]):
     s["id"] = i
     s["xin"] = 0.0 if i == 0 else (0.6 if s["t0"] in SECTION_STARTS else (0.45 if s["kind"] == "photo" or base["shots"][i-1]["kind"] == "photo" else 0.0))
     s["file"] = f"photos/{os.path.splitext(s['src'])[0]}.jpg" if s["kind"] == "photo" else f"shots/{i:02d}.mp4"
     meta = os.path.join(ROOT, "public", "shots", f"{i:02d}.mp4.json")
     s["head"] = json.load(open(meta))["head"] if os.path.exists(meta) else 0.5
-tl = dict(base, subtitles=subs, cues=cues)
+# 9:16 version: a two-line subtitle would wrap to 3-4 lines on a narrow screen, so each line becomes its own cue,
+# timed in proportion to its length (still YB's exact words, in order).
+subs_v = []
+for x in subs:
+    ls = x["text"].split("\n")
+    if len(ls) == 1: subs_v.append(dict(x)); continue
+    n = [len(l.replace("*", "")) for l in ls]; t = x["t0"]
+    for l, k in zip(ls, n):
+        d = (x["t1"] - x["t0"]) * k / sum(n); subs_v.append(dict(x, t0=round(t, 3), t1=round(t + d, 3), text=l)); t += d
+tl = dict(base, subtitles=subs, subtitles_v=subs_v, cues=cues)
 json.dump(tl, open(os.path.join(ROOT, "data", "timeline.json"), "w"), ensure_ascii=False, indent=1)
 
 def srt_t(t):

@@ -71,8 +71,8 @@ def shot(t0, t1, kind, src=None, tin=0.0, speed=1.0, cy=None, move="push", note=
     S.append(dict(t0=t0, t1=t1, kind=kind, src=src, tin=tin, speed=speed, cy=cy, move=move, note=note, fx=fx or []))
 
 # 1. OPENING HOOK
-shot(0.0, 3.8,  "video", "TK", 0.30, 1.0, None, "push", "Hook: original crowd count 'Satu, dua, tiga...' straight into 'Terima kasih YB!' (nothing else)")
-shot(3.8, 10.2, "video", "A6231", 0.20, 0.5, 0.47, "push", "Child & father in audience (faces to camera)", ["slowmo"])
+shot(0.0, 2.4,  "video", "TK", 1.85, 1.0, None, "push", "Hook: original crowd shout 'Terima kasih YB!' only (count-in cut)")
+shot(2.4, 10.2, "video", "A6231", 0.20, 0.5, 0.47, "push", "Child & father in audience (faces to camera)", ["slowmo"])
 # 2. TITLE SEQUENCE (venue, preparation, participants)
 shot(10.2, 12.9, "photo", "IMG_6222.JPG", None, 1.0, None, "right", "Registration: children and parents queueing (faces to camera)")
 shot(12.9, 15.4, "video", "V6281", 4.2, 1.0, 0.30, "push", "Rows of school bags ready, guests seated")
@@ -127,7 +127,7 @@ shot(155.2, 158.8, "photo", "IMG_6350.JPG", None, 1.0, None, "push", "Child rece
 # 13. CLOSING
 shot(158.8, 162.0, "photo", "IMG_6425.JPG", None, 1.0, None, "push", "Closing montage")
 shot(162.0, 165.0, "photo", "IMG_6428.JPG", None, 1.0, None, "push", "Closing montage")
-shot(165.0, 169.0, "video", "TK", 0.90, 1.0, None, "pull", "Reprise: 'Terima kasih YB!'")
+shot(165.0, 169.0, "video", "TK", 1.85, 1.0, None, "pull", "Reprise: 'Terima kasih YB!'")
 DURATION = 170.0
 
 def build():

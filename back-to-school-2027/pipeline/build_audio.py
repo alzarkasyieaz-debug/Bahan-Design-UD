@@ -40,8 +40,8 @@ for p in TL["pieces"]:
 amb = np.zeros((N, 2), np.float32)
 tk = os.path.join(SRC, TL["sources"]["TK"])
 NAT = "highpass=f=70,afftdn=nf=-30,acompressor=threshold=-18dB:ratio=2.5:makeup=1.5"
-place(amb, load(tk, 0.30, 4.2, NAT), 0.0, 1.0, 0.01, 0.5)            # hook: crowd count-in + "Terima kasih YB!"
-place(amb, load(tk, 0.90, 4.6, NAT), 165.0, 0.95, 0.05, 1.2)        # reprise at the end
+place(amb, load(tk, 1.85, 2.6, NAT), 0.0, 1.0, 0.01, 0.45)           # hook: "Terima kasih YB!" only
+place(amb, load(tk, 1.85, 4.0, NAT), 165.0, 0.95, 0.05, 1.2)        # reprise at the end
 hall = os.path.join(SRC, "B-Roll/IMG_6266.MOV"); hall2 = os.path.join(SRC, "B-Roll/IMG_6255.MOV")
 room = np.concatenate([load(hall, 0, 7.3, NAT), load(hall2, 0, 23.0, NAT)])
 for t0, t1, g in [(10.2, 19.6, 0.22), (70.4, 78.4, 0.30), (142.4, 151.2, 0.16), (158.8, 165.2, 0.16)]:

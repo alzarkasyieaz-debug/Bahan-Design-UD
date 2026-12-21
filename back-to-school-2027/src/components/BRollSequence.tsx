@@ -1,6 +1,6 @@
 import React from 'react';
 import { AbsoluteFill, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame } from 'remotion';
-import { easeInOut } from '../theme';
+import { easeInOut, useLayout } from '../theme';
 
 export type Shot = { id: number; t0: number; t1: number; kind: string; file: string; move: string; xin: number; head: number; note: string };
 
@@ -33,14 +33,16 @@ const ShotInner: React.FC<{ s: Shot; fps: number; dur: number }> = ({ s, fps, du
   const p = f / dur;
   const op = s.xin > 0 ? interpolate(f, [0, s.xin * fps], [0, 1], { extrapolateRight: 'clamp', easing: easeInOut }) : 1;
   const photo = s.kind === 'photo';
+  const { W, H, P } = useLayout();
+  const file = P ? s.file.replace('shots/', 'shots_v/').replace('photos/', 'photos_v/') : s.file;
   return (
     <AbsoluteFill style={{ opacity: op, overflow: 'hidden', backgroundColor: 'black' }}>
       <AbsoluteFill style={{ transform: camera(s.move, p, photo), transformOrigin: '50% 45%' }}>
         {photo ? (
-          <Img src={staticFile(s.file)} style={{ width: 1920, height: 1080, objectFit: 'cover', filter: 'contrast(1.04) saturate(1.04) sepia(0.06)' }} />
+          <Img src={staticFile(file)} style={{ width: W, height: H, objectFit: 'cover', filter: 'contrast(1.04) saturate(1.04) sepia(0.06)' }} />
         ) : (
-          <OffthreadVideo src={staticFile(s.file)} muted startFrom={Math.max(0, Math.round((s.head - s.xin) * fps))}
-            style={{ width: 1920, height: 1080 }} />
+          <OffthreadVideo src={staticFile(file)} muted startFrom={Math.max(0, Math.round((s.head - s.xin) * fps))}
+            style={{ width: W, height: H }} />
         )}
       </AbsoluteFill>
     </AbsoluteFill>

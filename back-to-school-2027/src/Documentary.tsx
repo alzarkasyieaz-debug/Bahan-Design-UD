@@ -1,7 +1,7 @@
 import React from 'react';
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from 'remotion';
 import tl from '../data/timeline.json';
-import { loadFonts } from './theme';
+import { loadFonts, useLayout } from './theme';
 import { ShotLayer, Shot } from './components/BRollSequence';
 import { OpeningHook } from './components/OpeningHook';
 import { CinematicTitle } from './components/CinematicTitle';
@@ -18,6 +18,7 @@ export const Documentary: React.FC = () => {
   const { fps } = useVideoConfig();
   const t = frame / fps;
   const cues: any = tl.cues;
+  const { P } = useLayout();
   return (
     <AbsoluteFill style={{ backgroundColor: 'black' }}>
       {(tl.shots as unknown as Shot[]).map((s) => <ShotLayer key={s.id} s={s} fps={fps} />)}
@@ -29,7 +30,7 @@ export const Documentary: React.FC = () => {
       <AnimatedCounter t={t} {...cues.counter} />
       <EmotionalMontage t={t} lines={cues.editorial_climax} />
       <ClosingSequence t={t} {...cues.closing} />
-      <SubtitleSystem t={t} subs={tl.subtitles as any} />
+      <SubtitleSystem t={t} subs={(P ? (tl as any).subtitles_v : tl.subtitles) as any} />
       <EndCard t={t} {...cues.endcard} fade={cues.fade_out} />
       <AudioMixer />
     </AbsoluteFill>

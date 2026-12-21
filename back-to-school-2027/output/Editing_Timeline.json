@@ -68,31 +68,31 @@
    "id": 0,
    "section": "1. Opening hook — 'Terima kasih YB!' + editorial lines",
    "timeline_in": 0.0,
-   "timeline_out": 3.8,
-   "duration": 3.8,
+   "timeline_out": 2.4,
+   "duration": 2.4,
    "type": "B-roll",
    "source": "Terima Kasih YB.MOV",
-   "description": "Hook: original crowd count 'Satu, dua, tiga...' straight into 'Terima kasih YB!' (nothing else)",
+   "description": "Hook: original crowd shout 'Terima kasih YB!' only (count-in cut)",
    "camera_move": "push",
    "transition_in": "cut",
-   "source_in": 0.3,
-   "source_out": 4.1,
+   "source_in": 1.85,
+   "source_out": 4.25,
    "speed": 1.0,
    "reframe": "full frame 16:9"
   },
   {
    "id": 1,
    "section": "1. Opening hook — 'Terima kasih YB!' + editorial lines",
-   "timeline_in": 3.8,
+   "timeline_in": 2.4,
    "timeline_out": 10.2,
-   "duration": 6.4,
+   "duration": 7.8,
    "type": "B-roll",
    "source": "B-Roll/IMG_6231.MOV",
    "description": "Child & father in audience (faces to camera)",
    "camera_move": "push",
    "transition_in": "cross dissolve 0.60s",
    "source_in": 0.2,
-   "source_out": 3.4,
+   "source_out": 4.1,
    "speed": 0.5,
    "reframe": "16:9 crop, top at 0.470 of height"
   },
@@ -727,8 +727,8 @@
    "description": "Reprise: 'Terima kasih YB!'",
    "camera_move": "pull",
    "transition_in": "cross dissolve 0.60s",
-   "source_in": 0.9,
-   "source_out": 4.9,
+   "source_in": 1.85,
+   "source_out": 5.85,
    "speed": 1.0,
    "reframe": "full frame 16:9"
   }
@@ -948,14 +948,8 @@
  },
  "subtitles": [
   {
-   "timeline_in": 0.45,
-   "timeline_out": 1.35,
-   "speaker": "Hadirin",
-   "text": "Satu, dua, tiga…"
-  },
-  {
-   "timeline_in": 1.45,
-   "timeline_out": 3.3,
+   "timeline_in": 0.1,
+   "timeline_out": 2.2,
    "speaker": "Hadirin",
    "text": "“Terima kasih YB!”"
   },
@@ -1122,8 +1116,8 @@
    "text": "nak bagi kemudahan, keselesaan, kejayaan\ndan kecemerlangan kepada anak-anak."
   },
   {
-   "timeline_in": 165.55,
-   "timeline_out": 167.6,
+   "timeline_in": 165.1,
+   "timeline_out": 167.3,
    "speaker": "Hadirin",
    "text": "“Terima kasih YB!”"
   }
@@ -1131,7 +1125,7 @@
  "motion_graphics": {
   "editorial_open": [
    {
-    "t0": 4.1,
+    "t0": 2.9,
     "t1": 6.55,
     "text": "Bagi kita, mungkin sekadar sebuah sumbangan…"
    },

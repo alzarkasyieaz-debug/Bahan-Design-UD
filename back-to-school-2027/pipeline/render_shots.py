@@ -35,7 +35,7 @@ def reframe_v(w, h, cy, cx=0.5):
     the A-roll gets a gentle 1.15x push-in towards the speaker's face; landscape sources are cut to 9:16 at cx."""
     if w < h:
         if cy is not None and cy >= 0 and cy < 0.2:   # A-roll medium close-up
-            cw = int(w / 1.15) // 2 * 2; ch = int(cw * 16 / 9) // 2 * 2
+            cw = int(w / 1.3) // 2 * 2; ch = int(cw * 16 / 9) // 2 * 2
             return f"crop={cw}:{ch}:{(w - cw) // 2}:{int(h * 0.02) // 2 * 2},scale=1080:1920:flags=lanczos"
         return "scale=1080:1920:flags=lanczos,setsar=1"
     cw = int(h * 9 / 16) // 2 * 2; x = int(min(max(cx * w - cw / 2, 0), w - cw)) // 2 * 2

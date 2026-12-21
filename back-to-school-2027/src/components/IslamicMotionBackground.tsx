@@ -1,5 +1,5 @@
 import React from 'react';
-import { C } from '../theme';
+import { C, useLayout } from '../theme';
 
 /** Eight-point-star (khatam) lattice drawn with animated strokes. `draw` 0..1 animates the line drawing,
  *  `drift` shifts the lattice slowly for parallax. Purely geometric — no calligraphy or religious text. */
@@ -15,12 +15,13 @@ const star = (cx: number, cy: number, r: number) => {
 export const IslamicMotionBackground: React.FC<{ draw: number; opacity?: number; drift?: number; cell?: number; color?: string }> = ({
   draw, opacity = 0.35, drift = 0, cell = 180, color = C.gold,
 }) => {
-  const cols = Math.ceil(1920 / cell) + 2, rows = Math.ceil(1080 / cell) + 2;
+  const { W, H } = useLayout();
+  const cols = Math.ceil(W / cell) + 2, rows = Math.ceil(H / cell / 0.866) + 2;
   const items: React.ReactNode[] = [];
   for (let y = -1; y < rows; y++)
     for (let x = -1; x < cols; x++) {
       const cx = x * cell + (y % 2 ? cell / 2 : 0) + (drift % cell), cy = y * cell * 0.866 + 40;
-      const d = Math.hypot(cx - 960, cy - 540) / 1100; // draw from the centre outward
+      const d = Math.hypot(cx - W / 2, cy - H / 2) / 1100; // draw from the centre outward
       const local = Math.max(0, Math.min(1, draw * 1.6 - d));
       items.push(
         <g key={`${x}-${y}`} opacity={local}>
@@ -32,10 +33,10 @@ export const IslamicMotionBackground: React.FC<{ draw: number; opacity?: number;
       );
     }
   return (
-    <svg width={1920} height={1080} style={{ position: 'absolute', inset: 0, opacity }}>
+    <svg width={W} height={H} style={{ position: 'absolute', inset: 0, opacity }}>
       <defs>
         <radialGradient id="fadeMask"><stop offset="0%" stopColor="#fff" stopOpacity={0.15} /><stop offset="70%" stopColor="#fff" stopOpacity={1} /></radialGradient>
-        <mask id="m"><rect width="1920" height="1080" fill="url(#fadeMask)" /></mask>
+        <mask id="m"><rect width={W} height={H} fill="url(#fadeMask)" /></mask>
       </defs>
       <g mask="url(#m)">{items}</g>
     </svg>
@@ -44,14 +45,15 @@ export const IslamicMotionBackground: React.FC<{ draw: number; opacity?: number;
 
 /** Deterministic floating dust/light particles (soft glow), used sparingly. */
 export const Particles: React.FC<{ t: number; count?: number; opacity?: number }> = ({ t, count = 46, opacity = 0.8 }) => {
+  const { W, H } = useLayout();
   const rnd = (i: number, k: number) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
   return (
-    <svg width={1920} height={1080} style={{ position: 'absolute', inset: 0, opacity, mixBlendMode: 'screen' }}>
+    <svg width={W} height={H} style={{ position: 'absolute', inset: 0, opacity, mixBlendMode: 'screen' }}>
       <defs><radialGradient id="pg"><stop offset="0%" stopColor={C.goldLight} stopOpacity={0.95} /><stop offset="100%" stopColor={C.gold} stopOpacity={0} /></radialGradient></defs>
       {Array.from({ length: count }).map((_, i) => {
         const sp = 8 + rnd(i, 1) * 22, r = 2 + rnd(i, 2) * 7;
-        const x = (rnd(i, 3) * 1920 + Math.sin(t * 0.3 + i) * 30) % 1920;
-        const y = 1080 - ((rnd(i, 4) * 1180 + t * sp) % 1180);
+        const x = (rnd(i, 3) * W + Math.sin(t * 0.3 + i) * 30) % W;
+        const y = H - ((rnd(i, 4) * (H + 100) + t * sp) % (H + 100));
         const tw = 0.4 + 0.6 * Math.abs(Math.sin(t * (0.6 + rnd(i, 5)) + i));
         return <circle key={i} cx={x} cy={y} r={r * 2.2} fill="url(#pg)" opacity={tw} />;
       })}

@@ -14,3 +14,10 @@ export const RemotionRoot: React.FC = () => (
     height={1080}
   />
 );
+export const RemotionRootAll: React.FC = () => (
+  <>
+    <RemotionRoot />
+    <Composition id="BackToSchool2027Portrait" component={Documentary}
+      durationInFrames={Math.round(tl.duration * FPS)} fps={FPS} width={1080} height={1920} />
+  </>
+);

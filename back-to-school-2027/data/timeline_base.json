@@ -291,18 +291,18 @@
  "shots": [
   {
    "t0": 0.0,
-   "t1": 3.8,
+   "t1": 2.4,
    "kind": "video",
    "src": "TK",
-   "tin": 0.3,
+   "tin": 1.85,
    "speed": 1.0,
    "cy": null,
    "move": "push",
-   "note": "Hook: original crowd count 'Satu, dua, tiga...' straight into 'Terima kasih YB!' (nothing else)",
+   "note": "Hook: original crowd shout 'Terima kasih YB!' only (count-in cut)",
    "fx": []
   },
   {
-   "t0": 3.8,
+   "t0": 2.4,
    "t1": 10.2,
    "kind": "video",
    "src": "A6231",
@@ -830,7 +830,7 @@
    "t1": 169.0,
    "kind": "video",
    "src": "TK",
-   "tin": 0.9,
+   "tin": 1.85,
    "speed": 1.0,
    "cy": null,
    "move": "pull",

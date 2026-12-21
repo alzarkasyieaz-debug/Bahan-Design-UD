@@ -1,4 +1,7 @@
-import { continueRender, delayRender, Easing, interpolate, staticFile } from 'remotion';
+import { continueRender, delayRender, Easing, interpolate, staticFile, useVideoConfig } from 'remotion';
+
+/** Frame layout: W x H and P = portrait (9:16 version). */
+export const useLayout = () => { const { width, height } = useVideoConfig(); return { W: width, H: height, P: height > width }; };
 
 export const C = {
   emerald: '#0A5A48', emeraldDeep: '#05362B', emeraldGlow: '#1F8A6C',
