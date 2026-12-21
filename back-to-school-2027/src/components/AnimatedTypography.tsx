@@ -39,13 +39,14 @@ export const KineticKeyword: React.FC<{ t: number; at: number; dur: number; text
   if (t < t0 || t > t1 + 0.05) return null;
   const o = env(t, t0, t1, 0.25, 0.45);
   if (P) pos = 'center';
-  const fs = P ? Math.min(76, Math.floor(980 / (text.length * 0.78))) : 84, lh = Math.round(fs * 1.15);
+  const fs = P ? Math.min(76, Math.floor(900 / text.length)) : 84, lh = Math.round(fs * 1.15);
   const x = pos === 'left' ? 140 : pos === 'right' ? W - 140 : W / 2;
   const align = pos === 'left' ? 'flex-start' : pos === 'right' ? 'flex-end' : 'center';
   const ln = prog(t, t0 + 0.1, 0.8);
   return (
-    <div style={{ position: 'absolute', top: P ? 330 : 150, left: pos === 'left' ? x : undefined, right: pos === 'right' ? W - x : undefined,
-      width: pos === 'center' ? W : undefined, display: 'flex', flexDirection: 'column', alignItems: align, opacity: o }}>
+    <div style={{ position: 'absolute', top: P ? 1200 : 150, left: pos === 'left' ? x : undefined, right: pos === 'right' ? W - x : undefined,
+      width: pos === 'center' ? W : undefined, display: 'flex', flexDirection: 'column', alignItems: align, opacity: o,
+      ...(P ? { padding: '22px 0 26px', background: 'linear-gradient(90deg, rgba(3,26,20,0) 0%, rgba(3,26,20,0.62) 22%, rgba(3,26,20,0.62) 78%, rgba(3,26,20,0) 100%)' } : {}) }}>
       <div style={{ display: 'flex', filter: 'drop-shadow(0 6px 24px rgba(0,0,0,0.55))' }}>
         {text.split('').map((ch, i) => {
           const p = prog(t, t0 + i * 0.03, 0.5, easeOut);
@@ -72,7 +73,8 @@ export const RoleRow: React.FC<{ t: number; items: { t: number; text: string }[]
   if (t < t0 || t > t1 + 0.6) return null;
   const o = env(t, t0, t1 + 0.6, 0.2, 0.6);
   return (
-    <div style={{ position: 'absolute', top: P ? 330 : 170, width: W, padding: P ? '0 60px' : 0, boxSizing: 'border-box', display: 'flex', flexWrap: 'wrap', rowGap: 26, justifyContent: 'center', alignItems: 'center', gap: P ? 20 : 26, opacity: o }}>
+    <div style={{ position: 'absolute', top: P ? 1200 : 170, width: W, padding: P ? '0 60px' : 0, boxSizing: 'border-box', display: 'flex', flexWrap: 'wrap', rowGap: 26, justifyContent: 'center', alignItems: 'center', gap: P ? 20 : 26, opacity: o,
+      ...(P ? { paddingTop: 24, paddingBottom: 24, background: 'linear-gradient(90deg, rgba(3,26,20,0) 0%, rgba(3,26,20,0.6) 20%, rgba(3,26,20,0.6) 80%, rgba(3,26,20,0) 100%)' } : {}) }}>
       {items.map((it, i) => {
         const p = prog(t, it.t - 0.08, 0.35);
         return (
@@ -94,7 +96,7 @@ export const StatementBand: React.FC<{ t: number; at: number; dur: number; text:
   const t0 = at - 0.15, t1 = at + dur;
   if (t < t0 || t > t1) return null;
   const o = env(t, t0, t1, 0.35, 0.5), w = prog(t, t0, 0.9);
-  if (P) top = 330;
+  if (P) top = 1180;
   return (
     <div style={{ position: 'absolute', top, width: W, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: o }}>
       <div style={{ width: (P ? 860 : 900) * w, height: 1.5, background: `linear-gradient(90deg, rgba(0,0,0,0), ${C.gold}, rgba(0,0,0,0))` }} />

@@ -7,6 +7,7 @@
 | Fail | Keterangan |
 |---|---|
 | `Back_To_School_2027_Final.mp4` | 2:50 (170.0 s), 1920×1080, 16:9, 30 fps, H.264 High (2-pass, ~4.2 Mbps, 95.7 MB) + AAC 48 kHz stereo 192 kbps, faststart |
+| `Back_To_School_2027_Final_Portrait.mp4` | Versi potret 9:16 (1080×1920, 30 fps) untuk Reels/TikTok/Shorts: suntingan, audio dan sari kata yang sama |
 | `Back_To_School_2027_Subtitles.srt` | 30 sari kata Bahasa Malaysia; baris orang ramai diberi label `[Hadirin]` |
 | `Speech_Transcription.txt` | Transkrip penuh ucapan YB bertanda masa, dengan penanda `►` pada petikan yang digunakan |
 | `Media_Analysis.json` | Inventori 108 fail sumber (21 video, 87 foto): teknikal, kestabilan, ketajaman, kenyaringan, nota editor, penggunaan |
@@ -55,7 +56,14 @@ Lower third "YB USTAZ MUHAMMAD ISMI MAT TAIB — Ahli Parlimen Parit" dipaparkan
 - Contact sheet setiap 2.5 s disemak: sari kata ≤ 2 baris, tiada grafik bertindih dengan lower third, tiada shot membelakangi kamera dalam momen utama ✔
 - Transkripsi semula trek suara akhir digunakan untuk mengesan potongan perkataan di hujung kepingan (diperbaiki: "Untuk", "seni", "Yang").
 
-## 6. Had & perkara untuk disahkan
+## 6. Versi potret (9:16)
+
+- Garis masa, audio dan petikan sama dengan versi 16:9. Hanya framing dan susun atur grafik yang berubah.
+- Rakaman telefon (potret) digunakan penuh frame, jadi tiada orang terpotong. A-roll YB diberi push-in 1.3× ke arah wajah. Rakaman landskap (dewan, "Terima kasih YB!") dipotong 9:16 di tengah, dan foto dipotong 9:16 di tengah.
+- Sari kata diletakkan 330 px dari bawah supaya tidak dilindungi butang aplikasi. Setiap sari kata dua baris dipecah kepada dua paparan berturut-turut supaya tidak melebihi dua baris di skrin sempit. Perkataan dan urutannya kekal sama.
+- Tajuk dan penutup "LANGKAH / PERTAMA" dipaparkan dalam dua baris. Kata kunci kinetik diletakkan di paras dada dengan jalur gelap lembut supaya jelas di atas dinding kuning.
+
+## 7. Had & perkara untuk disahkan
 
 - **Muzik**: tiada muzik berlesen dibekalkan dalam folder. Skor yang digunakan ialah gubahan asal (MIDI → FluidSynth, soundfont FluidR3_GM, lesen MIT). Boleh diganti dengan trek berlesen anda — `pipeline/build_audio.py` akan mengimbang semula paras dan ducking.
 - **Logo**: tiada fail logo dibekalkan, jadi tiada logo dipaparkan.

@@ -46,4 +46,6 @@ REMOTION_BROWSER=/path/to/chrome-headless-shell npx remotion render src/index.ts
 ffmpeg -i build/remotion_render.mp4 -i build/mix.wav -map 0:v -map 1:a -c:v libx264 -crf 19 -tune film -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart build/Back_To_School_2027_Final_master.mp4
 ```
 
+Versi potret: `PORTRAIT=1 python3 pipeline/render_shots.py` (ke public/shots_v, public/photos_v), kemudian render komposisi `BackToSchool2027Portrait` dan gabungkan dengan `build/mix.wav`.
+
 Fail `output/Back_To_School_2027_Final.mp4` ialah enkod 2-pass ~4.2 Mbps daripada master (supaya < 100 MB untuk GitHub).
