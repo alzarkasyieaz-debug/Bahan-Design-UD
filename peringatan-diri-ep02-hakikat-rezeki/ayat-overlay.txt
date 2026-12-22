@@ -1,0 +1,24 @@
+SURAH AZ-ZARIYAT (51): 56–58 — TEKS OVERLAY (RASM UTHMANI, HAFS)
+Sumber semakan: Tanzil Uthmani via pakej npm quran-json 3.1.2 (diakses 22 Dis 2026). Padan dengan teks dalam prompt asal (versi imla'i).
+Salin terus ke perisian suntingan. Jangan taip semula.
+
+[56]
+وَمَا خَلَقۡتُ ٱلۡجِنَّ وَٱلۡإِنسَ إِلَّا لِيَعۡبُدُونِ
+
+[57]
+مَآ أُرِيدُ مِنۡهُم مِّن رِّزۡقٖ وَمَآ أُرِيدُ أَن يُطۡعِمُونِ
+
+[58]
+إِنَّ ٱللَّهَ هُوَ ٱلرَّزَّاقُ ذُو ٱلۡقُوَّةِ ٱلۡمَتِينُ
+
+[SERLAH]
+ٱلرَّزَّاقُ
+ALLAH MAHA PEMBERI REZEKI
+
+[RUJUKAN]
+Surah az-Zariyat (51): 56–58
+
+--- Versi imla'i (seperti prompt asal, jika fon tidak menyokong Uthmani) ---
+وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ
+مَا أُرِيدُ مِنْهُم مِّن رِّزْقٍ وَمَا أُرِيدُ أَن يُطْعِمُونِ
+إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ
