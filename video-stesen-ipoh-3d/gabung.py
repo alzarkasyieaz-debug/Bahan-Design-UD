@@ -1,11 +1,11 @@
-"""Komposit akhir: licin tepi, cahaya lampu, gred, teks dan audio -> MP4 1920x1080 24 fps 30.0 s.
+"""Komposit akhir: licin tepi, kabur gerakan, cahaya lampu, gred, teks dan audio -> MP4 1920x1080 24 fps 30.0 s.
 python gabung.py folder_bingkai folder_teks audio.wav keluar.mp4 [--cuba 60,700 folder]"""
 import math, os, subprocess, sys
 from multiprocessing import Pool
 import numpy as np
 import cv2
 
-FPS, NF, W, H = 24, 720, 1920, 1080
+FPS, NF, W, H, SYOT = 24, 720, 1920, 1080, 120
 FR, TX, AU, OUT = sys.argv[1:5]
 E = lambda u: 1 - (1 - min(1, max(0, u))) ** 3
 # lapisan: (nama, masuk, keluar, dx, dy, tempoh masuk, jenis)
@@ -49,11 +49,38 @@ def licin(x):
     return x + (acc - x) * w[..., None]
 
 
+def aliran(im, f, g):
+    """Pergerakan piksel (px/bingkai) dari bingkai f ke bingkai jiran g, dikira pada separuh saiz."""
+    if g < 0 or g >= NF or f // SYOT != g // SYOT or not os.path.exists(f'{FR}/f{g:04d}.png'):
+        return None
+    k = lambda v: cv2.cvtColor(cv2.resize(v, (W // 2, H // 2), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY)
+    d = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
+    d.setFinestScale(1)
+    return d.calc(k(im), k(cv2.imread(f'{FR}/f{g:04d}.png')), None) * 2 * (g - f)
+
+
+def kabur_gerak(x, im, f, rana=.4, n=9):
+    """Kabur gerakan seperti rana 144 darjah: purata sepanjang laluan setiap piksel."""
+    fl = [v for v in (aliran(im, f, f + 1), aliran(im, f, f - 1)) if v is not None]
+    if not fl:
+        return x
+    v = sum(fl) / len(fl)
+    if len(fl) == 2:                                      # dua arah tidak sepakat = kepingan baru muncul; kurangkan kabur
+        v = v * np.clip(1.4 - np.linalg.norm(fl[0] - fl[1], axis=2) / (6 + np.linalg.norm(v, axis=2)), 0, 1)[..., None]
+    v = cv2.GaussianBlur(v, (0, 0), 3)
+    m = np.linalg.norm(v, axis=2, keepdims=True)
+    v = cv2.resize((v * np.minimum(1, 64 / np.maximum(m, 1e-3))).astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR)
+    acc = np.zeros_like(x)
+    for s in ((np.arange(n) - (n - 1) / 2) / n * rana).astype(np.float32):
+        acc += cv2.remap(x, GX + v[..., 0] * s, GY + v[..., 1] * s, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    return acc / n
+
+
 def bingkai(f):
     cv2.setNumThreads(1)
     t = f / FPS
     im = cv2.imread(f'{FR}/f{f:04d}.png')
-    x = licin(im.astype(np.float32) / 255)
+    x = kabur_gerak(licin(im.astype(np.float32) / 255), im, f)
     senja = f >= 600
     # cahaya lembut di sekitar lampu / cahaya terang
     thr, amt = (.80, .55) if senja else (.93, .22)

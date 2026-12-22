@@ -39,7 +39,7 @@ blender/
   acara.py       Eksport saat setiap kepingan mendarat, untuk kesan bunyi
   audio.py       Muzik asal dan kesan bunyi, diadun pada −14 LUFS
 teks.mjs         Lapisan teks (PNG lutsinar)
-gabung.py        Gred warna, cahaya lampu, teks dan audio -> MP4
+gabung.py        Kabur gerakan, gred warna, cahaya lampu, teks dan audio -> MP4
 fon/             Cinzel dan Inter
 out/             Video akhir
 ```
