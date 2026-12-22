@@ -20,13 +20,13 @@ Premium photorealistic cinematic Islamic educational talking-avatar video, 9:16 
 
 **STUDIO:** Elegant Islamic studio — dark wood, emerald green and dark gold accents, subtle Islamic geometric patterns, warm cinematic key light, realistic shallow depth of field, professional colour grade. Same studio, lighting and look as Episode 01 "Hakikat Zikir".
 
-**NEGATIVE:** no identity drift, no face morphing, no extra fingers, no clothing change, no incorrect or AI-generated Arabic lettering, no depiction or personification of Allah, no text baked into AI footage (all text added in post), no music during Quran recitation.
+**NEGATIVE:** no identity drift, no face morphing, no extra fingers, no clothing change, no incorrect or AI-generated Arabic lettering, no depiction or personification of Allah, no text baked into AI footage (all text added in post), no Arabic recitation audio; silence while verses are on screen.
 
 ---
 
 ## B. BABAK DEMI BABAK
 
-Jumlah anggaran: **±150 s** (boleh dipanjangkan di Babak 06 — jangan sesekali cepatkan bacaan al-Quran).
+Jumlah anggaran: **±150 s** (Babak 06: ayat dipaparkan senyap, hanya terjemahan dibacakan).
 
 ### BABAK 01 — HOOK EMOSI · 00:00–00:16
 **Shot:** Medium close-up, seated; slow push-in to face. Subtle light movement, reflective mood.
@@ -64,16 +64,16 @@ B-roll: healthy elderly man walking peacefully · parents embracing children · 
 
 **Grafik (post):** 01 — USAHA · 02 — DOA · 03 — TAWAKAL (jeda ±0.8 s selepas setiap satu).
 
-### BABAK 06 — WAHYU AL-QURAN · 01:28–02:13 (panjangkan jika perlu)
-**Shot:** Respectful, still atmosphere. Character recites; intercut open mushaf on wooden rehal in a mosque. **Tiada muzik, tiada SFX** sepanjang bacaan.
-**[v2] Audio bacaan:** gunakan rakaman bacaan sebenar oleh Datuk sendiri atau qari bertauliah; avatar hanya lip-sync kepada audio itu. **Jangan jana bacaan al-Quran dengan suara AI.**
+### BABAK 06 — WAHYU AL-QURAN · 01:28–02:13
+**Shot:** Respectful, still atmosphere. Open mushaf on wooden rehal in a mosque; character listens silently with a calm, reverent expression (mouth closed). **Tiada muzik, tiada SFX, tiada suara bacaan.**
+**[v2 — keputusan pengguna 22 Dis 2026]** Ayat 56–58 **tidak dibacakan**. Ayat dipaparkan sebagai teks Arab sahaja (±6 s setiap ayat, senyap), kemudian avatar membacakan **terjemahan Bahasa Melayu** sahaja.
 
-Bacaan (perlahan, bertajwid):
+Teks paparan:
 - Ayat 56 — وَمَا خَلَقۡتُ ٱلۡجِنَّ وَٱلۡإِنسَ إِلَّا لِيَعۡبُدُونِ
 - Ayat 57 — مَآ أُرِيدُ مِنۡهُم مِّن رِّزۡقٖ وَمَآ أُرِيدُ أَن يُطۡعِمُونِ
 - Ayat 58 — إِنَّ ٱللَّهَ هُوَ ٱلرَّزَّاقُ ذُو ٱلۡقُوَّةِ ٱلۡمَتِينُ
 
-**Maksud (dialog selepas bacaan):**
+**Terjemahan (dialog selepas paparan ayat):**
 > "Dan tidaklah Aku ciptakan jin dan manusia melainkan untuk mereka memperhambakan diri kepada-Ku. Tidaklah Aku mahukan daripada mereka sebarang rezeki dan tidaklah Aku mahu mereka memberi makan kepada-Ku. Sesungguhnya Allah, Dialah sebenar-benar Maha Pemberi Rezeki, lagi memiliki kekuatan, lagi Maha Kukuh."
 
 **Overlay (post sahaja, guna `ayat-overlay.txt`):** ayat satu demi satu; serlahkan **ٱلرَّزَّاقُ** → ALLAH MAHA PEMBERI REZEKI. Rujukan: **Surah az-Zariyat (51): 56–58**.

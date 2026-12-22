@@ -1,0 +1,26 @@
+{
+  "name": "peringatan-diri-ep02-hakikat-rezeki",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render HakikatRezeki out/peringatan-diri-ep02-hakikat-rezeki.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac",
+    "cover": "remotion still Cover out/cover-ep02-hakikat-rezeki.png"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.542",
+    "@remotion/fonts": "4.0.542",
+    "@remotion/media": "4.0.542",
+    "remotion": "4.0.542",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@fontsource/amiri-quran": "^5.2.5",
+    "@fontsource/cinzel": "^5.2.5",
+    "@fontsource/inter": "^5.2.5",
+    "@fontsource/playfair-display": "^5.2.5",
+    "@types/react": "19.1.0",
+    "typescript": "^5.6.0"
+  }
+}
