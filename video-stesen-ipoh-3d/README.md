@@ -53,9 +53,10 @@ cd video-stesen-ipoh-3d
 python3.13 -m venv .venv
 .venv/bin/pip install bpy==5.3.1 numpy scipy shapely pillow mido opencv-python-headless
 
-# 1. Bingkai 3D (sekitar 45 minit pada CPU 4 teras; jalankan kedua-duanya serentak)
-.venv/bin/python blender/render.py --out kerja/bingkai --w 1920 --spp 2 --mod 0 --of 2 &
-.venv/bin/python blender/render.py --out kerja/bingkai --w 1920 --spp 2 --mod 1 --of 2 &
+# 1. Bingkai 3D (kira-kira sejam pada CPU 4 teras; tiga proses serentak paling laju)
+for i in 0 1 2; do
+  .venv/bin/python blender/render.py --out kerja/bingkai --w 1920 --spp 2 --threads 2 --mod $i --of 3 &
+done
 wait
 
 # 2. Muzik dan bunyi
