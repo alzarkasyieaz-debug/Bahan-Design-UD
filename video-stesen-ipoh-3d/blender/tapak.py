@@ -246,7 +246,12 @@ def workers():
         ob = bpy.data.objects.new('pekerja', W[int(q.integers(len(W)))])
         bpy.context.scene.collection.objects.link(ob)
         ob.matrix_world = HIDDEN
-        WORKERS.append((ob, Vector((*a, z)), Vector((*b, z)), sp, q.uniform(0, 50), t0, t1))
+        ph = q.uniform(0, 50)
+        if t0 > 5:                                       # bukan di awal syot: muncul seorang demi seorang
+            t0 += 1.2 * rnd(ph)
+        if t1 > 20:                                      # beredar seorang demi seorang
+            t1 += .7 * (rnd(ph, 3) - .3)
+        WORKERS.append((ob, Vector((*a, z)), Vector((*b, z)), sp, ph, t0, t1))
     for _ in range(26):
         x, y = q.uniform(-50, 50), q.uniform(-24, -13)
         add((x, y), (x + q.uniform(-14, 14), y + q.uniform(-4, 4)), q.uniform(1.6, 3.2), 0, 21.5)
@@ -260,11 +265,11 @@ def workers():
         s = -1 if q.uniform() < .5 else 1
         a, k = s * q.uniform(9, 30), int(q.integers(3, 6))
         add((a, -2.0), (s * q.uniform(9, 30), -2.0), q.uniform(.8, 1.8), 12.2, 20.6, k * 2.15 + 2.2)
-    for _ in range(10):                                  # aras bumbung / kubah
-        add((q.uniform(-5, 5), -8.6), (q.uniform(-5, 5), -8.6), 1.0, 14.6, 14.7, 14.05)
+    for _ in range(10):                                  # tidak dipaparkan: hanya mengekalkan urutan rawak kumpulan seterusnya
+        add((q.uniform(-5, 5), -8.6), (q.uniform(-5, 5), -8.6), 1.0, 900, 900)
     for _ in range(16):                                  # orang ramai pada penamat
         x, y = q.uniform(-34, 34), q.uniform(-24, -15)
-        add((x, y), (x + q.uniform(-10, 10), y + q.uniform(-1, 1)), .55, 23.6, 99)
+        add((x, y), (x + q.uniform(-10, 10), y + q.uniform(-1, 1)), .55, 22.8, 99)
 
 
 def yard():
@@ -322,7 +327,8 @@ def garden():
         put(me, B, t0=21.7, d=1.3, mode='growl')
         for y in (-27.7, -62.6):
             boxp(*sorted((s * 5, s * 53)), y - .14, y + .14, 0, .2, 'kerb', 22.0, .8, 'growx')
-        boxp(s * 4.75 - .12, s * 4.75 + .12, -62.6, -27.7, 0, .2, 'kerb', 22.0, .6, 'grow')
+        put(MB().box(0, 34.9, -.12, .12, 0, .2).mesh(nm('blok'), [M['kerb']]),   # bebendul laluan memanjang ke hadapan
+            Matrix.Translation((s * 4.75, -27.7, 0)) @ Matrix.Rotation(-math.pi / 2, 4, 'Z'), t0=21.95, d=.9, mode='growl')
         for i in range(6):                                # pagar hidup & bunga
             y0 = -29.2 - i * 5.6
             h = MB().box(-.55, .55, -2.3, 2.3, 0, .85).mesh(nm('pagar'), [M['hedge']])
@@ -519,7 +525,8 @@ def set_train(t, xf, active):
 
 def set_workers(t):
     for ob, a, b, sp, ph, t0, t1 in WORKERS:
-        if not t0 <= t <= t1:
+        k = min(1, (t - t0) / .3 if t0 > 5 else 1, (t1 - t) / .3 if t1 > 20 else 1)
+        if not t0 <= t <= t1 or k <= 0:
             if ob.matrix_world.translation.z > -300:
                 ob.matrix_world = HIDDEN
             continue
@@ -530,7 +537,7 @@ def set_workers(t):
         p = a + d * f
         yaw = math.atan2(d.y * sgn, d.x * sgn) + math.pi / 2
         w = t * sp * 5 + ph
-        ob.matrix_world = Matrix.Translation((p.x, p.y, p.z + .05 * abs(math.sin(w)))) @ Matrix.Rotation(yaw, 4, 'Z') @ Matrix.Rotation(.06 * math.sin(w), 4, 'Y')
+        ob.matrix_world = Matrix.Translation((p.x, p.y, p.z + .05 * abs(math.sin(w)))) @ Matrix.Rotation(yaw, 4, 'Z') @ Matrix.Rotation(.06 * math.sin(w), 4, 'Y') @ Matrix.Scale(ease_out(k), 4)
 
 
 def set_cranes(t):

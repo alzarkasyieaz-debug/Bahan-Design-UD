@@ -430,10 +430,15 @@ def turret(x, y):
     put(b.mesh(nm('chattri'), [M['cement']]), t0=16.4 + .3 * rnd(x, y), d=.45, amp=4)
 
 
+def mercu(zt, h):
+    """Profil pucuk kubah setinggi h dari puncak zt."""
+    return [(.16, zt - .003), (.16, zt + .1), (.1, zt + .16), (.17, zt + .32), (.05, zt + .45), (.02, zt + h)]
+
+
 def dome_mesh(r, zb, stilt, cx=0, cy=0, n=48, m=14, fin=0.9):
     pr = [(r, zb), (r, zb + stilt)] + [(r * math.cos(math.pi / 2 * i / m), zb + stilt + r * 1.0 * math.sin(math.pi / 2 * i / m)) for i in range(1, m)]
     zt = zb + stilt + r
-    pr += [(.16, zt - .003), (.16, zt + .1), (.1, zt + .16), (.17, zt + .32), (.05, zt + .45), (.02, zt + fin)]
+    pr += mercu(zt, fin) if fin else [(.16, zt - .003), (.005, zt)]
     return MB().lathe(pr, n, cx, cy, cap=False)
 
 
@@ -540,8 +545,10 @@ def central_dome():
     put(MB().lathe([(4.75, 20.95), (4.75, 21.15), (4.42, 21.2)], 48, DC.x, DC.y, cap=False).mesh('alaskubah', [M['cement']]), t0=17.0, d=.3, mode='pop')
     put(MB().lathe([(R, 0), (R, st + .01)], 72, cap=False).lathe([(R - .24, st + .01), (R - .24, 0)], 72, cap=False).mesh('leherkubah', [M['batakubah']]),
         Matrix.Translation((DC.x, DC.y, zb)), t0=17.05, d=.3, mode='rise', t1=19.62, d1=.01)
-    full = dome_mesh(R, 0, st, 0, 0, 72, 20, 1.0)
+    full = dome_mesh(R, 0, st, 0, 0, 72, 20, 0)
     put(full.mesh('kubah_utama', [M['batakubah']]), Matrix.Translation((DC.x, DC.y, zb)), (DC.x, DC.y, zb), t0=19.6, d=.011, mode='grow')
+    put(MB().lathe(mercu(st + R, 1.0), 72, cap=False).mesh('mercu', [M['batakubah']]),      # pucuk naik bersama nota terakhir syot
+        Matrix.Translation((DC.x, DC.y, zb)), (DC.x, DC.y, zb + st + R), t0=19.6, d=.35, mode='rise')
 
 
 def body():
