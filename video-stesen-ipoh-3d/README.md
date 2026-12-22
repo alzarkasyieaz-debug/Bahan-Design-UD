@@ -1,7 +1,13 @@
 # Pembinaan Stesen Keretapi Ipoh (animasi 3D)
 
 Video 3D **30 saat, 1920×1080 (16:9), 24 fps, H.264 + AAC**: dari tapak kosong pada 1914 hingga stesen siap pada 1917.
-Hasil akhir: `out/stesen-keretapi-ipoh-30s.mp4`
+
+| Fail | Kandungan |
+|---|---|
+| `out/stesen-keretapi-ipoh-30s-suara.mp4` | Dengan suara latar Bahasa Melayu |
+| `out/stesen-keretapi-ipoh-30s.mp4` | Muzik dan bunyi sahaja |
+
+Gambar kedua-dua fail sama; hanya trek audio berbeza.
 
 Semua bentuk dimodelkan dan dianimasikan dengan kod Python dalam [Blender](https://www.blender.org/) (Cycles). Tiada rakaman, gambar stok atau video AI digunakan.
 
@@ -13,6 +19,26 @@ Semua bentuk dimodelkan dan dianimasikan dengan kod Python dalam [Blender](https
 | 4 | 15–20 | 03 Kubah utama | Gendang lapan segi, cucur, rusuk kayu, cengkerang bata, kemudian kubah siap |
 | 5 | 20–25 | 04 Kemasan putih | Sapuan putih bergerak dari tengah ke tepi, perancah dibuka, taman ditanam |
 | 6 | 25–30 | STESEN KERETAPI IPOH | Senja. Lampu menyala satu demi satu mengikut nota muzik |
+
+## Suara latar
+
+| Syot | Mula | Narasi |
+|---|---|---|
+| 1 | 0.4 s | Ipoh, 1914. Stesen baharu mula dibina. |
+| 2 | 5.6 s | Bata demi bata, gerbang demi gerbang, dindingnya kian meninggi. |
+| 3 | 10.75 s | Di tingkat atasnya, sebuah hotel menanti para pengembara. |
+| 4 | 15.6 s | Kemudian kubah utama, mahkota bangunan ini. |
+| 5 | 21.2 s | Serba putih, ia digelar Taj Mahal Ipoh. |
+| 6 | 25.15 s | Siap pada 1917. / 28.05 s: Stesen Keretapi Ipoh. |
+
+Suara: AI, `ms-MY-OsmanNeural` (Microsoft), direkod melalui alat tidak rasmi [edge-tts](https://github.com/rany2/edge-tts).
+
+**Lesen suara: semak sebelum guna komersial.** Tiada dokumen Microsoft yang jelas membenarkan suara baca-kuat Edge untuk kegunaan komersial
+([perbincangan Microsoft Q&A](https://learn.microsoft.com/en-us/answers/questions/2088770/are-opensource-edge-tts-free-for-commercial-use)).
+Untuk iklan atau video berbayar, ganti dengan rakaman suara sendiri atau suara daripada pelan berbayar.
+
+**Ganti suara:** letakkan `ayat-1` hingga `ayat-6` (mp3, wav atau m4a) dalam `suara/rakaman/`, buang fail lama, kemudian ulang langkah 4 di bawah.
+Untuk menukar ayat atau masa mula, ubah `suara/narasi.json`.
 
 ## Fakta dan tafsiran
 
@@ -39,6 +65,11 @@ blender/
   acara.py       Eksport saat setiap kepingan mendarat, untuk kesan bunyi
   audio.py       Muzik asal dan kesan bunyi, diadun pada −14 LUFS
 teks.mjs         Lapisan teks (PNG lutsinar)
+suara/
+  narasi.json    Skrip, suara dan masa mula setiap frasa
+  rakam.py       Rakam setiap ayat (edge-tts)
+  adun.py        Pasang suara dan rendahkan muzik di bawahnya
+  rakaman/       Enam fail suara
 gabung.py        Kabur gerakan, gred warna, cahaya lampu, teks dan audio -> MP4
 fon/             Cinzel dan Inter
 out/             Video akhir
@@ -61,17 +92,23 @@ wait
 
 # 2. Muzik dan bunyi
 .venv/bin/python blender/acara.py kerja/acara.json
-.venv/bin/python blender/audio.py kerja/acara.json kerja/audio.wav
+.venv/bin/python blender/audio.py kerja/acara.json kerja/audio.wav kerja/stem
 
 # 3. Teks dan gabungan akhir
 node teks.mjs kerja/teks
 .venv/bin/python gabung.py kerja/bingkai kerja/teks kerja/audio.wav out/stesen-keretapi-ipoh-30s.mp4
+
+# 4. Versi bersuara (gambar disalin terus, tidak dimampat semula)
+.venv/bin/pip install edge-tts && .venv/bin/python suara/rakam.py     # hanya jika skrip atau suara ditukar
+.venv/bin/python suara/adun.py kerja/stem kerja/audio-suara.wav
+ffmpeg -i out/stesen-keretapi-ipoh-30s.mp4 -i kerja/audio-suara.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 320k -ar 48000 -t 30 \
+  -metadata:s:a:0 language=msa -movflags +faststart out/stesen-keretapi-ipoh-30s-suara.mp4
 ```
 
 Pratonton pantas beberapa bingkai: `.venv/bin/python blender/render.py --out kerja/cuba --w 640 --spp 2 --frames 60,345,585,712`
 
-- **Tukar teks:** `teks.mjs`, kemudian ulang langkah 3 sahaja (kira-kira 3 minit).
-- **Tukar muzik:** `blender/audio.py`, kemudian ulang langkah 2 dan 3.
+- **Tukar teks:** `teks.mjs`, kemudian ulang langkah 3 dan 4 (kira-kira 4 minit).
+- **Tukar muzik:** `blender/audio.py`, kemudian ulang langkah 2, 3 dan 4.
 - **Tukar masa pembinaan atau kamera:** `blender/station.py`, `blender/tapak.py`, `blender/anim.py`, kemudian ulang semua langkah.
 
 ## Lesen

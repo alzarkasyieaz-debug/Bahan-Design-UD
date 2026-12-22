@@ -1,0 +1,20 @@
+{
+  "enjin": "edge-tts",
+  "suara": "ms-MY-OsmanNeural",
+  "kadar": "-5%",
+  "nada": "-24Hz",
+  "ayat": [
+    {"syot": 1, "ucapan": "Ipoh, sembilan belas empat belas. Stesen baharu mula dibina.",
+     "frasa": [{"mula": 0.40, "teks": "Ipoh, 1914."}, {"mula": 3.10, "teks": "Stesen baharu mula dibina."}]},
+    {"syot": 2, "ucapan": "Bata demi bata, gerbang demi gerbang, dindingnya kian meninggi.",
+     "frasa": [{"mula": 5.60, "teks": "Bata demi bata, gerbang demi gerbang, dindingnya kian meninggi."}]},
+    {"syot": 3, "ucapan": "Di tingkat atasnya, sebuah hotel menanti para pengembara.",
+     "frasa": [{"mula": 10.75, "teks": "Di tingkat atasnya, sebuah hotel menanti para pengembara."}]},
+    {"syot": 4, "ucapan": "Kemudian kubah utama, mahkota bangunan ini.",
+     "frasa": [{"mula": 15.60, "teks": "Kemudian kubah utama, mahkota bangunan ini."}]},
+    {"syot": 5, "ucapan": "Serba putih, ia digelar Taj Mahal Ipoh.",
+     "frasa": [{"mula": 21.20, "teks": "Serba putih, ia digelar Taj Mahal Ipoh."}]},
+    {"syot": 6, "ucapan": "Siap pada sembilan belas tujuh belas. Stesen Keretapi Ipoh.",
+     "frasa": [{"mula": 25.15, "teks": "Siap pada 1917."}, {"mula": 28.05, "teks": "Stesen Keretapi Ipoh."}]}
+  ]
+}
