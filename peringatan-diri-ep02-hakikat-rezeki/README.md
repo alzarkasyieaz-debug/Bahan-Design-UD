@@ -10,7 +10,8 @@ Video 9:16 (1080×1920, 30 fps, **125 s / 2:05**), dibina dengan Remotion.
 | `sarikata-bm.srt` | Sari kata BM, masa tepat ikut suara |
 | `audio/vo-master.wav` | Trek suara induk 125.08 s (ElevenLabs, suara "Imran – Malay Calm Narrator") |
 | `video/out/cover-ep02-hakikat-rezeki.png` | Cover 9:16 |
-| `video/out/DRAF-foto-…mp4` | Draf penuh menggunakan foto (tanpa lip-sync) |
+| `hasil/avatar-lipsync-mentah.mp4` | Avatar lip-sync mentah 1:1 (HeyGen Avatar 4 via Artlist) |
+| `hasil/peringatan-diri-ep02-hakikat-rezeki.mp4` | Video akhir 9:16 |
 
 ## Babak 06
 Ayat 56–58 dipaparkan **senyap** (tiada bacaan, tiada muzik). Hanya terjemahan BM dibacakan. Muzik latar dimatikan dari 63 s hingga 108 s.
