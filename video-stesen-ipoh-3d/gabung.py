@@ -97,8 +97,7 @@ def bingkai(f):
             rgb, al = rgb[cy0:rgb.shape[0] - cy1, cx0:rgb.shape[1] - cx1], al[cy0:al.shape[0] - cy1, cx0:al.shape[1] - cx1]
             y0, y1, x0, x1 = y0 + cy0, y1 - cy1, x0 + cx0, x1 - cx1
         x[y0:y1, x0:x1] = x[y0:y1, x0:x1] * (1 - al * op) + rgb * op
-    x *= min(1, (f + 1) / 8) if f < 8 else 1              # masuk dari hitam, keluar ke hitam
-    x *= min(1, max(0, (NF - 1 - f) / 10))
+    x *= min(1, max(0, (NF - 1 - f) / 10))                # keluar ke hitam; bingkai pertama kekal cerah untuk gambar kecil
     r = np.random.default_rng(f).normal(0, .55 / 255, (H, W, 1)).astype(np.float32)   # dither: elak jalur pada langit
     return (np.clip(x + r, 0, 1) * 255 + .5).astype(np.uint8)
 
@@ -114,8 +113,8 @@ def main():
     if miss:
         sys.exit(f'>> bingkai belum ada: {len(miss)} (contoh {miss[:5]})')
     cmd = ['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', AU,
-           '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-profile:v', 'high', '-level', '4.1', '-g', '48',
-           '-maxrate', '24M', '-bufsize', '40M', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
+           '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-profile:v', 'high', '-level', '4.1', '-g', '48',
+           '-maxrate', '18M', '-bufsize', '36M', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
            '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-t', '30', '-movflags', '+faststart', '-metadata', 'title=Stesen Keretapi Ipoh: pembinaan 1914-1917 (ilustrasi 3D)', OUT]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     with Pool(int(os.environ.get('KERJA', '4'))) as pool:

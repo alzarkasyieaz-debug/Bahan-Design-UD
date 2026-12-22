@@ -138,13 +138,15 @@ def music():
     petik = {0: (46, harp, [(0, 112)], 40), 1: (0, piano, [(0, 104)], 64), 2: (12, mar, [(0, 104)], 88), 3: (9, glo, [(0, 84)], 80), 4: (8, cel, [(0, 120)], 58),
              5: (14, [(T(8), 3.5, m('D4'), 74), (T(11), 2.4, m('D4'), 66)], [(0, 96)], 64)}
     # gendang
-    tai, tim, kit = [], [], []
+    tai, tom, tim, kit = [], [], [], []
     for b in range(2, 10):
         g = 58 + 6 * (b - 2)
         for q, a in ((0, 14), (1.5, -4), (2, 6), (3, -2), (3.5, 2)):
             if b == 7 and q > 3:
                 continue
-            tai.append((T(b, q), .5, m('D2') + (0 if q in (0, 2) else 5), min(122, g + a)))
+            lo = q in (0, 2)
+            tai.append((T(b, q), .5, 38 if lo else 60, min(122, g + a)))
+            tom.append((T(b, q), .4, 45 if lo else 55, min(118, g + a - 4)))   # 109 Hz (A) & 146 Hz (D): jelas pada speaker kecil
     for i in range(16):                                      # roll menuju kemuncak
         tim.append((T(7, 1.5 + i * .125), .12, m('A2'), 40 + 4.4 * i))
     tim += [(T(8), 1.2, m('D2') + 12, 118), (T(8, 2), .6, m('A2'), 92), (T(9), .8, m('A2'), 104), (T(9, 2), .8, m('B2'), 104), (T(9, 3.5), .3, m('A2'), 84), (T(11), 2, m('D2') + 12, 66)]
@@ -156,8 +158,8 @@ def music():
     kit += [(T(7, 2 + i * .125), .08, 38, 34 + 5.6 * i) for i in range(12)]
     for b in range(2, 10):
         kit += [(T(b, i / 4), .06, 70, 30 + 3 * (b - 2) + (10 if i % 2 == 0 else 0)) for i in range(14 if b == 7 else 16)]
-    kit += [(T(b), 1, 36, v) for b, v in ((2, 88), (4, 92), (6, 98), (8, 118), (9, 100), (11, 70))] + [(T(2), 2, 49, 58), (T(4), 2, 57, 56), (T(6), 2, 49, 66), (T(8), 3, 49, 112), (T(8), 3, 57, 96), (T(9, 2), 2, 57, 74), (T(11), 2.4, 49, 46)]
-    gendang = {0: (116, tai, [(0, 108)], 60), 1: (47, tim, [(0, 118)], 68), 9: (48, kit, [(0, 98)], 64)}
+    kit += [(T(b), 1, 36, v) for b, v in ((2, 88), (4, 92), (6, 98), (8, 118), (9, 100), (11, 70))] + [(T(2), 2, 59, 58), (T(4), 2, 57, 56), (T(6), 2, 59, 66), (T(8), 3, 59, 112), (T(8), 3, 57, 96), (T(9, 2), 2, 57, 74), (T(11), 2.4, 59, 46)]   # 57/59 = simbal konsert (49 dalam set ini ialah timpani)
+    gendang = {0: (116, tai, [(0, 100)], 60), 2: (117, tom, [(0, 112)], 68), 1: (47, tim, [(0, 118)], 68), 9: (48, kit, [(0, 98)], 64)}
     return dict(gesek=render(gesek), tiup=render(tiup), petik=render(petik, human=.004), gendang=render(gendang, human=.003))
 
 

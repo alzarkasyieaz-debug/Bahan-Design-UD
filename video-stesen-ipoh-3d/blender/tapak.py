@@ -312,7 +312,8 @@ def yard():
 
 def garden():
     boxp(-95, 95, -26.5, -13.2, -.02, .05, 'road', 21.0, 1.3, 'growx')
-    boxp(-3.6, 3.6, -80, -26.4, -.02, .06, 'path', 21.5, .9, 'grow')
+    put(MB().box(0, 53.6, -3.6, 3.6, -.02, .06).mesh(nm('blok'), [M['path']]),   # laluan memanjang dari pintu ke hadapan
+        Matrix.Translation((0, -26.4, 0)) @ Matrix.Rotation(-math.pi / 2, 4, 'Z'), t0=21.35, d=1.1, mode='growl')
     b = MB().box(0, 48, -34.5, 0, 0, .09).mesh('padang', [M['lawn']])
     for s in (-1, 1):
         B = Matrix.Translation((s * 5.0, -28.0, 0)) @ Matrix.Rotation(0 if s > 0 else math.pi, 4, 'Z')

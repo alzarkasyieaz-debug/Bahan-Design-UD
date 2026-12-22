@@ -324,8 +324,8 @@ def pavilion(cx, half, yf, r, kind, wall_top):
     sweep_ent(ENT1, [(cx + x, y) for x, y in L + R])
     for q in (L, R):
         sweep_ent(ENT2, [(cx + x, y) for x, y in q])
-    boxp(cx - half + .8, cx + half - .8, yf + .8, .75, 8.12, 8.46, 'floor', t_ground(cx, 7.6), .4, 'grow')
-    boxp(cx - half + .1, cx + half - .1, yf + .8, .75, 13.6, 14.0, 'floor', t_upper(cx, 13.2), .4, 'grow')
+    boxp(cx - half + .8, cx + half - .8, yf + .8, .75, 8.12, 8.46, 'floor', t_ground(cx, 7.6), .5, 'growx')
+    boxp(cx - half + .1, cx + half - .1, yf + .8, .75, 13.6, 14.0, 'floor', t_upper(cx, 13.2), .5, 'growx')
 
 
 def pav_side(cx, half, yf, s, r, uw):
@@ -632,11 +632,11 @@ def wings(s):
     y0, y1 = sorted((s * 14.8, s * YB))
     wall(G, rect(y0, y1, 0, 14.0), 0, .5, h=1.24, c=.03)
     a, b = sorted((s * XT, s * XW))
-    boxp(a, b, YR + 2.4, YB, 8.1, 8.46, 'floor', 9.6, .4, 'grow')
-    boxp(a, b, YR, YB, 13.6, 14.0, 'floor', 13.0, .4, 'grow')
+    boxp(a, b, YR + 2.4, YB, 8.1, 8.46, 'floor', 9.6, .5, 'growx')
+    boxp(a, b, YR, YB, 13.6, 14.0, 'floor', 13.0, .5, 'growx')
     a, b = sorted((s * X1, s * XT))
-    boxp(a, b, .75, YB, 8.12, 8.46, 'floor', 9.5, .4, 'grow')
-    boxp(a, b, .75, YB, 13.6, 14.0, 'floor', 13.0, .4, 'grow')
+    boxp(a, b, .75, YB, 8.12, 8.46, 'floor', 9.5, .5, 'growx')
+    boxp(a, b, .75, YB, 13.6, 14.0, 'floor', 13.0, .5, 'growx')
 
 
 def build():
