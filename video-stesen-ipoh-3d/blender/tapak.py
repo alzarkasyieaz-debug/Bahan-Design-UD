@@ -343,7 +343,7 @@ def garden():
 def lamp_post(x, y, t0, dusk=True):
     b = MB()
     b.lathe([(.2, 0), (.2, .3), (.1, .5), (.07, 1.0), (.055, 4.2), (.1, 4.3), (.05, 4.4)], 8)
-    b.lathe([(.05, 4.4), (.19, 4.55), (.24, 4.75), (.19, 4.95), (.05, 5.05)], 12, mat=1)
+    b.lathe([(max(.01, .245 * math.cos(q)), 4.735 + .335 * math.sin(q)) for q in np.linspace(-math.pi / 2, math.pi / 2, 15)], 28, mat=1)   # bola kaca
     put(b.mesh(nm('tianglampu'), [M['iron'], M['lampu']]), Matrix.Translation((x, y, 0)), t0=t0, d=.5, mode='rise')
     light(x, y, 4.75, 330, .22, 26.2 + abs(y + 28) / 40)
 
