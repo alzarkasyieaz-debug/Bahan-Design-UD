@@ -271,7 +271,7 @@ def main_wing(s):
         a, b = c - P / 2 + 1.2, c + P / 2 - 1.2
         balustrade(F, a, b, 0, 14.05, dt=.8, h=1.0)
     boxp(lo, hi, .75, 21, 8.12, 8.46, 'floor', 9.3 + (0 if s < 0 else .35), .5, 'growx')
-    boxp(lo, hi, .75, 21, 13.55, 13.9, 'floor', 12.7 + (0 if s < 0 else .2), .5, 'growx')
+    boxp(lo, hi, .75, 21, 13.55, 13.885, 'floor', 12.7 + (0 if s < 0 else .2), .5, 'growx')
 
 
 def serlian(F, cx):
@@ -325,7 +325,7 @@ def pavilion(cx, half, yf, r, kind, wall_top):
     for q in (L, R):
         sweep_ent(ENT2, [(cx + x, y) for x, y in q])
     boxp(cx - half + .8, cx + half - .8, yf + .8, .75, 8.12, 8.46, 'floor', t_ground(cx, 7.6), .5, 'growx')
-    boxp(cx - half + .1, cx + half - .1, yf + .8, .75, 13.6, 14.0, 'floor', t_upper(cx, 13.2), .5, 'growx')
+    boxp(cx - half + .1, cx + half - .1, yf + .8, .75, 13.6, 13.975, 'floor', t_upper(cx, 13.2), .5, 'growx')
 
 
 def pav_side(cx, half, yf, s, r, uw):
@@ -455,7 +455,12 @@ def end_tower(s):
                 a0, a1 = math.pi * j / 10, math.pi * (j + 1) / 10
                 b.prism(Polygon([(rr * math.cos(a), 12.85 + .8 * rr * math.sin(a)) for rr, a in ((.72, a0), (1.0, a0), (1.0, a1), (.72, a1))]), -.22, 0)
             put(b.xform(F).mesh(nm('hias'), [M['cement']]), t0=13.2, d=.3, mode='pop')
-        wall(F, q, 0, .5, h=.62, tf=tt, c=.04)
+        if i in (1, 2):                                      # dinding sisi: 8 mm ke luar, hujungnya ke dalam (elak muka sesatah)
+            q = q.intersection(rect(-hw + .02, hw - .02, 0, 16.7))
+            dx = .008 if i == 1 else -.008
+            wall(F @ Matrix.Translation((0, -.008, 0)), q, 0, .5, h=.62, tf=lambda x, z: tt(x - dx, z), c=.04)
+        else:
+            wall(F, q, 0, .5, h=.62, tf=tt, c=.04)
         for j in range(5):
             B = F @ Matrix.Translation(((j - 2) * 1.42, 0, 15.75))
             put(SH['brk'], B, t0=14.1 + .05 * j, d=.3, mode='pop')
@@ -475,7 +480,7 @@ def central_dome():
         F = Matrix.Translation(DC) @ Matrix.Rotation(math.radians(a), 4, 'Z') @ Matrix.Translation((0, -ri, 0))
         o = (f if f <= 4 else 8 - f)
         for p, k in courses(rect(-side / 2, side / 2, 14.0, 19.4), .6):
-            b = MB().prism(p, 0, .55, .035).xform(F)
+            b = MB().prism(p, 0, .55, .035).xform(F @ Matrix.Translation((0, 0, .004 * (f % 2))))   # elak muka sesatah di bucu
             put(b.mesh(nm('gendang'), [M['brick']]), t0=14.7 + k * .13 + o * .035, d=.28, amp=1.2)
         for j in range(6):
             B = F @ Matrix.Translation(((j - 2.5) * side / 6, 0, 19.05)) @ Matrix.Diagonal((1.05, 1.0, 1.0, 1))
@@ -633,10 +638,10 @@ def wings(s):
     wall(G, rect(y0, y1, 0, 14.0), 0, .5, h=1.24, c=.03)
     a, b = sorted((s * XT, s * XW))
     boxp(a, b, YR + 2.4, YB, 8.1, 8.46, 'floor', 9.6, .5, 'growx')
-    boxp(a, b, YR, YB, 13.6, 14.0, 'floor', 13.0, .5, 'growx')
+    boxp(a, b, YR, YB, 13.6, 13.985, 'floor', 13.0, .5, 'growx')
     a, b = sorted((s * X1, s * XT))
     boxp(a, b, .75, YB, 8.12, 8.46, 'floor', 9.5, .5, 'growx')
-    boxp(a, b, .75, YB, 13.6, 14.0, 'floor', 13.0, .5, 'growx')
+    boxp(a, b, .75, YB, 13.6, 13.98, 'floor', 13.0, .5, 'growx')
 
 
 def build():

@@ -169,7 +169,7 @@ def plan_lines():
             B = Matrix.Translation((a[0], a[1], .06)) @ Matrix.Rotation(ang, 4, 'Z')
             t0, d = .55 + 2.5 * acc / tot, max(.10, 2.5 * L / tot)
             put(MB().box(0, L, -.13, .13, 0, .05).mesh(nm('kapur'), [M['chalk']]), B, t0=t0, d=d, mode='growl', t1=5.2, d1=.3)
-            put(MB().box(-.7, L + .7, -.85, .85, -.12, .20).mesh(nm('asas'), [M['cement2']]), Matrix.Translation((0, 0, .004 * len(geo_top) + .002 * (s > 0))) @ B, t0=2.75 + 1.7 * acc / tot + .1, d=max(.18, 2.0 * L / tot), mode='growl')
+            put(MB().box(-.7 if acc else 0, L + (0 if b == pts[-1] else .7), -.85, .85, -.12, .20).mesh(nm('asas'), [M['cement2']]), Matrix.Translation((0, 0, .004 * len(geo_top) + .002 * (s > 0))) @ B, t0=2.75 + 1.7 * acc / tot + .1, d=max(.18, 2.0 * L / tot), mode='growl')
             put(MB().beam((0, 0, 0), (0, 0, 1.15), .055, 5).mesh(nm('pancang'), [M['timber']]), B, t0=t0 - .05, d=.2, mode='rise', t1=5.4, d1=.3)
             geo_top.append(1)
             acc += L
@@ -182,7 +182,7 @@ def plan_lines():
     for i in range(4):                                   # tapak tembok arked
         for s in (-1, 1):
             x = s * (XC + P * (i + .5 + .5))
-            boxp(x - 1.5, x + 1.5, -1.0, 1.4, 0, .275, 'cement2', 3.7 + .1 * i, .3, 'grow')
+            boxp(x - 1.5, x + 1.5, -1.0, 1.4, 0, .283, 'cement2', 3.7 + .1 * i, .3, 'grow')
 
 
 def scaffold():
@@ -209,7 +209,8 @@ def scaffold():
                 w = F @ Vector((x, y, z))
                 t = tb(k, w) if tb else (8.75 + .10 * k + .012 * (w.x + 50) if z < 6.6 else 10.0 + (z - 7) / 7 * 2.4 + abs(w.x - 10) / 60 * .8)
                 off = 20.75 + abs(w.x) / 60 * 1.9 + (1 - z / 20) * .35 + .3 * rnd(w.x, z)
-                put(mods[(i + k) % 3], F @ Matrix.Translation((x, y, z)), t0=t, d=.32, mode='rise', t1=off, d1=.34)
+                g = (i + round(deg / 45)) % 2
+                put(mods[(i + k) % 3], F @ Matrix.Translation((x, y + .009 * g, z + .012 * g)), t0=t, d=.32, mode='rise', t1=off, d1=.34)
     seg = lambda a, b, n: [a + (b - a) * (i + .5) / n for i in range(n)]
     for s in (-1, 1):
         run([s * x for x in seg(8.0, 31.2, 7)], -2.6, 15.2)
