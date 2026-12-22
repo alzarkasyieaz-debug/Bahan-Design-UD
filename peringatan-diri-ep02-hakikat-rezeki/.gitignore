@@ -2,3 +2,4 @@ node_modules/
 audio/seg/
 video/out/frame-*.png
 video/public/media/avatar.mp4
+audio/segm/
