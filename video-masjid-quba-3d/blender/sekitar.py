@@ -277,16 +277,17 @@ def kota():
     for pts, w in PETA['jalan']:                         # jalan bawah tanah di bawah dataran tidak kelihatan
         L = LineString(pts).difference(DAT.buffer(-1))
         garisan += [(list(g.coords), w) for g in getattr(L, 'geoms', [L]) if g.geom_type == 'LineString' and g.length > 3]
-    for pts, w in garisan:
+    for k, (pts, w) in enumerate(garisan):
         n = len(pts)
+        zj = .045 + w * .002 + .10 * (k * .6180339887 % 1)   # aras berlainan supaya persimpangan tidak sesatah
         L, R = [], []
         for i, (x, y) in enumerate(pts):
             ax, ay = pts[max(0, i - 1)]
             bx, by = pts[min(n - 1, i + 1)]
             d = math.hypot(bx - ax, by - ay) or 1
             nx, ny = -(by - ay) / d * w / 2, (bx - ax) / d * w / 2
-            L.append((x + nx, y + ny, .045 + w * .002))
-            R.append((x - nx, y - ny, .045 + w * .002))
+            L.append((x + nx, y + ny, zj))
+            R.append((x - nx, y - ny, zj))
         b.add(R + L, [(i, i + 1, n + i + 1, n + i) for i in range(n - 1)], False, 0)
     put(b.mesh('jalanraya', [M['jalan']]), t0=42.5, d=.5, mode='larut')
 
@@ -427,7 +428,7 @@ def tapak_bina():
             b.box(x - .2, x + .2, -1, 1, 0, .3, 2)
         put(b.mesh(nm('kabin'), [M['atapputih'], M['tingkap'], M['pintu']]), T((cx, cy, 0)) @ RZ(math.radians(a)), t0=33.0 + .1 * k, d=.4, mode='drop', amp=2, **habis(k + 60))
     b = MB()                                             # lori rata
-    b.box(-4.2, 4.2, -1.15, 1.15, .95, 1.12, 2).box(2.6, 4.4, -1.15, 1.15, .8, 2.75, 0).box(4.38, 4.42, -1.0, 1.0, 1.75, 2.5, 1).box(-4.2, 2.3, -1.15, -1.08, 1.12, 1.5, 0).box(-4.2, 2.3, 1.08, 1.15, 1.12, 1.5, 0)
+    b.box(-4.2, 4.2, -1.15, 1.15, .95, 1.12, 2).box(2.6, 4.4, -1.12, 1.12, .8, 2.75, 0).box(4.38, 4.42, -1.0, 1.0, 1.75, 2.5, 1).box(-4.2, 2.3, -1.15, -1.08, 1.12, 1.5, 0).box(-4.2, 2.3, 1.08, 1.15, 1.12, 1.5, 0)
     for x in (-3.0, -1.9, 3.3):
         for s in (-1, 1):
             b.merge(MB().lathe([(.02, -.16), (.50, -.16), (.50, .16), (.02, .16)], 14, mat=2, smooth=False), T((x, s * 1.0, .5)) @ RX(math.pi / 2))
@@ -501,8 +502,23 @@ def jemaah():
             n += 1
 
 
-def set_jemaah(t, kump, bersih=None):
-    """bersih = (x, y, jejari) ruang kosong di sekitar kamera."""
+def tapis_jemaah(kam):
+    """Buang jemaah yang pada bila-bila masa dalam syotnya terlalu dekat dengan kamera, dinding atau kolam, supaya tiada yang
+    muncul atau hilang secara tiba-tiba. kam(t) = kedudukan kamera."""
+    J = {0: [(t, *kam(t)[:2], 14.0) for t in np.linspace(47.5, 52.49, 21)], 1: [(t, *kam(t)[:2], 24.0) for t in np.linspace(52.5, 59.99, 31)]}
+
+    def lepas(j):
+        _, x, y, a, sp, *_, g = j
+        for t, cx, cy, r in J[g]:
+            u = (t - J[g][0][0]) * sp
+            px, py = x + math.cos(a) * u, y + math.sin(a) * u
+            if math.hypot(px - cx, py - cy) < r or g == 1 and (abs(px) < 28.5 and abs(py) < 50 or math.hypot(px - KOLAM[0], py - KOLAM[1]) < 13):
+                return False
+        return True
+    JEMAAH[:] = [j for j in JEMAAH if lepas(j)]
+
+
+def set_jemaah(t, kump):
     t0 = {0: 47.5, 1: 52.5}.get(kump, 0)
     for ob, x, y, a, sp, ph, s, g in JEMAAH:
         if g != kump:
@@ -511,9 +527,6 @@ def set_jemaah(t, kump, bersih=None):
             continue
         u = (t - t0) * sp
         px, py = x + math.cos(a) * u, y + math.sin(a) * u
-        if bersih and math.hypot(px - bersih[0], py - bersih[1]) < bersih[2] or g == 1 and (abs(px) < 28.5 and abs(py) < 50 or math.hypot(px - KOLAM[0], py - KOLAM[1]) < 13):
-            ob.matrix_world = HIDDEN
-            continue
         w = t * sp * 5.2 + ph
         ob.matrix_world = T((px, py, .05 + .03 * abs(math.sin(w)))) @ RZ(a - math.pi / 2) @ RY(.045 * math.sin(w) if sp else 0) @ S3(s)
 

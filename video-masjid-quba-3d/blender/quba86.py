@@ -65,7 +65,7 @@ def sisi(ox, oy, dg, L, t, portal=(), buka=(), tingkap=()):
     """Satu sisi dinding luar. portal = [(u, r, zs, rise)], buka = [(u, w, z0, z1)] tingkap berjeriji, tingkap = [u, ...]."""
     F = FR(ox, oy, dg)
     A_ = rect(0, L, 0, ZB)
-    B_ = rect(0, L, ZB, ZA)
+    B_ = rect(0, L, ZB, ZA - .28)                        # selebihnya diliputi kornis
     for u, r, zs, rs in portal:
         g = tirus(u, r + .42, -1, zs, rs * (r + .42) / r)
         A_, B_ = A_.difference(g), B_.difference(g)
@@ -76,7 +76,7 @@ def sisi(ox, oy, dg, L, t, portal=(), buka=(), tingkap=()):
     for i, (p, k) in enumerate(courses(A_, ZB / 5, 2.9, 0, seed=int(ox))):
         x0, z0, x1, z1 = p.bounds
         j = (rnd(ox, i, 5) - .5) * .02
-        put(MB().prism(p, j, .72, .035).mesh(nm('basalt'), [M['basalt']], lampu=L_DIND), F, F @ Vector(((x0 + x1) / 2, .4, z0)),
+        put(serong(MB().prism(p, j, .72, .035), 0, L).mesh(nm('basalt'), [M['basalt']], lampu=L_DIND), F, F @ Vector(((x0 + x1) / 2, .4, z0)),
             t + z0 / ZB * 1.75 + .55 * (x0 + x1) / 2 / L + .12 * rnd(i, ox), .42, 'drop', 3.2)
     m = round(L / P)
     for i in range(m):
@@ -84,7 +84,8 @@ def sisi(ox, oy, dg, L, t, portal=(), buka=(), tingkap=()):
         b = MB()
         for p in polys(B_.intersection(rect(a, c, ZB, ZA))):
             b.prism(p, .08, .9)
-        b.box(a, c, -.06, .30, ZB - .02, ZB + .16).box(a, c, -.02, .9, ZA - .30, ZA - .18).box(a, c, -.10, .9, ZA - .18, ZA)
+        b.box(a, c, -.06, .30, ZB - .02, ZB + .16).box(a, c, -.02, .93, ZA - .30, ZA - .18).box(a, c, -.10, .97, ZA - .18, ZA)
+        serong(b, 0, L)
         for u in tingkap:
             if a <= u < c:
                 cincin_tirus(b, u, .52, ZB + .65, ZB + 1.55, .75, .15, .0, .2, 0)
@@ -94,12 +95,12 @@ def sisi(ox, oy, dg, L, t, portal=(), buka=(), tingkap=()):
                 for k in range(5):
                     b.box(u - .52, u + .52, .34, .38, ZB + .80 + k * .32, ZB + .84 + k * .32, 2)
         put(b.mesh(nm('panel'), [M['putih'], M['tingkap'], M['kon']], lampu=L_DIND), F, F @ Vector(((a + c) / 2, .4, ZB)), t + 2.15 + .6 * (a + c) / 2 / L, .45, 'drop', 4)
-        put(MB().box(max(a, 1.0), min(c, L - 1.0), .72, .95, 0, ZD - .02).mesh(nm('lapisdalam'), [M['putih']], lampu=L_DALAM) if not any(a - 2 < u < c + 2 for u, *_ in portal) else MB().box(a, a + .1, .74, .95, 0, 1).mesh(nm('lapisdalam'), [M['putih']]),
+        put(MB().box(max(a, 1.0), min(c, L - 1.0), .72, .95, 0, ZD - .05).mesh(nm('lapisdalam'), [M['putih']], lampu=L_DALAM) if not any(a - 2 < u < c + 2 for u, *_ in portal) else MB().box(a, a + .1, .74, .95, 0, 1).mesh(nm('lapisdalam'), [M['putih']]),
             F, t0=t + 1.9 + .6 * (a + c) / 2 / L, d=.45, mode='rise')
-        put(gerigi86(c - a), F @ T((a, .12, ZA)), t0=t + 3.35 + .6 * (a + c) / 2 / L, d=.4, mode='rise')
+        put(gerigi86(c - a), F @ T((a, .12, ZA + .004 * (dg in (90, 270)))), t0=t + 3.35 + .6 * (a + c) / 2 / L, d=.4, mode='rise')
     for u, w, z0, z1 in buka:                            # tingkap bawah dengan bingkai putih dan jeriji
         b = MB().box(-w / 2, w / 2, .42, .46, z0, z1, 1)
-        for p in polys(rect(-w / 2 - .22, w / 2 + .22, z0 - .22, z1 + .22).difference(rect(-w / 2, w / 2, z0, z1))):
+        for p in polys(rect(-w / 2 - .22, w / 2 + .22, z0 - .22, z1 + .22).difference(rect(-w / 2 + .012, w / 2 - .012, z0 + .012, z1 - .012))):
             b.prism(p, -.06, .3, 0, 0)
         k = round(w / .30)
         for i in range(1, k):
@@ -163,7 +164,8 @@ def tiang_segi():
         for k in range(4):
             x = -.36 + .24 * k
             b.merge(MB().prism(Polygon([(x - .10, 4.02), (x, 3.86), (x + .10, 4.02), (x, 4.18)]), -s - .04, -s + .01, 0, 0), B)
-        b.merge(MB().box(-s - .04, s + .04, -s - .04, -s + .1, 3.66, 3.74, 0).box(-s - .04, s + .04, -s - .04, -s + .1, 4.30, 4.38, 0), B)
+    for z in (3.66, 4.30):
+        b.box(-s - .04, s + .04, -s - .04, s + .04, z, z + .08, 0)
     b.box(-s - .07, s + .07, -s - .07, s + .07, ZT, ZT + .14, 2).box(-s, s, -s, s, ZT + .14, ZL, 2).box(-s - .05, s + .05, -s - .05, s + .05, ZT + .40, ZT + .52, 2)
     return b.mesh('tiang86', [M['tiangkelabu'], M['batuhitam'], M['putih']], lampu=L_DALAM)
 
@@ -174,7 +176,9 @@ def rangka():
     put86 = ('putih', 'putih', 'putih')
     kecil = petak_gerbang(P, ZL, 2.35, 3.25, top, .86, put86, 0, .30)
     besar = petak_gerbang(12.0, ZL, 5.4, 4.75, top, 1.0, put86, 0, .42)
-    for me in (kecil, besar):
+    kecily = petak_gerbang(P, ZL, 2.35, 3.25, top - .015, .86, put86, 0, .30)     # arah y direndahkan 1.5 cm di persilangan
+    besary = petak_gerbang(12.0, ZL, 5.4, 4.75, top - .015, 1.0, put86, 0, .42)
+    for me in (kecil, besar, kecily, besary):
         a = me.attributes.new('lampu', 'FLOAT', 'POINT')
         a.data.foreach_set('value', [L_DALAM(*v.co) for v in me.vertices])
     gl = lambda x, y: 34.95 + 1.5 * (y - YS) / 95 + .15 * rnd(x, y)       # gelombang dari kiblat ke utara
@@ -197,7 +201,7 @@ def rangka():
             if cy + sy < -14:
                 gb(besar, cx, cy + sy, 0)
         for sx in (-6, 6):
-            gb(besar, cx + sx, cy, 90)
+            gb(besary, cx + sx, cy, 90)
     # serambi timur dan barat
     for s in (-1, 1):
         for i in range(7):
@@ -206,7 +210,7 @@ def rangka():
                 tiang_(s * x, y)
                 gb(kecil, s * (x + P / 2), y, 0)
                 if i < 6:
-                    gb(kecil, s * x, y + P / 2, 90)
+                    gb(kecily, s * x, y + P / 2, 90)
     # serambi utara
     for j, y in enumerate((H1, H1 + P, H1 + 2 * P)):
         for i in range(-4, 5):
@@ -215,9 +219,9 @@ def rangka():
             if j > 0 or -2 <= i <= 2:
                 gb(kecil, P * i, y, 0)
             if j < 2 and i < 4:
-                gb(kecil, P * (i + .5), y + P / 2, 90)
+                gb(kecily, P * (i + .5), y + P / 2, 90)
     # muka dewan solat menghadap halaman: gerbang 12 m diapit gerbang sempit dan sederhana
-    Q = rect(-HX, HX, ZL, top).union(rect(-7.35, 7.35, top - .1, 13.35)).difference(tirus(0, 5.4, 0, ZL, 6.75, 30))
+    Q = rect(-HX, HX, ZL, top - .03).union(rect(-7.35, 7.35, top - .1, 13.33)).difference(tirus(0, 5.4, 0, ZL, 6.75, 30))
     for s in (-1, 1):
         Q = Q.difference(tirus(s * 7.25, .70, 0, ZL, .95)).difference(tirus(s * 11.25, 2.62, 0, ZL, 3.35))
         tiang_(s * 6.0, H0), tiang_(s * 8.5, H0)
@@ -227,8 +231,8 @@ def rangka():
             b.prism(p, -.55, .55)
         put(b.mesh(nm('muka'), [M['putih']], lampu=L_DALAM), FR(0, H0, 180), Vector((-(a + c) / 2, H0, ZL)), t0=36.6 + .1 * k, d=.5, mode='drop', amp=5)
     b = MB()
-    for w0, y in ((.34, -.66), (.68, -.61)):
-        cincin_tirus(b, 0, 5.4, ZL, ZL, 6.75, w0, y, -.5, 0)
+    for w0, w1, y in ((0, .34, -.66), (.33, .68, -.61)):
+        cincin_tirus(b, 0, 5.4, ZL, ZL, 6.75, w1, y, -.5, 0, w0)
     for s in (-1, 1):
         cincin_tirus(b, s * 11.25, 2.62, ZL, ZL, 3.35, .30, -.64, -.5, 0)
     b.box(-7.5, 7.5, -.70, .70, 13.1, 13.35)
@@ -239,8 +243,8 @@ def rangka():
             if dg == 180 and i in (1, 2, 3):
                 continue
             F = FR(ox, oy, dg) @ T((P * i, 0, 0))
-            put(MB().box(0, P, -.12, .5, ZD - .32, ZD).mesh(nm('kornis'), [M['putih']], lampu=L_DALAM), F, t0=37.5 + .04 * i, d=.4, mode='drop', amp=3)
-            put(gerigi86(P), F @ T((0, 0, ZD)), t0=38.3 + .05 * i, d=.4, mode='rise')
+            put(MB().box(0, P, -.12, .5, ZD - .32, ZD + .008).mesh(nm('kornis'), [M['putih']], lampu=L_DALAM), F, t0=37.5 + .04 * i, d=.4, mode='drop', amp=3)
+            put(gerigi86(P), F @ T((0, 0, ZD + .004 * (dg in (90, 270)))), t0=38.3 + .05 * i, d=.4, mode='rise')
     put(gerigi86(14.7), FR(7.35, H0 + .45, 180, 13.35), t0=38.4, d=.4, mode='rise')
 
 
@@ -388,7 +392,7 @@ def menara():
             lampuh(me, lh)
         seg.append((me, z))
     S = 2.78
-    b = MB().box(-S, S, -S, S, 0, 3.6)
+    b = MB().box(-S, S, -S, S, 0, 3.58)
     for f in range(4):
         B = RZ(f * math.pi / 2)
         for p in polys(rect(-S + .35, S - .35, .5, 3.1).difference(rect(-S + .55, S - .55, .7, 2.9))):
@@ -452,13 +456,13 @@ def lantai():
     # dinding kiblat dalam dan mihrab
     yq = -42.0
     L = lambda x, y, z: .55 * math.exp(-abs(z - 5.5) / 4.5) + .22
-    b = MB().prism(rect(-X + 1, X - 1, 0, ZD).difference(tirus(0, 1.75, 0, 3.6, 2.3)), 0, .5)
+    b = MB().prism(rect(-X + 1, X - 1, 0, ZD - .04).difference(tirus(0, 1.75, 0, 3.6, 2.3)), 0, .5)
     for s in (-1, 1):
         for x in (4.4, 14.3):
             for p in polys(tirus(s * x, 1.45, .4, 3.4, 1.9).difference(tirus(s * x, 1.2, .6, 3.4, 1.6))):
                 b.prism(p, -.10, .1, 0, 0)
-    for w, y, m in ((.36, -.16, 2), (.70, -.10, 0)):
-        cincin_tirus(b, 0, 1.75, 0, 3.6, 2.3, w, y, .1, m)
+    for w0, w1, y, m in ((0, .36, -.16, 2), (.35, .70, -.10, 0)):
+        cincin_tirus(b, 0, 1.75, 0, 3.6, 2.3, w1, y, .1, m, w0)
     b.box(-X + 1, -2.3, -.06, .1, 0, 1.5, 1).box(2.3, X - 1, -.06, .1, 0, 1.5, 1)
     b.lathe([(1.75, 0), (1.75, 3.6), (1.45, 4.9), (.8, 5.7), (.05, 5.95)], 24, mat=3, arc=(0, math.pi))
     b.box(-6.0, 6.0, -.12, .1, 6.7, 7.35, 1).box(-5.85, 5.85, -.16, .1, 6.82, 7.23, 2)

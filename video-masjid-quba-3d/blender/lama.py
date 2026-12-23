@@ -17,10 +17,11 @@ def tirus(cx, r, z0, zs, rise, n=20):
     return Polygon([(cx - r, z0), (cx + r, z0)] + [(cx + x, z) for x, z in lengkung(0, zs, r, rise, n)]).buffer(0)
 
 
-def cincin_tirus(b, cx, r, z0, zs, rise, w, y0, y1, mat):
-    """Bingkai berlebar w di keliling bukaan tirus."""
+def cincin_tirus(b, cx, r, z0, zs, rise, w, y0, y1, mat, w0=0.0):
+    """Bingkai dari jarak w0 hingga w di keliling bukaan tirus."""
     k = (r + w) / r
-    for p in polys(tirus(cx, r + w, z0, zs, rise * k).difference(tirus(cx, r, z0 - 1, zs, rise))):
+    ri = r + w0 - .012                                   # bibir dalam terjulur 12 mm daripada tepi bukaan supaya tidak sesatah
+    for p in polys(tirus(cx, r + w, z0, zs, rise * k).difference(tirus(cx, ri, z0 - 1, zs, rise * ri / r))):
         b.prism(p, y0, y1, 0, mat)
     return b
 
@@ -104,10 +105,10 @@ def kiblat2H():
     ms, kw = ('asasbatu', 'lumpur'), dict(dasar=1.2, blk=2.0, amp=1.8)
     sp = lambda k0, r=1: (lambda u, z: 14.15 + .30 * k0 + z / H1 * 1.45 + .45 * (u if r > 0 else 1 - u))
     dinding(x0, y0, 0, x1 - x0, H1, .8, ms, tf=sp(.6), **kw, **end)
-    dinding(x1, y0, 90, ys - y0, H1, .8, ms, tf=sp(0, -1), **kw, **end)
-    dinding(x0, ys, 270, ys - y0, H1, .8, ms, tf=sp(0), **kw, **end)
-    for ox, oy, dg, ln, t in ((x0, y0, 0, x1 - x0, 16.35), (x1, y0, 90, ys - y0, 16.2), (x0, ys, 270, ys - y0, 16.2)):
-        put(kemuncak(ln), FR(ox, oy, dg, H1), t0=t, d=.35, mode='rise', **end)
+    dinding(x1, y0, 90, ys - y0, H1, .8, ms, tf=sp(0, -1), hujung=(1, -1), **kw, **end)
+    dinding(x0, ys, 270, ys - y0, H1, .8, ms, tf=sp(0), hujung=(-1, 1), **kw, **end)
+    for ox, oy, dg, ln, t, hj in ((x0, y0, 0, x1 - x0, 16.35, (1, 1)), (x1, y0, 90, ys - y0, 16.2, (1, -1)), (x0, ys, 270, ys - y0, 16.2, (-1, 1))):
+        put(kemuncak(ln, hujung=hj), FR(ox, oy, dg, H1), t0=t, d=.35, mode='rise', **end)
     serambi([x0 + 2.5 + i * (x1 - x0 - 5.0) / 4 for i in range(5)], [y0 + 2.5, y0 + 6.3], H1 - .35, 15.15, .05, 17.47, 15.72, d1=.01, tm=.62, sm=.62)
 
 
@@ -130,7 +131,7 @@ def menara706(x, y, t0, end):
         put(b.mesh(nm('menara706'), [M['batu707'], M['gelap'], M['batu707b']]), T((x, y, i * hs)), t0=t0 + .24 * i, d=.42, mode='drop', amp=6, **end)
     b = MB().box(-2.55, 2.55, -2.55, 2.55, 0, .3).box(-2.3, 2.3, -2.3, 2.3, -.35, 0)
     for f in range(4):
-        b.merge(MB().box(-2.55, 2.55, -2.55, -2.33, .3, 1.15), RZ(f * math.pi / 2))
+        b.merge(serong(MB().box(-2.55, 2.55, -2.55, -2.33, .3, 1.15), -2.55, 2.55, -2.55), RZ(f * math.pi / 2))
         for u in (-1.95, -.65, .65, 1.95):
             b.merge(MB().box(u - .32, u + .32, -2.55, -2.33, 1.15, 1.72), RZ(f * math.pi / 2))
     put(b.mesh(nm('menara706'), [M['batu707']]), T((x, y, n * hs)), t0=t0 + .24 * n, d=.5, mode='drop', amp=6, **end)
@@ -150,13 +151,13 @@ def masjid706():
     g = gerigi(L / 4, 1.33, .95, 1.15, .42, 'batu707b')
     for i, (ox, oy, dg) in enumerate(((x0, y0, 0), (x1, y0, 90), (x1, y1, 180), (x0, y1, 270))):
         for j in range(4):
-            put(g, FR(ox, oy, dg, h) @ T((L / 4 * j, 0, 0)), t0=20.15 + .07 * j + .13 * i, d=.4, mode='rise', **end)
+            put(g, FR(ox, oy, dg, h + .004 * i) @ T((L / 4 * j, 0, 0)), t0=20.15 + .07 * j + .13 * i, d=.4, mode='rise', **end)
     # halaman 24 x 12.5 m, tiga baris dewan di selatan
     cx, cy0, cy1 = 12.0, -9.0, 3.5
     tg = tiang(.34, 4.3, 'batu707b', '', 12).mesh(nm('tiang'), [M['batu707b'], M['batu707'], M['batu707b']])
     m4 = ('batu707', 'batu707b', 'batu707')
     g4 = petak_gerbang(4.0, 4.3, 1.58, 1.62, 7.3, .7, m4, 2, .36)
-    gs = petak_gerbang(12.5 / 3, 4.3, 1.66, 1.70, 7.3, .7, m4, 2, .36)
+    gs = petak_gerbang(12.5 / 3, 4.3, 1.66, 1.70, 7.285, .7, m4, 2, .36)
     for r, y in enumerate((cy0, cy0 - 4.2, cy0 - 8.4, cy1)):
         t = 18.45 + .28 * r
         for i in range(-3, 4):
@@ -189,7 +190,7 @@ def masjid706():
         for i in range(k):
             u = ln * (i + .5) / k
             b.box(u - .40, u + .40, -.02, .34, .62, 1.05).box(u - .2, u + .2, -.02, .34, 1.05, 1.4)
-        put(b.mesh(nm('kornis'), [M['batu707b']]), FR(ox, oy, dg, 7.4), t0=20.95, d=.45, mode='drop', amp=3, **end)
+        put(b.mesh(nm('kornis'), [M['batu707b']]), FR(ox, oy, dg, 7.4 + .006 * (dg in (90, 270))), t0=20.95, d=.45, mode='drop', amp=3, **end)
     menara706(x0 + 2.35, y1 - 2.35, 21.1, end)
     put(MB().box(x0 + .5, x1 - .5, y0 + .5, y1 - .5, -.4, .02).mesh('lantai706', [M['atapliat']]), t0=17.47, d=.01, **end)
 
@@ -202,8 +203,8 @@ def kubah1829():
     return b.mesh(nm('kubah1829'), [M['lepa'], M['emas']])
 
 
-def panel1829(w, h, tingkap=True):
-    P = rect(-w / 2, w / 2, 0, h)
+def panel1829(w, h, tingkap=True, hujung=(0, 0)):
+    P = rect(-w / 2, w / 2, 0, h - .40)                  # selebihnya diliputi kornis
     b = MB()
     if tingkap:
         P = P.difference(tirus(0, .62, 3.9, 5.0, .85))
@@ -215,6 +216,7 @@ def panel1829(w, h, tingkap=True):
             b.box(-.6, .6, .24, .30, z - .03, z + .03, 2)
     b.prism(P, 0, .9)
     b.box(-w / 2, w / 2, -.10, 1.0, h - .42, h - .24).box(-w / 2, w / 2, -.16, 1.0, h - .24, h)
+    serong(b, -w / 2, w / 2, 0, *hujung)
     return b.mesh(nm('dinding1829'), [M['lepa'], M['gelap'], M['kayu']])
 
 
@@ -249,24 +251,28 @@ def menara1829(x, y, t0):
 def masjid1829():
     x0, x1, y0, y1 = O
     h, p = 7.2, 5.0
-    pn = panel1829(p, h)
+    pn = [panel1829(p, h, hujung=k) for k in ((1, 0),) + ((0, 0),) + ((0, 1),)]
+    pn = [pn[0]] + [pn[1]] * 6 + [pn[2]]
     for s, (ox, oy, dg) in enumerate(((x0, y0, 0), (x1, y0, 90), (x1, y1, 180), (x0, y1, 270))):
         for i in range(8):
             if s == 3 and i in (3, 4):                   # ruang portal di tengah muka barat
                 continue
-            put(pn, FR(ox, oy, dg) @ T((p * (i + .5), 0, 0)), t0=25.12 + .10 * s + .06 * i, d=.5, mode='rise', **AKHIR)
+            put(pn[i], FR(ox, oy, dg) @ T((p * (i + .5), 0, 0)), t0=25.12 + .10 * s + .06 * i, d=.5, mode='rise', **AKHIR)
     # portal barat
     b = MB()
-    P = rect(-5, 5, 0, h).union(rect(-2.9, 2.9, 0, 9.3)).difference(tirus(0, 1.65, 0, 4.2, 2.2))
+    P = rect(-5, 5, 0, h - .02).union(rect(-2.9, 2.9, 0, 9.28)).difference(tirus(0, 1.65, 0, 4.2, 2.2))
     b.prism(P, 0, .9)
     cincin_tirus(b, 0, 1.65, 0, 4.2, 2.2, .34, -.16, .3, 0)
-    b.box(-2.9, 2.9, -.14, 1.0, 9.0, 9.3).box(-5, 5, -.12, 1.0, h - .3, h)
+    b.box(-2.98, 2.98, -.14, 1.0, 9.0, 9.3).box(-5, 5, -.12, 1.0, h - .3, h)
     b.box(-1.65, 1.65, .55, .62, 0, 3.6, 2).box(-1.65, 1.65, .50, .66, 3.6, 3.9, 0).box(-1.65, 1.65, .62, .66, 3.9, 6.5, 1)
     b.box(-.04, .04, .50, .56, 0, 3.6, 1)
     put(b.mesh('portal1829', [M['lepa'], M['gelap'], M['pintu']]), FR(x0, y1 - 20.0, 270), t0=25.5, d=.5, mode='rise', **AKHIR)
     # tiang, gerbang dan kubah: tiga baris dewan di selatan, satu baris di tiga sisi lain
     tg = tiang(.30, 3.5, 'batu707b', '', 12).mesh(nm('tiang'), [M['batu707b'], M['marmarputih'], M['batu707b']])
-    gb = petak_gerbang(p, 3.5, 2.12, 2.55, 6.5, .62, ('lepa', 'lepa', 'lepa'), 0, .24)
+    # petak tepi lebih sempit: gerbang bermula di muka dalam dinding, bukan di muka luar; arah y direndahkan 1.5 cm di persilangan
+    lp = ('lepa', 'lepa', 'lepa')
+    gx, gy = [[petak_gerbang(w, 3.5, r, 2.55, z, .62, lp, 0, .24) for w, r in ((p - .8, 1.72), (p, 2.12))] for z in (6.5, 6.485)]
+    tepi = lambda k: .4 if k == 0 else -.4 if k == 7 else 0
     G = lambda i, j: (x0 + p * i, y0 + p * j)
     dalam = lambda i, j: 1 <= i < 7 and 3 <= j < 7       # petak halaman
     for i in range(1, 8):
@@ -277,13 +283,14 @@ def masjid1829():
     for i in range(8):
         for j in range(1, 8):
             if not (dalam(i, j) and dalam(i, j - 1)):
-                put(gb, T((G(i, j)[0] + p / 2, G(i, j)[1], 0)), t0=26.25 + .06 * j + .03 * i, d=.42, mode='drop', amp=3, **AKHIR)
+                put(gx[0 if tepi(i) else 1], T((G(i, j)[0] + p / 2 + tepi(i), G(i, j)[1], 0)), t0=26.25 + .06 * j + .03 * i, d=.42, mode='drop', amp=3, **AKHIR)
     for i in range(1, 8):
         for j in range(8):
             if not (dalam(i, j) and dalam(i - 1, j)):
-                put(gb, FR(G(i, j)[0], G(i, j)[1] + p / 2, 90), t0=26.35 + .06 * j + .03 * i, d=.42, mode='drop', amp=3, **AKHIR)
+                put(gy[0 if tepi(j) else 1], FR(G(i, j)[0], G(i, j)[1] + p / 2 + tepi(j), 90), t0=26.35 + .06 * j + .03 * i, d=.42, mode='drop', amp=3, **AKHIR)
     kb = kubah1829()
-    pk = MB().box(-p / 2, p / 2, -p / 2, p / 2, 6.45, 6.85).mesh(nm('papak'), [M['lepa']])
+    s_ = lambda k, n: .45 if k == n else 0               # papak tepi berakhir di dalam dinding
+    pk = lambda i, j: MB().box(-p / 2 + s_(i, 0), p / 2 - s_(i, 7), -p / 2 + s_(j, 0), p / 2 - s_(j, 7), 6.45, 6.85).mesh(nm('papak'), [M['lepa']])
     n = 0
     for j in range(8):
         for i in range(8):
@@ -291,7 +298,7 @@ def masjid1829():
                 continue
             c = T((G(i, j)[0] + p / 2, G(i, j)[1] + p / 2, 0))
             t = 26.95 + .11 * j + .05 * i
-            put(pk, c, t0=t - .25, d=.35, mode='drop', amp=2.5, **AKHIR)
+            put(pk(i, j), c, t0=t - .25, d=.35, mode='drop', amp=2.5, **AKHIR)
             if not (i == 0 and j == 7):                  # tapak menara
                 put(kb, c @ T((0, 0, 6.85)), t0=t, d=.46, mode='pop', **AKHIR)
             n += 1
@@ -312,34 +319,35 @@ def masjid1829():
 def masjid1968():
     x0, x1, y0, y1 = O
     yu = y1 + 10.0
-    kl = MB().box(-1.25, 1.25, -.20, .02, 0, 3.35).box(-1.25, 1.25, -.26, .02, 3.35, 3.55, 1).mesh(nm('batu1968'), [M['batugelaplama'], M['lepa']])
+    kl = {k: serong(MB().box(-1.25, 1.25, -.20, .02, 0, 3.35).box(-1.25, 1.25, -.26, .02, 3.35, 3.55, 1), -1.25, 1.25, 0, *k).mesh(nm('batu1968'), [M['batugelaplama'], M['lepa']]) for k in ((0, 0), (1, 0), (0, 1))}
     for s, (ox, oy, dg) in enumerate(((x0, y0, 0), (x1, y0, 90), (x0, y1, 270))):
         for i in range(16):
             u = 2.5 * (i + .5)
             if dg == 270 and 15 < u < 25:
                 continue
-            put(kl, FR(ox, oy, dg) @ T((u, 0, 0)), t0=30.10 + .045 * i + .05 * s, d=.4, mode='rise', **AKHIR)
+            put(kl[(i == 0 and s < 2) * 1, (i == 15 and s != 1) * 1], FR(ox, oy, dg) @ T((u, 0, 0)), t0=30.10 + .045 * i + .05 * s, d=.4, mode='rise', **AKHIR)
     # portal baharu yang lebih tinggi
     b = MB()
-    P = rect(-3.4, 3.4, 0, 10.4).difference(tirus(0, 2.0, 0, 5.2, 3.1))
+    P = rect(-3.4, 3.4, 0, 10.38).difference(tirus(0, 2.0, 0, 5.2, 3.1))
     b.prism(P, -.75, .1)
-    for w0, y in ((.30, -.92), (.62, -.84)):
-        cincin_tirus(b, 0, 2.0, 0, 5.2, 3.1, w0, y, -.7, 0)
+    for w0, w1, y in ((0, .30, -.92), (.29, .62, -.84)):
+        cincin_tirus(b, 0, 2.0, 0, 5.2, 3.1, w1, y, -.7, 0, w0)
     for s in (-1, 1):
         b.box(*sorted((s * 3.4, s * 5.0)), -.20, .02, 0, 3.35, 1).box(*sorted((s * 2.66, s * 3.46)), -.82, .1, 0, 3.35, 1)
-    b.box(-3.6, 3.6, -.90, .1, 10.1, 10.4)
+    b.box(-3.6, 3.6, -.90, .16, 10.1, 10.4)
     for i in range(6):
         x = -3 + 1.2 * i
         b.prism(Polygon([(x - .34, 10.4), (x + .34, 10.4), (x + .38, 10.8), (x, 11.35), (x - .38, 10.8)]), -.85, -.6)
     put(b.mesh('portal1968', [M['lepa'], M['batugelaplama']]), FR(x0, y1 - 20.0, 270), t0=30.85, d=.5, mode='rise', **AKHIR)
     # sayap utara
-    pn = panel1829(5.0, 7.2)
+    pn = {k: panel1829(5.0, 7.2, hujung=k) for k in ((0, 0), (1, 0), (0, 1))}
     for s, (ox, oy, dg, m) in enumerate(((x1, y1, 90, 2), (x1, yu, 180, 8), (x0, yu, 270, 2))):
         for i in range(m):
             F = FR(ox, oy, dg)
-            put(pn, F @ T((5.0 * (i + .5), 0, 0)), t0=30.70 + .06 * i + .05 * (2 - s), d=.45, mode='rise', **AKHIR)
+            mu, hu = (i == 0 and s > 0) * 1, (i == m - 1 and s < 2) * 1
+            put(pn[mu, hu], F @ T((5.0 * (i + .5), 0, 0)), t0=30.70 + .06 * i + .05 * (2 - s), d=.45, mode='rise', **AKHIR)
             for k in (0, 1):
-                put(kl, F @ T((5.0 * i + 1.25 + 2.5 * k, 0, 0)), t0=31.10 + .06 * i, d=.4, mode='rise', **AKHIR)
+                put(kl[mu * (k == 0), hu * (k == 1)], F @ T((5.0 * i + 1.25 + 2.5 * k, 0, 0)), t0=31.10 + .06 * i, d=.4, mode='rise', **AKHIR)
     for i in range(8):
         put(MB().box(x0 + 5 * i + .1, x0 + 5 * i + 5, y1, yu - .5, 6.4, 6.85).mesh(nm('bumbung1968'), [M['lepa']]), t0=31.25 + .05 * i, d=.4, mode='drop', amp=3, **AKHIR)
 

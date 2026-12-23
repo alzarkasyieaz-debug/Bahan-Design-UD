@@ -14,8 +14,18 @@ def kotak(x0, x1, y0, y1, z0, z1, mat, **k):
     return put(MB().box(x0, x1, y0, y1, z0, z1).mesh(nm('kotak'), [M[mat]]), **k)
 
 
-def dinding(ox, oy, deg, L, h, th, mats, pintu=(), hc=.3, blk=2.4, tf=None, dasar=0.0, t1=None, d=.38, amp=1.6, z0=0.0, d1=.7, mode1='sink', c=.022):
-    """Dinding berlapis. pintu = [(x tengah, lebar, tinggi, gerbang?)]. tf(u, z) = masa mendarat. mats = (bawah, atas)."""
+def serong(b, a=None, c=None, y0=0.0, sa=1, sc=1):
+    """Potong hujung dinding 45 darjah di penjuru: bucu di x = a (mula) dan x = c (hujung) dianjak mengikut kedalaman, supaya muka
+    dua dinding yang bertemu tidak pernah sesatah. sa/sc: 1 = penjuru, -1 = sambungan yang mengisi serong dinding lama, 0 = tegak."""
+    xs = [p[0] for p in b.v]
+    w = .9 * (max(xs) - min(xs))
+    a, c = a if sa else None, c if sc else None
+    b.v = [(x + sa * min(y - y0, w) if a is not None and abs(x - a) < 1e-4 else x - sc * min(y - y0, w) if c is not None and abs(x - c) < 1e-4 else x, y, z) for x, y, z in b.v]
+    return b
+
+
+def dinding(ox, oy, deg, L, h, th, mats, pintu=(), hc=.3, blk=2.4, tf=None, dasar=0.0, t1=None, d=.38, amp=1.6, z0=0.0, d1=.7, mode1='sink', c=.022, hujung=(1, 1)):
+    """Dinding berlapis. pintu = [(x tengah, lebar, tinggi, gerbang?)]. tf(u, z) = masa mendarat. mats = (bawah, atas). hujung: lihat serong()."""
     P = rect(0, L, z0, z0 + h)
     for cx, w, hh, gb in pintu:
         P = P.difference(arch_poly(cx, w / 2, z0, z0 + hh - w / 2, 14) if gb else rect(cx - w / 2, cx + w / 2, z0, z0 + hh))
@@ -23,7 +33,7 @@ def dinding(ox, oy, deg, L, h, th, mats, pintu=(), hc=.3, blk=2.4, tf=None, dasa
     for i, (p, k) in enumerate(courses(P, hc, blk, z0, seed=int(ox + oy))):
         x0, zz0, x1, zz1 = p.bounds
         j = (rnd(ox, i, 3) - .5) * th * .035
-        me = MB().prism(p, j, th + j * .5, c).mesh(nm('bata'), [M[mats[0] if zz0 < dasar - .01 else mats[1]]])
+        me = serong(MB().prism(p, j, th + j * .5, c), 0, L, 0, *hujung).mesh(nm('bata'), [M[mats[0] if zz0 < dasar - .01 else mats[1]]])
         put(me, F, F @ Vector(((x0 + x1) / 2, th / 2, zz0)), tf((x0 + x1) / 2 / L, zz0) + .10 * rnd(i, oy), d, 'drop', amp, t1, d1, mode1)
 
 
@@ -92,8 +102,8 @@ def serambi(xs, ys, h, t0, dt, t1=None, tr=None, d1=.6, tm=.85, sm=1.0, mode1='s
             put(ms[(i * 3 + j) % 5], T(p) @ RZ(math.pi * ((i + j) % 2) + .06 * (rnd(i, j) - .5)), t0=ta + tm + (.055 * i + .05 * j) * sm, d=.42, mode='drop', amp=2.2, t1=t1, d1=d1, mode1=mode1)
 
 
-def kemuncak(L, th=.8):
-    """Lapisan lepa lumpur yang membulat di atas dinding."""
+def kemuncak(L, th=.8, hujung=(1, 1)):
+    """Lapisan lepa lumpur yang membulat di atas dinding; hujungnya diserong supaya bersambung kemas di penjuru."""
     n = max(2, int(L / 1.1))
     pf = [(-.05, 0), (-.04, .07), (.12, .16), (th / 2, .19), (th - .12, .16), (th + .04, .07), (th + .05, 0)]
     V, F, m = [], [], len(pf)
@@ -103,8 +113,9 @@ def kemuncak(L, th=.8):
     for i in range(n):
         for j in range(m - 1):
             F.append((i * m + j, (i + 1) * m + j, (i + 1) * m + j + 1, i * m + j + 1))
-    F += [tuple(range(m)), tuple(range(n * m + m - 1, n * m - 1, -1))]
-    return MB().add(V, F, True, 0).mesh(nm('lepalumpur'), [M['tikarlumpur']])
+    b = MB().add(V, F, True, 0)                          # penutup hujung berasingan supaya normal licin tidak terganggu
+    b.add(V[:m], [tuple(range(m))]).add(V[-m:], [tuple(range(m - 1, -1, -1))])
+    return serong(b, 0, L, 0, *hujung).mesh(nm('lepalumpur'), [M['tikarlumpur']])
 
 
 def tiang(r, h, mat, kap, n=14):
@@ -132,7 +143,8 @@ def lengkung(w, zs, r, rise, n=22):
 def petak_gerbang(w, zs, r, rise, top, th, mats, belang=0, bibir=.42):
     """Satu petak dinding di atas gerbang: tepi x = -w/2..w/2, z dari zs ke top. mats: 0 dinding, 1/2 batu gerbang."""
     q = lengkung(w, zs, r, rise)
-    P = Polygon([(w / 2, zs), (w / 2, top), (-w / 2, top), (-w / 2, zs)] + q[::-1]).buffer(0)
+    e = .02 if bibir else 0                              # perut gerbang dinding diundur 2 cm di belakang bibir supaya tidak sesatah
+    P = Polygon([(w / 2, zs), (w / 2, top), (-w / 2, top), (-w / 2, zs)] + lengkung(w, zs, r + e, rise * (r + e) / r)[::-1]).buffer(0)
     b = MB()
     for p in polys(P):
         b.prism(p, -th / 2, th / 2, 0, 0)

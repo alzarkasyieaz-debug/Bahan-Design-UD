@@ -145,6 +145,7 @@ def setup(threads=0):
     lama.build()
     quba86.build()
     sekitar.build()
+    sekitar.tapis_jemaah(lambda t: kamera(t)[2])
     debu()
     sun = bpy.data.lights.new('matahari', 'SUN')
     sun.angle = math.radians(.9)
@@ -196,18 +197,23 @@ def syot(t):
     return next((i for i, s in enumerate(SHOTS) if s['t'][0] <= t < s['t'][1]), len(SHOTS) - 1)
 
 
-def at(t):
-    """Tetapkan keseluruhan babak pada masa t."""
+def kamera(t):
+    """(nombor syot, pecahan syot 0..1, kedudukan, sasaran, lensa) pada masa t."""
     i = syot(t)
     sh = SHOTS[i]
     u = (t - sh['t'][0]) / (sh['t'][1] - sh['t'][0])
-    last = i == len(SHOTS) - 1
-    k = geo.ease_out(min(1, u / .96), 2.2) if last else smooth(u, .55)
+    k = geo.ease_out(min(1, u / .96), 2.2) if i == len(SHOTS) - 1 else smooth(u, .55)
     if 'orbit' in sh:
         c, r, az, z, tz, lens = sh['orbit']
-        loc, tgt = orbit(c, lerp(*r, k), lerp(*az, k), lerp(*z, k)), (c[0], c[1], lerp(*tz, k))
-    else:
-        loc, tgt, lens = laluan(sh['k'], k)
+        return i, u, orbit(c, lerp(*r, k), lerp(*az, k), lerp(*z, k)), (c[0], c[1], lerp(*tz, k)), lens
+    return (i, u, *laluan(sh['k'], k))
+
+
+def at(t):
+    """Tetapkan keseluruhan babak pada masa t."""
+    i, u, loc, tgt, lens = kamera(t)
+    sh = SHOTS[i]
+    last = i == len(SHOTS) - 1
     CAM['o'].location = loc
     CAM['o'].rotation_euler = (Vector(tgt) - Vector(loc)).to_track_quat('-Z', 'Y').to_euler()
     CAM['d'].lens = lens
@@ -228,6 +234,6 @@ def at(t):
     geo.apply_time(t)
     quba86.set_kanvas(t, last)
     sekitar.set_kren(t)
-    sekitar.set_jemaah(t, 0 if 47.5 <= t < 52.5 else 1 if last else -1, (loc[0], loc[1], 15 if last else 14))
+    sekitar.set_jemaah(t, 0 if 47.5 <= t < 52.5 else 1 if last else -1)
     sekitar.set_merpati(t, (.5, 7.2, (34, -8, 9), (-52, 10, 17), 1.5) if t < 7.5 else (43.6, 47.45, (-70, -60, 40), (46, -30, 46), 1.8))
     set_debu(t)
