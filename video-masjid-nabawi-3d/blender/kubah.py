@@ -55,7 +55,7 @@ def kubah_hijau(t_bata=30.45, t_siap=32.12):
         m = max(6, 20 - j)
         for i in range(m):
             a0, a1 = 2 * math.pi * i / m + .4 * j, 2 * math.pi * (i + 1) / m + .4 * j
-            put(cincin(((f(z0 + .02), z0), (f(z1), z1 - .02)), a0, a1, 3).mesh(nm('batakubah'), [M['batakubah']]), C, t0=t_bata + (t_siap - t_bata) * k / tot, d=.32, mode='drop', amp=3.0, t1=t_siap + .42, d1=.01)
+            put(cincin(((f(z0 + .02), z0), (f(z1), z1 - .02)), a0, a1, 3).mesh(nm('batakubah'), [M['batakubah']]), C, t0=t_bata + (t_siap - t_bata) * k / tot, d=.32, mode='drop', amp=3.0, t1=t_siap + .30, d1=.34, mode1='pudar')
             k += 1
     # kulit akhir dengan jalur kimpalan, tingkap gendang dan lingkaran hiasan
     b = MB()
@@ -82,7 +82,7 @@ def kubah_hijau(t_bata=30.45, t_siap=32.12):
             b.merge(MB().prism(arch_poly(0, w / 2 + .10, 0, h - w / 2, 8).difference(arch_poly(0, w / 2, -.1, h - w / 2, 8)), -.10, .1, 0, 0), B)
     for r, z in ((7.10, 3.24), (7.06, 4.3), (6.62, 4.95)):
         b.lathe([(r - .1, z - .06), (r + .06, z), (r - .1, z + .06)], 96, cap=False)
-    put(b.mesh('kubahhijau', [M['kubah'], M['gelap']], lampu=lambda x, y, z: .10 + (.52 - .40 * y / 8.3 - .16 * x / 8.3) * math.exp(-z / 11)), C, t0=t_siap + .28, d=.12, mode='pop')
+    put(b.mesh('kubahhijau', [M['kubah'], M['gelap']], lampu=lambda x, y, z: .10 + (.52 - .40 * y / 8.3 - .16 * x / 8.3) * math.exp(-z / 11)), C, t0=t_siap + .30, d=.34, mode='larut')   # menggantikan bata secara larut
     put(mahkota(MB(), 0, 1.35).mesh('mahkotahijau', [M['emas']], lampu=lambda x, y, z: .8), C @ T((0, 0, 12.0)), t0=33.05, d=.5, mode='pop')
 
 

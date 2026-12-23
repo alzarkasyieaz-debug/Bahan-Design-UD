@@ -16,7 +16,8 @@ cam = adegan.CAM['o']
 by = {}
 for p in geo.PIECES:
     n = p.ob.name.split('.')[0]
-    for t, k in ((p.t0 + p.d * .92, 'pasang'), ((p.t1 if p.t1 is not None else -1) + .05, 'buang')):
+    # kubah plumbum melarut di atas bata: satu bunyi pada permulaan larutan, tiada bunyi buang untuk setiap bata
+    for t, k in ((p.t0 + (.09 if p.mode == 'larut' else p.d * .92), 'pasang'), ((p.t1 if p.t1 is not None and n != 'batakubah' else -1) + .05, 'buang')):
         if 0 <= t < adegan.DUR and p.d > .05 or (k == 'buang' and 0 <= t < adegan.DUR and p.d1 > .05):
             by.setdefault(int(t * adegan.FPS), []).append((t, n, k, Vector(p.c)))
 for ob, t0 in moden.PAYUNG:

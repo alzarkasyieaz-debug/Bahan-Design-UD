@@ -408,6 +408,8 @@ def apply_time(t):
     for p in PIECES:
         if p.mode1 == 'pudar' and p.t1 < t < p.t1 + p.d1:
             state = 'S' if LAMA[0] else 'H'
+        elif p.mode == 'larut' and p.t0 < t < p.t0 + p.d:
+            state = 'H' if LAMA[0] else 'S'               # pengganti: hanya ada dalam render tanpa bahagian lama
         elif t <= p.t0 or (p.t1 is not None and t >= p.t1 + p.d1):
             state = 'H'
         elif p.t1 is not None and t > p.t1:
