@@ -37,7 +37,7 @@ Hasil: `out/masjid-ubudiah-fpv.mp4`
 | Kubah anjung | jejari 4.6 m, dua kolar bertingkat, hujung 20.1 m, 24 panel |
 | Kubah menara | jejari 1.5 m, bahagian atas kubah 36.4 m |
 
-**Anggaran, bukan ukuran rasmi:** tinggi serambi dan tingkat dinding, saiz kubah kecil dan menara hiasan (dianggar daripada foto); kedudukan kubah anjung (dalam foto ia kira-kira 5 m lebih ke hadapan); arah hadapan masjid (disimpulkan daripada unjuran tapak bangunan); laman, laluan berjubin, pagar, tiang lampu dan palma; bentuk Makam Al-Ghufran; fasad istana (hanya tapak, bilangan tingkat dan susunan kubah mengikut sumber).
+**Anggaran, bukan ukuran rasmi:** tinggi serambi dan tingkat dinding, saiz kubah kecil dan menara hiasan (dianggar daripada foto); kedudukan kubah anjung (dalam foto ia kira-kira 5 m lebih ke hadapan) dan kubah kecil di sisi (dalam foto kira-kira 4 m lebih ke luar); arah hadapan masjid (disimpulkan daripada unjuran tapak bangunan); laman, laluan berjubin, pagar, tiang lampu dan palma; bentuk Makam Al-Ghufran; fasad istana (hanya tapak, bilangan tingkat dan susunan kubah mengikut sumber).
 
 ## Bina semula
 
