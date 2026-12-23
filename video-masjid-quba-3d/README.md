@@ -92,7 +92,7 @@ Perlu: Python 3.13, Node.js dengan Playwright, ffmpeg, dan FluidSynth (`apt inst
 ```bash
 pip install bpy==5.3.1 numpy scipy shapely pillow opencv-python-headless mido
 
-# 1. Render 1,440 bingkai (3 proses serentak; CPU 4 teras mengambil kira-kira 2 jam)
+# 1. Render 1,440 bingkai (3 proses serentak; CPU 4 teras mengambil kira-kira 2 jam 20 minit)
 for m in 0 1 2; do python blender/render.py --out kerja/bingkai --w 1920 --spp 2 --threads 2 --mod $m --of 3 & done; wait
 # 2. Teks skrin
 node teks.mjs kerja/teks
