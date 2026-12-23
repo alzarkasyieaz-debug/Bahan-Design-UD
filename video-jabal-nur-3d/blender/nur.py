@@ -223,12 +223,13 @@ def gua():
         VV.append((P @ R.T + np.array(c)) @ B.T + g)
         FF.append(F + o)
         o += len(P)
-    letak((1.95, -.55, .95), (1.02, 2.55, 1.75), (0, -9, 3), 1)                    # dinding kiri, condong ke dalam
+    # dinding kiri dan bongkah di sebelahnya dipusing supaya cahaya bulan tidak menggesel permukaannya: lekuk gelap pada batu mudah disalah lihat sebagai wajah
+    letak((2.02, -.55, .95), (1.02, 2.55, 1.75), (-4, -9, -8), 1)                  # dinding kiri, condong ke dalam
     letak((-1.98, -.75, .85), (1.05, 2.45, 1.65), (0, 11, -4), 2)                  # dinding kanan
     letak((.05, -.85, 2.78), (2.55, 2.75, .74), (7, -5, 6), 3)                     # papak bumbung
     letak((-.75, -3.05, .45), (.85, .70, 1.05), (0, 6, 10), 4)                     # batu belakang; celah di atasnya
     letak((.95, -3.25, .15), (.75, .65, .80), (0, 0, -20), 5)
-    letak((3.7, .9, .55), (1.35, 1.7, 1.45), (4, 6, 20), 6)                        # bongkah di sekeliling pintu
+    letak((3.75, .8, .55), (1.45, 1.5, 1.45), (-4, 6, -30), 6)                     # bongkah di sekeliling pintu
     letak((-3.75, .6, .75), (1.45, 1.75, 1.75), (-3, -8, -14), 7)
     letak((4.4, -2.6, 1.7), (1.9, 2.1, 1.9), (6, 0, 35), 8)
     letak((-4.6, -2.7, 1.35), (1.9, 2.3, 1.75), (0, 8, -30), 9)
@@ -236,7 +237,6 @@ def gua():
     letak((-2.35, -1.9, 3.35), (1.25, 1.55, .80), (6, -12, -16), 11)
     letak((3.05, 3.4, -.05), (.95, 1.05, .72), (0, 0, 50), 12, 4)
     letak((-2.95, 3.35, .0), (.85, 1.15, .80), (5, 0, -34), 13, 4)
-    letak((5.4, 1.9, .3), (1.5, 1.4, 1.2), (0, 0, 10), 14, 4)
     letak((-5.7, 1.4, .5), (1.6, 1.6, 1.5), (0, 0, 28), 15, 4)
     letak((.2, -5.6, -.9), (2.4, 1.6, 1.5), (0, 0, 12), 16, 4)
     r = np.random.default_rng(77)
