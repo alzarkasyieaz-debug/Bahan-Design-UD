@@ -111,3 +111,5 @@ python suara/muzik.py data/jejak.json kerja/stem && python suara/adun.py kerja/s
 # 5. Gabung (kira-kira 10 minit)
 KERJA=4 python gabung.py kerja/bingkai kerja/teks kerja/muzik.wav out/jabal-nur-gua-hira-60s.mp4
 ```
+
+Batu di pintu Gua Hira' dipusing selepas render pertama kerana bayangnya boleh disalah lihat sebagai wajah. Dalam video akhir, hanya bingkai 1066–1259 dirender semula. Dalam syot lain batu itu terlalu jauh (beza kurang daripada 120 piksel), jadi bingkai asal dikekalkan.
