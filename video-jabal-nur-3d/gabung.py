@@ -48,7 +48,7 @@ for a, b in zip(KAP, KAP[1:]):
     a[1] = min(a[1], b[0])                                    # kapsyen kekal hingga frasa berikutnya bermula
 LAY.sort(key=lambda v: not v[0].startswith('gelap'))           # bayang dahulu, kemudian teks (isihan stabil)
 # label tempat: (nama PNG, titik jejak, masuk, keluar, anjakan sudut plat dari titik (x, y), sudut plat yang disambung garis)
-LABEL = [('l_kaabah', 'kaabah', 13.35, 19.80, (112, 84 - NAIK), 'kiri_atas'), ('l_nur', 'nur', 17.00, 19.80, (74, 46), 'kiri_atas'),
+LABEL = [('l_kaabah', 'kaabah', 13.35, 19.80, (112, 84), 'kiri_atas'), ('l_nur', 'nur', 17.00, 19.80, (74, 46), 'kiri_atas'),
          ('lagi', 'nur', 20.60, 27.30, (84, -78), 'kiri_bawah'), ('l_gua', 'gua', 30.55, 34.85, (-78, -70), 'kanan_bawah'),
          ('l_haram', 'haram', 38.30, 41.85, (92, -118), 'kiri_bawah'), ('l_makkah', 'kampung', 43.25, 45.45, (84, -84), 'kiri_bawah')]
 JARAK = (13.90, 19.80)                                         # kiraan jarak di tengah garis
@@ -195,6 +195,9 @@ def label(x, f, t):
             continue
         if n == 'lagi':
             n = f"lagi_{int(np.clip(round(J['jarak'][f] * 10), 12, 45)):02d}"
+        if titik == 'kaabah':                             # versi bersuara: naik perlahan selepas kiraan km beredar, sebelum menghampiri kapsyen
+            u = min(1, max(0, (t - 14.9) / 2))
+            dy -= NAIK * u * u * (3 - 2 * u)
         p, o = np.array(p), min(1, max(0, (z - t) / .28))
         rgb, al, _ = tex(n)
         h, w = al.shape[:2]
