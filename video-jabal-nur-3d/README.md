@@ -48,7 +48,7 @@ Fakta di bawah diambil daripada petikan hasil carian; kebanyakan halaman penuh t
 | Gua | Panjang ±3.7 m, lebar ±1.6 m, mulut menghadap utara, orang di dalam menghadap ke arah Kaabah | [Wikipedia](https://en.wikipedia.org/wiki/Jabal_al-Nour) · [showcaves](https://www.showcaves.com/english/other/showcaves/Hira.html) · [Wikishia](https://en.wikishia.net/view/Hira_cave) · [Saudipedia (Arab)](https://saudipedia.com/غار-حراء) · [mawdoo3](https://mawdoo3.com/معلومات_عن_غار_حراء) |
 | Wahyu pertama | Ramadan, 610 M, permulaan surah al-'Alaq | [Sahih al-Bukhari 3](https://sunnah.com/bukhari:3) · [Wikipedia](https://en.wikipedia.org/wiki/Muhammad%27s_first_revelation) |
 
-**Sumber tidak sepakat** tentang beberapa perkara. Jarak disebut 4 atau 5 km, dan ukuran gua 3.7 × 1.6 m atau 4 × 1 m. Tarikh tepat wahyu pertama dalam Ramadan juga berbeza mengikut riwayat, jadi video hanya menyebut "Ramadan".
+**Sumber tidak sepakat** tentang beberapa perkara. Jarak disebut 4 km, tetapi koordinat peta memberi 5.2 km garis lurus dari Kaabah ke gua; video memakai kiraan koordinat. Ukuran gua disebut 3.7 × 1.6 m atau 4 × 1 m. Tarikh tepat wahyu pertama dalam Ramadan juga berbeza mengikut riwayat, jadi video hanya menyebut "Ramadan".
 
 **Tafsiran kreatif.** Yang berikut ialah ilustrasi, bukan ukuran:
 
