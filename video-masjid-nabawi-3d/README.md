@@ -102,7 +102,7 @@ Perlu: Python 3.13, Node.js dengan Playwright, ffmpeg, dan FluidSynth (`apt inst
 ```bash
 pip install bpy==5.3.1 numpy scipy shapely pillow opencv-python-headless mido edge-tts
 
-# 1. Render 1,440 bingkai (3 proses serentak; CPU 4 teras mengambil kira-kira 2 jam)
+# 1. Render 1,440 bingkai (3 proses serentak; CPU 4 teras mengambil 2 hingga 2.5 jam)
 for m in 0 1 2; do python blender/render.py --out kerja/bingkai --w 1920 --spp 2 --threads 2 --mod $m --of 3 & done; wait
 # 2. Teks skrin
 node teks.mjs kerja/teks
@@ -114,7 +114,7 @@ python suara/rakam.py
 # 5. Adunan akhir
 python suara/adun.py kerja/stem kerja/suara.wav
 python suara/adun.py kerja/stem kerja/muzik.wav --tanpa-suara
-# 6. Gabung
+# 6. Gabung (kira-kira 15 minit)
 python gabung.py kerja/bingkai kerja/teks kerja/suara.wav out/masjid-nabawi-60s-suara.mp4
 ffmpeg -i out/masjid-nabawi-60s-suara.mp4 -i kerja/muzik.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 320k -ar 48000 -t 60 -movflags +faststart out/masjid-nabawi-60s.mp4
 ```
