@@ -398,8 +398,13 @@ LAMA = [True]                                            # larutan: True = bahag
 
 
 def pudar(t):
-    """Baki kelegapan bahagian lama yang sedang dipudarkan pada masa t; None jika tiada."""
-    return next((1 - ease_io((t - p.t1) / p.d1) for p in PIECES if p.mode1 == 'pudar' and p.t1 < t < p.t1 + p.d1), None)
+    """Baki kelegapan keadaan lama pada masa t (bahagian 'pudar' keluar, bahagian 'larut' masuk); None jika tiada larutan."""
+    for p in PIECES:
+        if p.mode1 == 'pudar' and p.t1 < t < p.t1 + p.d1:
+            return 1 - ease_io((t - p.t1) / p.d1)
+        if p.mode == 'larut' and p.t0 < t < p.t0 + p.d:
+            return 1 - ease_io((t - p.t0) / p.d)
+    return None
 
 
 def apply_time(t):

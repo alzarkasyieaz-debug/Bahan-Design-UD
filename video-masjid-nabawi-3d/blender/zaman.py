@@ -158,14 +158,14 @@ def bahan_tapak():
             for j in range(4):
                 for z in range(int(3 + 3 * rnd(x, i, j) + (2 if 1 < i < 5 else 0))):
                     b.box(i * .46 - 1.6, i * .46 - 1.18, j * .46 - .9, j * .46 - .48, z * .17, z * .17 + .155)
-        put(b.mesh(nm('longgok'), [M['lumpur']]), T((x, y, 0)) @ RZ(a), t0=.05, d=.05, mode='pop', t1=6.2 + .4 * rnd(x), d1=.6)
+        put(b.mesh(nm('longgok'), [M['lumpur']]), T((x, y, 0)) @ RZ(a), t0=-1, d=.05, mode='pop', t1=6.2 + .4 * rnd(x), d1=.6)
     for x, y in ((-17, 35), (10, 26.8), (-12, 65)):
         b = MB()
         for i in range(26):
             r = q.uniform(.22, .5)
             a, d = q.uniform(0, 6.28), 1.7 * q.uniform() ** .5
             b.lathe([(r * .7, 0), (r, r * .4), (r * .75, r * .95), (r * .2, r * 1.15)], 6, d * math.cos(a), d * math.sin(a), smooth=False, phase=a)
-        put(b.mesh(nm('batu'), [M['asasbatu']]), T((x, y, 0)), t0=.05, d=.05, mode='pop', t1=3.0 + rnd(x), d1=.6)
+        put(b.mesh(nm('batu'), [M['asasbatu']]), T((x, y, 0)), t0=-1, d=.05, mode='pop', t1=3.0 + rnd(x), d1=.6)
     for x, y, a in ((11.4, 54.6, .28), (-1.8, 50.5, .5), (-20, 52, 1.2)):
         b = MB()
         for z in range(3):

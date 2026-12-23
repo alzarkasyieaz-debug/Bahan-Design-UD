@@ -229,7 +229,7 @@ def saudi1():
         deret(a0, b1, 0, a1 - a0, 40.6 + .3 * k)
         deret(a0, b0, 90, b1 - b0, 40.55 + .3 * k)
         deret(a1, b1, 270, b1 - b0, 40.55 + .3 * k)
-        put(MB().box(a0, a1, b0, b1, -.1, .08).mesh(nm('halaman'), [M['marmar']]), t0=40.4, d=.01)
+        put(MB().box(a0, a1, b0, b1, -.1, .08).mesh(nm('halaman'), [M['marmar']]), t0=40.4, d=.4, mode='larut')
     R = sbox(x0 + .3, y0 + .5, x1 - .3, y1 - .3).difference(unary_union([sbox(a0 - .3, b0 - .3, a1 + .3, b1 + .3) for a0, b0, a1, b1 in hal]))
     y = y0
     while y < y1:
@@ -600,7 +600,7 @@ def kota():
             L.append((x + nx, y + ny, .03 + w * .002))
             R.append((x - nx, y - ny, .03 + w * .002))
         b.add(R + L, [(i, i + 1, n + i + 1, n + i) for i in range(n - 1)], False, 0)
-    put(b.mesh('jalanraya', [M['jalan']]), t0=42.9, d=.01)
+    put(b.mesh('jalanraya', [M['jalan']]), t0=42.9, d=.5, mode='larut')
 
 
 # ------------------------------------------------------------------ kren, jemaah, merpati
