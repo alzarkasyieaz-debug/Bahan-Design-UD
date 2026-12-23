@@ -28,7 +28,7 @@ const SAW = '<span class="ar">ﷺ</span>';
 const L = {
   gelap_kiri: `<div style="position:absolute;inset:0;background:radial-gradient(ellipse 1220px 560px at 220px 930px,rgba(8,16,36,.76),rgba(8,16,36,.42) 48%,rgba(8,16,36,0) 100%)"></div>`,
   gelap_atas: `<div style="position:absolute;inset:0;background:radial-gradient(ellipse 1160px 400px at 300px 110px,rgba(8,16,36,.76),rgba(8,16,36,.42) 48%,rgba(8,16,36,0) 100%)"></div>`,
-  gelap_tajuk: `<div style="position:absolute;inset:0;background:radial-gradient(ellipse 1280px 620px at 360px 190px,rgba(18,12,34,.62),rgba(18,12,34,.38) 50%,rgba(18,12,34,0) 100%)"></div>`,
+  gelap_tajuk: `<div style="position:absolute;inset:0;background:radial-gradient(ellipse 880px 400px at 290px 190px,rgba(18,12,34,.62),rgba(18,12,34,.44) 50%,rgba(18,12,34,0) 100%)"></div>`,
   gelap_ayat: `<div style="position:absolute;inset:0;background:radial-gradient(ellipse 1240px 470px at 960px 190px,rgba(4,7,18,.80),rgba(4,7,18,.52) 52%,rgba(4,7,18,0) 100%)"></div>`,
   gelap_nota: `<div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,8,22,0) 880px,rgba(10,8,22,.74) 1080px)"></div>`,
 };
@@ -51,23 +51,23 @@ bab('s5', '', 'JABAL NUR', '“Gunung Cahaya” · puncak ±640 meter dari aras 
 bab('s6', '', 'LALUAN KE PUNCAK', 'Lebih 1,000 anak tangga untuk sampai ke Gua Hira’');
 bab('s7', '610 M', 'GUA HIRA’ · RAMADAN', `Di sinilah wahyu pertama diterima Nabi Muhammad ${SAW}`);
 // ayat pertama surah al-'Alaq (rasm Uthmani) dan terjemahan
-L.ayat_ar = `<div class="a t" dir="rtl" lang="ar" style="top:44px;font-family:Quran;font-size:92px;line-height:1.75;color:#fff6df">ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ</div>`;
-L.ayat_ms = `<div class="a i t" style="top:226px;font-size:35px;line-height:1.2">“Bacalah (wahai Muhammad) dengan nama Tuhanmu yang menciptakan (sekalian makhluk),”</div>`;
-L.ayat_ru = `<div class="a i g t" style="top:286px;font-size:25px;line-height:1.2;letter-spacing:.02em">Surah al-‘Alaq, ayat 1 &nbsp;·&nbsp; terjemahan Abdullah Muhammad Basmeih</div>`;
+L.ayat_ar = `<div class="a t" dir="rtl" lang="ar" style="top:26px;font-family:Quran;font-size:92px;line-height:1.75;color:#fff6df">ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ</div>`;
+L.ayat_ms = `<div class="a i t" style="top:236px;font-size:35px;line-height:1.2">“Bacalah (wahai Muhammad) dengan nama Tuhanmu yang menciptakan (sekalian makhluk),”</div>`;
+L.ayat_ru = `<div class="a i g t" style="top:294px;font-size:25px;line-height:1.2;letter-spacing:.02em">Surah al-‘Alaq, ayat 1 &nbsp;·&nbsp; terjemahan Abdullah Muhammad Basmeih</div>`;
 // tajuk akhir: ruang langit di kiri, gunung di tengah
 L.s8_garis = `<div class="a" style="left:88px;top:74px;width:4px;height:290px;background:#f3d290;box-shadow:0 0 12px rgba(6,12,28,.5)"></div>`;
 L.s8_tajuk = `<div class="a c g" style="left:114px;top:62px;font-size:112px;line-height:1;font-weight:700;letter-spacing:.025em">JABAL NUR</div>`;
 L.s8_sub = `<div class="a c" style="left:119px;top:190px;font-size:41px;line-height:1;letter-spacing:.075em">MAKKAH AL-MUKARRAMAH</div>`;
-['Di Gua Hira’, hampir di puncak gunung ini, bermulanya', `penurunan al-Quran kepada Nabi Muhammad ${SAW}`].forEach((v, i) => { L[`s8_b${i + 1}`] = `<div class="a i" style="left:120px;top:${270 + 50 * i}px;font-size:34px;line-height:1.2">${v}</div>`; });
-L.s8_nota = `<div class="a i" style="left:120px;top:988px;font-size:21px;line-height:1.5;opacity:.92">Ilustrasi 3D berdasarkan data peta dan satelit sebenar; butiran gua dan suasana 610 M ialah tafsiran<br>© OpenStreetMap contributors &nbsp;·&nbsp; Overture Maps &nbsp;·&nbsp; mengandungi data Copernicus Sentinel 2026 dan Copernicus DEM yang diubah suai</div>`;
+['Di Gua Hira’, hampir di puncak gunung ini, bermulalah', `penurunan al-Quran kepada Nabi Muhammad ${SAW}`].forEach((v, i) => { L[`s8_b${i + 1}`] = `<div class="a i" style="left:120px;top:${270 + 50 * i}px;font-size:34px;line-height:1.2">${v}</div>`; });
+L.s8_nota = `<div class="a i" style="left:120px;top:988px;font-size:21px;line-height:1.5;opacity:.92">Ilustrasi 3D berdasarkan data peta dan satelit sebenar; butiran gua dan suasana 610 M ialah tafsiran<br>© OpenStreetMap contributors, Microsoft, Overture Maps &nbsp;·&nbsp; mengandungi data Copernicus Sentinel 2026 dan Copernicus DEM yang diubah suai</div>`;
 // kompas: U utara, T timur, S selatan, B barat (diputar mengikut arah kamera dalam gabung.py)
 const tik = Array.from({ length: 36 }, (_, i) => `<line x1="150" y1="${i % 9 ? (i % 3 ? 76 : 72) : 68}" x2="150" y2="80" stroke="#fbf4e2" stroke-opacity="${i % 9 ? .55 : .95}" stroke-width="${i % 9 ? 1.6 : 2.6}" transform="rotate(${i * 10} 150 150)"/>`).join('');
-const huruf = [['U', 0, '#f3d290'], ['T', 90, '#fbf4e2'], ['S', 180, '#fbf4e2'], ['B', 270, '#fbf4e2']].map(([h, a, w]) => `<text x="150" y="105" text-anchor="middle" font-family="Inter" font-weight="600" font-size="25" fill="${w}" transform="rotate(${a} 150 150)">${h}</text>`).join('');
-L.kompas = `<svg style="position:absolute;left:0;top:0" width="300" height="300"><circle cx="150" cy="150" r="84" fill="rgba(8,16,36,.56)"/><circle cx="150" cy="150" r="82" fill="none" stroke="#fbf4e2" stroke-opacity=".75" stroke-width="2"/>${tik}${huruf}<path d="M150 54 L161 76 L150 71 L139 76 Z" fill="#f3d290"/><circle cx="150" cy="150" r="4" fill="#f3d290"/></svg>`;
+L.kompas = `<svg style="position:absolute;left:0;top:0" width="300" height="300"><circle cx="150" cy="150" r="84" fill="rgba(8,16,36,.56)"/><circle cx="150" cy="150" r="82" fill="none" stroke="#fbf4e2" stroke-opacity=".75" stroke-width="2"/>${tik}<path d="M150 54 L161 76 L150 71 L139 76 Z" fill="#f3d290"/><circle cx="150" cy="150" r="4" fill="#f3d290"/></svg>`;
+for (const [h, w] of [['U', '#f3d290'], ['T', '#fbf4e2'], ['S', '#fbf4e2'], ['B', '#fbf4e2']]) L[`arah_${h}`] = `<svg style="position:absolute;left:0;top:0" width="60" height="60"><text x="30" y="39" text-anchor="middle" font-family="Inter" font-weight="600" font-size="25" fill="${w}">${h}</text></svg>`;
 // label tempat: penjuru kiri atas plat di (100, 100)
 const K = {
   l_kaabah: '<b>KAABAH</b><span>Masjidil Haram</span>', l_nur: '<b>JABAL NUR</b><span>Gua Hira’</span>', l_gua: '<b>GUA HIRA’</b>',
-  l_haram: '<b>MASJIDIL HARAM</b><span>±5.2 km dari sini</span>', l_makkah: '<b>MAKKAH</b><span>610 M</span>',
+  l_haram: '<b>MASJIDIL HARAM</b><span>±5.2 km dari sini</span>', l_makkah: '<b>MAKKAH</b><span>pada tahun 610 M</span>',
 };
 for (let i = 0; i <= 52; i++) K[`km_${String(i).padStart(2, '0')}`] = `<i>${i === 52 ? '±' : ''}${(i / 10).toFixed(1)} km</i>`;
 for (let i = 12; i <= 45; i++) K[`lagi_${String(i).padStart(2, '0')}`] = `<b>JABAL NUR</b><span>${(i / 10).toFixed(1)} km lagi</span>`;
