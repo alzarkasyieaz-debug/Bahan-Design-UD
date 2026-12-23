@@ -44,6 +44,8 @@ node render.mjs gabung            # satukan jadi MP4
 node render.mjs semak             # sahkan fail akhir
 ```
 
+Perlu juga Playwright dengan Chromium (dipasang secara global dalam persekitaran asal), Python 3 dengan numpy/scipy, dan `fdkaac` untuk AAC.
+
 Bingkai ujian: `node render.mjs still 24 33 56 --sc=0.5`. Data peta sudah disertakan dalam `data/`; skrip 01–03 hanya perlu jika mahu memuat turun semula.
 
 ## Perlanggaran
