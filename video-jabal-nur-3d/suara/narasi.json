@@ -1,0 +1,26 @@
+{
+  "enjin": "ElevenLabs, model eleven_v4",
+  "suara": "Shahrul - Resonant Documentary Narrator (3wAdeKitQJn7okqCfJjb)",
+  "rakaman": "rakaman/shahrul.mp3",
+  "nota": "mula = saat dalam video. dari/hingga = keratan dalam rakaman. kapsyen = [saat dalam rakaman, teks]; *bintang* = warna emas. aras = LUFS. Hujung ayat 3 dan 5 sengaja tamat sebelum pukulan dram (18.75 s dan 33.75 s).",
+  "ayat": [
+    {"syot": 1, "mula": 1.00, "dari": 0.03, "hingga": 5.02, "aras": -15.0, "ucapan": "Dari kota suci Makkah, kita menuju ke sebuah gunung yang penuh sejarah.",
+     "kapsyen": [[0.03, "Dari kota suci *Makkah*"], [1.80, "kita menuju ke sebuah gunung"], [3.60, "yang penuh sejarah"]]},
+    {"syot": 2, "mula": 8.05, "dari": 6.33, "hingga": 9.59, "aras": -15.0, "ucapan": "Perjalanan bermula di sini, di Baitullah.",
+     "kapsyen": [[6.33, "Perjalanan bermula di sini"], [8.48, "di *Baitullah*"]]},
+    {"syot": 3, "mula": 13.00, "dari": 10.65, "hingga": 16.11, "aras": -15.0, "ucapan": "Kira-kira lima kilometer ke timur laut. Di hujung garis ini, Jabal Nur.",
+     "kapsyen": [[10.65, "Kira-kira *5 kilometer* ke timur laut"], [13.59, "Di hujung garis ini, *Jabal Nur*"]]},
+    {"syot": 4, "mula": 20.95, "dari": 17.16, "hingga": 21.91, "aras": -15.0, "ucapan": "Kini, rumah dan bangunan memenuhi lembah, hingga ke kaki gunung.",
+     "kapsyen": [[17.16, "Kini, rumah dan bangunan"], [19.22, "memenuhi lembah"], [20.54, "hingga ke kaki gunung"]]},
+    {"syot": 5, "mula": 28.05, "dari": 22.83, "hingga": 28.27, "aras": -15.0, "ucapan": "Puncaknya menyerupai bonggol unta. Tidak jauh di bawahnya, Gua Hira'.",
+     "kapsyen": [[22.83, "Puncaknya menyerupai bonggol unta"], [25.79, "Tidak jauh di bawahnya, *Gua Hira’*"]]},
+    {"syot": 6, "mula": 36.95, "dari": 29.20, "hingga": 33.07, "aras": -15.0, "ucapan": "Dari atas sini, Masjidil Haram kelihatan di kejauhan.",
+     "kapsyen": [[29.20, "Dari atas sini"], [30.60, "*Masjidil Haram* kelihatan di kejauhan"]]},
+    {"syot": 7, "mula": 42.30, "dari": 34.00, "hingga": 39.44, "aras": -16.0, "ucapan": "Ramadan, enam ratus sepuluh Masihi. Malam yang mengubah sejarah.",
+     "kapsyen": [[34.00, "Ramadan, *610 Masihi*"], [37.48, "Malam yang mengubah sejarah"]]},
+    {"syot": 7, "mula": 48.80, "dari": 40.46, "hingga": 43.93, "aras": -16.5, "ucapan": "Bacalah, dengan nama Tuhanmu yang menciptakan.",
+     "teks_skrin": "terjemahan ayat sudah dipaparkan, jadi tiada kapsyen tambahan"},
+    {"syot": 8, "mula": 52.95, "dari": 44.80, "hingga": 50.87, "aras": -15.0, "ucapan": "Di sinilah, Nabi Muhammad, sallallahu alaihi wasallam, menerima wahyu pertama.",
+     "penutup": [[44.80, "Di sinilah Nabi Muhammad ﷺ"], [49.24, "menerima wahyu pertama"]]}
+  ]
+}

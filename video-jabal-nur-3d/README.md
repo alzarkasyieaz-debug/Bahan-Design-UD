@@ -4,11 +4,12 @@ Video 3D **60 saat, 1920×1080 (16:9), 24 fps, H.264 + AAC**: pandangan dron dar
 
 | Fail | Kandungan |
 |---|---|
-| `out/jabal-nur-gua-hira-60s.mp4` | Teks skrin, muzik dan bunyi suasana. **Tiada suara latar.** |
+| `out/jabal-nur-gua-hira-60s-suara.mp4` | Suara latar Bahasa Melayu (Shahrul, ElevenLabs) dan kapsyen pendek |
+| `out/jabal-nur-gua-hira-60s.mp4` | Teks skrin, muzik dan bunyi suasana. Tiada suara latar |
 
 Semua bentuk dimodelkan dan dianimasikan dengan kod Python dalam [Blender](https://www.blender.org/) (Cycles). "Dron" ialah kamera maya: tiada rakaman, gambar stok atau video AI digunakan.
 
-**Adab:** Rasulullah ﷺ dan Malaikat Jibril tidak digambarkan. Babak 610 M hanya menunjukkan gunung, gua dan lampu kecil Makkah di kejauhan, tanpa manusia; cahayanya cahaya bulan biasa. Orang yang kelihatan dalam syot lain ialah jemaah dan pendaki masa kini, dilihat dari jauh dan tanpa wajah. Tiada azan atau bacaan al-Quran dijadikan muzik, dan muzik berhenti sepenuhnya ketika ayat dipaparkan.
+**Adab:** Rasulullah ﷺ dan Malaikat Jibril tidak digambarkan. Babak 610 M hanya menunjukkan gunung, gua dan lampu kecil Makkah di kejauhan, tanpa manusia; cahayanya cahaya bulan biasa. Orang yang kelihatan dalam syot lain ialah jemaah dan pendaki masa kini, dilihat dari jauh dan tanpa wajah. Tiada azan atau bacaan al-Quran dijadikan muzik, dan muzik berhenti sepenuhnya ketika ayat dipaparkan. Dalam versi bersuara, hanya terjemahan ayat itu dibaca.
 
 | Syot | Masa | Teks skrin | Apa yang berlaku |
 |---|---|---|---|
@@ -23,6 +24,26 @@ Semua bentuk dimodelkan dan dianimasikan dengan kod Python dalam [Blender](https
 
 **Muzik:** ciptaan asal untuk video ini, 96 BPM, warna maqam Hijaz pada D yang bertukar D major ketika fajar. Hanya vokal koir tanpa kata, rebana dan dram bingkai. Koir memakai bunyi FluidR3 GM (lesen MIT).
 Bunyi garis dan nada setiap kilometer dikira daripada data yang sama dengan gambar (`data/jejak.json`).
+
+## Suara latar dan kapsyen
+
+| Syot | Mula | Narasi |
+|---|---|---|
+| 1 | 01.0 | Dari kota suci Makkah, kita menuju ke sebuah gunung yang penuh sejarah. |
+| 2 | 08.1 | Perjalanan bermula di sini, di Baitullah. |
+| 3 | 13.0 | Kira-kira lima kilometer ke timur laut. Di hujung garis ini, Jabal Nur. |
+| 4 | 21.0 | Kini, rumah dan bangunan memenuhi lembah, hingga ke kaki gunung. |
+| 5 | 28.1 | Puncaknya menyerupai bonggol unta. Tidak jauh di bawahnya, Gua Hira'. |
+| 6 | 37.0 | Dari atas sini, Masjidil Haram kelihatan di kejauhan. |
+| 7 | 42.3 | Ramadan, 610 Masihi. Malam yang mengubah sejarah. |
+| 7 | 48.8 | Bacalah, dengan nama Tuhanmu yang menciptakan. |
+| 8 | 53.0 | Di sinilah, Nabi Muhammad, sallallahu alaihi wasallam, menerima wahyu pertama. |
+
+Suara AI: "Shahrul - Resonant Documentary Narrator", ElevenLabs `eleven_v4`. Kapsyen segerak dengan masa setiap perkataan daripada ElevenLabs. Suara AI tidak membaca ayat al-Quran dalam bahasa Arab; hanya terjemahannya dibaca, dan paparan terjemahan di skrin menjadi kapsyennya. Teks penutup syot 8 ditukar supaya sama dengan ucapan. Gambar, muzik dan masa syot sama dengan versi tanpa suara.
+
+**Lesen suara: bukan untuk kegunaan komersial.** Rakaman ini dijana dengan pelan percuma ElevenLabs. Pelan itu tidak membenarkan kegunaan komersial dan meminta kredit kepada ElevenLabs apabila hasilnya dikongsi ([ElevenLabs](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform)). Untuk iklan, promosi pakej atau kerja klien, jana semula suara dengan pelan berbayar, atau guna versi tanpa suara.
+
+**Ganti suara:** letakkan rakaman baharu dalam `suara/rakaman/`, kemudian ubah `rakaman`, `dari` dan `hingga` dalam `suara/narasi.json`. Kapsyen bergerak bersama `mula`.
 
 ## Ayat dalam video
 
@@ -44,7 +65,9 @@ Fakta di bawah diambil daripada petikan hasil carian; kebanyakan halaman penuh t
 | Kedudukan | ±5.2 km ke timur laut Kaabah. Dikira daripada koordinat peta: 5,157 m garis lurus dari Kaabah ke gua, arah 41° dari utara | Koordinat OpenStreetMap. [Saudipedia](https://saudipedia.com/en/jabal-al-nour) dan [Al Arabiya](https://english.alarabiya.net/en/variety/2017/02/07/The-Cave-of-Hira-in-photos-Islam-s-starting-point-to-the-universe-) menyebut 4 km dari Masjidil Haram |
 | Ketinggian | Puncak ±640 m dari aras laut | 642 m: [Wikipedia](https://en.wikipedia.org/wiki/Jabal_al-Nour). 634 m: [Saudipedia](https://saudipedia.com/en/article/745/history/landmarks-and-monuments/ghar-hira), [Al Arabiya](https://english.alarabiya.net/en/variety/2017/02/07/The-Cave-of-Hira-in-photos-Islam-s-starting-point-to-the-universe-) |
 | Bentuk | Puncak seperti bonggol unta, cerun curam di bahagian atas | [Saudipedia](https://saudipedia.com/en/jabal-al-nour) |
+| Pemandangan | Masjidil Haram kelihatan dari atas | [Accor Makkah](https://makkah-madinah.accor.com/?p=96) |
 | Tangga | "Lebih 1,000 anak tangga" | 1,750: [Wikipedia](https://en.wikipedia.org/wiki/Jabal_al-Nour). ±1,200: [Grokipedia](https://grokipedia.com/page/Cave_of_Hira) |
+| Kedudukan gua | ±20 m di bawah puncak | [Saudipedia](https://saudipedia.com/en/ghar-hira) |
 | Gua | Panjang ±3.7 m, lebar ±1.6 m, mulut menghadap utara, orang di dalam menghadap ke arah Kaabah | [Wikipedia](https://en.wikipedia.org/wiki/Jabal_al-Nour) · [showcaves](https://www.showcaves.com/english/other/showcaves/Hira.html) · [Wikishia](https://en.wikishia.net/view/Hira_cave) · [Saudipedia (Arab)](https://saudipedia.com/غار-حراء) · [mawdoo3](https://mawdoo3.com/معلومات_عن_غار_حراء) |
 | Wahyu pertama | Ramadan, 610 M, permulaan surah al-'Alaq | [Sahih al-Bukhari 3](https://sunnah.com/bukhari:3) · [Wikipedia](https://en.wikipedia.org/wiki/Muhammad%27s_first_revelation) |
 
@@ -86,7 +109,9 @@ data/
 teks.mjs         Lapisan teks dan label (PNG lutsinar)
 suara/
   muzik.py       Koir, rebana dan kesan bunyi
-  adun.py        Adunan akhir (-14 LUFS)
+  narasi.json    Skrip suara, kapsyen dan masa mula setiap ayat
+  adun.py        Adunan akhir (-14 LUFS), dengan atau tanpa suara latar
+  rakaman/       Rakaman suara Shahrul (ElevenLabs)
 gabung.py        Kabur gerakan, gred warna, label, kompas, teks dan audio -> MP4
 fon/             Cinzel, Inter, Amiri dan Amiri Quran (OFL)
 out/             Video akhir
@@ -110,6 +135,9 @@ node teks.mjs kerja/teks && python blender/jejak.py data/jejak.json
 python suara/muzik.py data/jejak.json kerja/stem && python suara/adun.py kerja/stem kerja/muzik.wav
 # 5. Gabung (kira-kira 10 minit)
 KERJA=4 python gabung.py kerja/bingkai kerja/teks kerja/muzik.wav out/jabal-nur-gua-hira-60s.mp4
+# 6. Versi bersuara dengan kapsyen
+python suara/adun.py kerja/stem kerja/suara.wav --suara
+KERJA=4 python gabung.py kerja/bingkai kerja/teks kerja/suara.wav out/jabal-nur-gua-hira-60s-suara.mp4 --kapsyen
 ```
 
 Batu di pintu Gua Hira' dipusing selepas render pertama kerana bayangnya boleh disalah lihat sebagai wajah. Dalam video akhir, hanya bingkai 1066–1259 dirender semula. Dalam syot lain batu itu terlalu jauh (beza kurang daripada 120 piksel), jadi bingkai asal dikekalkan.

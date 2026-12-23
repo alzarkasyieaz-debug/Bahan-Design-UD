@@ -1,5 +1,6 @@
 """Komposit akhir: licin tepi, kabur gerakan, cahaya, gred, label tempat, kompas, teks dan audio -> MP4 1920x1080 24 fps 60.0 s.
-python gabung.py folder_bingkai folder_teks audio.wav keluar.mp4 [--cuba 60,700 folder]
+python gabung.py folder_bingkai folder_teks audio.wav keluar.mp4 [--kapsyen] [--cuba 60,700 folder]
+--kapsyen: versi bersuara. Kapsyen pendek segerak dengan suara (suara/narasi.json), dan blok teks kiri dinaikkan untuk memberi ruang.
 Set KERJA=<bilangan proses>. Kedudukan label datang daripada data/jejak.json (blender/jejak.py)."""
 import bisect
 import json
@@ -12,7 +13,9 @@ import numpy as np
 
 FPS, NF, W, H = 24, 1440, 1920, 1080
 FR, TX, AU, OUT = sys.argv[1:5]
-J = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'jejak.json')))
+SINI = os.path.dirname(os.path.abspath(__file__))
+J = json.load(open(f'{SINI}/data/jejak.json'))
+AYAT = json.load(open(f'{SINI}/suara/narasi.json', encoding='utf-8'))['ayat'] if '--kapsyen' in sys.argv else []
 CUT = [0, 180, 300, 480, 660, 840, 1020, 1260]                # bingkai pertama setiap syot
 LARUT = {180: 8, 300: 8, 480: 10, 660: 8, 840: 10, 1020: 34, 1260: 16}   # panjang peralihan larut; 1020: Makkah kini -> 610 M dari titik yang sama
 # cahaya di sekitar bahagian terang: (ambang, kuat, hanya warna hangat)
@@ -34,10 +37,18 @@ LAY += [('gelap_kiri', .25, 7.40, 0, 0, .7, 'f'), ('s1_garis', .40, 7.35, 0, 0, 
 LAY += bab('s2', 7.95, 12.35) + bab('s3', 12.95, 19.80, gelap='gelap_atas') + bab('s4', 20.45, 27.35) + bab('s5', 27.95, 34.85) + bab('s6', 35.45, 41.90) + bab('s7', 43.90, 47.55, True)
 LAY += [('gelap_ayat', 47.55, 52.42, 0, 0, .8, 'f'), ('ayat_ar', 47.95, 52.40, 0, 0, .9, 'f'), ('ayat_ms', 48.65, 52.38, 0, 0, .7, 'f'), ('ayat_ru', 49.05, 52.36, 0, 0, .7, 'f')]
 LAY += [('gelap_tajuk', 52.95, 99, 0, 0, .9, 'f'), ('s8_garis', 53.15, 99, 0, 0, .6, 'v'), ('s8_tajuk', 53.20, 99, -46, 0, .8, 'f'), ('s8_sub', 53.65, 99, -40, 0, .7, 'f')]
-LAY += [('s8_b1', 54.25, 99, 0, 14, .7, 'f'), ('s8_b2', 54.60, 99, 0, 14, .7, 'f'), ('gelap_nota', 55.6, 99, 0, 0, .8, 'f'), ('s8_nota', 55.8, 99, 0, 0, .7, 'f')]
+if AYAT:                                                      # versi bersuara: ayat penutup muncul bersama suara
+    LAY += [(f's8_k{i}', v['mula'] + s - v['dari'] + .1, 99, 0, 14, .5, 'f') for v in AYAT for i, (s, _) in enumerate(v.get('penutup', []), 1)]
+else:
+    LAY += [('s8_b1', 54.25, 99, 0, 14, .7, 'f'), ('s8_b2', 54.60, 99, 0, 14, .7, 'f')]
+LAY += [('gelap_nota', 55.6, 99, 0, 0, .8, 'f'), ('s8_nota', 55.8, 99, 0, 0, .7, 'f')]
+NAIK = 60 if AYAT else 0                                       # piksel: blok teks kiri bawah, supaya tidak rapat dengan kapsyen
+KAP = [[v['mula'] + s - v['dari'] - .05, v['mula'] + v['hingga'] - v['dari'] + .40] for v in AYAT for s, _ in v.get('kapsyen', [])]
+for a, b in zip(KAP, KAP[1:]):
+    a[1] = min(a[1], b[0])                                    # kapsyen kekal hingga frasa berikutnya bermula
 LAY.sort(key=lambda v: not v[0].startswith('gelap'))           # bayang dahulu, kemudian teks (isihan stabil)
 # label tempat: (nama PNG, titik jejak, masuk, keluar, anjakan sudut plat dari titik (x, y), sudut plat yang disambung garis)
-LABEL = [('l_kaabah', 'kaabah', 13.35, 19.80, (112, 84), 'kiri_atas'), ('l_nur', 'nur', 17.00, 19.80, (74, 46), 'kiri_atas'),
+LABEL = [('l_kaabah', 'kaabah', 13.35, 19.80, (112, 84 - NAIK), 'kiri_atas'), ('l_nur', 'nur', 17.00, 19.80, (74, 46), 'kiri_atas'),
          ('lagi', 'nur', 20.60, 27.30, (84, -78), 'kiri_bawah'), ('l_gua', 'gua', 30.55, 34.85, (-78, -70), 'kanan_bawah'),
          ('l_haram', 'haram', 38.30, 41.85, (92, -118), 'kiri_bawah'), ('l_makkah', 'kampung', 43.25, 45.45, (84, -84), 'kiri_bawah')]
 JARAK = (13.90, 19.80)                                         # kiraan jarak di tengah garis
@@ -54,6 +65,17 @@ def tex(n):
         b = (max(0, ys.min() - 2), min(a.shape[0], ys.max() + 3), max(0, xs.min() - 2), min(a.shape[1], xs.max() + 3))
         _T[n] = (im[b[0]:b[1], b[2]:b[3], :3] * a[b[0]:b[1], b[2]:b[3], None], a[b[0]:b[1], b[2]:b[3], None], b)
     return _T[n]
+
+
+def lingkar(n, p=110):
+    """Bayang lembut mengikut bentuk huruf, untuk tajuk yang melintasi latar pucat."""
+    k = n + '*'
+    if k not in _T:
+        _, al, (y0, y1, x0, x1) = tex(n)
+        a = cv2.GaussianBlur(cv2.copyMakeBorder(al[..., 0], p, p, p, p, cv2.BORDER_CONSTANT), (0, 0), 34)
+        a = (np.clip(a * 2.2, 0, 1) * .74)[..., None]
+        _T[k] = (a * np.float32([36, 16, 8]) / 255, a, (y0 - p, y1 + p, x0 - p, x1 + p))
+    return _T[k]
 
 
 def tampal(x, rgb, al, py, px, op):
@@ -212,6 +234,13 @@ def kompas(x, f, t):
         tampal(x, rgb, al, cy - 50 * np.cos(q) - (y1 - y0) / 2, cx + 50 * np.sin(q) - (x1 - x0) / 2, op)
 
 
+def kapsyen(x, t):
+    for i, (a, z) in enumerate(KAP, 1):
+        if a <= t < z:
+            rgb, al, (y0, _, x0, _) = tex(f'kap_{i:02d}')
+            tampal(x, rgb, al, y0 + 8 * (1 - E((t - a) / .2)), x0, min(1, (t - a + 1 / FPS) / .13) * min(1, (z - t) / .13))
+
+
 def bingkai(f):
     cv2.setNumThreads(1)
     t = f / FPS
@@ -233,7 +262,13 @@ def bingkai(f):
         if kind == 'v':
             m = np.arange(y1 - y0) >= (1 - u) * (y1 - y0)
             rgb, al = rgb * m[:, None, None], al * m[:, None, None]
-        tampal(x, rgb, al, y0 + dy * (1 - u), x0 + dx * (1 - u), min(1, (t - a) / (d * .7)) * o)
+        naik = NAIK if n[:3] in ('s1_', 's2_', 's4_', 's5_', 's6_', 's7_') else 0
+        py, px, op = y0 - naik + dy * (1 - u), x0 + dx * (1 - u), min(1, (t - a) / (d * .7)) * o
+        if naik and n == 's1_tajuk':                      # tajuk yang dinaikkan melintasi bumbung pucat Masjidil Haram
+            b, m, (by, _, bx, _) = lingkar(n)
+            tampal(x, b, m, py - y0 + by, px - x0 + bx, op)
+        tampal(x, rgb, al, py, px, op)
+    kapsyen(x, t)
     x *= min(1, max(0, (NF - 1 - f) / 14))                # keluar ke hitam; bingkai pertama kekal cerah untuk gambar kecil
     r = np.random.default_rng(f).normal(0, .55 / 255, (H, W, 1)).astype(np.float32)   # dither: elak jalur pada langit
     return (np.clip(x + r, 0, 1) * 255 + .5).astype(np.uint8)
@@ -252,7 +287,7 @@ def main():
     cmd = ['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', AU,
            '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-profile:v', 'high', '-level', '4.1', '-g', '48',
            '-maxrate', '11M', '-bufsize', '22M', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
-           '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-t', '60', '-movflags', '+faststart', '-metadata', 'title=Kedudukan Jabal Nur dan Gua Hira, Makkah (ilustrasi 3D)', OUT]
+           '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-t', '60', '-movflags', '+faststart', '-metadata', 'title=Kedudukan Jabal Nur dan Gua Hira, Makkah (ilustrasi 3D)', *(['-metadata:s:a:0', 'language=msa'] if AYAT else []), OUT]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     with Pool(int(os.environ.get('KERJA', '4'))) as pool:
         for i, fr in enumerate(pool.imap(bingkai, range(NF), chunksize=4)):
