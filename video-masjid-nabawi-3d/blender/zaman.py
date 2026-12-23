@@ -335,7 +335,7 @@ def masjid707():
     for i, (x, y) in enumerate(((38.2, 17.2), (-41.2, 17.2), (-41.2, 112.2), (38.2, 112.2))):
         menara_walid(x, y, 23.80 + .30 * i, 30.6 if i == 0 else end)
     # tangga keliling asas menara tidak dibuat; lantai halaman pasir
-    put(MB().box(x0 + .5, x1 - .5, y0 + .5, y1 - .5, -.4, .06).mesh('lantai707', [M['atapliat']]), t0=19.97, d=.01, t1=34.97, d1=.01)
+    put(MB().box(x0 + .5, x1 - .5, y0 + .5, y1 - .5, -.4, .015).mesh('lantai707', [M['atapliat']]), t0=19.97, d=.01, t1=34.97, d1=.01)
 
 
 def _mb(fn, L, step, w, h, th):

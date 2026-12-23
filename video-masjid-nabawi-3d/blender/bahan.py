@@ -348,7 +348,7 @@ def build():
     u, v, side = muka(k)
     w = k.attr('warna')
     cu, cv = k.mul(u, 1 / 2.9), k.mul(v, 1 / 3.1)
-    pick = k.gt(k.white(k.floor(cu), k.floor(cv), k.mul(w, 91.0)), .52)
+    pick = k.gt(k.white(k.floor(cu), k.floor(cv), k.floor(k.mul(w, 997.0))), .52)
     win = k.mul(k.step(k.abs(k.sub(k.fract(cu), .5)), .17, .15), k.step(k.abs(k.sub(k.fract(cv), .58)), .21, .19), pick, side)
     nz = k.noise(k.pos(), .5, 3.0, .6)
     base = k.mix(w, srgb('#c9ad80'), srgb('#a98a61'))
@@ -364,7 +364,7 @@ def build():
     base = k.mix(w, srgb('#ddceb4'), srgb('#bda98a'))
     base = k.mix(k.gt(k.fract(k.mul(w, 7.0)), .72), base, srgb('#bd9a80'))
     base = k.mix(k.mul(k.sub(1.0, side), .55), base, srgb('#a99c8a'))
-    lit = k.gt(k.white(k.floor(cu), k.floor(cv), k.mul(w, 57.0)), .66)
+    lit = k.gt(k.white(k.floor(cu), k.floor(cv), k.floor(k.mul(w, 613.0))), .66)
     dekat = k.sub(1.0, k.mul(.8, k.step(k.n('ShaderNodeCameraData').outputs['View Distance'], 260.0, 760.0)))   # elak kelipan tingkap jauh
     col = k.mix(k.mul(win, dekat, k.add(.42, k.mul(k.white(k.floor(cu), k.floor(cv), 3.0), .30))), base, srgb('#46505a'))
     col = k.mix(k.mul(side, k.gt(k.fract(k.mul(v, 1 / 14.2)), .955), .5), col, srgb('#f1e8d6'))
