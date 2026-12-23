@@ -22,7 +22,8 @@ const css = `
 const L = {
   gelap_kiri: `<div style="position:absolute;inset:0;background:radial-gradient(ellipse 1180px 560px at 200px 930px,rgba(8,16,36,.74),rgba(8,16,36,.40) 48%,rgba(8,16,36,0) 100%)"></div>`,
   gelap_bawah: `<div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(8,16,36,0) 860px,rgba(8,16,36,.58) 1080px)"></div>`,
-  gelap_atas: `<div style="position:absolute;inset:0;background:radial-gradient(ellipse 1300px 380px at 960px 170px,rgba(8,12,34,.58),rgba(8,12,34,.30) 55%,rgba(8,12,34,0) 100%)"></div>`,
+  gelap_atas: `<div style="position:absolute;inset:0;background:radial-gradient(ellipse 1180px 400px at 380px 110px,rgba(8,12,34,.56),rgba(8,12,34,.30) 52%,rgba(8,12,34,0) 100%)"></div>`,
+  gelap_nota: `<div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(8,12,34,0) 900px,rgba(8,12,34,.62) 1080px)"></div>`,
 };
 const bab = (k, tahun, tajuk, sub) => {
   if (tahun) L[`${k}_tahun`] = `<div class="a c g" style="left:116px;top:746px;font-size:104px;line-height:1;font-weight:700;letter-spacing:.01em">${tahun}</div>`;
@@ -51,10 +52,11 @@ const garis = (w, warna, r, lab) => `<svg style="position:absolute;inset:0" widt
   + (lab ? TITIK.map((n, i) => `<div class="a i" style="left:${px(i) - 80}px;width:160px;text-align:center;top:${Y + 17}px;font-size:21px;line-height:1;opacity:.86;letter-spacing:.03em">${n}</div>`).join('') : '');
 L.masa_dasar = garis(2, 'rgba(251,244,226,.46)', 4, true);
 L.masa_emas = garis(3, '#f3d290', 6.5, false);
-L.s9_tajuk = `<div class="a c t g" style="top:92px;font-size:124px;line-height:1;font-weight:700;letter-spacing:.06em">MASJID NABAWI</div>`;
-L.s9_garis = `<div class="a" style="left:780px;top:226px;width:360px;height:3px;background:#f3d290"></div>`;
-L.s9_sub = `<div class="a c t" style="top:50px;font-size:34px;line-height:1.1;letter-spacing:.26em;text-indent:.26em">MADINAH AL-MUNAWWARAH</div>`;
-L.s9_nota = `<div class="a i t" style="top:1030px;font-size:22px;opacity:.84">Ilustrasi 3D berdasarkan sumber sejarah; perincian setiap zaman ialah tafsiran &nbsp;·&nbsp; Data peta © OpenStreetMap</div>`;
+// tajuk akhir: ruang langit di kiri, menara utama mengimbangi bahagian kanan
+L.s9_garis = `<div class="a" style="left:88px;top:74px;width:4px;height:166px;background:#f3d290;box-shadow:0 0 12px rgba(6,12,28,.5)"></div>`;
+L.s9_tajuk = `<div class="a c g" style="left:114px;top:62px;font-size:114px;line-height:1;font-weight:700;letter-spacing:.025em">MASJID NABAWI</div>`;
+L.s9_sub = `<div class="a c" style="left:119px;top:192px;font-size:45px;line-height:1;letter-spacing:.075em">MADINAH AL-MUNAWWARAH</div>`;
+L.s9_nota = `<div class="a i" style="left:120px;top:1026px;font-size:22px;opacity:.88">Ilustrasi 3D berdasarkan sumber sejarah; perincian setiap zaman ialah tafsiran &nbsp;·&nbsp; Data peta © OpenStreetMap</div>`;
 const br = await pw.chromium.launch(), pg = await br.newPage({ viewport: { width: 1920, height: 1080 } });
 for (const [k, v] of Object.entries(L)) {
   await pg.setContent(`<style>${css}</style>${v}`);
