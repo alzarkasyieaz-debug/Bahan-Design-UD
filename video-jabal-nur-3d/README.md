@@ -102,7 +102,7 @@ pip install bpy==5.3.1 numpy scipy shapely pillow opencv-python-headless mido py
 # 1. Data peta (sekali sahaja)
 python data/skrip/muat_turun.py kerja/mentah && mkdir -p data/olah
 for s in bumi bandar haram nur; do python data/skrip/olah_$s.py kerja/mentah data/olah; done
-# 2. Render 1,440 bingkai (3 proses serentak; CPU 4 teras mengambil kira-kira 3 jam)
+# 2. Render 1,440 bingkai (3 proses serentak; CPU 4 teras mengambil kira-kira 3 jam 25 minit)
 for m in 0 1 2; do python blender/render.py --out kerja/bingkai --w 1920 --spp 2 --threads 2 --mod $m --of 3 & done; wait
 # 3. Teks, label dan kedudukannya
 node teks.mjs kerja/teks && python blender/jejak.py data/jejak.json
