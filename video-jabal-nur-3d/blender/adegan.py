@@ -30,11 +30,11 @@ SKY = {
     'petang': dict(SKY_H=(.96, .76, .54), SKY_M=(.32, .48, .76), SKY_Z=(.075, .18, .46), GLOW_A=.55, GLOW_C=(1.5, .90, .44), SUN_C=(1, .78, .48), HALO=1.0, BINTANG=0.0,
                    CLOUD_L=(1.36, 1.08, .82), CLOUD_D=(.58, .56, .64), CLOUD_C=.50, CLOUD_A=.6, HAZE_C=(.74, .63, .54), HAZE_S=(1.25, .85, .48), HAZE_G=.8, HAZE_D=.000085, HAZE_H=480.0, SKY_L=.50, SKY_N=.45),
     'senja': dict(SKY_H=(.90, .46, .17), SKY_M=(.27, .29, .44), SKY_Z=(.040, .080, .235), GLOW_A=.90, GLOW_C=(1.55, .62, .14), SUN_C=(1, .55, .25), HALO=.8, BINTANG=0.0,
-                  CLOUD_L=(1.30, .62, .36), CLOUD_D=(.26, .19, .28), CLOUD_C=.48, CLOUD_A=.7, HAZE_C=(.27, .205, .215), HAZE_S=(1.05, .50, .17), HAZE_G=1.0, HAZE_D=.000075, HAZE_H=480.0, SKY_L=.55, SKY_N=.2),
+                  CLOUD_L=(1.30, .62, .36), CLOUD_D=(.26, .19, .28), CLOUD_C=.48, CLOUD_A=.7, HAZE_C=(.27, .205, .215), HAZE_S=(1.05, .50, .17), HAZE_G=1.0, HAZE_D=.000085, HAZE_H=480.0, SKY_L=.55, SKY_N=.2),
     'malam': dict(SKY_H=(.036, .052, .100), SKY_M=(.013, .020, .050), SKY_Z=(.004, .007, .023), GLOW_A=0.0, GLOW_C=(.2, .2, .3), SUN_C=(.8, .9, 1), HALO=0.0, BINTANG=1.0,
                   CLOUD_L=(.05, .06, .09), CLOUD_D=(.02, .025, .04), CLOUD_C=.56, CLOUD_A=.35, HAZE_C=(.020, .026, .046), HAZE_S=(.03, .035, .05), HAZE_G=0.0, HAZE_D=.000085, HAZE_H=520.0, SKY_L=1.9, SKY_N=.15),
     'fajar': dict(SKY_H=(.92, .45, .15), SKY_M=(.20, .255, .43), SKY_Z=(.030, .070, .215), GLOW_A=.95, GLOW_C=(1.75, .72, .16), SUN_C=(1, .66, .32), HALO=1.0, BINTANG=.10,
-                  CLOUD_L=(1.25, .56, .24), CLOUD_D=(.20, .16, .25), CLOUD_C=.49, CLOUD_A=.75, HAZE_C=(.155, .130, .165), HAZE_S=(1.05, .47, .14), HAZE_G=1.0, HAZE_D=.000080, HAZE_H=360.0, SKY_L=.75, SKY_N=.15),
+                  CLOUD_L=(1.25, .56, .24), CLOUD_D=(.20, .16, .25), CLOUD_C=.49, CLOUD_A=.75, HAZE_C=(.155, .130, .165), HAZE_S=(1.05, .47, .14), HAZE_G=1.0, HAZE_D=.000085, HAZE_H=360.0, SKY_L=.75, SKY_N=.15),
 }
 
 

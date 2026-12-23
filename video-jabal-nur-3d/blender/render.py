@@ -25,7 +25,7 @@ for f in fr:
     q = time.time()
     adegan.at(f / adegan.FPS)
     sc.cycles.samples = a.spp
-    sc.render.filepath = tmp = p[:-4] + '.tmp.png'
+    sc.render.filepath = tmp = f'{p[:-4]}.{os.getpid()}.tmp.png'
     bpy.ops.render.render(write_still=True)
     os.replace(tmp, p)
     print(f'>> f{f:04d} {time.time() - q:.2f}s', flush=True)

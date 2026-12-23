@@ -128,7 +128,7 @@ def ctrl(name, v):
         if hasattr(cur, '__len__'):
             if any(abs(a - b) > 1e-5 for a, b in zip(cur, v)):
                 s.default_value = v
-        elif abs(cur - v) > 1e-5:
+        elif abs(cur - v) > min(1e-5, 1e-3 * abs(v)):          # relatif: HAZE_D hanya sekitar 1e-4
             s.default_value = v
 
 
