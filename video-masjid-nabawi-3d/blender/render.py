@@ -2,7 +2,9 @@
 import argparse, os, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bpy
+from PIL import Image
 import adegan
+import geo
 
 a = argparse.ArgumentParser()
 for n, d in (('start', 0), ('end', 1440), ('step', 1), ('mod', 0), ('of', 1), ('w', 1920), ('spp', 2), ('threads', 0)):
@@ -23,8 +25,17 @@ for f in fr:
     q = time.time()
     adegan.at(f / adegan.FPS)
     sc.cycles.samples = a.spp + (1 if f >= 1320 else 0)
-    sc.render.filepath = p[:-4] + '.tmp.png'
+    sc.render.filepath = tmp = p[:-4] + '.tmp.png'
     bpy.ops.render.render(write_still=True)
-    os.replace(p[:-4] + '.tmp.png', p)
+    w = geo.pudar(f / adegan.FPS)
+    if w is not None:                                    # larutkan bahagian lama: render sekali lagi tanpanya
+        lama = Image.open(tmp).convert('RGB')
+        lama.load()
+        geo.LAMA[0] = False
+        geo.apply_time(f / adegan.FPS)
+        bpy.ops.render.render(write_still=True)
+        geo.LAMA[0] = True
+        Image.blend(Image.open(tmp).convert('RGB'), lama, w).save(tmp, compress_level=2)
+    os.replace(tmp, p)
     print(f'>> f{f:04d} {time.time() - q:.2f}s', flush=True)
 print('>> SIAP', flush=True)

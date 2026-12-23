@@ -89,7 +89,7 @@ def kubah_hijau(t_bata=30.45, t_siap=32.12):
 def kubah_kayu(t0=27.75, t1=30.05):
     """1279: tapak segi empat sama, atas lapan segi, rangka kayu bersalut plumbum."""
     C = T((KUBAH[0], KUBAH[1], 9.35))
-    kw = dict(t1=t1, d1=.55)
+    kw = dict(t1=t1, d1=.55, mode1='pudar')
     for i in range(4):
         b = MB().box(-7.4 + .02 * (i % 2), 7.4 - .02 * (i % 2), -7.4, -6.9, 0, 3.6, 0)
         for x in np.linspace(-7.2, 7.2, 9):

@@ -74,30 +74,30 @@ def tikar_pelepah(seed, wx=2.5, wy=2.3):
     return b.mesh(nm('tikar'), [M['pelepah'], M['tikar']])
 
 
-def serambi(xs, ys, h, t0, dt, t1=None, tr=None, d1=.6, tm=.85, sm=1.0):
+def serambi(xs, ys, h, t0, dt, t1=None, tr=None, d1=.6, tm=.85, sm=1.0, mode1='sink'):
     """Serambi: tiang batang kurma, rasuk, kasau dan bumbung pelepah."""
     bm = [batang_mesh(h, seed=i) for i in range(4)]
     n = 0
     for j, y in enumerate(ys):
         for i, x in enumerate(xs):
             t = t0 + dt * n
-            put(bm[(i + j) % 4], T((x + .1 * (rnd(i, j) - .5), y, 0)) @ RZ(rnd(i, j) * 6), t0=t, d=.42, mode='drop', amp=2.4, t1=t1, d1=d1)
+            put(bm[(i + j) % 4], T((x + .1 * (rnd(i, j) - .5), y, 0)) @ RZ(rnd(i, j) * 6), t0=t, d=.42, mode='drop', amp=2.4, t1=t1, d1=d1, mode1=mode1)
             n += 1
     ta = t0 + dt * n * .72 if tr is None else tr
     x0, x1 = xs[0] - 1.3, xs[-1] + 1.3
     for j, y in enumerate(ys):
-        put(MB().beam((x0, y, h + .10), (x1, y, h + .10), .13, 8, 0, .11).mesh(nm('rasuk'), [M['kayu']]), t0=ta + .12 * j, d=.4, mode='drop', amp=1.8, t1=t1, d1=d1)
+        put(MB().beam((x0, y, h + .10), (x1, y, h + .10), .13, 8, 0, .11).mesh(nm('rasuk'), [M['kayu']]), t0=ta + .12 * j, d=.4, mode='drop', amp=1.8, t1=t1, d1=d1, mode1=mode1)
     y0, y1 = min(ys) - 1.4, max(ys) + 1.4
     m = int((x1 - x0) / .95)
     for i in range(m + 1):
         x = x0 + (x1 - x0) * i / m
-        put(MB().beam((x, y0, h + .26), (x, y1, h + .26), .07, 6).mesh(nm('kasau'), [M['batang']]), t0=ta + .35 + .028 * i * sm, d=.34, mode='drop', amp=1.4, t1=t1, d1=d1)
+        put(MB().beam((x, y0, h + .26), (x, y1, h + .26), .07, 6).mesh(nm('kasau'), [M['batang']]), t0=ta + .35 + .028 * i * sm, d=.34, mode='drop', amp=1.4, t1=t1, d1=d1, mode1=mode1)
     ms = [tikar_pelepah(s) for s in range(5)]
     nx, ny = max(1, round((x1 - x0) / 2.35)), max(1, round((y1 - y0) / 2.0))
     for i in range(nx):
         for j in range(ny):
             p = (x0 + (x1 - x0) * (i + .5) / nx, y0 + (y1 - y0) * (j + .5) / ny, h + .34 + .02 * ((i + j) % 2))
-            put(ms[(i * 3 + j) % 5], T(p) @ RZ(math.pi * ((i + j) % 2) + .06 * (rnd(i, j) - .5)), t0=ta + tm + (.055 * i + .05 * j) * sm, d=.42, mode='drop', amp=2.2, t1=t1, d1=d1)
+            put(ms[(i * 3 + j) % 5], T(p) @ RZ(math.pi * ((i + j) % 2) + .06 * (rnd(i, j) - .5)), t0=ta + tm + (.055 * i + .05 * j) * sm, d=.42, mode='drop', amp=2.2, t1=t1, d1=d1, mode1=mode1)
 
 
 def bilik(x, y, w, l, t0, t1, deg=0, h=2.5):
@@ -115,21 +115,21 @@ def bilik(x, y, w, l, t0, t1, deg=0, h=2.5):
 def masjid622():
     x0, x1, y0, y1 = A
     L, D = x1 - x0, y1 - y0
-    end = 15.35
+    end, D1 = 15.35, .7                                  # bahagian yang dibuka untuk pembesaran 7 H: dipudarkan serentak
     ti = lambda k0: (lambda u, z: (.55 + 1.5 * k0 + .9 * u + z * .30) if z < 1.19 else 2.35 + (z - 1.2) / 2.4 * 3.5 + .55 * u + .22 * k0)
     ms = ('asasbatu', 'lumpur')
     dinding(x0, y0, 0, L, H1, .8, ms, [(13.5, 2.0, 2.6, False)], tf=ti(0), dasar=1.2, blk=2.2, amp=1.3, t1=19.97, d1=.01)
     dinding(x1, y0, 90, D, H1, .8, ms, [(10.0, 1.8, 2.6, False)], tf=ti(.25), dasar=1.2, blk=2.2, amp=1.3, t1=19.97, d1=.01)
-    dinding(x1, y1, 180, L, H1, .8, ms, tf=ti(.5), dasar=1.2, blk=2.2, amp=1.3, t1=end, d1=.8)
-    dinding(x0, y1, 270, D, H1, .8, ms, [(16.5, 1.8, 2.6, False)], tf=ti(.75), dasar=1.2, blk=2.2, amp=1.3, t1=end, d1=.8)
+    dinding(x1, y1, 180, L, H1, .8, ms, tf=ti(.5), dasar=1.2, blk=2.2, amp=1.3, t1=end, d1=D1, mode1='pudar')
+    dinding(x0, y1, 270, D, H1, .8, ms, [(16.5, 1.8, 2.6, False)], tf=ti(.75), dasar=1.2, blk=2.2, amp=1.3, t1=end, d1=D1, mode1='pudar')
     for fx, w, a in ((x0 + 13.5, 2.0, 0), ):
         kotak(fx - w / 2 - .5, fx + w / 2 + .5, y0 - .06, y0 + .86, 2.6, 2.82, 'kayu', t0=5.2, d=.4, amp=1.5, t1=19.97, d1=.01)
     kotak(x1 - .86, x1 + .06, y0 + 8.6, y0 + 11.4, 2.6, 2.82, 'kayu', t0=5.3, d=.4, amp=1.5, t1=19.97, d1=.01)
-    kotak(x0 - .06, x0 + .86, y1 - 17.9, y1 - 15.1, 2.6, 2.82, 'kayu', t0=5.4, d=.4, amp=1.5, t1=end, d1=.5)
+    kotak(x0 - .06, x0 + .86, y1 - 17.9, y1 - 15.1, 2.6, 2.82, 'kayu', t0=5.4, d=.4, amp=1.5, t1=end, d1=D1, mode1='pudar')
     for ox, oy, dg, ln, t, t1 in ((x0, y0, 0, L, 6.35, 19.97), (x1, y0, 90, D, 6.5, 19.97), (x1, y1, 180, L, 6.65, end), (x0, y1, 270, D, 6.8, end)):
-        put(kemuncak(ln), FR(ox, oy, dg, H1), t0=t, d=.4, mode='rise', t1=t1, d1=.01 if t1 > 19 else .5)
+        put(kemuncak(ln), FR(ox, oy, dg, H1), t0=t, d=.4, mode='rise', t1=t1, d1=.01 if t1 > 19 else D1, mode1='sink' if t1 > 19 else 'pudar')
     # serambi di utara: kiblat pertama menghala Baitulmaqdis
-    serambi([x0 + 2.6 + i * (L - 5.2) / 5 for i in range(6)], [y1 - 2.4, y1 - 6.7, y1 - 11.0], H1 - .35, 8.05, .145, end, 10.85, tm=1.35, sm=1.35)
+    serambi([x0 + 2.6 + i * (L - 5.2) / 5 for i in range(6)], [y1 - 2.4, y1 - 6.7, y1 - 11.0], H1 - .35, 8.05, .145, end, 10.85, d1=D1, tm=1.35, sm=1.35, mode1='pudar')
     bilik(x1 + 5.2, y0 + 1.6, 5.0, 4.4, 5.6, 19.97, 90)
     bilik(x1 + 5.2, y0 + 12.4, 5.0, 4.4, 6.0, 19.97, 90)
 

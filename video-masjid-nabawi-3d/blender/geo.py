@@ -394,11 +394,21 @@ def _anim(mode, k, amp, c):
     raise ValueError(mode)
 
 
+LAMA = [True]                                            # larutan: True = bahagian lama masih ada, False = sudah tiada (lihat render.py)
+
+
+def pudar(t):
+    """Baki kelegapan bahagian lama yang sedang dipudarkan pada masa t; None jika tiada."""
+    return next((1 - ease_io((t - p.t1) / p.d1) for p in PIECES if p.mode1 == 'pudar' and p.t1 < t < p.t1 + p.d1), None)
+
+
 def apply_time(t):
     """Tetapkan kedudukan semua bahagian pada masa t (fungsi tulen masa)."""
     changed = 0
     for p in PIECES:
-        if t <= p.t0 or (p.t1 is not None and t >= p.t1 + p.d1):
+        if p.mode1 == 'pudar' and p.t1 < t < p.t1 + p.d1:
+            state = 'S' if LAMA[0] else 'H'
+        elif t <= p.t0 or (p.t1 is not None and t >= p.t1 + p.d1):
             state = 'H'
         elif p.t1 is not None and t > p.t1:
             state = ('o', round((t - p.t1) / p.d1, 4))
