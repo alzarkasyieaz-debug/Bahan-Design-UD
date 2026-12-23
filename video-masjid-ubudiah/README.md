@@ -29,7 +29,15 @@ Hasil: `out/masjid-ubudiah-fpv.mp4`
 - Foto rujukan bentuk (tidak dimasukkan ke dalam video): https://www.penang-traveltips.com/malaysia/perak/kuala-kangsar/ubudiah-mosque.htm
 - Istana: https://www.orangperak.com/istana-iskandariah-lambang-kebanggaan-negeri-perak.html
 
-**Anggaran, bukan ukuran rasmi:** tinggi serambi dan tingkat dinding, saiz kubah kecil, kubah anjung dan menara hiasan (dianggar daripada foto); arah hadapan masjid (disimpulkan daripada unjuran tapak bangunan); laman, laluan berjubin, pagar, tiang lampu dan palma; bentuk Makam Al-Ghufran; fasad istana (hanya tapak, bilangan tingkat dan susunan kubah mengikut sumber).
+**Diukur daripada foto (fotogrametri):** profil kubah. Kedudukan kamera lima foto rujukan diselesaikan dengan menara 38.4 m dan garis pusat kubah 18.3 m sebagai skala; ralat purata kira-kira 1 piksel. Hujung puncak yang terhasil ialah 43.1 m, berbanding 42.7 m ukuran rasmi (model mengikut ukuran rasmi).
+
+| Bahagian | Hasil ukuran |
+|---|---|
+| Kubah utama | paling lebar pada 23.2 m, bulatan tamat pada kira-kira 32 m, puncak menara kira-kira 10.5 m, 48 panel, sambungan melintang pada 18.5, 22.2 dan 26.1 m |
+| Kubah anjung | jejari 4.6 m, dua kolar bertingkat, hujung 20.1 m, 24 panel |
+| Kubah menara | jejari 1.5 m, bahagian atas kubah 36.4 m |
+
+**Anggaran, bukan ukuran rasmi:** tinggi serambi dan tingkat dinding, saiz kubah kecil dan menara hiasan (dianggar daripada foto); kedudukan kubah anjung (dalam foto ia kira-kira 5 m lebih ke hadapan); arah hadapan masjid (disimpulkan daripada unjuran tapak bangunan); laman, laluan berjubin, pagar, tiang lampu dan palma; bentuk Makam Al-Ghufran; fasad istana (hanya tapak, bilangan tingkat dan susunan kubah mengikut sumber).
 
 ## Bina semula
 
