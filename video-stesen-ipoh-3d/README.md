@@ -24,14 +24,16 @@ Semua bentuk dimodelkan dan dianimasikan dengan kod Python dalam [Blender](https
 
 | Syot | Mula | Narasi |
 |---|---|---|
-| 1 | 0.4 s | Ipoh, 1914. Stesen baharu mula dibina. |
+| 1 | 0.4 s | Ipoh, 1914. / 3.37 s: Stesen baharu mula dibina. |
 | 2 | 5.6 s | Bata demi bata, gerbang demi gerbang, dindingnya kian meninggi. |
 | 3 | 10.75 s | Di tingkat atasnya, sebuah hotel menanti para pengembara. |
 | 4 | 15.6 s | Kemudian kubah utama, mahkota bangunan ini. |
 | 5 | 21.2 s | Serba putih, ia digelar Taj Mahal Ipoh. |
-| 6 | 25.15 s | Siap pada 1917. / 28.05 s: Stesen Keretapi Ipoh. |
+| 6 | 25.15 s | Siap pada 1917. / 27.80 s: Stesen Keretapi Ipoh. |
 
 Suara: AI, `ms-MY-OsmanNeural` (Microsoft), direkod melalui alat tidak rasmi [edge-tts](https://github.com/rany2/edge-tts).
+
+**Adunan:** suara dikekalkan kering seperti rakaman asal, tanpa gema tambahan: hanya pelarasan nada ringan dan mampatan lembut 1.5:1. Muzik dan bunyi suasana berada 10–14 LU di bawah suara dan bergerak perlahan antara ayat; angin, burung, tukul dan bata kekal di bawah suara sepanjang babak supaya narasi sebati dengan gambar. Kelantangan akhir −15 LUFS. Audio ini diadun semula pada 28 Disember 2026; gambar tidak diubah.
 
 **Lesen suara: semak sebelum guna komersial.** Tiada dokumen Microsoft yang jelas membenarkan suara baca-kuat Edge untuk kegunaan komersial
 ([perbincangan Microsoft Q&A](https://learn.microsoft.com/en-us/answers/questions/2088770/are-opensource-edge-tts-free-for-commercial-use)).
@@ -68,7 +70,8 @@ teks.mjs         Lapisan teks (PNG lutsinar)
 suara/
   narasi.json    Skrip, suara dan masa mula setiap frasa
   rakam.py       Rakam setiap ayat (edge-tts)
-  adun.py        Pasang suara dan rendahkan muzik di bawahnya
+  adun.py        Cari masa setiap frasa dalam rakaman, kemudian adun
+  adun_dokumentari.py  Enjin adunan: suara kering, muzik dan bunyi suasana di bawahnya (-15 LUFS)
   rakaman/       Enam fail suara
 gabung.py        Kabur gerakan, gred warna, cahaya lampu, teks dan audio -> MP4
 fon/             Cinzel dan Inter
