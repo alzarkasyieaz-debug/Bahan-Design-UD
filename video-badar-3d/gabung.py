@@ -337,7 +337,7 @@ def senarai(i):
         o = []
         for p in glob.glob(f'{FR}/s{i + 1:02d}_*.png'):
             m = re.search(r'_(-?[\d.]+)\.png$', p)
-            if m and 'tmp' not in p and os.path.exists(p[:-4] + '.npy'):
+            if m and 'tmp' not in os.path.basename(p) and os.path.exists(p[:-4] + '.npy'):
                 t = float(m[1]) / FPS
                 _, _, l, c, n = km.kamera(t, i)
                 o.append(tera.Kunci(t, tera.kam_np(l, c, n), p, p[:-4] + '.npy'))

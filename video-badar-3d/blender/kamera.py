@@ -74,7 +74,7 @@ SHOTS = [
          sky='angkasa', s0=(32, 30, 7.0, (1, .90, .74)), s1=(32, 30, 7.0, (1, .90, .74)), ev=.38, licin=.7),
     dict(n='badar kini', jk=8, set='badar_kini', t=(37.5, 52.5), k=[(0, (2350, -3750, 980), (300, -700, 110), 26), (.55, (1120, -3420, 720), (-520, 100, 100), 27), (1, (430, -2560, 330), (-60, -1500, 108), 27)],
          sky='cerah', s0=(66, 30, 5.6, (1, .89, .71)), s1=(60, 33, 5.6, (1, .90, .74)), ev=.16, licin=.6),
-    dict(n='dua pasukan', jk=5, set='badar_lama', t=(52.5, 67.5), k=[(0, (160, -1610, 125), (292, -1676, 110), 27), (.24, (150, -1500, 164), (290, -1700, 104), 27), (.62, (96, -1822, 172), (352, -1990, 102), 27), (.86, (-150, -1834, 232), (340, -1840, 106), 27), (1, (-206, -1832, 262), (352, -1838, 104), 27)],
+    dict(n='dua pasukan', jk=5, padat=(1414, 1480), set='badar_lama', t=(52.5, 67.5), k=[(0, (160, -1610, 125), (292, -1676, 110), 27), (.24, (150, -1500, 164), (290, -1700, 104), 27), (.62, (96, -1822, 172), (352, -1990, 102), 27), (.86, (-150, -1834, 232), (340, -1840, 106), 27), (1, (-206, -1832, 262), (352, -1838, 104), 27)],
          sky='petang', s0=(-72, 17, 8.4, (1, .77, .51)), s1=(-76, 14, 8.8, (1, .73, .46)), ev=.80, licin=.45),
     dict(n='malam hujan', jk=9, set='badar_lama', t=(67.5, 75), k=[(0, (478, -1505.5, 120.6), (502, -1473, 116.6), 27), (1, (487, -1493.5, 118.2), (502.2, -1472.6, 116.75), 29)],
          sky='hujan', s0=(-40, 46, .16, (.56, .68, 1)), s1=(-40, 46, .16, (.56, .68, 1)), ev=.75, basah=1, api=1, licin=.5),
@@ -124,14 +124,14 @@ def kunci(i):
 
 def giliran(nama, halus=1):
     """Semua kunci satu set, kasar dahulu kemudian halus, supaya seluruh filem boleh disemak awal.
-    halus=0 berhenti pada jarak 2 x jk (cukup untuk filem penuh); halus=1 menambah kunci di tengah."""
+    halus=0 berhenti pada jarak 2 x jk (cukup untuk filem penuh), kecuali bingkai dalam julat 'padat' (dron paling laju); halus=1 menambah kunci di tengah."""
     o, ada = [], set()
-    for lang, mula in ((8, 0), (8, 4), (4, 2), (2, 1))[:4 if halus else 3]:
+    for lang, mula in ((8, 0), (8, 4), (4, 2), (2, 1)):
         for i, s in enumerate(SHOTS):
             if s['set'] == nama:
-                K = kunci(i)
+                K, p = kunci(i), s.get('padat', (1, 0)) if lang == 2 and not halus else (-1, 1e9)
                 for f in K[mula::lang] + ([K[-1]] if mula == 0 else []):
-                    if (i, f) not in ada:
+                    if (i, f) not in ada and p[0] <= f <= p[1]:
                         ada.add((i, f))
                         o.append((i, f))
     return o
