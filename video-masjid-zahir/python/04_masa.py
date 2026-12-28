@@ -7,7 +7,7 @@ K=[(a,float(b),float(c)) for a,b,c in (k.split() for k in KATA.split('|'))]
 EMAS={'Setar.','Jelapang','Padi,','Zahir.','15','Oktober','1915,','Sultan','Abdul','Hamid','Halim','Shah.','Kedah.','bersinar.','Darul','Aman.'}
 CAP="""Alor Setar.|Di jantung/Negeri Jelapang Padi,|berdiri sebuah masjid.|Inilah...|Masjid Zahir.|Dirasmikan pada/15 Oktober 1915,|oleh Sultan/Abdul Hamid Halim Shah.|Di tapak makam/pahlawan Kedah.|Lebih seabad berlalu.|Siang berganti senja.|Dan apabila malam tiba...|ia kembali bersinar.|Masjid Zahir.|Warisan Darul Aman."""
 # penanda dalam mod imbasan: e = [timur, utara, tinggi] dari kubah utama; uv = paksi masjid (tinggi dari aras sungai). Tinggi Menara Alor Setar rasmi; tinggi masjid anggaran foto.
-PENANDA=[{'n':'SUNGAI KEDAH','k':'KE SELAT MELAKA','e':[-640,-345,2],'a':.7,'b':2.4},{'n':'MASJID ZAHIR','k':'\u00b135 M','uv':[0,0,38.4],'a':4.9,'b':7.1},{'n':'MENARA ALOR SETAR','k':'165.5 M','e':[261.4,460.6,150],'a':7.4,'b':9.2},{'n':'BALAI NOBAT','k':'DIUBAH SUAI 1906','uv':[109.8,132,23],'a':10.9,'b':12.4},{'n':'BALAI BESAR','k':'DIBINA 1893','uv':[152,15,16],'a':12.9,'b':14.7},{'n':'KUBAH UTAMA','k':'GARIS PUSAT 13.7 M','uv':[0,0,34],'a':15.7,'b':17.4}]
+PENANDA=[{'n':'SUNGAI KEDAH','k':'KE SELAT MELAKA','e':[-640,-345,2],'a':.7,'b':2.4},{'n':'MASJID ZAHIR','k':'\u00b135 M','uv':[0,0,38.4],'a':4.9,'b':7.1},{'n':'MENARA ALOR SETAR','k':'165.5 M','e':[261.4,460.6,150],'a':7.4,'b':9.2},{'n':'BALAI NOBAT','k':'DIUBAH SUAI 1906','uv':[109.8,132,23],'a':10.9,'b':12.4},{'n':'BALAI BESAR','k':'DIBINA 1893','uv':[152,15,16],'a':12.9,'b':14.7},{'n':'KUBAH UTAMA','k':'LEBAR \u00b115 M','uv':[0,0,34],'a':15.7,'b':17.4}]
 def ke(t):
     a,b,v=[x for x in AYAT if x[0]-.05<=t<=x[1]+.05][0]
     return t-a+v

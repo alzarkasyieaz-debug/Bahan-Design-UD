@@ -20,11 +20,11 @@ Kedudukan matahari dikira untuk 21 Jun. Tarikh itu dipilih kerana matahari terbe
 
 | Perkara | Nilai | Sumber |
 |---|---|---|
-| Dibina | bermula 11 Mac 1912, siap 1915 | Qulamirulhakim, Wikipedia |
-| Dirasmikan | 15 Oktober 1915, oleh Sultan Abdul Hamid Halim Shah | Qulamirulhakim, Arkib Negara Singapura, Wikipedia |
-| Tapak | makam pahlawan Kedah yang gugur menentang Siam pada 1821 | Penang Travel Tips, Wikipedia |
-| Dewan solat | 62 × 62 kaki | Tourism Malaysia |
-| Garis pusat kubah utama | 13.7 m | kertas kajian ITJEMAST 10A12I |
+| Dibina | bermula 11 Mac 1912, siap 1915 | Qulamirulhakim\*, Wikipedia\* |
+| Dirasmikan | 15 Oktober 1915, oleh Sultan Abdul Hamid Halim Shah | Qulamirulhakim\*, Arkib Negara Singapura\* |
+| Tapak | makam pahlawan Kedah yang gugur menentang Siam pada 1821 | Penang Travel Tips, Qulamirulhakim\* |
+| Dewan solat | 62 × 62 kaki | Tourism Malaysia\* |
+| Garis pusat kubah utama | 13.7 m (tidak dapat disahkan; tidak digunakan dalam video) | kertas kajian ITJEMAST 10A12I\* |
 | Arkitek | James Gorman | Aga Khan Visual Archive, MIT |
 | Menara Alor Setar | 165.5 m | Penang Travel Tips |
 | Balai Besar, Balai Nobat | bangunan sekarang dari 1893; diubah suai pada 1906 | Penang Travel Tips |
@@ -32,6 +32,8 @@ Kedudukan matahari dikira untuk 21 Jun. Tarikh itu dipilih kerana matahari terbe
 | 19,177 bangunan, jalan, tebing sungai | poligon sebenar | Overture Maps 2026-12-16.0 / OpenStreetMap |
 | Rupa bumi | DEM Terrarium | AWS Open Data |
 | Warna tanah dan air | Sentinel-2 L2A, 30 Januari 2026 | Copernicus |
+
+\* Dibaca melalui petikan hasil carian sahaja, bukan halaman penuh. Laman itu tidak dapat dibuka dari persekitaran binaan.
 
 - Qulamirulhakim: http://qulamirulhakim.blogspot.com/2014/01/masjid-zahir-masjid-negeri-kedah-darul.html
 - Arkib Negara Singapura: https://www.nas.gov.sg/archivesonline/photographs/record-details/af77b4bb-1162-11e3-83d5-0050568939ad
@@ -42,11 +44,11 @@ Kedudukan matahari dikira untuk 21 Jun. Tarikh itu dipilih kerana matahari terbe
 - Mosqpedia: https://mosqpedia.org/masajid/zahir-mosque/
 - Penang Travel Tips: https://www.penang-traveltips.com/malaysia/kedah/alor-setar/masjid-zahir.htm (halaman lain di laman yang sama untuk Balai Besar, Balai Nobat dan Menara Alor Setar)
 
-**Diukur daripada foto (fotogrametri):** kedudukan kamera lima foto rujukan diselesaikan dengan tapak OSM sebagai skala. Model kemudian dirender dari kamera yang sama dan dibandingkan bersebelahan dengan foto asal. Keputusan dari lantai masjid: hujung bulan sabit kubah utama 33.9 m, hujung menara 26.6 m, bahagian paling lebar kubah utama kira-kira 15 m termasuk rusuk. Label "±35 M" dalam video ialah anggaran ini, dikira dari halaman. Foto rujukan tidak dimasukkan ke dalam repo atau video.
+**Diukur daripada foto (fotogrametri):** kedudukan kamera lima foto rujukan diselesaikan dengan tapak OSM sebagai skala. Model kemudian dirender dari kamera yang sama dan dibandingkan bersebelahan dengan foto asal. Keputusan dari lantai masjid: hujung bulan sabit kubah utama 33.9 m, hujung menara 26.6 m, bahagian paling lebar kubah utama kira-kira 15 m termasuk rusuk. Label "±35 M" (dikira dari halaman) dan "LEBAR ±15 M" dalam video ialah anggaran ini. Foto rujukan tidak dimasukkan ke dalam repo atau video.
 
 **Percanggahan sumber:**
 
-- Tarikh rasmi: 15 Oktober 1915 (tiga sumber) atau 15 Oktober 1912 (Penang Travel Tips). Video menggunakan 1915, tahun masjid siap.
+- Tarikh rasmi: 15 Oktober 1915 (dua sumber) atau 15 Oktober 1912 (Penang Travel Tips). Video menggunakan 1915, tahun masjid siap.
 - Bilangan kubah: 4, 5 atau 19 mengikut sumber. Tidak disebut dalam video. Model mempunyai empat kubah besar seperti dalam foto, serta kubah kecil di sekelilingnya.
 
 **Anggaran, bukan ukuran rasmi:**
