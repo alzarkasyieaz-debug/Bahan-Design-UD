@@ -4,7 +4,10 @@ Penjana audio asli untuk video UD Studio Academy.
 100% disintesis (tiada sampel luar), jadi bebas hak cipta. Hanya perlukan numpy.
 
 Hasil: public/audio/bunyi.wav (48 kHz stereo, 16 s, 120 BPM, D major)
+       public/audio/bunyi-suara.wav (sama, tambah suara latar dan muzik diturunkan semasa suara)
 Jalankan: python3 scripts/generate_audio.py
+
+Suara latar: letak klip WAV mono 48 kHz dalam public/audio/vo/ (lihat senarai VO di bawah).
 """
 import os
 import wave
@@ -142,14 +145,65 @@ def verb(x, wet):
         ir = filt(rng.standard_normal(len(t)), 300, 5200) * np.exp(-t * 4.2); ir /= np.sqrt((ir ** 2).sum())
         y[c] = np.fft.irfft(np.fft.rfft(x[c], L) * np.fft.rfft(ir, L), L)[:N]
     return x + wet * y
-mix = verb(music, .20) + verb(fx, .26) * 1.15
-mix = np.array([filt(c, 28, None) for c in mix])
 T = np.arange(N) / SR
-mix *= np.minimum(1, T / .01) * np.clip((DUR - T) / .9, 0, 1) ** 1.4
-mix = np.tanh(mix / np.abs(mix).max() * 1.15) / np.tanh(1.15) * .74
+fade = np.minimum(1, T / .01) * np.clip((DUR - T) / .9, 0, 1) ** 1.4
+clean = lambda x: np.array([filt(c, 28, None) for c in x])
+music, fx = verb(music, .20), verb(fx, .26) * 1.15
 
-os.makedirs(os.path.dirname(OUT), exist_ok=True)
-with wave.open(OUT, "wb") as w:
-    w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
-    w.writeframes((np.clip(mix, -1, 1).T * 32767).astype("<i2").tobytes())
-print("OK", OUT)
+
+def save(path, x):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with wave.open(path, "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((np.clip(x, -1, 1).T * 32767).astype("<i2").tobytes())
+    print("OK", path)
+
+
+def soft(x, peak): return np.tanh(x * 1.15) / np.tanh(1.15) * peak
+
+
+mix = clean(music + fx) * fade
+ref = np.abs(mix).max()
+save(OUT, soft(mix / ref, .74))
+
+# --- Suara latar ---
+# (fail, mula dalam video, [(dari, hingga) dalam klip]); setiap petikan disambung rapat dengan jeda 'GAP'.
+VO_DIR = os.path.join(os.path.dirname(OUT), "vo")
+VO = [
+    ("1-hook.wav", .06, [(.04, 1.17), (1.27, 2.47), (2.72, 4.93)]),
+]
+
+
+def read(path):
+    with wave.open(path) as w:
+        assert (w.getframerate(), w.getnchannels(), w.getsampwidth()) == (SR, 1, 2), path
+        return np.frombuffer(w.readframes(w.getnframes()), "<i2") / 32768
+
+
+def level(x):
+    """Ratakan suara: buang dengung rendah, mampat 3:1, tambah sedikit kejelasan."""
+    x = filt(x, 85, None); x = x + .35 * filt(x, 2600, 9000)
+    k = int(.02 * SR); env = np.sqrt(np.convolve(x * x, np.ones(k) / k, "same")) + 1e-6
+    thr = np.percentile(env, 95) * .45
+    g = np.minimum(1, (env / thr) ** (1 / 3 - 1)); g = np.convolve(g, np.ones(k) / k, "same")
+    x = x * g; loud = env * g
+    return x / np.sqrt(np.mean(x[loud > loud.max() * .2] ** 2)) * .20   # RMS suara sebenar
+
+
+voice, duck, used = np.zeros(N), np.zeros(N), 0
+for name, t0, cuts in VO:
+    path = os.path.join(VO_DIR, name)
+    if not os.path.exists(path): print("Tiada:", path); continue
+    src, at, used = level(read(path)), t0, used + 1
+    for a, b in cuts:
+        c = src[int(a * SR):int(b * SR)].copy(); e = np.linspace(0, 1, int(.012 * SR))
+        c[:len(e)] *= e; c[-len(e):] *= e[::-1]
+        i = int(at * SR); c = c[: N - i]; voice[i:i + len(c)] += c
+        duck[max(0, i - int(.08 * SR)):i + len(c)] = 1; at += b - a
+    print(f"{name}: {t0:.2f}-{at:.2f} s")
+if used:
+    k = int(.16 * SR); duck = np.convolve(duck, np.hanning(k) / np.hanning(k).sum(), "same")
+    bed = clean(music * (1 - .62 * duck) + fx * (1 - .45 * duck)) * fade / ref * .74
+    out = (bed + voice) * .74                                    # sasaran sekitar -14.5 LUFS
+    a = np.abs(out); out = np.where(a > .6, np.sign(out) * (.6 + .25 * np.tanh((a - .6) / .25)), out)   # had lembut 0.85
+    save(OUT.replace("bunyi.wav", "bunyi-suara.wav"), out)
