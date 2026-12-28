@@ -46,9 +46,9 @@ LAY += [('gelap_unta', 27.5, 37.1, 0, 0, .5, 'f'), ('s3_kuda', saat(3, 21.72) - 
 LAY += [('gelap_dua', 53.0, 67.30, 0, 0, .7, 'f'), ('s5_garis', 53.2, 67.22, 0, 0, .5, 'v'), ('s5_kiri', 53.35, 67.2, -36, 0, .45, 'f'), ('s5_kiri2', 53.65, 67.18, -36, 0, .45, 'f'), ('s5_nota', 54.4, 67.16, 0, 0, .7, 'f'),
         ('s5_garis2', 58.9, 67.22, 0, 0, .5, 'v'), ('s5_kanan', 59.05, 67.2, 36, 0, .45, 'f'), ('s5_kanan2', 59.35, 67.18, 36, 0, .45, 'f'), ('s5_nisbah', saat(5, 47.40), 67.2, 0, 16, .45, 'f')]
 LAY += [('gelap_kapsyen', 82.6, 87.4, 0, 0, .5, 'f'), ('s8_ruj', 82.9, 87.3, 0, 8, .5, 'f')]
-LAY += [('gelap_ayat', 87.75, 99.75, 0, 0, .8, 'f'), ('ayat_ar', 88.30, 99.70, 0, 0, .9, 'f'), ('ayat_ms', 89.65, 99.66, 0, 0, .7, 'f'), ('ayat_ru', 90.25, 99.62, 0, 0, .7, 'f')]
-LAY += [('gelap_kad', 100.6, 109.7, 0, 0, .6, 'f'), ('s10_a', saat(10, 74.90), 109.6, 0, 22, .45, 'f'), ('s10_b', saat(10, 78.40), 109.6, 0, 22, .45, 'f'), ('s10_c', saat(10, 80.10), 109.6, 0, 22, .45, 'f')]
-LAY += [('gelap_tajuk', 110.65, 999, 0, 0, .9, 'f'), ('s11_garis', 110.80, 999, 0, 0, .6, 'v'), ('s11_tajuk', 110.85, 999, -46, 0, .8, 'f'), ('s11_sub', 111.45, 999, -40, 0, .7, 'f')]
+LAY += [('gelap_ayat', 87.75, 100.15, 0, 0, .8, 'f'), ('ayat_ar', 88.30, 99.70, 0, 0, .9, 'f'), ('ayat_ms', 89.65, 99.66, 0, 0, .7, 'f'), ('ayat_ru', 90.25, 99.62, 0, 0, .7, 'f')]
+LAY += [('gelap_kad', 100.15, 109.7, 0, 0, .8, 'f'), ('s10_a', saat(10, 74.90), 109.6, 0, 22, .45, 'f'), ('s10_b', saat(10, 78.40), 109.6, 0, 22, .45, 'f'), ('s10_c', saat(10, 80.10), 109.6, 0, 22, .45, 'f')]
+LAY += [('gelap_tajuk', 109.95, 999, 0, 0, .9, 'f'), ('s11_garis', 110.80, 999, 0, 0, .6, 'v'), ('s11_tajuk', 110.85, 999, -46, 0, .8, 'f'), ('s11_sub', 111.45, 999, -40, 0, .7, 'f')]
 LAY += [(f's11_k{i}', v['mula'] + s - v['dari'] + .05, 999, 0, 14, .5, 'f') for v in AYAT for i, (s, _) in enumerate(v.get('penutup', []), 1)]
 LAY += [('gelap_nota', 115.9, 999, 0, 0, .8, 'f'), ('s11_nota', 116.1, 999, 0, 0, .7, 'f')]
 NAIK = 60                                                      # blok teks kiri bawah dinaikkan supaya tidak rapat dengan kapsyen
@@ -369,7 +369,10 @@ def adegan(i, t):
     kam = tera.kam_np(l, c, n)
     x, z = tera.bina(t, senarai(i), kam)
     x = np.clip(x, 0, 255) / 255
-    x = np.clip(x + .55 * (x - cv2.GaussianBlur(x, (0, 0), 1.1)), 0, 1)     # pulihkan ketajaman selepas persampelan semula
+    T = [k.t for k in senarai(i)]
+    j = min(len(T) - 1, max(1, int(np.searchsorted(T, t))))
+    u = min(1, max(0, (t - T[j - 1]) / (T[j] - T[j - 1])))
+    x = np.clip(x + (.49 + .40 * u * (1 - u)) * (x - cv2.GaussianBlur(x, (0, 0), 1.1)), 0, 1)     # pulihkan ketajaman selepas persampelan semula; lebih sedikit di antara dua kunci supaya sekata
     if i in EFEK:
         x = EFEK[i](x, z, t, kam).astype(np.float32)
     x = kabur(x, z, t, i, kam)
@@ -496,9 +499,10 @@ def bingkai(f):
             kompas(x, t, kam)
             kiraan(x, t)
             siap = True
-        if not n or not a <= t < z:
+        ekor = .47 if n.startswith('gelap') else 0             # bayang pudar perlahan merentas potongan syot supaya langit tidak berkelip
+        if not n or not a <= t < z + ekor:
             continue
-        u, o = E((t - a) / d), min(1, max(0, (z - t) / .28))
+        u, o = E((t - a) / d), 1 - S((t - z + .28) / (.28 + ekor)) if ekor else min(1, max(0, (z - t) / .28))
         rgb, al, (y0, y1, x0, x1) = tex(n)
         if kind == 'v':
             m = np.arange(y1 - y0) >= (1 - u) * (y1 - y0)
