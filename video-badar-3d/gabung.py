@@ -523,12 +523,13 @@ def main():
     bh = sys.argv[sys.argv.index('--bahagian') + 1].split(',') if '--bahagian' in sys.argv else None      # satu julat bingkai sahaja, tanpa audio (disambung oleh sambung.sh)
     a, z = (int(v) for v in bh) if bh else (0, NF)
     perlu = {i for i, c in enumerate(CUT) if c < z and (CUT + [NF])[i + 1] + LARUT.get((CUT + [NF])[i + 1], 0) > a}      # termasuk syot sebelumnya semasa peralihan larut
-    for i, s in enumerate(km.SHOTS):                           # setiap syot mesti ada kunci dari awal hingga akhir
+    for i, s in enumerate(km.SHOTS):                           # semua kunci dalam jadual mesti sudah ada
         if i not in perlu:
             continue
-        T = [k.t for k in senarai(i)]
-        if not T or T[0] > s['t'][0] or T[-1] < s['t'][1] - 1 / FPS or max(np.diff(T)) > 2.01 * s['jk'] / FPS:
-            sys.exit(f">> syot {i + 1} ({s['n']}): bingkai kunci belum lengkap ({len(T)})")
+        ada = {round(k.t * FPS, 1) for k in senarai(i)}
+        kurang = [f for j, f in km.giliran(s['set'], 0) if j == i and round(f, 1) not in ada]
+        if kurang:
+            sys.exit(f">> syot {i + 1} ({s['n']}): bingkai kunci belum lengkap, tinggal {len(kurang)}")
     cmd = ['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', *(['-an'] if bh else ['-i', AU]),
            '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-preset', 'slower', '-crf', '19', '-profile:v', 'high', '-level', '4.1', '-g', '48',
            '-maxrate', '5900k', '-bufsize', '12M', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
