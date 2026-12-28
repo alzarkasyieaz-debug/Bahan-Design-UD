@@ -52,7 +52,7 @@ Semua bentuk dimodelkan dan dianimasikan dengan kod Python dalam [Blender](https
 | 11 | 110.9 | Badar al-Kubra. |
 | 11 | 112.8 | Kemenangan bukan pada bilangan, tetapi pada iman, dan pertolongan Allah. |
 
-Suara AI: "Shahrul - Resonant Documentary Narrator", ElevenLabs `eleven_v4`. Kapsyen segerak dengan masa setiap perkataan. Pada syot 9, paparan terjemahan di skrin menjadi kapsyennya. Suara diproses seperti narasi siaran (dihangatkan, dimampatkan, desis dikurangkan) dan muzik turun kira-kira 13 LU di bawahnya. Kelantangan akhir −14 LUFS.
+Suara AI: "Shahrul - Resonant Documentary Narrator", ElevenLabs `eleven_v4`. Kapsyen segerak dengan masa setiap perkataan. Pada syot 9, paparan terjemahan di skrin menjadi kapsyennya. Suara dikekalkan kering seperti rakaman studio, **tanpa gema tambahan**: hanya pelarasan nada ringan, mampatan lembut 1.5:1 dan desis dikurangkan. Muzik berada 10–13 LU di bawah suara dan bergerak perlahan antara ayat; angin, hujan dan burung kekal di bawah suara sepanjang babak supaya narasi sebati dengan gambar. Kelantangan akhir −15 LUFS.
 
 **Lesen suara: bukan untuk kegunaan komersial.** Rakaman ini dijana dengan pelan percuma ElevenLabs. Pelan itu tidak membenarkan kegunaan komersial dan meminta kredit kepada ElevenLabs apabila hasilnya dikongsi ([ElevenLabs](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform)). Untuk iklan, promosi pakej atau kerja klien, jana semula suara dengan pelan berbayar.
 
@@ -125,7 +125,7 @@ teks.mjs         Lapisan teks dan label (PNG lutsinar)
 suara/
   narasi.json    Skrip suara, kapsyen dan masa mula setiap ayat
   muzik.py       Koir, rebana, dram dan kesan bunyi
-  adun.py        Pemprosesan suara dan adunan akhir (-14 LUFS)
+  adun.py        Suara kering, muzik dan bunyi suasana di bawahnya, adunan akhir (-15 LUFS)
   rakaman/       Rakaman suara Shahrul (ElevenLabs)
 data/
   skrip/         Muat turun dan olah data peta (data olahan ±280 MB tidak disimpan di sini)
