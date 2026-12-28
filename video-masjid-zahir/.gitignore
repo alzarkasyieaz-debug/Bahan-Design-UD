@@ -3,3 +3,4 @@ out/seg/
 out/uji/
 *.wav
 .DS_Store
+out/*.log
