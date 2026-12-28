@@ -29,17 +29,19 @@ Semua bentuk dimodelkan dan dianimasikan dengan kod Python dalam [Blender](https
 
 | Syot | Mula | Narasi |
 |---|---|---|
-| 1 | 0.35 s | Madinah, tahun pertama Hijrah. / 2.75 s: Rasulullah ﷺ membina masjid ini bersama para sahabat. |
-| 2 | 8.75 s | Dindingnya bata lumpur, tiangnya batang kurma, bumbungnya pelepah. |
+| 1 | 0.35 s | Madinah, tahun pertama Hijrah. / 3.07 s: Rasulullah ﷺ membina masjid ini bersama para sahabat. |
+| 2 | 9.02 s | Dindingnya bata lumpur, tiangnya batang kurma, bumbungnya pelepah. |
 | 3 | 15.45 s | Tahun ketujuh Hijrah, masjid ini diperluas. |
 | 4 | 20.55 s | Tahun 707, ia dibina semula dengan batu, bersama empat menara pertama. |
-| 5 | 27.85 s | Kurun ketiga belas, kubah pertama didirikan. / 31.25 s: Kurun kesembilan belas, kubah ini dicat hijau. |
+| 5 | 27.85 s | Kurun ketiga belas, kubah pertama didirikan. / 31.30 s: Kurun kesembilan belas, kubah ini dicat hijau. |
 | 6 | 35.40 s | Sultan Abdul Majid membina semula dewan solat, dengan deretan kubah. |
 | 7 | 40.55 s | Pembesaran demi pembesaran menyusul. / 43.35 s: Enam menara baharu menjulang. / 46.75 s: Dua puluh tujuh kubah boleh digerakkan. |
 | 8 | 49.90 s | Di dataran, dua ratus lima puluh payung. |
-| 9 | 55.95 s | Masjid Nabawi. / 57.45 s: Madinah al-Munawwarah. |
+| 9 | 55.95 s | Masjid Nabawi. / 57.60 s: Madinah al-Munawwarah. |
 
 Suara: AI, `ms-MY-OsmanNeural` (Microsoft), direkod melalui alat tidak rasmi [edge-tts](https://github.com/rany2/edge-tts).
+
+**Adunan:** suara dikekalkan kering seperti rakaman asal, tanpa gema tambahan: hanya pelarasan nada ringan dan mampatan lembut 1.5:1. Koir, rebana dan bunyi suasana berada 10–12 LU di bawah suara dan bergerak perlahan antara ayat; angin, burung dan bunyi pembinaan kekal di bawah suara sepanjang babak supaya narasi sebati dengan gambar. Kelantangan akhir −15 LUFS. Audio ini diadun semula pada 28 Disember 2026; gambar tidak diubah.
 
 **Lesen suara: semak sebelum guna komersial.** Tiada dokumen Microsoft yang jelas membenarkan suara baca-kuat Edge untuk kegunaan komersial
 ([perbincangan Microsoft Q&A](https://learn.microsoft.com/en-us/answers/questions/2088770/are-opensource-edge-tts-free-for-commercial-use)).
@@ -88,7 +90,8 @@ suara/
   narasi.json    Skrip, suara dan masa mula setiap frasa
   rakam.py       Rakam setiap ayat (edge-tts)
   muzik.py       Koir, rebana dan kesan bunyi
-  adun.py        Pasang suara dan rendahkan muzik di bawahnya
+  adun.py        Adunan akhir, dengan suara latar atau tanpa suara (-14 LUFS)
+  adun_dokumentari.py  Enjin adunan: suara kering, muzik dan bunyi suasana di bawahnya (-15 LUFS)
   rakaman/       Sembilan fail suara
 gabung.py        Kabur gerakan, gred warna, cahaya lampu, teks dan audio -> MP4
 fon/             Cinzel, Inter dan Amiri (OFL)
