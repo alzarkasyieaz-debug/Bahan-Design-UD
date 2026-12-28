@@ -1,0 +1,36 @@
+# UD Studio Academy: video promosi "Akan Datang"
+
+Video **16 saat, 1:1 (1080×1080), 30 fps, H.264 + AAC**, dibina dengan [Remotion](https://www.remotion.dev/).
+Hasil siap: `out/ud-studio-academy-1x1.mp4`
+
+| Babak | Masa | Kandungan |
+|---|---|---|
+| 1 | 0–5 s | Tajuk "Belajar AI. Bina Kemahiran Digital.", telefon + komputer riba di atas podium |
+| 2 | 5–11 s | Empat ciri (30 hari akses, modul tersusun, prompt eksklusif, pantau kemajuan), 1.5 s setiap satu |
+| 3 | 11–16 s | Kad penutup: logo, 3 langkah, butang "Nantikan pelancaran" |
+
+## Ubah kandungan
+
+- Tajuk, sub-tajuk dan lencana: `src/Scene1.tsx`
+- Teks empat kad ciri: `CARDS` dalam `src/Scene2.tsx`
+- Butang CTA dan baris bawahnya (contoh: tukar kepada URL atau tarikh pelancaran): hujung `src/Scene3.tsx`
+- Skrin app dalam telefon dan komputer riba: `src/screens.tsx`
+- Warna dan pemasaan: `src/theme.ts`
+
+## Render
+
+```bash
+npm install
+npm run audio     # pilihan: jana semula muzik (python3 + numpy)
+npm run studio    # pratonton
+npm run render
+```
+
+Jika Chrome tidak dapat dimuat turun, tetapkan `REMOTION_BROWSER=/laluan/ke/chrome-headless-shell`.
+
+## Aset
+
+- Muzik dan kesan bunyi disintesis sepenuhnya oleh `scripts/generate_audio.py` (tiada sampel luar).
+- Fon Montserrat: SIL Open Font License.
+- Logo UDC dan motif geometri: aset jenama UD Creative Empire.
+- Nama, e-mel, nombor dan peratus dalam skrin ialah data contoh.

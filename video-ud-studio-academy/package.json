@@ -1,0 +1,24 @@
+{
+  "name": "video-ud-studio-academy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video promosi 1:1 16 saat: UD Studio Academy (Akan Datang)",
+  "scripts": {
+    "audio": "python3 scripts/generate_audio.py",
+    "studio": "remotion studio",
+    "still": "remotion still UDStudioAcademy out/preview.png --frame=60",
+    "render": "remotion render UDStudioAcademy out/ud-studio-academy-1x1.mp4 --codec=h264 --crf=16 --pixel-format=yuv420p --color-space=bt709 --audio-codec=aac --audio-bitrate=192k"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.542",
+    "@remotion/fonts": "4.0.542",
+    "remotion": "4.0.542",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@fontsource/montserrat": "^5.2.5",
+    "@types/react": "19.1.0",
+    "typescript": "^5.6.0"
+  }
+}
