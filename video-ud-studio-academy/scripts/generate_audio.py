@@ -171,6 +171,11 @@ save(OUT, soft(mix / ref, .74))
 VO_DIR = os.path.join(os.path.dirname(OUT), "vo")
 VO = [
     ("1-hook.wav", .06, [(.04, 1.17), (1.27, 2.47), (2.72, 4.93)]),
+    ("2-ciri.wav", 5.12, [(.04, 1.39)]),     # satu frasa bagi setiap kad (5.0, 6.5, 8.0, 9.5 s)
+    ("2-ciri.wav", 6.56, [(1.64, 2.76)]),
+    ("2-ciri.wav", 8.06, [(3.00, 4.12)]),
+    ("2-ciri.wav", 9.56, [(4.44, 5.47)]),
+    ("3-tutup.wav", 11.12, [(.07, 1.14), (1.24, 2.90), (3.13, 4.69)]),
 ]
 
 

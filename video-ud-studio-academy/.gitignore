@@ -5,3 +5,4 @@ out/*.png
 # Klip suara ElevenLabs: jangan muat naik sehingga lesen komersial disahkan
 public/audio/vo/
 public/audio/bunyi-suara.wav
+out/*-suara.mp4

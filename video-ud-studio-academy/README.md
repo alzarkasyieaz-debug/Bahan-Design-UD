@@ -28,6 +28,21 @@ npm run render
 
 Jika Chrome tidak dapat dimuat turun, tetapkan `REMOTION_BROWSER=/laluan/ke/chrome-headless-shell`.
 
+## Suara latar
+
+Suara: "Shahrul – Energetic Social Media Creator" (ElevenLabs, model Eleven v4).
+
+| Masa | Teks yang dihantar | Fail dalam `public/audio/vo/` |
+|---|---|---|
+| 0–5 s | `[excited] Nak belajar A.I., tapi tak tahu nak mula? Jom kenali U.D. Studio Academy!` | `1-hook.wav` |
+| 5–11 s | `[excited] Tiga puluh hari akses! Modul tersusun! Prompt eksklusif! Pantau kemajuan!` | `2-ciri.wav` |
+| 11–16 s | `[excited] Belajar A.I., bina kemahiran digital. Nantikan pelancarannya!` | `3-tutup.wav` |
+
+`npm run suara` mengadun suara dengan muzik dan menghasilkan `out/ud-studio-academy-1x1-suara.mp4`.
+Klip mesti WAV mono 48 kHz. Jika klip dijana semula, laraskan titik potong dalam senarai `VO` di `scripts/generate_audio.py`.
+
+Klip suara dan video bersuara **tidak dimuat naik ke repo**: ia dijana dengan pelan percuma ElevenLabs, yang tiada lesen komersial.
+
 ## Aset
 
 - Muzik dan kesan bunyi disintesis sepenuhnya oleh `scripts/generate_audio.py` (tiada sampel luar).
