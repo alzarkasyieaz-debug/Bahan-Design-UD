@@ -89,6 +89,7 @@ Fakta di bawah diambil daripada petikan hasil carian; kebanyakan halaman penuh t
 
 - kedudukan tepat, bilangan baris dan jarak antara dua pasukan. Sumber hanya memberi arah umum;
 - garis laluan Madinah ke Badar: laluan anggaran melalui lembah, bukan laluan yang disahkan. Ketinggian gunung dalam peta itu ditegaskan 1.8 kali;
+- hujung selatan peta itu: data rupa bumi yang digunakan tamat pada 23° U, jadi garis pantai di selatannya dikesan daripada warna satelit, dan daratan di luar tepi peta dipermudah;
 - rumah, kebun tamar dan Masjid Nabawi pada tahun 2 Hijrah, serta pondok al-'Arish, telaga dan khemah;
 - bentuk Masjid al-'Arish hari ini (kubah dan menara dipermudah; huraian tepat tidak ditemui) serta ketinggian semua bangunan di Badar (tiada dalam data);
 - butiran halus bukit pasir. Data rupa bumi 30 m tidak menunjukkan riak pasir;
@@ -119,6 +120,7 @@ blender/
 tera.py          Bina 24 fps daripada bingkai kunci dengan unjuran semula tepat
 cahaya.py        Penanda tentera, garis laluan, hujan dan debu, dilukis dengan ujian kedalaman
 gabung.py        Komposit: gred warna, kabur gerakan, label, kompas, teks, kapsyen dan audio -> MP4
+sambung.sh       Sambung bahagian video yang digabung berasingan, tanpa kod semula
 teks.mjs         Lapisan teks dan label (PNG lutsinar)
 suara/
   narasi.json    Skrip suara, kapsyen dan masa mula setiap ayat
@@ -152,3 +154,5 @@ python suara/muzik.py kerja/stem && python suara/adun.py kerja/stem kerja/adunan
 # 5. Komposit 2,880 bingkai dan MP4
 KERJA=4 python gabung.py kerja/kunci kerja/teks kerja/adunan.wav out/badar-al-kubra-120s.mp4
 ```
+
+Untuk mengubah satu syot sahaja, gabungkan julat bingkainya dengan `python gabung.py kerja/kunci kerja/teks - kerja/s05.mp4 --bahagian 1286,1634`, kemudian sambung semua bahagian dengan `./sambung.sh kerja/adunan.wav out/badar-al-kubra-120s.mp4 kerja/s*.mp4`. Mulakan setiap julat selepas peralihan larut (lihat `LARUT` dalam `gabung.py`).
