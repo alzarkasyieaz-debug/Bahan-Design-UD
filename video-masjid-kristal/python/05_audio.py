@@ -122,7 +122,7 @@ for (at,d) in((GEL-3.2,3.2),(LAMPU-2.6,2.6),(PUN-1.6,1.6)):
 for k in range(70): add(sfx,loceng(m2f(rng.choice([81,85,88,90,93,97,100])),1.8,.10),GEL+rng.exponential(.8),.8*np.exp(-k/60),rng.uniform(-1,1))
 # imbasan: denyut sonar + detik data
 for k in range(8):
-    at=.25+k/.42
+    at=.10+k/.30
     if at<GEL: n=int(1.6*SR);tt=np.arange(n)/SR;add(sfx,np.sin(2*np.pi*(1180*tt-190*tt**2))*np.exp(-tt*3.4)*.12,at,.8,.0)
 for k in range(260):
     at=rng.uniform(.2,GEL);n=int(.018*SR);tt=np.arange(n)/SR;add(sfx,np.sin(2*np.pi*rng.choice([2400,3100,3900,5200])*tt)*np.exp(-tt*260)*.05,at,.55,rng.uniform(-1,1))

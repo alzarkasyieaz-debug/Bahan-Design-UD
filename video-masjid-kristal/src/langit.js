@@ -39,7 +39,7 @@ const FOGF=/*glsl*/`
     float hn=clamp(vWP.y/34.,0.,1.); vec3 col=mix(vec3(.02,.16,.75),vec3(.08,.62,1.),smoothstep(0.,.5,hn)); col=mix(col,vec3(.30,.92,1.15),smoothstep(.40,1.,hn)); { float mk=smoothstep(34.,28.,length(vWP.xz))*smoothstep(21.4,22.3,vWP.y); col=mix(col,vec3(.62,1.15,1.35),mk*.75); }
     float shade=.42+.58*max(dot(n,normalize(vec3(-.5,.62,.4))),0.); float fr=pow(1.-abs(dot(n,rd)),3.);
     float ct=abs(fract(vWP.y/2.5+.5)-.5)*2.5/max(px*max(an.x+an.z,.03),1e-4); float line=smoothstep(1.3,.2,ct)*step(.03,an.x+an.z);
-    float rr=distance(vWP,uRC); float ring=exp(-pow((rr-uPulse)/14.,2.))*1.4;
+    float rr=distance(vWP,uRC); float ring=exp(-pow((rr-uPulse)/14.,2.))*1.4*smoothstep(1300.,1080.,uPulse);
     float rv=smoothstep(uReveal,uReveal-60.,rr); float edge=exp(-abs(rr-uReveal+18.)/16.);
     float at=exp(-D/1500.);
     vec3 s=col*(pts*1.9*shade+line*.16+fr*.32+.035)*(1.+.55*step(.62,col.g)*step(.5,col.r))*at*rv+vec3(.12,.55,1.)*(edge*(.25+pts*2.4)+ring*(.10+pts*1.3))*at; s+=vec3(.002,.006,.02);
