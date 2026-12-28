@@ -2,13 +2,14 @@
   "name": "video-ud-studio-academy",
   "version": "1.0.0",
   "private": true,
-  "description": "Video promosi 1:1 16 saat: UD Studio Academy (Akan Datang)",
+  "description": "Video promosi 1:1 dan 9:16, 16 saat: UD Studio Academy (Akan Datang)",
   "scripts": {
     "audio": "python3 scripts/generate_audio.py",
     "studio": "remotion studio",
     "still": "remotion still UDStudioAcademy out/preview.png --frame=60",
     "render": "remotion render UDStudioAcademy out/ud-studio-academy-1x1.mp4 --codec=h264 --crf=16 --pixel-format=yuv420p --color-space=bt709 --audio-codec=aac --audio-bitrate=192k",
-    "suara": "python3 scripts/generate_audio.py && ffmpeg -y -i out/ud-studio-academy-1x1.mp4 -i public/audio/bunyi-suara.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart out/ud-studio-academy-1x1-suara.mp4"
+    "suara": "python3 scripts/generate_audio.py && ffmpeg -y -i out/ud-studio-academy-1x1.mp4 -i public/audio/bunyi-suara.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart out/ud-studio-academy-1x1-suara.mp4 && ffmpeg -y -i out/ud-studio-academy-9x16.mp4 -i public/audio/bunyi-suara.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart out/ud-studio-academy-9x16-suara.mp4",
+    "render:potret": "remotion render UDStudioAcademyPotret out/ud-studio-academy-9x16.mp4 --codec=h264 --crf=16 --pixel-format=yuv420p --color-space=bt709 --audio-codec=aac --audio-bitrate=192k"
   },
   "dependencies": {
     "@remotion/cli": "4.0.542",

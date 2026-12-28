@@ -1,5 +1,5 @@
 import { loadFont } from '@remotion/fonts';
-import { Easing, interpolate, spring, staticFile } from 'remotion';
+import { Easing, interpolate, spring, staticFile, useVideoConfig } from 'remotion';
 
 export const FPS = 30;
 /** Potongan babak jatuh tepat pada rentak muzik 120 BPM (15 frame = 1 rentak). */
@@ -35,6 +35,12 @@ export const goldText = {
   backgroundClip: 'text',
   color: 'transparent',
 } as const;
+
+/** true untuk 9:16. Kandungan penting potret kekal dalam y 180–1560, jauh daripada butang & kapsyen TikTok/Reels. */
+export const usePortrait = () => {
+  const { width, height } = useVideoConfig();
+  return height > width;
+};
 
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 export const ease = Easing.bezier(0.22, 1, 0.36, 1);

@@ -1,6 +1,6 @@
 import React from 'react';
 import { AbsoluteFill, useCurrentFrame } from 'remotion';
-import { FONT, STEP, ease, lerp } from './theme';
+import { FONT, STEP, ease, lerp, usePortrait } from './theme';
 import { Coin, Pattern, Phone } from './ui';
 import { ScreenAccess, ScreenModules, ScreenProgress, ScreenPrompts } from './screens';
 import { Easing, interpolate } from 'remotion';
@@ -24,8 +24,13 @@ const CARDS: { icon: string; a: (t: number) => string; b: string }[] = [
 ];
 const days = (t: number) => Math.round(lerp(t, 3, 27, 1, 30, Easing.out(Easing.quad)));
 
+/** Kad direka pada 470 × 372 px, kemudian diskalakan (k). */
+const SQUARE = { k: 1, top: 48, gap: 512, phone: { top: 462, width: 490 } };
+const PORTRAIT: typeof SQUARE = { k: 1.36, top: 200, gap: 690, phone: { top: 762, width: 610 } };
+
 export const Scene2: React.FC = () => {
   const f = useCurrentFrame();
+  const L = usePortrait() ? PORTRAIT : SQUARE;
   // kedudukan karusel: bergerak 1 kad setiap STEP frame, selesai tepat selepas rentak
   let pos = 0;
   for (let i = 1; i < CARDS.length; i++) pos += interpolate(f, [i * STEP - 5, i * STEP + 11], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease });
@@ -37,7 +42,7 @@ export const Scene2: React.FC = () => {
         if (Math.abs(d) > 1.9) return null;
         const t = f - i * STEP;
         return (
-          <div key={i} style={{ position: 'absolute', left: 540 - 235 + d * 512, top: 48, width: 470, height: 372, borderRadius: 44, background: 'linear-gradient(180deg,#fffaf0,#ffe3b9)', boxShadow: `0 24px 50px rgba(110,40,30,${0.26 * (1 - ad * 0.7)}), inset 0 0 0 2px #fff`, opacity: 1 - ad * 0.45, transform: `scale(${1 - ad * 0.09})`, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+          <div key={i} style={{ position: 'absolute', left: 540 - 235 + d * L.gap, top: L.top + (372 * (L.k - 1)) / 2, width: 470, height: 372, borderRadius: 44, background: 'linear-gradient(180deg,#fffaf0,#ffe3b9)', boxShadow: `0 24px 50px rgba(110,40,30,${0.26 * (1 - ad * 0.7)}), inset 0 0 0 2px #fff`, opacity: 1 - ad * 0.45, transform: `scale(${(1 - ad * 0.09) * L.k})`, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
             <div style={{ marginTop: 34 }}><Coin icon={c.icon} size={168} spin={i === 0 ? lerp(t, 0, 26, 5.5, 0, Easing.out(Easing.cubic)) : lerp(t, -5, 22, Math.PI * 2, 0, Easing.out(Easing.cubic))} /></div>
             <div style={{ width: 110, height: 13, borderRadius: '50%', background: '#7a35203d', marginTop: 9 }} />
             <div style={{ fontWeight: 800, fontSize: 47, letterSpacing: '-.05em', marginTop: 13, whiteSpace: 'nowrap', fontVariantNumeric: 'tabular-nums' }}>{c.a(t)}</div>
@@ -45,8 +50,8 @@ export const Scene2: React.FC = () => {
           </div>
         );
       })}
-      <div style={{ position: 'absolute', left: 540 - 245, top: 462 + Math.sin(f / 20) * 4 }}>
-        <Phone width={490}>
+      <div style={{ position: 'absolute', left: 540 - L.phone.width / 2, top: L.phone.top + Math.sin(f / 20) * 4 }}>
+        <Phone width={L.phone.width}>
           {screens.map((s, i) => (Math.abs(i - pos) < 1 ? <div key={i} style={{ position: 'absolute', inset: 0, transform: `translateX(${(i - pos) * 100}%)` }}>{s}</div> : null))}
         </Phone>
       </div>
