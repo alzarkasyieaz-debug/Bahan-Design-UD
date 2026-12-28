@@ -41,6 +41,8 @@ Bunyi garis dan nada setiap kilometer dikira daripada data yang sama dengan gamb
 
 Suara AI: "Shahrul - Resonant Documentary Narrator", ElevenLabs `eleven_v4`. Kapsyen segerak dengan masa setiap perkataan daripada ElevenLabs. Suara AI tidak membaca ayat al-Quran dalam bahasa Arab; hanya terjemahannya dibaca, dan paparan terjemahan di skrin menjadi kapsyennya. Teks penutup syot 8 ditukar supaya sama dengan ucapan. Gambar, muzik dan masa syot sama dengan versi tanpa suara.
 
+**Adunan:** suara dikekalkan kering seperti rakaman asal, tanpa gema tambahan: hanya pelarasan nada ringan dan mampatan lembut 1.5:1. Koir, rebana dan bunyi suasana berada 10–12 LU di bawah suara dan bergerak perlahan antara ayat; angin, burung dan deru bandar kekal di bawah suara sepanjang babak supaya narasi sebati dengan gambar. Kelantangan akhir −15 LUFS. Audio ini diadun semula pada 28 Disember 2026; gambar tidak diubah.
+
 **Lesen suara: bukan untuk kegunaan komersial.** Rakaman ini dijana dengan pelan percuma ElevenLabs. Pelan itu tidak membenarkan kegunaan komersial dan meminta kredit kepada ElevenLabs apabila hasilnya dikongsi ([ElevenLabs](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform)). Untuk iklan, promosi pakej atau kerja klien, jana semula suara dengan pelan berbayar, atau guna versi tanpa suara.
 
 **Ganti suara:** letakkan rakaman baharu dalam `suara/rakaman/`, kemudian ubah `rakaman`, `dari` dan `hingga` dalam `suara/narasi.json`. Kapsyen bergerak bersama `mula`.
@@ -110,7 +112,8 @@ teks.mjs         Lapisan teks dan label (PNG lutsinar)
 suara/
   muzik.py       Koir, rebana dan kesan bunyi
   narasi.json    Skrip suara, kapsyen dan masa mula setiap ayat
-  adun.py        Adunan akhir (-14 LUFS), dengan atau tanpa suara latar
+  adun.py        Adunan akhir, dengan suara latar atau tanpa suara (-14 LUFS)
+  adun_dokumentari.py  Enjin adunan: suara kering, muzik dan bunyi suasana di bawahnya (-15 LUFS)
   rakaman/       Rakaman suara Shahrul (ElevenLabs)
 gabung.py        Kabur gerakan, gred warna, label, kompas, teks dan audio -> MP4
 fon/             Cinzel, Inter, Amiri dan Amiri Quran (OFL)

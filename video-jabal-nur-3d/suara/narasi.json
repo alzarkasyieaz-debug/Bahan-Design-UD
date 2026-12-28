@@ -2,7 +2,8 @@
   "enjin": "ElevenLabs, model eleven_v4",
   "suara": "Shahrul - Resonant Documentary Narrator (3wAdeKitQJn7okqCfJjb)",
   "rakaman": "rakaman/shahrul.mp3",
-  "nota": "mula = saat dalam video. dari/hingga = keratan dalam rakaman. kapsyen = [saat dalam rakaman, teks]; *bintang* = warna emas. aras = LUFS. Hujung ayat 3 dan 5 sengaja tamat sebelum pukulan dram (18.75 s dan 33.75 s).",
+  "tanpa_muzik": [[47.9, 52.4]],
+  "nota": "mula = saat dalam video. dari/hingga = keratan dalam rakaman. kapsyen = [saat dalam rakaman, teks]; *bintang* = warna emas. aras = LUFS. tanpa_muzik = masa ayat al-Quran dipaparkan. Hujung ayat 3 dan 5 sengaja tamat sebelum pukulan dram (18.75 s dan 33.75 s).",
   "ayat": [
     {"syot": 1, "mula": 1.00, "dari": 0.03, "hingga": 5.02, "aras": -15.0, "ucapan": "Dari kota suci Makkah, kita menuju ke sebuah gunung yang penuh sejarah.",
      "kapsyen": [[0.03, "Dari kota suci *Makkah*"], [1.80, "kita menuju ke sebuah gunung"], [3.60, "yang penuh sejarah"]]},
