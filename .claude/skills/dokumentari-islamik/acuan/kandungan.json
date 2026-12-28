@@ -1,0 +1,47 @@
+{
+  "judul_fail": "Badar al-Kubra: Jabal Malaikat, Medan Badar dan Madinah (ilustrasi 3D)",
+  "pembukaan": { "tajuk": "BADAR AL-KUBRA", "baris": "17 RAMADAN · 2 HIJRAH · 624 M", "sub": "Jabal Malaikat &nbsp;·&nbsp; Medan Badar &nbsp;·&nbsp; Madinah" },
+  "bab": {
+    "s2": { "tajuk": "MADINAH", "sub": "Ramadan, tahun kedua Hijrah" },
+    "s3": { "tajuk": "DARI MADINAH KE BADAR", "sub": "±150 km melalui jalan &nbsp;·&nbsp; ±112 km garis lurus", "nota": "Garis emas ialah laluan anggaran; ketinggian gunung ditegaskan 1.8 kali" },
+    "s4": { "tajuk": "BADAR HARI INI", "sub": "Lembah di barat daya Madinah" },
+    "s6": { "tajuk": "MALAM SEBELUM PERTEMPURAN", "sub": "Al-‘Arish, pondok kecil di tepi medan" },
+    "s7": { "tajuk": "FAJAR 17 RAMADAN", "sub": "Badar, tahun kedua Hijrah" },
+    "s10": { "tajuk": "MAKAM SYUHADA BADAR", "sub": "Tanah perkuburan di medan Badar, hari ini" }
+  },
+  "kad": {
+    "s3_kuda": { "x": 1452, "y": 272, "angka": "2", "teks": "ekor kuda" },
+    "s3_unta": { "x": 1640, "y": 272, "angka": "70", "teks": "ekor unta" },
+    "s10_a": { "x": 1010, "y": 70, "angka": "14", "teks": "sahabat gugur<br>syahid" },
+    "s10_b": { "x": 1310, "y": 70, "angka": "70", "teks": "Quraisy<br>terbunuh", "perak": true },
+    "s10_c": { "x": 1610, "y": 70, "angka": "70", "teks": "Quraisy<br>ditawan", "perak": true }
+  },
+  "digit": true,
+  "rujukan": { "s8_ruj": "Surah al-Anfal, ayat 9" },
+  "ayat": {
+    "arab": "وَلَقَدْ نَصَرَكُمُ ٱللَّهُ بِبَدْرٍ وَأَنتُمْ أَذِلَّةٌ",
+    "terjemahan": "“Dan sesungguhnya Allah telah menolong kamu mencapai kemenangan<br>dalam peperangan Badar, sedang kamu berkeadaan lemah …”",
+    "rujukan": "Surah Ali ‘Imran, sebahagian ayat 123 &nbsp;·&nbsp; terjemahan Abdullah Muhammad Basmeih"
+  },
+  "penutup": {
+    "tajuk": "BADAR AL-KUBRA",
+    "sub": "17 RAMADAN · 2 HIJRAH",
+    "nota": "Ilustrasi 3D berdasarkan data peta dan satelit sebenar; kedudukan pasukan, laluan dan binaan tahun 2 Hijrah ialah tafsiran daripada sirah<br>© OpenStreetMap contributors, Microsoft, Overture Maps &nbsp;·&nbsp; mengandungi data Copernicus Sentinel 2026 dan Copernicus DEM yang diubah suai<br>Suara latar: ElevenLabs"
+  },
+  "label": {
+    "l_nabawi": ["MASJID NABAWI", "binaan asal"], "l_uhud": ["JABAL UHUD"], "l_madinah": ["MADINAH"], "l_badar": ["BADAR"], "l_merah": ["LAUT MERAH"],
+    "l_malaikat": ["JABAL MALAIKAT", "±4.7 km dari medan"], "l_malaikat0": ["JABAL MALAIKAT"], "l_medan": ["MEDAN BADAR", "Makam Syuhada"], "l_bandar": ["BANDAR BADAR"],
+    "l_arish": ["MASJID AL-‘ARISH", "tapak pondok al-‘Arish"]
+  },
+  "km": 150,
+  "khas": {
+    "s5_garis": [76, 306],
+    "s5_kiri": "<div class=\"a bb\" style=\"left:118px;top:80px\">TENTERA ISLAM</div>",
+    "s5_kiri2": "<div class=\"a i\" style=\"left:120px;top:292px;font-size:27px;line-height:1\">di tepi lembah yang dekat</div>",
+    "s5_nota": "<div class=\"a i\" style=\"left:120px;top:340px;font-size:23px;line-height:1.45;opacity:.92;top:336px\">Setiap cahaya mewakili seorang tentera.<br>Rasulullah ﷺ tidak digambarkan.</div>",
+    "s5_garis2": "<div class=\"a\" style=\"left:1828px;top:76px;width:4px;height:250px;background:#dfe7f2;box-shadow:0 0 12px rgba(6,12,28,.5)\"></div>",
+    "s5_kanan": "<div class=\"a bb\" style=\"right:120px;top:80px\">TENTERA QURAISY</div>",
+    "s5_kanan2": "<div class=\"a i\" style=\"right:120px;top:292px;font-size:27px;line-height:1\">kira-kira, di tepi lembah yang jauh</div>",
+    "s5_nisbah": "<div class=\"a t\"><div class=\"no\" style=\"margin-top:118px;font-size:128px;letter-spacing:.02em\"><span class=\"g\">1</span> : <span style=\"color:#dfe7f2\">3</span></div></div>"
+  }
+}
