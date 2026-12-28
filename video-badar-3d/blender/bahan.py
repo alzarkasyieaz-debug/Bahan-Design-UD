@@ -536,7 +536,7 @@ def build_laluan(f):
     md = k.step(k.math('MAXIMUM', k.abs(k.sub(x, float(m0[0] + 8))), k.abs(k.sub(y, float(m0[1] + 8)))), 7.9, 6.2)
     col = k.mix(md, col, petak(k, 'mad', x, y))
     w = k.mul(k.sep(petak(k, 'air', x, y, 'Linear'))[0], dl)
-    w = k.math('MAXIMUM', w, k.mul(k.gt(.0005, z), k.sub(1.0, dl)))
+    w = k.add(w, k.mul(k.gt(.0005, z), k.sub(1.0, dl)))
     n1, n2 = k.noise(k.pos(), 1.6, 6.0, .68), k.noise(k.pos(), 7.0, 5.0, .7)
     jk = jejak(k)
     f1, f2 = k.sub(1.0, k.step(jk, .06, .30)), k.sub(1.0, k.step(jk, .015, .08))
@@ -556,6 +556,9 @@ def build_laluan(f):
     fz = k.mul(k.add(.03, k.mul(k.n('ShaderNodeFresnel', {'IOR': 1.33}).outputs[0], .8)), .55)
     sh = k.n('ShaderNodeMixShader', {0: fz, 1: k.n('ShaderNodeBsdfDiffuse', {'Color': (.012, .040, .070, 1)}).outputs[0], 2: gl}).outputs[0]
     finish(k, sh, (.05, .06, .08, 1))
+    k = new('daratan')                                                            # Tihamah di selatan peta (jauh dan berjerebu)
+    n1 = k.noise(k.pos(), .06, 7.0, .62)
+    finish(k, k.n('ShaderNodeBsdfDiffuse', {'Color': k.mix(k.step(n1, .34, .66), (.235, .176, .125, 1), (.325, .248, .178, 1))}).outputs[0], (.26, .20, .15, 1))
 
 
 def world():

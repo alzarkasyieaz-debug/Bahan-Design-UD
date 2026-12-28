@@ -73,9 +73,15 @@ z = nd.map_coordinates(Zs, [r_, s_], order=1, mode='nearest')
 mx = nd.map_coordinates(nd.maximum_filter(Z30[::2, ::2], 5), [r_ / 2, s_ / 2], order=1, mode='nearest')
 z = z + .45 * (mx - z) * np.clip((mx - z) / 60, 0, 1)            # puncak gunung kekal tajam
 laut = nd.map_coordinates(nd.uniform_filter((Z30 <= 0.05).astype(np.float32), 7), [r_, s_], order=1, mode='nearest')
-laut[r_ > 2 * n - 1] = 0
-# warna lengkap 250 m (tepi peta): satelit di mana ada, selebihnya warna gurun mengikut ketinggian dan cerun
+# DEM berhenti di 23 U: di selatannya, laut dikenali daripada warna satelit (gelap dan kebiruan); di barat mozek semuanya laut
 u, v = (X - X0) / px - .5, (Y - Y0) / px - .5
+biru = (M[..., 2] > M[..., 0] * 1.02) & (M.mean(-1) < .14)
+jl = int((2560000 - Y0) / px)                                 # jalur bawah mozek sahaja
+bs = np.pad(biru[:jl], ((40, 0), (40, 0)), mode='edge')
+bs = nd.binary_opening(nd.binary_fill_holes(nd.binary_closing(bs, iterations=12)), iterations=12)[40:, 40:]
+sel = r_ > 2 * n - 1
+laut[sel] = np.where(u < 0, 1, nd.map_coordinates(bs.astype(np.float32), [v, u], order=1, mode='nearest'))[sel]
+# warna lengkap 250 m (tepi peta): satelit di mana ada, selebihnya warna gurun mengikut ketinggian dan cerun
 kecil = np.stack([nd.map_coordinates(G(M[..., k], 1.6), [v, u], order=1, mode='nearest') for k in range(3)], -1)
 dalam = (u > 6) & (u < W - 7) & (v > 6) & (v < H - 7) & (Y > 2512000)
 gyy, gxx = np.gradient(z, st)
@@ -88,8 +94,10 @@ lb = np.clip((lb - .5) * 2, 0, 1)
 tepi = kecil * lb + gurun * (1 - lb)
 # laut: warna satelit biru gelap
 lautM = nd.map_coordinates(laut, np.meshgrid((Y0 + px * (np.arange(H) + .5) - gy[0]) / st, (X0 + px * (np.arange(W) + .5) - gx[0]) / st, indexing='ij'), order=1).astype(np.float32)
-biru = (M[..., 2] > M[..., 0] * 1.02) & (M.mean(-1) < .14)
+biru[:jl] |= bs
 air = np.clip(G((lautM > .5).astype(np.float32) * biru, 1.0) * 1.3 - .15, 0, 1)
+ke = np.clip((cv2.resize(nd.distance_transform_edt(np.pad(air[::4, ::4], 1, mode='edge') > .5).astype(np.float32)[1:-1, 1:-1] * px * 4, (W, H)) - 5000) / 3000, 0, 1)[..., None]
+M = M * (1 - ke) + np.array([.012, .030, .045], np.float32) * ke        # laut dalam: tiada bintik di sempadan mozek
 ekst = np.array([X0 - K[0], Y0 - K[1], X1 - K[0], Y1 - K[1]])
 Km = np.array(T.transform(39.6112, 24.4672)) - K
 mad = np.stack([s[f'mad_B0{k}'] for k in (4, 3, 2)], -1).astype(np.float32)[::-1] / 10000
@@ -128,7 +136,7 @@ d = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(P, axis=0).T))])
 zp = nd.map_coordinates(z, [(P[:, 1] + K[1] - gy[0]) / st, (P[:, 0] + K[0] - gx[0]) / st], order=1)
 print('laluan', round(d[-1] / 1000, 1), 'km; garis lurus', round(float(np.hypot(*(Q[-1] - Q[0]))) / 1000, 1), 'km; titik', len(P))
 np.savez_compressed(f'{out}/laluan.npz', z=np.where(laut > .5, np.minimum(z, 0), z).astype(np.float32), gx=(gx - K[0]).astype(np.float32), gy=(gy - K[1]).astype(np.float32), rgb=np.clip(M, 0, 1).astype(np.float16), air=air.astype(np.float16), ekst=ekst, mad=mad.astype(np.float16), mad_ekst=np.array([Km[0] - 8000, Km[1] - 8000, Km[0] + 8000, Km[1] + 8000]),
-                    tepi=np.clip(tepi, 0, 1).astype(np.float16), tepi_ekst=np.array([gx[0] - st / 2 - K[0], gy[0] - st / 2 - K[1], gx[-1] + st / 2 - K[0], gy[-1] + st / 2 - K[1]]),
+                    tepi=np.clip(tepi, 0, 1).astype(np.float16), pantai=np.array([X0 + px * (np.flatnonzero(biru[2] & (np.arange(W) > 0))[-1] + 1) - K[0], Y0 - K[1]]), tepi_ekst=np.array([gx[0] - st / 2 - K[0], gy[0] - st / 2 - K[1], gx[-1] + st / 2 - K[0], gy[-1] + st / 2 - K[1]]),
                     P=P.astype(np.float32), zp=zp.astype(np.float32), d=d.astype(np.float32), Q=Q, nama=np.array([a for a, _, _ in TT]))
 cv2.imwrite(f'{out}/l_tepi.jpg', (np.clip(tepi / .36, 0, 1) ** .5 * 255).astype(np.uint8)[::-2, ::2, ::-1])
 b = (np.clip(M[::4, ::4] / .36, 0, 1) ** .5 * 255).astype(np.uint8)[::-1, :, ::-1].copy()
