@@ -1,0 +1,51 @@
+{
+  "judul_fail": "Perang Uhud: Jabal Uhud, Bukit Pemanah dan Makam Syuhada (ilustrasi 3D)",
+  "pembukaan": { "tajuk": "PERANG UHUD", "baris": "SYAWAL · 3 HIJRAH · 625 M", "sub": "Bukit Pemanah &nbsp;·&nbsp; Jabal Uhud &nbsp;·&nbsp; Madinah" },
+  "bab": {
+    "s2": { "tajuk": "DARI MAKKAH KE UHUD", "sub": "±430 km melalui jalan &nbsp;·&nbsp; ±340 km garis lurus", "nota": "Garis perak ialah laluan anggaran; ketinggian gunung ditegaskan 2.2 kali" },
+    "s3": { "tajuk": "MADINAH KE UHUD", "sub": "Syawal, tahun ketiga Hijrah", "nota": "Setiap cahaya mewakili seorang. Rasulullah ﷺ tidak digambarkan." },
+    "s4": { "tajuk": "UHUD HARI INI", "sub": "±4 km di utara Masjid Nabawi" },
+    "s5": { "tajuk": "BUKIT PEMANAH", "sub": "Jabal al-Rumah, di belakang barisan tentera Islam" },
+    "s7": { "tajuk": "BUKIT DITINGGALKAN", "sub": "±10 orang kekal bersama Abdullah bin Jubair r.a." },
+    "s8": { "tajuk": "SERANGAN DARI BELAKANG", "sub": "Dipimpin Khalid bin al-Walid", "nota": "Ketika itu beliau belum memeluk Islam" },
+    "s9": { "tajuk": "SYUHADA UHUD", "sub": "±70 sahabat, antaranya Hamzah bin Abdul Muttalib r.a.", "nota": "Allah telah memaafkan mereka yang berpaling pada hari itu (rujuk Surah Ali ‘Imran, ayat 155)" },
+    "mk": { "tajuk": "MAKAM SYUHADA UHUD", "sub": "Antara Bukit Pemanah dan Jabal Uhud" }
+  },
+  "kad": {
+    "s2_a": { "x": 1270, "y": 272, "angka": "3,000", "teks": "kira-kira, tentera Quraisy", "perak": true },
+    "s2_b": { "x": 1640, "y": 272, "angka": "200", "teks": "berkuda", "perak": true },
+    "s3_a": { "x": 930, "y": 70, "angka": "1,000", "teks": "kira-kira, keluar<br>dari Madinah" },
+    "s3_b": { "x": 1310, "y": 70, "angka": "300", "teks": "berpatah<br>balik", "perak": true },
+    "s3_c": { "x": 1610, "y": 70, "angka": "700", "teks": "meneruskan<br>perjalanan" },
+    "s5_a": { "x": 1640, "y": 272, "angka": "50", "teks": "pemanah" },
+    "s9_a": { "x": 1640, "y": 272, "angka": "70", "teks": "sahabat gugur<br>syahid" }
+  },
+  "digit": true,
+  "rujukan": { "s5_ruj": "Riwayat al-Bukhari, no. 3039", "mk_ruj": "Riwayat al-Bukhari, no. 4083 &nbsp;·&nbsp; Muslim, no. 1393" },
+  "ayat": {
+    "arab": "وَلَا تَهِنُواْ وَلَا تَحۡزَنُواْ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ إِن كُنتُم مُّؤۡمِنِينَ",
+    "terjemahan": "“Dan janganlah kamu merasa lemah, dan janganlah kamu berdukacita, padahal kamulah<br>orang-orang yang tertinggi jika kamu orang-orang yang beriman.”",
+    "rujukan": "Surah Ali ‘Imran, ayat 139 &nbsp;·&nbsp; terjemahan Abdullah Muhammad Basmeih, tanpa huraian dalam kurungan"
+  },
+  "penutup": {
+    "tajuk": "PERANG UHUD",
+    "sub": "SYAWAL · 3 HIJRAH",
+    "nota": "Ilustrasi 3D berdasarkan data peta dan satelit sebenar; kedudukan pasukan, laluan dan rupa bumi tahun 3 Hijrah ialah tafsiran daripada sirah<br>© OpenStreetMap contributors, Microsoft, Overture Maps &nbsp;·&nbsp; mengandungi data Copernicus Sentinel 2026 dan Copernicus DEM yang diubah suai<br>Suara latar: Osman (Microsoft)"
+  },
+  "label": {
+    "l_makkah": ["MAKKAH"], "l_merah": ["LAUT MERAH"], "l_uhudp": ["UHUD", "di utara Madinah"], "l_nabawi": ["MASJID NABAWI", "binaan asal"], "l_uhudm": ["JABAL UHUD"],
+    "l_uhud": ["JABAL UHUD", "1,077 m aras laut"], "l_bukit": ["BUKIT PEMANAH", "Jabal al-Rumah"], "l_makam": ["MAKAM SYUHADA"], "l_masjid": ["MASJID SAYYID AL-SYUHADA"]
+  },
+  "km": 430,
+  "khas": {
+    "gelap_laluan": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse 820px 300px at 1520px 350px,rgba(8,14,30,0.56),rgba(8,14,30,0.31) 48%,rgba(8,14,30,0) 100%)\"></div>",
+    "gelap_syahid": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse 430px 230px at 1745px 365px,rgba(8,14,30,0.46),rgba(8,14,30,0.25) 48%,rgba(8,14,30,0) 100%)\"></div>",
+    "s6_garis": "<div class=\"a\" style=\"left:88px;top:76px;width:4px;height:250px;background:#dfe7f2;box-shadow:0 0 12px rgba(6,12,28,.5)\"></div>",
+    "s6_kiri": "<div class=\"a bb\" style=\"left:118px;top:80px\">TENTERA QURAISY</div>",
+    "s6_kiri2": "<div class=\"a i\" style=\"left:120px;top:292px;font-size:27px;line-height:1\">kira-kira, 200 daripadanya berkuda</div>",
+    "s6_garis2": "<div class=\"a\" style=\"left:1828px;top:76px;width:4px;height:306px;background:#f3d290;box-shadow:0 0 12px rgba(6,12,28,.5)\"></div>",
+    "s6_kanan": "<div class=\"a bb\" style=\"right:120px;top:80px\">TENTERA ISLAM</div>",
+    "s6_kanan2": "<div class=\"a i\" style=\"right:120px;top:292px;font-size:27px;line-height:1\">kira-kira, membelakangi Uhud</div>",
+    "s6_nota": "<div class=\"a i\" style=\"right:120px;top:336px;font-size:23px;line-height:1.45;opacity:.92;text-align:right\">Setiap cahaya mewakili seorang tentera.<br>Rasulullah ﷺ tidak digambarkan.</div>"
+  }
+}

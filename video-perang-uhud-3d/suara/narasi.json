@@ -1,0 +1,597 @@
+{
+ "enjin": "edge-tts",
+ "suara": "ms-MY-OsmanNeural",
+ "rakaman": "rakaman/osman.mp3",
+ "nota": "mula = saat dalam video. dari/hingga = keratan dalam rakaman. kapsyen = [saat dalam rakaman, teks]; *bintang* = warna emas. aras = LUFS. Dijana oleh suara/rakam.py. Syot 10: terjemahan ayat sudah dipaparkan, jadi tiada kapsyen tambahan.",
+ "tanpa_muzik": [
+  [
+   87.5,
+   100.0
+  ]
+ ],
+ "ayat": [
+  {
+   "syot": 1,
+   "mula": 1.6,
+   "dari": 0.3,
+   "hingga": 6.51,
+   "aras": -15.0,
+   "ucapan": "Di kaki gunung inilah, pada bulan Syawal, tahun ketiga Hijrah, tentera Islam diuji.",
+   "kata": [
+    0.3,
+    0.41,
+    0.77,
+    1.13,
+    1.97,
+    2.15,
+    2.5,
+    3.24,
+    3.68,
+    4.09,
+    4.86,
+    5.21,
+    5.72
+   ],
+   "kapsyen": [
+    [
+     0.3,
+     "Di kaki gunung inilah"
+    ],
+    [
+     1.97,
+     "*Syawal*, tahun ketiga Hijrah"
+    ],
+    [
+     4.86,
+     "tentera Islam *diuji*"
+    ]
+   ]
+  },
+  {
+   "syot": 2,
+   "mula": 11.0,
+   "dari": 7.06,
+   "hingga": 10.99,
+   "aras": -15.0,
+   "ucapan": "Setahun selepas Badar, Quraisy kembali untuk membalas dendam.",
+   "kata": [
+    7.06,
+    7.54,
+    7.97,
+    8.66,
+    9.07,
+    9.51,
+    9.85,
+    10.32
+   ],
+   "kapsyen": [
+    [
+     7.06,
+     "Setahun selepas *Badar*"
+    ],
+    [
+     8.66,
+     "Quraisy kembali untuk membalas dendam"
+    ]
+   ]
+  },
+  {
+   "syot": 2,
+   "mula": 15.6,
+   "dari": 11.54,
+   "hingga": 14.37,
+   "aras": -15.0,
+   "ucapan": "Kira-kira tiga ribu orang, mara dari Makkah.",
+   "kata": [
+    11.54,
+    12.0,
+    12.29,
+    12.5,
+    13.13,
+    13.47,
+    13.73
+   ],
+   "kapsyen": [
+    [
+     11.54,
+     "Kira-kira *3,000 orang*"
+    ],
+    [
+     13.13,
+     "mara dari *Makkah*"
+    ]
+   ]
+  },
+  {
+   "syot": 3,
+   "mula": 20.6,
+   "dari": 14.92,
+   "hingga": 20.44,
+   "aras": -15.0,
+   "ucapan": "Nabi Muhammad, sallallahu alaihi wasallam, keluar bersama kira-kira seribu orang.",
+   "kata": [
+    14.92,
+    15.25,
+    16.08,
+    16.67,
+    17.17,
+    18.0,
+    18.44,
+    18.93,
+    19.43,
+    19.78
+   ],
+   "kapsyen": [
+    [
+     14.92,
+     "Nabi Muhammad ﷺ"
+    ],
+    [
+     18.0,
+     "keluar bersama kira-kira *1,000 orang*"
+    ]
+   ]
+  },
+  {
+   "syot": 3,
+   "mula": 26.7,
+   "dari": 20.99,
+   "hingga": 24.07,
+   "aras": -15.0,
+   "ucapan": "Di pertengahan jalan, tiga ratus berpatah balik.",
+   "kata": [
+    20.99,
+    21.13,
+    21.72,
+    22.36,
+    22.66,
+    23.05,
+    23.53
+   ],
+   "kapsyen": [
+    [
+     20.99,
+     "Di pertengahan jalan"
+    ],
+    [
+     22.36,
+     "*300* berpatah balik"
+    ]
+   ]
+  },
+  {
+   "syot": 3,
+   "mula": 30.35,
+   "dari": 24.62,
+   "hingga": 25.92,
+   "aras": -15.0,
+   "ucapan": "Tinggal tujuh ratus.",
+   "kata": [
+    24.62,
+    24.97,
+    25.26
+   ],
+   "kapsyen": [
+    [
+     24.62,
+     "Tinggal *700 orang*"
+    ]
+   ]
+  },
+  {
+   "syot": 4,
+   "mula": 33.6,
+   "dari": 26.47,
+   "hingga": 28.36,
+   "aras": -15.0,
+   "ucapan": "Inilah Uhud, hari ini.",
+   "kata": [
+    26.47,
+    26.87,
+    27.54,
+    27.76
+   ],
+   "kapsyen": [
+    [
+     26.47,
+     "Inilah *Uhud*, hari ini"
+    ]
+   ]
+  },
+  {
+   "syot": 4,
+   "mula": 37.0,
+   "dari": 28.91,
+   "hingga": 33.37,
+   "aras": -15.0,
+   "ucapan": "Di selatan gunung, sebuah bukit kecil. Bukit Pemanah.",
+   "kata": [
+    28.91,
+    29.01,
+    29.44,
+    30.06,
+    30.46,
+    30.83,
+    32.33,
+    32.76
+   ],
+   "kapsyen": [
+    [
+     28.91,
+     "Di selatan gunung, sebuah bukit kecil"
+    ],
+    [
+     32.33,
+     "*Bukit Pemanah*"
+    ]
+   ]
+  },
+  {
+   "syot": 5,
+   "mula": 43.4,
+   "dari": 33.92,
+   "hingga": 36.26,
+   "aras": -15.0,
+   "ucapan": "Lima puluh pemanah ditempatkan di sini.",
+   "kata": [
+    33.92,
+    34.18,
+    34.43,
+    34.88,
+    35.55,
+    35.68
+   ],
+   "kapsyen": [
+    [
+     33.92,
+     "*50 pemanah*"
+    ],
+    [
+     34.88,
+     "ditempatkan di sini"
+    ]
+   ]
+  },
+  {
+   "syot": 5,
+   "mula": 46.9,
+   "dari": 36.81,
+   "hingga": 41.99,
+   "aras": -15.0,
+   "ucapan": "Pesan Rasulullah, sallallahu alaihi wasallam: jangan tinggalkan tempat ini.",
+   "kata": [
+    36.81,
+    37.15,
+    38.14,
+    38.71,
+    39.21,
+    40.07,
+    40.46,
+    41.07,
+    41.41
+   ],
+   "kapsyen": [
+    [
+     36.81,
+     "Pesan Rasulullah ﷺ"
+    ],
+    [
+     40.07,
+     "“*Jangan tinggalkan* tempat ini”"
+    ]
+   ]
+  },
+  {
+   "syot": 6,
+   "mula": 53.3,
+   "dari": 42.54,
+   "hingga": 44.93,
+   "aras": -15.0,
+   "ucapan": "Tujuh ratus, berdepan tiga ribu.",
+   "kata": [
+    42.54,
+    42.81,
+    43.51,
+    44.06,
+    44.38
+   ],
+   "kapsyen": [
+    [
+     42.54,
+     "*700 orang*"
+    ],
+    [
+     43.51,
+     "berdepan *3,000*"
+    ]
+   ]
+  },
+  {
+   "syot": 6,
+   "mula": 58.2,
+   "dari": 45.48,
+   "hingga": 48.44,
+   "aras": -15.0,
+   "ucapan": "Dengan izin Allah, barisan Quraisy berundur.",
+   "kata": [
+    45.48,
+    45.72,
+    46.13,
+    46.85,
+    47.3,
+    47.7
+   ],
+   "kapsyen": [
+    [
+     45.48,
+     "Dengan izin Allah"
+    ],
+    [
+     46.85,
+     "barisan Quraisy *berundur*"
+    ]
+   ]
+  },
+  {
+   "syot": 7,
+   "mula": 63.2,
+   "dari": 48.99,
+   "hingga": 53.21,
+   "aras": -15.0,
+   "ucapan": "Menyangka kemenangan sudah di tangan, kebanyakan pemanah turun dari bukit.",
+   "kata": [
+    48.99,
+    49.44,
+    49.93,
+    50.31,
+    50.43,
+    51.11,
+    51.63,
+    52.15,
+    52.45,
+    52.68
+   ],
+   "kapsyen": [
+    [
+     48.99,
+     "Menyangka kemenangan sudah di tangan"
+    ],
+    [
+     51.11,
+     "kebanyakan pemanah *turun dari bukit*"
+    ]
+   ]
+  },
+  {
+   "syot": 8,
+   "mula": 70.7,
+   "dari": 53.76,
+   "hingga": 57.02,
+   "aras": -15.0,
+   "ucapan": "Pasukan berkuda Quraisy, memusing dari belakang bukit.",
+   "kata": [
+    53.76,
+    54.15,
+    54.56,
+    55.33,
+    55.86,
+    56.09,
+    56.49
+   ],
+   "kapsyen": [
+    [
+     53.76,
+     "Pasukan berkuda Quraisy"
+    ],
+    [
+     55.33,
+     "memusing dari *belakang bukit*"
+    ]
+   ]
+  },
+  {
+   "syot": 8,
+   "mula": 75.2,
+   "dari": 57.57,
+   "hingga": 58.62,
+   "aras": -15.0,
+   "ucapan": "Keadaan berubah.",
+   "kata": [
+    57.57,
+    57.97
+   ],
+   "kapsyen": [
+    [
+     57.57,
+     "Keadaan berubah"
+    ]
+   ]
+  },
+  {
+   "syot": 9,
+   "mula": 78.3,
+   "dari": 59.17,
+   "hingga": 62.7,
+   "aras": -15.5,
+   "ucapan": "Rasulullah, sallallahu alaihi wasallam, cedera.",
+   "kata": [
+    59.17,
+    60.14,
+    60.74,
+    61.26,
+    62.06
+   ],
+   "kapsyen": [
+    [
+     59.17,
+     "Rasulullah ﷺ cedera"
+    ]
+   ]
+  },
+  {
+   "syot": 9,
+   "mula": 82.4,
+   "dari": 63.25,
+   "hingga": 67.11,
+   "aras": -15.5,
+   "ucapan": "Tujuh puluh sahabat gugur syahid, antaranya Saidina Hamzah.",
+   "kata": [
+    63.25,
+    63.54,
+    63.83,
+    64.29,
+    64.65,
+    65.34,
+    65.9,
+    66.41
+   ],
+   "kapsyen": [
+    [
+     63.25,
+     "*70 sahabat* gugur syahid"
+    ],
+    [
+     65.34,
+     "antaranya *Saidina Hamzah r.a.*"
+    ]
+   ]
+  },
+  {
+   "syot": 10,
+   "mula": 88.3,
+   "dari": 67.66,
+   "hingga": 68.69,
+   "aras": -16.0,
+   "ucapan": "Firman Allah:",
+   "kata": [
+    67.66,
+    68.05
+   ]
+  },
+  {
+   "syot": 10,
+   "mula": 89.9,
+   "dari": 69.24,
+   "hingga": 78.25,
+   "aras": -16.0,
+   "ucapan": "Dan janganlah kamu merasa lemah, dan janganlah kamu berdukacita, padahal kamulah orang-orang yang tertinggi, jika kamu orang-orang yang beriman.",
+   "kata": [
+    69.24,
+    69.43,
+    69.91,
+    70.22,
+    70.58,
+    71.19,
+    71.41,
+    71.89,
+    72.22,
+    73.41,
+    73.83,
+    74.33,
+    74.96,
+    75.16,
+    76.04,
+    76.39,
+    76.69,
+    77.37,
+    77.56
+   ]
+  },
+  {
+   "syot": 11,
+   "mula": 100.35,
+   "dari": 78.8,
+   "hingga": 80.91,
+   "aras": -15.5,
+   "ucapan": "Para syuhada dimakamkan di sini.",
+   "kata": [
+    78.8,
+    79.04,
+    79.48,
+    80.2,
+    80.33
+   ],
+   "kapsyen": [
+    [
+     78.8,
+     "Para *syuhada* dimakamkan di sini"
+    ]
+   ]
+  },
+  {
+   "syot": 11,
+   "mula": 103.0,
+   "dari": 81.46,
+   "hingga": 88.41,
+   "aras": -15.5,
+   "ucapan": "Sabda Rasulullah, sallallahu alaihi wasallam: Uhud, gunung yang mencintai kita dan kita mencintainya.",
+   "kata": [
+    81.46,
+    81.86,
+    82.79,
+    83.37,
+    83.87,
+    84.65,
+    85.35,
+    85.83,
+    85.97,
+    86.57,
+    86.91,
+    87.13,
+    87.43
+   ],
+   "kapsyen": [
+    [
+     81.46,
+     "Sabda Rasulullah ﷺ"
+    ],
+    [
+     84.65,
+     "“Uhud, gunung yang *mencintai kita*"
+    ],
+    [
+     86.91,
+     "dan kita *mencintainya*”"
+    ]
+   ]
+  },
+  {
+   "syot": 12,
+   "mula": 111.0,
+   "dari": 88.96,
+   "hingga": 89.85,
+   "aras": -15.0,
+   "ucapan": "Perang Uhud.",
+   "kata": [
+    88.96,
+    89.21
+   ]
+  },
+  {
+   "syot": 12,
+   "mula": 112.6,
+   "dari": 90.4,
+   "hingga": 93.98,
+   "aras": -15.0,
+   "ucapan": "Taat ketika menang. Sabar ketika diuji.",
+   "kata": [
+    90.4,
+    90.67,
+    91.0,
+    92.43,
+    92.9,
+    93.23
+   ],
+   "penutup": [
+    [
+     90.4,
+     "Taat ketika menang."
+    ],
+    [
+     92.43,
+     "Sabar ketika diuji."
+    ]
+   ]
+  }
+ ]
+}
