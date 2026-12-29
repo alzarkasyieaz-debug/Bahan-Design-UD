@@ -2,7 +2,7 @@
 
 Video menegak 1080x1920, 60 saat, 30 fps. Setiap bingkai dilukis dengan three.js dan dikod (H.264) di dalam headless Chrome. **FFmpeg tidak digunakan.** Python hanya untuk data peta, muzik dan adunan audio.
 
-**Status suara:** skrip sudah siap, tetapi suara Shahrul belum dirakam kerana kredit ElevenLabs tidak mencukupi (skrip 459 aksara). Fail `out/masjid-shah-alam-fpv-tanpa-suara.mp4` ialah versi pratonton: gambar, kapsyen, muzik dan bunyi lengkap, tanpa narator. Masa kapsyen di dalamnya ialah anggaran.
+**Status suara:** skrip sudah siap, tetapi suara Shahrul belum dirakam kerana kredit ElevenLabs tidak mencukupi (skrip 459 aksara). Versi pratonton (gambar, kapsyen, muzik dan bunyi lengkap, tanpa narator) dihantar terus dan tidak disimpan dalam repo kerana saiznya. Masa kapsyen dalam pratonton ialah anggaran.
 
 ## Jalan cerita
 
