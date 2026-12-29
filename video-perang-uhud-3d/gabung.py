@@ -636,7 +636,7 @@ def main():
            '-maxrate', '5900k', '-bufsize', '12M', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
            *([] if bh else ['-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-t', str(km.DUR), '-metadata:s:a:0', 'language=msa']), '-movflags', '+faststart', '-metadata', f'title={JUDUL}', OUT]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    with Pool(int(os.environ.get('KERJA', '4'))) as pool:
+    with Pool(int(os.environ.get('KERJA', '4')), maxtasksperchild=12) as pool:      # pekerja diganti berkala: ingatannya membesar hingga ±3.7 GB selepas ±330 bingkai
         for i, fr in enumerate(pool.imap(bingkai, range(a, z), chunksize=6 if bh else 12)):
             p.stdin.write(fr.tobytes())
             if i % 120 == 119:
