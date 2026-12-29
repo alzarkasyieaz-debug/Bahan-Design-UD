@@ -33,7 +33,7 @@
     "nota": "Ilustrasi 3D berdasarkan data peta dan satelit sebenar; kedudukan pasukan, laluan dan rupa bumi tahun 3 Hijrah ialah tafsiran daripada sirah<br>© OpenStreetMap contributors, Microsoft, Overture Maps &nbsp;·&nbsp; mengandungi data Copernicus Sentinel 2026 dan Copernicus DEM yang diubah suai<br>Suara latar: Osman (Microsoft)"
   },
   "label": {
-    "l_makkah": ["MAKKAH"], "l_merah": ["LAUT MERAH"], "l_uhudp": ["UHUD", "di utara Madinah"], "l_nabawi": ["MASJID NABAWI", "binaan asal"], "l_uhudm": ["JABAL UHUD"],
+    "l_makkah": ["MAKKAH"], "l_uhudp": ["UHUD", "di utara Madinah"], "l_nabawi": ["MASJID NABAWI", "binaan asal"], "l_uhudm": ["JABAL UHUD"],
     "l_uhud": ["JABAL UHUD", "1,077 m aras laut"], "l_bukit": ["BUKIT PEMANAH", "Jabal al-Rumah"], "l_makam": ["MAKAM SYUHADA"], "l_masjid": ["MASJID SAYYID AL-SYUHADA"]
   },
   "km": 430,

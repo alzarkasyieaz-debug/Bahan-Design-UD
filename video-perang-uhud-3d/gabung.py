@@ -101,11 +101,11 @@ class Muka:
 _g, _b, _m, _h = (np.load(f'{OLAH}/{n}.npz') for n in ('medan', 'bukit', 'madinah', 'halaman'))
 tanah = Muka(_b['lama'], _b['x'], _b['y'], Muka(_g['z'], _g['x'], _g['y']), 8)      # medan Uhud 3 Hijrah, termasuk Bukit Pemanah
 tanahM = Muka(_h['z'], _h['x'], _h['y'], Muka(_m['z'], _m['ax'], _m['ay']), 14)     # Madinah 3 Hijrah
-TEMPAT = dict(makkah=tuple(LP[0]), uhudp=tuple(LP[-1]), merah=(-112.0, -262.0, 0.0), nabawi=(20, 40, 5.5), uhud=(260, 960, 176), bukit=(12, -12, 11), makam=(-40, 168, 2.5), masjid=(62, 132, 32))
+TEMPAT = dict(makkah=tuple(LP[0]), uhudp=tuple(LP[-1]), nabawi=(20, 40, 5.5), uhud=(260, 960, 176), bukit=(12, -12, 11), makam=(-40, 168, 2.5), masjid=(62, 132, 32))
 TEMPAT['uhudm'] = tuple(json.load(open(f'{SINI}/data/tempat.json', encoding='utf-8'))['uhud'])
 # label: (nama PNG, titik, masuk, keluar, anjakan sudut plat dari titik, sudut plat yang disambung garis)
-LABEL = [('l_makkah', 'makkah', 10.9, 19.85, (84, 60), 'kiri_atas'), ('l_merah', 'merah', 13.4, 18.2, (56, -52), 'kiri_bawah'), ('l_uhudp', 'uhudp', 14.6, 19.85, (96, -48), 'kiri_bawah'),
-         ('l_nabawi', 'nabawi', 20.9, 25.4, (-96, -118), 'kanan_bawah'), ('l_uhudm', 'uhudm', 24.2, 32.3, (-92, -36), 'kanan_bawah'),
+LABEL = [('l_makkah', 'makkah', 10.9, 13.4, (84, 60), 'kiri_atas'), ('l_uhudp', 'uhudp', 14.6, 19.85, (96, -48), 'kiri_bawah'),
+         ('l_nabawi', 'nabawi', 20.9, 25.4, (-206, -120), 'kanan_bawah'), ('l_uhudm', 'uhudm', 24.2, 32.3, (-92, -36), 'kanan_bawah'),
          ('l_uhud', 'uhud', kata(4, 'Uhud') - .1, 38.4, (-80, -100), 'kanan_bawah'), ('l_makam', 'makam', 39.0, 42.2, (-84, -92), 'kanan_bawah'), ('l_bukit', 'bukit', kata(4, 'Bukit Pemanah') - .1, 42.2, (92, -84), 'kiri_bawah'),
          ('l_masjid', 'masjid', 101.6, 109.6, (70, -236), 'kiri_bawah')]
 KM = (11.7, 18.7, 19.85)                                        # garis laluan mula dilukis, tiba, kiraan km hilang (jumlah km daripada kandungan.json). None jika tiada
@@ -505,16 +505,24 @@ def label(x, t, kam):
         h, w = al.shape[:2]
         c = p + (dx, dy)
         c[0] = min(W - 60 - (0 if 'kanan' in sudut else w), max(60 + (w if 'kanan' in sudut else 0), c[0]))      # plat kekal dalam bingkai
+        atas = c[1] - (h if 'bawah' in sudut else 0)
+        o *= S((atas + 4) / 28) * S((H + 4 - atas - h) / 28)    # pudar sebelum plat terpotong di tepi atas atau bawah bingkai
+        if o <= 0:
+            continue
         garis(x, p, c, E((t - a) / .35), min(1, (t - a) / .15) * o, EMAS, 7)
         u = E((t - a - .22) / .40)
         if u > 0:
-            tampal(x, rgb, al, c[1] - (h if 'bawah' in sudut else 0), c[0] - (w if 'kanan' in sudut else 0) + (10 if 'kanan' in sudut else -10) * (1 - u), u * o)
+            tampal(x, rgb, al, atas, c[0] - (w if 'kanan' in sudut else 0) + (10 if 'kanan' in sudut else -10) * (1 - u), u * o)
     if KM and KM[0] <= t < KM[2]:                              # kiraan kilometer di hadapan garis
         p = kepala(t, kam)
         rgb, al, _ = tex(f'km_{int(round(maju(t) * ISI["km"])):03d}')
         d = S((t - KM[1] + .6) / 1.0)                           # di hujung laluan, angka turun ke bawah titik supaya tidak bertindih dengan label
         h, w = al.shape[:2]                                    # di sebelah kiri hujung garis; di hujung laluan, tepat di bawah titik
-        tampal(x, rgb, al, p[1] - h / 2 * (1 - d) + 28 * d, p[0] - (24 + w) * (1 - d) - w / 2 * d, min(1, (t - KM[0]) / .3) * min(1, max(0, (KM[2] - t) / .28)))
+        px, py = p[0] - (24 + w) * (1 - d) - w / 2 * d, p[1] - h / 2 * (1 - d) + 28 * d
+        bawah = 760 + 165 * S((px - 800) / 90)                  # tersembunyi selagi hujung garis berada di belakang blok tajuk atau kapsyen
+        op = min(1, (t - KM[0]) / .3) * min(1, max(0, (KM[2] - t) / .28)) * S((bawah - py - h) / 50)
+        if op > 0:
+            tampal(x, rgb, al, py, px, op)
 
 
 def kompas(x, t, kam):

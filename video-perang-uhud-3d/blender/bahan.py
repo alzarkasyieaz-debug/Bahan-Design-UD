@@ -267,12 +267,11 @@ def batu_bukit(k, p, z, N, jk, tanah):
     lp = hg(1.0, 5.0, .68, 0.0, k.comb(k.mul(x, .10), k.mul(y, .10), k.mul(k.add(z, w), .62)), .62)
     n1, n2, n3 = hg(.22, 5.0, .64), hg(1.15, 6.0, .70), hg(5.2, 5.0, .72)
     gg = k.comb(k.add(x, k.mul(k.sub(n2, .5), 1.5)), k.add(y, k.mul(k.sub(n1, .5), 2.6)), k.mul(z, 1.5))
-    v1 = k.n('ShaderNodeTexVoronoi', {'Vector': gg, 'Scale': .30}, feature='DISTANCE_TO_EDGE').outputs['Distance']
-    v2 = k.n('ShaderNodeTexVoronoi', {'Vector': gg, 'Scale': .92}, feature='DISTANCE_TO_EDGE').outputs['Distance']
+    e1, e2 = (k.abs(k.sub(k.noise(p, a, 3.0, .55, b), .5)) for a, b in ((.17, 1.6), (.62, 1.1)))   # retakan daripada garis kontur hingar, bukan sel poligon
     v3 = k.n('ShaderNodeTexVoronoi', {'Vector': gg, 'Scale': .92}, feature='F1').outputs['Color']
     f1, f2, f3 = (k.sub(1.0, k.step(jk, a, b)) for a, b in ((.5, 2.0), (.16, .7), (.05, .24)))
     pc = k.step(n1, .44, .60)                                                              # retakan berkelompok, bukan jaring sekata
-    r1, r2 = k.mul(k.step(v1, .055, .0), f1, k.step(n2, .36, .56)), k.mul(k.step(v2, .075, .0), f2, pc)
+    r1, r2 = k.mul(k.step(e1, .016, .0), f1, k.step(n2, .40, .58)), k.mul(k.step(e2, .020, .0), f2, pc)
     c = k.mix(.55, k.mix(k.step(lp, .30, .70), (.118, .074, .051, 1), (.262, .168, .110, 1)), k.mix(1.0, tanah, (.80, .74, .70, 1), 'MULTIPLY'))
     c = k.mix(1.0, c, k.mix(k.step(n1, .32, .68), (.70, .67, .66, 1), (1.20, 1.18, 1.15, 1)), 'MULTIPLY')
     c = k.mix(k.mul(f2, .75), c, k.mix(1.0, c, k.mix(k.step(n2, .34, .66), (.58, .56, .56, 1), (1.30, 1.27, 1.22, 1)), 'MULTIPLY'))
@@ -280,7 +279,7 @@ def batu_bukit(k, p, z, N, jk, tanah):
     c = k.mix(k.mul(f3, .55), c, k.mix(1.0, c, k.mix(k.step(n3, .36, .66), (.62, .61, .61, 1), (1.24, 1.22, 1.20, 1)), 'MULTIPLY'))
     debu = k.mul(k.step(N, .80, .97), k.step(n2, .62, .40))
     c = k.mix(k.mul(debu, .62), c, k.mix(k.step(n3, .35, .7), (.300, .218, .150, 1), (.390, .295, .208, 1)))
-    c = k.mix(k.mul(k.math('MAXIMUM', r1, k.mul(r2, .55)), .55), c, (.050, .034, .026, 1))
+    c = k.mix(k.mul(k.math('MAXIMUM', r1, k.mul(r2, .42)), .55), c, (.050, .034, .026, 1))
     h = k.add(k.add(k.mul(lp, 1.7), k.mul(n2, f2, .55)), k.add(k.mul(n3, f3, .10), k.mul(k.sep(v3)[1], f2, .22)))
     h = k.sub(h, k.add(k.mul(r1, .30), k.mul(r2, .09)))
     return c, h, k.step(z, .9, 2.4)
@@ -348,9 +347,9 @@ def bumi(name, tampal=False, bukit=False):
         batu, hbk, topeng = batu_bukit(k, p, z, N, jk, s2)
         fr = k.math('MAXIMUM', fr, topeng)
     col = k.mix(ps, k.mix(fr, kk, batu), pc)
-    # semak akasia dari jauh: titik hijau tua di dataran dan wadi
+    # semak akasia dari jauh: titik hijau tua di dataran dan wadi (dari dekat, semak 3D sudah ada)
     sm = k.n('ShaderNodeTexVoronoi', {'Vector': k.comb(x, y, 0.0), 'Scale': .034}, feature='F1')
-    smk = k.mul(k.step(sm.outputs['Distance'], .095, .045), k.gt(k.sep(sm.outputs['Color'])[0], .62), tps, k.sub(1.0, fr))
+    smk = k.mul(k.step(sm.outputs['Distance'], .095, .045), k.gt(k.sep(sm.outputs['Color'])[0], .62), tps, k.sub(1.0, fr), k.step(jk, .25, .8))
     col = k.mix(k.mul(smk, .8), col, (.052, .055, .028, 1))
     # ---- kawasan bandar hari ini
     kota = k.mul(k.step(ax[1], .05, .22), md)
