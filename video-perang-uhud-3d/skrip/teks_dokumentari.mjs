@@ -73,7 +73,7 @@ for (const [k, v] of Object.entries(D.kad || {})) L[k] = `<div class="kd ${v.per
 // digit kiraan besar (dg emas, dp perak); lebar tetap supaya nombor tidak bergoyang
 if (D.digit) for (const [k, w] of [['dg', '#f3d290'], ['dp', '#dfe7f2']]) for (const c of '0123456789,') L[`${k}_${c === ',' ? 'koma' : c}`] = `<div class="a no" style="left:100px;top:100px;width:${c === ',' ? 50 : 118}px;text-align:center;font-size:160px;color:${w}">${c}</div>`;
 // ayat al-Quran: rasm Uthmani, terjemahan, rujukan (atas, tengah)
-for (const [k, v] of Object.entries(D.rujukan || {})) L[k] = `<div class="a i g t" style="top:892px;font-size:29px;line-height:1.2;letter-spacing:.02em">${v}</div>`;
+for (const [k, v] of Object.entries(D.rujukan || {})) L[k] = `<div class="a i g t" style="top:884px;font-size:29px;line-height:1.2;letter-spacing:.02em"><span style="display:inline-block;padding:7px 18px 9px;background:rgba(8,16,36,.64);border-radius:5px">${v}</span></div>`;      // plat seperti kapsyen: rujukan hadis mesti jelas walaupun di atas bangunan putih
 if (D.ayat) {
   L.ayat_ar = `<div class="a t" dir="rtl" lang="ar" style="top:20px;font-family:Quran;font-size:88px;line-height:1.75;color:#fff6df">${D.ayat.arab}</div>`;
   L.ayat_ms = `<div class="a i t" style="top:224px;font-size:36px;line-height:1.42">${D.ayat.terjemahan}</div>`;
