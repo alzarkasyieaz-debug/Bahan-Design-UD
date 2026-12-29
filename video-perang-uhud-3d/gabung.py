@@ -371,7 +371,8 @@ def laluan(x, z, t, kam):
     titik = (np.floor(_q * 150 / .9) % 2 == 0)
     n = np.arange(len(LP) - 1)
     b = np.zeros((H, W), np.float32)
-    Z = np.c_[A[:-1, :2], np.ones(len(n)), A[1:, :2], np.ones(len(n))]
+    depan = (A[:, 2] > .1).astype(float)                       # titik di belakang kamera (0) dilangkau oleh kapsul(); jika tidak, garis ditarik ke tengah bingkai
+    Z = np.c_[A[:-1, :2], depan[:-1], A[1:, :2], depan[1:]]
     ch.kapsul(b, z, np.c_[Z, np.full(len(n), 1.5), .55 * ada * titik[:-1] * (.45 + .55 * nampak[:-1]) * (_q[:-1] > p)].astype(np.float64), 1e9, 1.0)
     x = x * (1 - b[..., None]) + b[..., None] * KRIM
     if p > 0:
@@ -385,6 +386,8 @@ def laluan(x, z, t, kam):
         x = sinar(x, g, np.float32((1.0, .975, .95)), np.float32((.95, .70, .48)), .60, (3, 9))
     for n_, a in (('makkah', KM[0] - .7), ('uhudp', KM[0] + 1.0)):         # denyut di dua tempat
         u = ch.unjur([TEMPAT[n_]], *kam)[0]
+        if u[2] <= .1:                                         # di belakang kamera
+            continue
         for k in range(2):
             f = ((t - a) / 2.5 + k / 2) % 1
             if t > a:
@@ -498,7 +501,7 @@ def label(x, t, kam):
         if not a <= t < z:
             continue
         p = ch.unjur([TEMPAT[titik]], *kam)[0]
-        if p[2] <= 0 or not (-60 < p[0] < W + 60 and -60 < p[1] < H + 60):
+        if p[2] <= .1 or not (-60 < p[0] < W + 60 and -60 < p[1] < H + 60):
             continue
         p, o = p[:2], min(1, max(0, (z - t) / .28))
         rgb, al, _ = tex(n)

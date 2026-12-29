@@ -159,7 +159,7 @@ pip install bpy==5.3.1 numpy scipy shapely opencv-python-headless scikit-image m
 python data/skrip/muat_turun.py kerja/mentah && mkdir -p data/olah
 python data/skrip/eksport_nabawi.py ../video-masjid-nabawi-3d/blender data/olah/nabawi.npz
 for s in uhud uhud_kini laluan madinah; do python data/skrip/olah_$s.py kerja/mentah data/olah; done
-# 2. Bingkai kunci: warna + kedalaman (CPU 4 teras mengambil kira-kira 75 minit)
+# 2. Bingkai kunci: warna + kedalaman (CPU 4 teras mengambil kira-kira 70 minit)
 for s in uhud_lama madinah laluan uhud_kini; do python blender/render.py --set $s --out kerja/kunci --w 1920 --spp 2 --threads 4 --dalam 1 --halus 0; done
 # 3. Suara (hanya jika skrip ditukar)
 python suara/rakam.py
