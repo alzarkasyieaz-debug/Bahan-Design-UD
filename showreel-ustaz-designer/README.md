@@ -1,8 +1,11 @@
 # Showreel Ustaz Designer
 
-Video profil 90 saat, 1920×1080, 30 fps. Dibina dengan Remotion daripada bahan sendiri Ustaz Designer.
+Video profil 90 saat, 30 fps, dalam dua versi: landskap 1920×1080 dan potret 1080×1920. Dibina dengan Remotion daripada bahan sendiri Ustaz Designer.
 
-**Hasil:** `out/showreel-ustaz-designer.mp4`
+**Hasil:**
+
+- Landskap (YouTube, laman web, skrin besar): `out/showreel-ustaz-designer.mp4`
+- Potret (Reels, TikTok, Shorts, status WhatsApp): `out/showreel-ustaz-designer-potret.mp4`
 
 | Masa | Babak | Fail |
 |---|---|---|
@@ -21,6 +24,7 @@ Video profil 90 saat, 1920×1080, 30 fps. Dibina dengan Remotion daripada bahan 
 - Nama, peranan, topik, buku dan masa babak: `src/data/reel.ts`.
 - Gambar dan poster: ganti fail dalam `public/img/` dengan nama yang sama.
 - Klip video: `public/video/` (30 fps, tanpa audio).
+- Susun atur dua versi: `v(landskap, potret)` daripada `src/components/layout.ts`. Dalam versi potret, teks utama diletak antara y 200 dan 1580 supaya tidak ditutup butang aplikasi.
 
 ## Render
 
@@ -28,12 +32,13 @@ Video profil 90 saat, 1920×1080, 30 fps. Dibina dengan Remotion daripada bahan 
 npm install
 npm run check      # masa babak, aset, dan tiada nombor telefon, e-mel atau KP
 npm run studio     # pratonton
-npm run render     # hasilkan MP4
+npm run render     # hasilkan MP4 landskap
+npm run render:potret
 ```
 
 Jika Chromium sudah ada: `REMOTION_BROWSER=/laluan/ke/chromium npm run render`.
 
-Semak bingkai tertentu: `node scripts/stills.mjs out/semak 60 480 1240`.
+Semak bingkai tertentu: `node scripts/stills.mjs out/semak 60 480 1240` (tambah `COMP=ShowreelPotret` di depan untuk versi potret).
 
 ## Sumber
 

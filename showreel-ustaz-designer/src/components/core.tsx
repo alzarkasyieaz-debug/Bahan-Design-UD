@@ -1,10 +1,12 @@
 import React from 'react';
 import { AbsoluteFill, Img, OffthreadVideo, Sequence, random, staticFile } from 'remotion';
 import { BODY, C, DISPLAY, GOLD, mix, outExpo, inExpo, ramp, starPts } from './theme';
-import { H, W } from '../data/reel';
+import { useLayout } from './layout';
 
 /** Latar navy dengan jubin bintang-dan-salib, cahaya dan debu emas */
-export const Backdrop: React.FC<{ f: number; glow?: [number, number]; seed?: string; pattern?: number }> = ({ f, glow = [70, 40], seed = 'a', pattern = 0.17 }) => (
+export const Backdrop: React.FC<{ f: number; glow?: [number, number]; seed?: string; pattern?: number }> = ({ f, glow = [70, 40], seed = 'a', pattern = 0.17 }) => {
+  const { W, H } = useLayout();
+  return (
   <AbsoluteFill style={{ background: `radial-gradient(1200px 900px at ${glow[0]}% ${glow[1]}%, ${C.navy2} 0%, ${C.navy1} 48%, ${C.navy0} 100%)` }}>
     <svg width={W} height={H} style={{ position: 'absolute', opacity: pattern }}>
       <defs>
@@ -22,9 +24,12 @@ export const Backdrop: React.FC<{ f: number; glow?: [number, number]; seed?: str
     </svg>
     <Dust f={f} seed={seed} />
   </AbsoluteFill>
-);
+  );
+};
 
-const Dust: React.FC<{ f: number; seed: string }> = ({ f, seed }) => (
+const Dust: React.FC<{ f: number; seed: string }> = ({ f, seed }) => {
+  const { W, H } = useLayout();
+  return (
   <svg width={W} height={H} style={{ position: 'absolute' }}>
     {Array.from({ length: 26 }, (_, i) => {
       const r = (k: string) => random(`${seed}${i}${k}`);
@@ -32,14 +37,18 @@ const Dust: React.FC<{ f: number; seed: string }> = ({ f, seed }) => (
       return <circle key={i} cx={r('x') * W + Math.sin(f / 40 + i) * 14} cy={y} r={0.8 + r('s') * 2.2} fill={C.goldL} opacity={0.12 + 0.35 * r('o') * (0.6 + 0.4 * Math.sin(f / 9 + i))} />;
     })}
   </svg>
-);
+  );
+};
 
 /** Bintang khatam bergaris, berputar */
-export const StarRing: React.FC<{ x: number; y: number; r: number; rot: number; w?: number; o?: number; fill?: string; color?: string }> = ({ x, y, r, rot, w = 2, o = 1, fill = 'none', color = C.gold }) => (
+export const StarRing: React.FC<{ x: number; y: number; r: number; rot: number; w?: number; o?: number; fill?: string; color?: string }> = ({ x, y, r, rot, w = 2, o = 1, fill = 'none', color = C.gold }) => {
+  const { W, H } = useLayout();
+  return (
   <svg width={W} height={H} style={{ position: 'absolute', left: 0, top: 0, opacity: o, overflow: 'visible' }}>
     <polygon points={starPts(x, y, r, rot)} fill={fill} stroke={color} strokeWidth={w} strokeLinejoin="round" />
   </svg>
-);
+  );
+};
 
 type LettersProps = {
   text: string; f: number; at: number; size: number; gold?: boolean; color?: string; stagger?: number; out?: number;
@@ -122,11 +131,12 @@ export const Arch: React.FC<{ id: string; w: number; h: number; children: React.
 /** Label sepertiga bawah */
 export const Lower: React.FC<{ f: number; at: number; title: string; sub?: string; out?: number; right?: boolean }> = ({ f, at, title, sub, out, right }) => {
   const q = out === undefined ? 0 : ramp(f, out, out + 8, inExpo);
+  const { v } = useLayout();
   return (
-    <div style={{ position: 'absolute', bottom: 84, [right ? 'right' : 'left']: 96, opacity: 1 - q, transform: `translateY(${q * 40}px)`, display: 'flex', alignItems: 'stretch', gap: 26 }}>
+    <div style={{ position: 'absolute', bottom: v(84, 430), [right ? 'right' : 'left']: v(96, 72), opacity: 1 - q, transform: `translateY(${q * 40}px)`, display: 'flex', alignItems: 'stretch', gap: 26 }}>
       <div style={{ width: 8, background: GOLD, transform: `scaleY(${ramp(f, at, at + 12)})`, transformOrigin: 'bottom' }} />
       <div>
-        <Letters text={title} f={f} at={at + 2} size={92} stagger={0.6} style={{ textShadow: '0 6px 30px rgba(0,0,0,.6)' }} />
+        <Letters text={title} f={f} at={at + 2} size={v(92, 84)} stagger={0.6} style={{ textShadow: '0 6px 30px rgba(0,0,0,.6)' }} />
         {sub ? <Line f={f} at={at + 10} size={34} color={C.goldL} style={{ marginTop: 6, textShadow: '0 3px 16px rgba(0,0,0,.8)' }}>{sub}</Line> : null}
       </div>
     </div>
@@ -135,12 +145,14 @@ export const Lower: React.FC<{ f: number; at: number; title: string; sub?: strin
 
 /** Kad tajuk bab: huruf gergasi berisi karya bergerak, kemudian kamera menembusi huruf */
 export const Chapter: React.FC<{ f: number; lines: string[]; imgs: string[]; dur?: number; size?: number }> = ({ f, lines, imgs, dur = 45, size = 430 }) => {
+  const { W, H, v } = useLayout();
   if (f > dur + 1) return null;
   const inn = ramp(f, -4, 12);
   const z = ramp(f, dur - 13, dur, inExpo);
   const id = lines.join('').replace(/\W/g, '');
   const total = lines.length * size * 0.86;
   const cw = 420;
+  const rows = v(2, 4); // jalur imej di belakang huruf
   return (
     <AbsoluteFill style={{ transform: `scale(${mix(inn, 1.25, 1) + f * 0.0015 + z * 9})`, opacity: 1 - ramp(f, dur - 4, dur, (n) => n), transformOrigin: '50% 52%' }}>
       <svg width={W} height={H} style={{ overflow: 'visible' }}>
@@ -153,9 +165,9 @@ export const Chapter: React.FC<{ f: number; lines: string[]; imgs: string[]; dur
         </defs>
         <g clipPath={`url(#${id})`}>
           <rect width={W} height={H} fill={C.gold} />
-          {Array.from({ length: 12 }, (_, i) => {
-            const row = i % 2;
-            return <image key={i} href={staticFile(imgs[i % imgs.length])} x={Math.floor(i / 2) * cw - 260 + (row ? f * 5 : -f * 5)} y={row * 540 - 10} width={cw + 2} height={560} preserveAspectRatio="xMidYMid slice" />;
+          {Array.from({ length: v(12, 16) }, (_, i) => {
+            const row = i % rows;
+            return <image key={i} href={staticFile(imgs[i % imgs.length])} x={Math.floor(i / rows) * cw - 260 + (row % 2 ? f * 5 : -f * 5)} y={row * 540 - 10} width={cw + 2} height={560} preserveAspectRatio="xMidYMid slice" />;
           })}
           <rect width={W} height={H} fill={C.goldL} opacity={mix(ramp(f, 0, 16), 0.95, 0.12)} />
         </g>
@@ -167,10 +179,10 @@ export const Chapter: React.FC<{ f: number; lines: string[]; imgs: string[]; dur
   );
 };
 
-/** Kabur melintang untuk peralihan pantas */
-export const Whip: React.FC<{ x: number; blur: number; children: React.ReactNode; id: string }> = ({ x, blur, children, id }) => (
-  <AbsoluteFill style={{ transform: `translateX(${x}px)`, filter: blur > 0.5 ? `url(#wb-${id})` : undefined }}>
-    {blur > 0.5 ? <svg width={0} height={0} style={{ position: 'absolute' }}><filter id={`wb-${id}`} x="-20%" width="140%" y="0" height="100%"><feGaussianBlur stdDeviation={`${blur.toFixed(1)} 0`} /></filter></svg> : null}
+/** Sapuan pantas dengan kabur gerakan: melintang, atau menegak jika y */
+export const Whip: React.FC<{ d: number; y?: boolean; blur: number; children: React.ReactNode; id: string }> = ({ d, y, blur, children, id }) => (
+  <AbsoluteFill style={{ transform: `translate${y ? 'Y' : 'X'}(${d}px)`, filter: blur > 0.5 ? `url(#wb-${id})` : undefined }}>
+    {blur > 0.5 ? <svg width={0} height={0} style={{ position: 'absolute' }}><filter id={`wb-${id}`} x={y ? 0 : '-20%'} width={y ? '100%' : '140%'} y={y ? '-20%' : 0} height={y ? '140%' : '100%'}><feGaussianBlur stdDeviation={y ? `0 ${blur.toFixed(1)}` : `${blur.toFixed(1)} 0`} /></filter></svg> : null}
     {children}
   </AbsoluteFill>
 );

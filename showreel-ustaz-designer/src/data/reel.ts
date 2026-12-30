@@ -1,6 +1,9 @@
 export const FPS = 30;
 export const W = 1920;
 export const H = 1080;
+/** Versi potret: Reels, TikTok, Shorts, status WhatsApp */
+export const PW = 1080;
+export const PH = 1920;
 /** 120 BPM: 1 hentakan = 15 bingkai */
 export const BEAT = 15;
 

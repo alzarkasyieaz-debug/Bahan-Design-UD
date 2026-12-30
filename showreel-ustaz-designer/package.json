@@ -2,12 +2,13 @@
   "name": "showreel-ustaz-designer",
   "version": "1.0.0",
   "private": true,
-  "description": "Creative showreel 90 s untuk Ustaz Designer (1920x1080, 30 fps)",
+  "description": "Creative showreel 90 s untuk Ustaz Designer (landskap 1920x1080 dan potret 1080x1920, 30 fps)",
   "scripts": {
     "check": "node scripts/check.mjs",
     "audio": "python3 scripts/generate_audio.py",
     "studio": "remotion studio",
-    "render": "npm run check && remotion render Showreel out/showreel-ustaz-designer.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --color-space=bt709 --audio-codec=aac"
+    "render": "npm run check && remotion render Showreel out/showreel-ustaz-designer.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --color-space=bt709 --audio-codec=aac",
+    "render:potret": "npm run check && remotion render ShowreelPotret out/showreel-ustaz-designer-potret.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --color-space=bt709 --audio-codec=aac"
   },
   "dependencies": {
     "@remotion/cli": "4.0.542",

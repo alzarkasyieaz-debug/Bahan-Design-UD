@@ -2,7 +2,8 @@ import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { Backdrop, Card, Letters, Line } from '../components/core';
 import { C, inExpo, mix, ramp } from '../components/theme';
-import { COPY, H, PHOTOS, W, WORKS } from '../data/reel';
+import { useLayout } from '../components/layout';
+import { COPY, PHOTOS, WORKS } from '../data/reel';
 
 type Item = { src: string; w: number; h: number; x: number; y: number; z: number; r: number };
 const k = (id: keyof typeof WORKS, w: number, x: number, y: number, z: number, r: number): Item => ({ src: WORKS[id].src, w, h: (w * WORKS[id].h) / WORKS[id].w, x, y, z, r });
@@ -18,6 +19,7 @@ const ITEMS: Item[] = [
 
 /** 0–4 s: karya terapung dan tajuk */
 export const Scene1: React.FC<{ f: number; lead: number }> = ({ f }) => {
+  const { W, H, P, v } = useLayout();
   const cam = f * 2.6 + ramp(f, 96, 128, inExpo) * 900;
   const dim = ramp(f, 26, 40) * 0.5;
   return (
@@ -29,18 +31,18 @@ export const Scene1: React.FC<{ f: number; lead: number }> = ({ f }) => {
             const p = ramp(f, i * 2.4 - 6, i * 2.4 + 12);
             const near = it.z + cam > 620 ? 0 : 1;
             return (
-              <div key={i} style={{ position: 'absolute', left: it.x - it.w / 2, top: it.y - it.h / 2, opacity: Math.min(1, p * 1.4) * near, transform: `translateZ(${it.z - (1 - p) * 900}px) rotate(${it.r + Math.sin(f / 30 + i) * 1.2}deg) rotateY(${(1 - p) * 60}deg)` }}>
+              <div key={i} style={{ position: 'absolute', left: it.x * v(1, 0.5) - it.w / 2, top: it.y * v(1, 2.4) - it.h / 2, opacity: Math.min(1, p * 1.4) * near, transform: `translateZ(${it.z - (1 - p) * 900}px) rotate(${it.r + Math.sin(f / 30 + i) * 1.2}deg) rotateY(${(1 - p) * 60}deg)` }}>
                 <Card src={it.src} w={it.w} h={it.h} dim={dim} />
               </div>
             );
           })}
         </div>
       </AbsoluteFill>
-      <AbsoluteFill style={{ background: `radial-gradient(900px 480px at 50% 50%, rgba(3,8,18,${0.86 * ramp(f, 24, 42)}), rgba(3,8,18,0))` }} />
+      <AbsoluteFill style={{ background: `radial-gradient(${v('900px 480px', '760px 620px')} at 50% 50%, rgba(3,8,18,${0.86 * ramp(f, 24, 42)}), rgba(3,8,18,0))` }} />
       <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', transform: `scale(${1 + Math.max(0, f - 30) * 0.0009})` }}>
-        <Line f={f} at={44} size={40} color={C.goldL} weight={700} dx={0} style={{ letterSpacing: 14, textTransform: 'uppercase', marginRight: -14 }}>{COPY.brand}</Line>
-        <Letters text="CREATIVE" f={f} at={27} size={350} align="center" stagger={1.2} style={{ marginTop: 14, textShadow: '0 10px 60px rgba(0,0,0,.5)' }} />
-        <Letters text="SHOWREEL" f={f} at={35} size={350} align="center" gold stagger={1.2} style={{ marginTop: -34 }} />
+        <Line f={f} at={44} size={v(40, 38)} color={C.goldL} weight={700} dx={0} style={{ letterSpacing: 14, textTransform: 'uppercase', marginRight: -14 }}>{COPY.brand}</Line>
+        <Letters text="CREATIVE" f={f} at={27} size={v(350, 278)} align="center" stagger={1.2} style={{ marginTop: 14, textShadow: '0 10px 60px rgba(0,0,0,.5)' }} />
+        <Letters text="SHOWREEL" f={f} at={35} size={v(350, 278)} align="center" gold stagger={1.2} style={{ marginTop: v(-34, -24) }} />
       </AbsoluteFill>
     </AbsoluteFill>
   );

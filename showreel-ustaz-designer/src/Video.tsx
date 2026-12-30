@@ -1,7 +1,8 @@
 import React from 'react';
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame } from 'remotion';
-import { SCENES, W, H, TOTAL_FRAMES } from './data/reel';
+import { SCENES, TOTAL_FRAMES } from './data/reel';
 import { StarRing, Whip } from './components/core';
+import { useLayout } from './components/layout';
 import { C, inOut, inExpo, ramp, starClip } from './components/theme';
 import { Scene1 } from './scenes/Scene1';
 import { Scene2 } from './scenes/Scene2';
@@ -22,6 +23,8 @@ const POST = 7; // bingkai selepas sempadan
 /** f = 0 tepat pada sempadan babak; babak dirender PRE bingkai lebih awal dan POST lebih lama */
 const Shell: React.FC<{ i: number }> = ({ i }) => {
   const f = useCurrentFrame() - (i ? PRE : 0);
+  const { W, H, P } = useLayout();
+  const span = P ? H : W; // potret: sapuan ke atas seperti skrol telefon
   const Scene = LIST[i];
   const dur = SCENES[i].dur;
   const enter = ENTER[i];
@@ -30,8 +33,8 @@ const Shell: React.FC<{ i: number }> = ({ i }) => {
   const q = exit === 'whip' ? ramp(f, dur - PRE, dur + POST, inOut) : 0;
   const speed = (v: number) => Math.sin(Math.PI * v) * 46;
   let body = <Scene f={f} lead={i ? PRE : 0} />;
-  if (enter === 'whip' && p < 1) body = <Whip id={`i${i}`} x={(1 - p) * W} blur={speed(p)}>{body}</Whip>;
-  if (q > 0) body = <Whip id={`o${i}`} x={-q * W} blur={speed(q)}>{body}</Whip>;
+  if (enter === 'whip' && p < 1) body = <Whip id={`i${i}`} y={P} d={(1 - p) * span} blur={speed(p)}>{body}</Whip>;
+  if (q > 0) body = <Whip id={`o${i}`} y={P} d={-q * span} blur={speed(q)}>{body}</Whip>;
   if (enter === 'star' && p < 1) {
     const r = Math.max(1, ramp(f, -PRE, POST + 1, inExpo) * 1500);
     const rot = f * 3;
