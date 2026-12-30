@@ -17,19 +17,18 @@ export const Scene4: React.FC<{ f: number; lead: number }> = ({ f }) => {
   return (
     <AbsoluteFill>
       <Backdrop f={f} glow={f < 150 ? [72, 50] : [30, 45]} seed="s4" />
-      <Chapter f={f} lines={['LATIHAN', '& CERAMAH']} imgs={[PHOTOS.kelas1, PHOTOS.mic, PHOTOS.kelas2, PHOTOS.kelas3, PHOTOS.tangan]} />
 
-      {a > -4 && b < 6 ? (
+      {a > -13 && b < 6 ? (
         <AbsoluteFill style={{ transform: `translateY(${-ramp(b, -8, 5, inExpo) * H}px)` }}>
-          <Arch id="a4" w={710} h={930} p={ramp(a, 0, 24)} style={{ left: 1100, top: 110 }}><Photo src={PHOTOS.mic} f={a} pos="45% 50%" z={1} top /></Arch>
+          <Arch id="a4" w={710} h={930} p={ramp(a, -9, 13)} style={{ left: 1100, top: 110 }}><Photo src={PHOTOS.mic} f={a} pos="45% 50%" z={1} top /></Arch>
           <div style={{ position: 'absolute', left: 110, top: 150 }}>
-            <Line f={a} at={4} size={54} color={C.goldL} weight={700} style={{ letterSpacing: 10 }}>HAMPIR</Line>
+            <Line f={a} at={-5} size={54} color={C.goldL} weight={700} style={{ letterSpacing: 10 }}>HAMPIR</Line>
             <div style={{ display: 'flex', alignItems: 'flex-end', gap: 26 }}>
-              <div style={{ fontFamily: 'Bebas Neue', fontSize: 640, lineHeight: 0.82, marginTop: 34, backgroundImage: GOLD, WebkitBackgroundClip: 'text', color: 'transparent', transform: `scale(${mix(ramp(a, 2, 20), 1.5, 1)})`, transformOrigin: '0 100%', opacity: ramp(a, 2, 10) }}>{Math.max(1, Math.round(10 * ramp(a, 2, 30, (n) => n)))}</div>
-              <Letters text="TAHUN" f={a} at={18} size={176} style={{ marginBottom: 14 }} />
+              <div style={{ fontFamily: 'Bebas Neue', fontSize: 640, lineHeight: 0.82, marginTop: 34, backgroundImage: GOLD, WebkitBackgroundClip: 'text', color: 'transparent', transform: `scale(${mix(ramp(a, -8, 10), 1.5, 1)})`, transformOrigin: '0 100%', opacity: ramp(a, -8, 0) }}>{Math.max(1, Math.round(10 * ramp(a, -6, 20, (n) => n)))}</div>
+              <Letters text="TAHUN" f={a} at={10} size={176} style={{ marginBottom: 14 }} />
             </div>
-            <Rule f={a} at={26} w={820} style={{ margin: '10px 0 26px' }} />
-            <Line f={a} at={28} size={52}>dalam bidang latihan</Line>
+            <Rule f={a} at={18} w={820} style={{ margin: '10px 0 26px' }} />
+            <Line f={a} at={20} size={52}>dalam bidang latihan</Line>
           </div>
         </AbsoluteFill>
       ) : null}
@@ -81,6 +80,7 @@ export const Scene4: React.FC<{ f: number; lead: number }> = ({ f }) => {
           </AbsoluteFill>
         </AbsoluteFill>
       ) : null}
+      <Chapter f={f} lines={['LATIHAN', '& CERAMAH']} imgs={[PHOTOS.kelas1, PHOTOS.mic, PHOTOS.kelas2, PHOTOS.kelas3, PHOTOS.tangan]} />
     </AbsoluteFill>
   );
 };

@@ -7,7 +7,7 @@
     "check": "node scripts/check.mjs",
     "audio": "python3 scripts/generate_audio.py",
     "studio": "remotion studio",
-    "render": "npm run check && remotion render Showreel out/showreel-ustaz-designer.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac"
+    "render": "npm run check && remotion render Showreel out/showreel-ustaz-designer.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --color-space=bt709 --audio-codec=aac"
   },
   "dependencies": {
     "@remotion/cli": "4.0.542",

@@ -29,13 +29,13 @@ export const Scene3: React.FC<{ f: number; lead: number }> = ({ f }) => {
             if (o > 2.5) o -= 5;
             if (o < -2.5) o += 5;
             const n = Math.min(1, Math.abs(o));
-            const x = mix(all, Math.sign(o) * (n * 590 + Math.max(0, Math.abs(o) - 1) * 330), (i - 2) * spread);
+            const x = mix(all, Math.sign(o) * (n * 590 + Math.max(0, Math.abs(o) - 1) * 330), o * spread);
             const z = mix(all, 120 - n * 330 - Math.max(0, Math.abs(o) - 1) * 260, -40);
-            const ry = mix(all, -Math.sign(o) * n * 46, (i - 2) * -7);
+            const ry = mix(all, -Math.sign(o) * n * 46, o * -7);
             const front = 1 - n;
             const w = 560;
             const h = 840;
-            const hop = Math.sin(Math.PI * ramp(f, 5 * BEAT + i * 3, 5 * BEAT + i * 3 + 16, (n) => n)) * -30;
+            const hop = Math.sin(Math.PI * ramp(f, 5 * BEAT + (o + 2) * 3, 5 * BEAT + (o + 2) * 3 + 16, (n) => n)) * -30;
             return (
               <div key={c} style={{ position: 'absolute', left: -w / 2, top: -h / 2, width: w, height: h, transform: `translate3d(${x}px, ${hop}px, ${z}px) rotateY(${ry}deg) scale(${mix(all, 1, 0.64)})`, zIndex: Math.round(z + 2000), opacity: mix(all, Math.min(1, Math.max(0, (2.5 - Math.abs(o)) * 2)), 1) }}>
                 <Card src={IMG[i]} w={w} h={h} r={22} dim={mix(all, 0.62 * (1 - front), 0)} style={{ background: i === 4 ? `radial-gradient(circle at 50% 45%, ${C.navy2}, ${C.navy0})` : undefined }} pos={i === 0 ? '40% 50%' : i === 4 ? '78% 50%' : 'center'} />

@@ -24,7 +24,6 @@ export const Scene5: React.FC<{ f: number; lead: number }> = ({ f }) => {
   return (
     <AbsoluteFill>
       <Backdrop f={f} glow={[50, 50]} seed="s5" />
-      <Chapter f={f} lines={['REKA', 'GRAFIK']} size={560} imgs={[WORKS.scroll.src, WORKS.dakwah.src, WORKS.coaching.src, WORKS.cikgu.src, WORKS.kombo.src]} />
 
       {a > -8 && b < 8 ? (
         <AbsoluteFill style={{ perspective: 900, opacity: ramp(a, -8, 6) * (1 - ramp(b, -4, 6)) }}>
@@ -92,6 +91,7 @@ export const Scene5: React.FC<{ f: number; lead: number }> = ({ f }) => {
           </AbsoluteFill>
         </AbsoluteFill>
       ) : null}
+      <Chapter f={f} lines={['REKA', 'GRAFIK']} size={560} imgs={[WORKS.scroll.src, WORKS.dakwah.src, WORKS.coaching.src, WORKS.cikgu.src, WORKS.kombo.src]} />
     </AbsoluteFill>
   );
 };

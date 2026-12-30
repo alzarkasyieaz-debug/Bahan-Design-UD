@@ -17,18 +17,17 @@ export const Scene6: React.FC<{ f: number; lead: number }> = ({ f, lead }) => {
   return (
     <AbsoluteFill>
       <Backdrop f={f} glow={[50, 55]} seed="s6" />
-      <Chapter f={f} lines={['VIDEO', '& AI']} size={560} imgs={['img/video-tenang.jpg', 'img/video-keluarga.jpg', WORKS.coaching.src, 'img/video-senja.jpg', WORKS.kombo.src]} />
 
-      {a > -8 && b < 6 ? (
+      {a > -14 && b < 6 ? (
         <AbsoluteFill style={{ perspective: 1700, opacity: 1 - ramp(b, -5, 4) }}>
           <div style={{ position: 'absolute', left: W / 2, top: H / 2 - 30, transformStyle: 'preserve-3d', transform: `rotateY(${mix(ramp(a, -8, 130, (n) => n), 9, -9)}deg) translateZ(${ramp(b, -12, 5, inExpo) * 700}px)` }}>
             {PHONES.map((s, i) => {
-              const p = ramp(a, -6 + Math.abs(i - 2) * 5, 16 + Math.abs(i - 2) * 5);
+              const p = ramp(a, -13 + Math.abs(i - 2) * 4, 9 + Math.abs(i - 2) * 4);
               const o = i - 2;
               const w = 352;
               return (
                 <div key={s} style={{ position: 'absolute', left: -w / 2, top: (-w * 16) / 18, transform: `translate3d(${o * 366}px, ${(1 - p) * 900 + Math.sin(a / 22 + i) * 10}px, ${Math.abs(o) * -110 + 60}px) rotateY(${o * -16}deg)`, zIndex: 5 - Math.abs(o) }}>
-                  <Phone w={w}><Clip src={s} at={at(37)} /></Phone>
+                  <Phone w={w}><Clip src={s} at={at(31)} /></Phone>
                 </div>
               );
             })}
@@ -102,6 +101,7 @@ export const Scene6: React.FC<{ f: number; lead: number }> = ({ f, lead }) => {
           })}
         </AbsoluteFill>
       ) : null}
+      <Chapter f={f} lines={['VIDEO', '& AI']} size={560} imgs={['img/video-tenang.jpg', 'img/video-keluarga.jpg', WORKS.coaching.src, 'img/video-senja.jpg', WORKS.kombo.src]} />
     </AbsoluteFill>
   );
 };
