@@ -106,7 +106,7 @@ export const SceneUmrah: React.FC<{ f: number; lead: number }> = ({ f }) => {
 
       {c > -6 ? (
         <AbsoluteFill style={{ opacity: ramp(c, -5, 4), perspective: 1900 }}>
-          <div style={{ position: 'absolute', left: W / 2, top: 450, transformStyle: 'preserve-3d', transform: `rotateY(${mix(ramp(c, -5, 80, (n) => n), 10, -8)}deg)` }}>
+          <div style={{ position: 'absolute', left: W / 2, top: 450, transformStyle: 'preserve-3d', transform: `scale3d(.92, .92, .92) rotateY(${mix(ramp(c, -5, 80, (n) => n), 6, -6)}deg)` }}>
             {PRINTS.map((it, i) => {
               const o = i - 1;
               const p = ramp(c, -4 + i * 5, 16 + i * 5);
