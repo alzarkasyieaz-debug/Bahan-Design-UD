@@ -6,7 +6,7 @@ import { COPY, H, PHOTOS, W, WORKS, WorkId } from '../data/reel';
 
 const EB: WorkId[] = ['hari30', 'cikgu', 'scroll', 'claude'];
 
-/** 57–65 s: buku dan ebook */
+/** 72–80 s: buku dan ebook */
 export const Scene7: React.FC<{ f: number; lead: number }> = ({ f }) => {
   const e = f - 125;
   const p = ramp(f, 0, 22);

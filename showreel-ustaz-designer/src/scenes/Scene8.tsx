@@ -4,7 +4,7 @@ import { Backdrop, Letters, Line, Rule, StarRing } from '../components/core';
 import { BODY, C, GOLD, mix, ramp } from '../components/theme';
 import { COPY, PHOTOS } from '../data/reel';
 
-/** 65–75 s: penutup */
+/** 80–90 s: penutup */
 export const Scene8: React.FC<{ f: number; lead: number }> = ({ f }) => {
   const p = ramp(f, 0, 30);
   const h = ramp(f, 62, 82);

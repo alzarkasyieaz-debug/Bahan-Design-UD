@@ -11,10 +11,11 @@ import { Scene5 } from './scenes/Scene5';
 import { Scene6 } from './scenes/Scene6';
 import { Scene7 } from './scenes/Scene7';
 import { Scene8 } from './scenes/Scene8';
+import { SceneUmrah } from './scenes/SceneUmrah';
 
-const LIST = [Scene1, Scene2, Scene3, Scene4, Scene5, Scene6, Scene7, Scene8];
+const LIST = [Scene1, Scene2, Scene3, Scene4, Scene5, SceneUmrah, Scene6, Scene7, Scene8];
 /** Peralihan masuk setiap babak: bintang khatam atau sapuan pantas, berpusat pada hentakan */
-const ENTER = ['none', 'star', 'whip', 'star', 'whip', 'star', 'whip', 'star'] as const;
+const ENTER = ['none', 'star', 'whip', 'star', 'whip', 'star', 'whip', 'whip', 'star'] as const;
 const PRE = 7; // bingkai sebelum sempadan
 const POST = 7; // bingkai selepas sempadan
 

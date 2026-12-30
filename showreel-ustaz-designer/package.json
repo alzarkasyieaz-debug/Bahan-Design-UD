@@ -2,7 +2,7 @@
   "name": "showreel-ustaz-designer",
   "version": "1.0.0",
   "private": true,
-  "description": "Creative showreel 75 s untuk Ustaz Designer (1920x1080, 30 fps)",
+  "description": "Creative showreel 90 s untuk Ustaz Designer (1920x1080, 30 fps)",
   "scripts": {
     "check": "node scripts/check.mjs",
     "audio": "python3 scripts/generate_audio.py",

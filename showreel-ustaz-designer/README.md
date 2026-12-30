@@ -1,6 +1,6 @@
 # Showreel Ustaz Designer
 
-Video profil 75 saat, 1920×1080, 30 fps. Dibina dengan Remotion daripada bahan sendiri Ustaz Designer.
+Video profil 90 saat, 1920×1080, 30 fps. Dibina dengan Remotion daripada bahan sendiri Ustaz Designer.
 
 **Hasil:** `out/showreel-ustaz-designer.mp4`
 
@@ -11,9 +11,10 @@ Video profil 75 saat, 1920×1080, 30 fps. Dibina dengan Remotion daripada bahan 
 | 9–13 s | Karusel lima bidang | `Scene3.tsx` |
 | 13–28 s | Latihan dan ceramah | `Scene4.tsx` |
 | 28–42 s | Reka grafik | `Scene5.tsx` |
-| 42–57 s | Video dan AI | `Scene6.tsx` |
-| 57–65 s | Buku dan ebook | `Scene7.tsx` |
-| 65–75 s | Penutup, @UstazDesigner | `Scene8.tsx` |
+| 42–54 s | Kursus Umrah, Darul Mubarak Travel & Tours | `SceneUmrah.tsx` |
+| 54–72 s | Video, animasi Masjid Terapung dan AI | `Scene6.tsx` |
+| 72–80 s | Buku dan ebook | `Scene7.tsx` |
+| 80–90 s | Penutup, @UstazDesigner | `Scene8.tsx` |
 
 ## Ubah
 
@@ -38,4 +39,6 @@ Semak bingkai tertentu: `node scripts/stills.mjs out/semak 60 480 1240`.
 
 - Muzik dijana oleh `scripts/generate_audio.py` (numpy dan scipy), tiada muzik pihak lain.
 - Fon: Bebas Neue dan Inter (SIL Open Font License).
-- Tiada karya Darul Mubarak atau Media Parit dimasukkan.
+- Karya Darul Mubarak (slaid Kursus Umrah, bunting, kalendar, poster kursus) dimasukkan atas arahan pemilik showreel. Nombor telefon pada bunting sudah dipotong daripada fail imej.
+- Klip Masjid Terapung dipotong daripada `video-masjid-terapung` pada cawangan `claude/zen-hopper-56k83j`.
+- Tiada karya Media Parit atau MyFix dimasukkan, atas permintaan pemilik.

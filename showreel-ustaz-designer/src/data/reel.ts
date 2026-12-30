@@ -10,12 +10,13 @@ export const SCENES = [
   { id: 'karusel', from: 270, dur: 120 },
   { id: 'latihan', from: 390, dur: 450 },
   { id: 'grafik', from: 840, dur: 420 },
-  { id: 'video', from: 1260, dur: 450 },
-  { id: 'buku', from: 1710, dur: 240 },
-  { id: 'penutup', from: 1950, dur: 300 },
+  { id: 'umrah', from: 1260, dur: 360 },
+  { id: 'video', from: 1620, dur: 540 },
+  { id: 'buku', from: 2160, dur: 240 },
+  { id: 'penutup', from: 2400, dur: 300 },
 ] as const;
 
-export const TOTAL_FRAMES = 2250;
+export const TOTAL_FRAMES = 2700;
 
 /** Karya reka bentuk UD Creative Empire. Bahagian harga dan telefon sudah dipotong pada fail imej. */
 export const WORKS = {
@@ -31,6 +32,19 @@ export const WORKS = {
   kombo: { src: 'img/poster-kombo.jpg', w: 1100, h: 810 },
 } as const;
 export type WorkId = keyof typeof WORKS;
+
+/** Bahan Darul Mubarak Travel & Tours. Nombor telefon sudah dipotong pada fail imej. */
+export const UMRAH = {
+  helaian: 'img/dm-slaid.jpg',
+  niat: 'img/dm-niat.jpg',
+  tawaf: 'img/dm-tawaf.jpg',
+  saie: 'img/dm-saie.jpg',
+  cukur: 'img/dm-cukur.jpg',
+  tertib: 'img/dm-tertib.jpg',
+  bunting: 'img/dm-bunting.jpg',
+  kalendar: 'img/dm-kalendar.jpg',
+  online: 'img/dm-online.jpg',
+} as const;
 
 export const PHOTOS = {
   kot: 'img/potret-kot.webp',
@@ -54,6 +68,9 @@ export const CLIPS = {
   empatA: 'video/empat-a.mp4',
   empatB: 'video/empat-b.mp4',
   empatC: 'video/empat-c.mp4',
+  terapungSiang: 'video/terapung-siang.mp4',
+  terapungSenja: 'video/terapung-senja.mp4',
+  terapungMalam: 'video/terapung-malam.mp4',
 } as const;
 
 /** Semua fakta daripada CV dan slaid Profil Trainer pengguna. */
@@ -80,5 +97,8 @@ export const COPY = {
     ['Nota Hati Seorang Walid', 'UD Creative Empire'],
     ['Nak Kahwin Tapi..', 'Nuktah'],
   ],
+  /** Bilangan halaman fail Canva Kursus Umrah pada 30 Disember 2026 */
+  umrahSlides: 106,
+  umrahOrg: 'Darul Mubarak Travel & Tours',
   slogan: 'Empowering People Through Technology, Creativity & Practical Skills.',
 } as const;

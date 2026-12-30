@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Muzik asal showreel (tanpa hak cipta pihak ketiga): 120 BPM, D minor, 75 s."""
+"""Muzik asal showreel (tanpa hak cipta pihak ketiga): 120 BPM, D minor, 90 s."""
 import os, wave
 import numpy as np
 from scipy.signal import butter, sosfilt, fftconvolve
 
-SR = 48000; BEAT = 0.5; DUR = 75.0; N = int(SR * DUR)
+SR = 48000; BEAT = 0.5; DUR = 90.0; N = int(SR * DUR)
 rng = np.random.default_rng(40)
 L = np.zeros(N + SR * 4); R = np.zeros_like(L); WET = np.zeros_like(L)
-SECT = [(0, 8), (8, 10), (18, 8), (26, 30), (56, 28), (84, 30), (114, 16), (130, 20)]  # (hentakan mula, panjang)
+SECT = [(0, 8), (8, 10), (18, 8), (26, 30), (56, 28), (84, 24), (108, 36), (144, 16), (160, 20)]  # (hentakan mula, panjang)
+UMRAH, BUKU, AKHIR = 5, 7, 8  # babak dengan rentak tersendiri
 
 def filt(x, kind, fc): return sosfilt(butter(2, fc, kind, fs=SR, output='sos'), x)
 def env(n, a, d): t = np.arange(n) / SR; return np.minimum(1, t / max(a, 1e-4)) * np.exp(-t / d)
@@ -66,12 +67,12 @@ K, D1, D2, C, S = kick(), duff(), duff(140, .12), clap(), shaker()
 for si, (b0, nb) in enumerate(SECT):
     t0 = b0 * BEAT
     if si: add(whoosh(), t0 - .33, .55, 0, .3)
-    add(impact(), t0, .75 if si in (0, 2, 6) else .95, 0, .35)
-    if si < 7: add(riser(1.0), t0 + nb * BEAT - 1.0, .32, 0, .3)
+    add(impact(), t0, .75 if si in (0, 2, BUKU) else .95, 0, .35)
+    if si < AKHIR: add(riser(1.0), t0 + nb * BEAT - 1.0, .32, 0, .3)
     for b in range(nb):
-        t = t0 + b * BEAT; bar = (b // 4) % 4; q = b % 4; last = b >= nb - 2 and si < 7
+        t = t0 + b * BEAT; bar = (b // 4) % 4; q = b % 4; last = b >= nb - 2 and si < AKHIR
         root, tri = CH[bar]
-        full = si in (3, 4, 5); chapter = full and b < 3
+        full = si in (3, 4, UMRAH, 6); chapter = full and b < 3
         if q == 0:
             d = min(4, nb - b) * BEAT + .3; add(pad([m(k) for k in tri] + [m(root + 12)], d), t, .055 if full else .085, 0, .5)
         if si == 0:
@@ -82,6 +83,11 @@ for si, (b0, nb) in enumerate(SECT):
             add(D2, t + .25, .22, .3, .2)
         elif si == 2:
             add(K, t, .8); add(C, t + (.25 if b > 5 else 0), .3, 0, .3)
+        elif si == UMRAH and not chapter:  # kompang berlapis
+            if q in (0, 2): add(K, t, .8)
+            add(D1, t, .5 if q % 2 == 0 else .3, -.3, .2); add(D2, t + .25, .34, .35, .2); add(D2, t + .375, .2, .15, .2)
+            if q == 3: add(D1, t + .25, .42, -.2, .2)
+            if q == 2: add(C, t, .3, 0, .35)
         elif full:
             if not chapter:
                 add(K, t, .95)
@@ -89,7 +95,7 @@ for si, (b0, nb) in enumerate(SECT):
                 add(D2, t + .375, .26, .35, .15)
                 if q in (0, 2): add(D1, t + .25, .34, -.3, .15)
             else: add(D1, t, .6, 0, .3)
-        elif si == 6:
+        elif si == BUKU:
             if q in (0, 2): add(K, t, .8)
             if q in (1, 3): add(C, t, .32, 0, .3)
             add(D2, t + .25, .24, .3, .2)
@@ -98,21 +104,21 @@ for si, (b0, nb) in enumerate(SECT):
                 if q in (0,): add(K, t, .85)
                 if q == 2: add(C, t, .3, 0, .4)
                 add(D2, t + .25, .2, .3, .3)
-        if si not in (0,) and not (si == 7 and b >= 12) and not chapter:
+        if si not in (0,) and not (si == AKHIR and b >= 12) and not chapter:
             for k in range(4): add(S, t + k * .125, (.16 if k % 2 == 0 else .09) * (1 if full else .6), .4 if k % 2 else -.4)
         if last:
             for k in range(4): add(C, t + k * .125, .14 + .05 * (k + 4 * (b - nb + 2)) / 2, 0, .3)
-        if si > 0 and not (si == 7 and b >= 12):
+        if si > 0 and not (si == AKHIR and b >= 12):
             f = m(root)
             if full and not chapter:
                 for o, d in ((0, .2), (.25, .11), (.375, .11)): add(bass(f, d), t + o, .30)
             else: add(bass(f, .44), t, .24)
-        if si >= 1 and not (si == 7 and b >= 14):
+        if si >= 1 and not (si == AKHIR and b >= 14):
             sc = list(tri) + [tri[0] + 12]
             for k in range(2):
-                add(pluck(m(sc[ARP[(b * 2 + k) % 8]] + (12 if si in (4, 5, 7) else 0))), t + k * .25, .17 if full else .2, (-.45, .45)[k], .55)
+                add(pluck(m(sc[ARP[(b * 2 + k) % 8]] + (12 if si in (4, 5, 6, AKHIR) else 0))), t + k * .25, .17 if full else .2, (-.45, .45)[k], .55)
 # penamat: kord akhir berdering
-tf = 130 * BEAT + 14 * BEAT
+tf = 160 * BEAT + 14 * BEAT
 for k in (50, 57, 62, 65, 69, 74): add(pluck(m(k)), tf, .3, (k % 5 - 2) / 5, .9)
 add(impact(), tf, .6, 0, .5); add(pad([m(k) for k in (50, 57, 62, 65)], 3.0), tf, .1, 0, .6)
 

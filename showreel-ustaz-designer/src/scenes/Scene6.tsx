@@ -7,12 +7,15 @@ import { CLIPS, H, W, WORKS } from '../data/reel';
 const PHONES = [CLIPS.gugup, CLIPS.empatA, CLIPS.tenang, CLIPS.empatC, CLIPS.caption];
 const PROMPT = 'Tulis semula caption ini supaya lebih menarik. Mesti ada hook, manfaat dan ajakan bertindak.';
 
-/** 42–57 s: video dan AI */
+const TERAPUNG = [CLIPS.terapungSiang, CLIPS.terapungSenja, CLIPS.terapungMalam];
+
+/** 54–72 s: video dan AI */
 export const Scene6: React.FC<{ f: number; lead: number }> = ({ f, lead }) => {
   const a = f - 45; // barisan telefon
   const b = f - 180; // filem 40 tahun
   const c = f - 270; // tutorial
-  const d = f - 330; // AI
+  const e = f - 330; // Masjid Terapung
+  const d = f - 420; // AI
   const at = (n: number) => n + lead; // kedudukan dalam Sequence
   return (
     <AbsoluteFill>
@@ -61,8 +64,8 @@ export const Scene6: React.FC<{ f: number; lead: number }> = ({ f, lead }) => {
         </AbsoluteFill>
       ) : null}
 
-      {c > -4 && d < 6 ? (
-        <AbsoluteFill style={{ opacity: ramp(c, -4, 3) * (1 - ramp(d, -13, -6, (n) => n)) }}>
+      {c > -4 && e < 6 ? (
+        <AbsoluteFill style={{ opacity: ramp(c, -4, 3) * (1 - ramp(e, -5, 4)) }}>
           <div style={{ position: 'absolute', left: 96, top: 170, perspective: 1600 }}>
             <div style={{ width: 1160, height: 652, borderRadius: 18, overflow: 'hidden', border: '14px solid #0b101d', boxShadow: '0 50px 120px rgba(0,0,0,.6), 0 0 0 2px rgba(255,226,161,.5)', transform: `rotateY(${mix(ramp(c, -4, 18), 40, 9)}deg) translateX(${(1 - ramp(c, -4, 16)) * -400}px)` }}>
               <Clip src={CLIPS.jawi} at={at(266)} />
@@ -71,6 +74,28 @@ export const Scene6: React.FC<{ f: number; lead: number }> = ({ f, lead }) => {
           <div style={{ position: 'absolute', left: 1340, top: 330 }}>
             <Letters text="TUTORIAL" f={c} at={2} size={170} gold stagger={0.7} />
             <Line f={c} at={8} size={42} style={{ marginTop: 14 }}>Setting Jawi dalam<br />Photoshop</Line>
+          </div>
+        </AbsoluteFill>
+      ) : null}
+
+      {e > -14 && d < 6 ? (
+        <AbsoluteFill style={{ opacity: 1 - ramp(d, -9, -2, (n) => n) }}>
+          <AbsoluteFill style={{ background: `linear-gradient(90deg, ${C.navy0} 30%, rgba(3,8,18,.7) 60%)`, opacity: ramp(e, -8, 4) }} />
+          {TERAPUNG.map((s, i) => {
+            const p = ramp(e, -13 + i * 4, 6 + i * 4);
+            return (
+              <div key={s} style={{ position: 'absolute', left: 730 + i * 392, top: 0, width: 540, height: H, clipPath: 'polygon(160px 0, 540px 0, 380px 100%, 0 100%)', transform: `translateY(${(1 - p) * (i % 2 ? -1 : 1) * H}px)` }}>
+                <div style={{ width: 540, height: H, transform: `scale(${mix(ramp(e, -13, 90, (n) => n), 1.14, 1.01)})` }}>
+                  <Clip src={s} at={at(316)} />
+                </div>
+              </div>
+            );
+          })}
+          <div style={{ position: 'absolute', left: 110, top: 0, height: H, display: 'flex', flexDirection: 'column', justifyContent: 'center', opacity: 1 - ramp(d, -13, -7, (n) => n) }}>
+            <Letters text="MASJID" f={e} at={-4} size={208} stagger={0.7} />
+            <Letters text="TERAPUNG" f={e} at={1} size={208} gold stagger={0.7} />
+            <Rule f={e} at={9} w={600} style={{ margin: '16px 0 24px' }} />
+            <Line f={e} at={11} size={42} color={C.goldL}>Animasi 3D gaya dron FPV</Line>
           </div>
         </AbsoluteFill>
       ) : null}
