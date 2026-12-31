@@ -110,7 +110,9 @@ export const panel2 = (P: boolean): Panel[] => {
   L.forEach((x) => {
     q.copy(x.p).project(awal);
     const nampak = q.z < 1 && Math.abs(q.x) < 1.1 && Math.abs(q.y) < 1.1;
-    if (nampak && n < 7 && random(`a${x.id}`) < (P ? 0.6 : 0.3)) { x.lahir = 400 + n * 24; n++; } else x.lahir = SPARK[1] - 4 + random(`b${x.id}`) * 110;
+    // Jangan ada panel kecil atau panel tepat di belakang watak semasa percikan naik
+    const lapang = x.jauh < 13 && (q.y > 0.5 || q.x < -0.25 || q.x > 0.72);
+    if (nampak && lapang && n < 7 && random(`a${x.id}`) < 0.7) { x.lahir = 400 + n * 24; n++; } else x.lahir = SPARK[1] - 4 + random(`b${x.id}`) * 110;
   });
   return L;
 };

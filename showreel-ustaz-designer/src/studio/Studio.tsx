@@ -31,6 +31,7 @@ float a=1.-smoothstep(-w,w,d); float t=smoothstep(-.012-w,-.012,d); c=mix(c, c*.
 float fog=smoothstep(5.,26.,vD)*.72; c=mix(c*dim, vec3(.016,.036,.082), fog); float r=mix(1., .16*exp(vY*1.7), pantul); gl_FragColor=vec4(c, a*op*r); }`;
 const Kad: React.FC<{ tex: THREE.Texture; it: Item; h: number; op: number; dim: number; pantul?: boolean; order?: number; kabur?: number }> = ({ tex, it, h, op, dim, pantul = false, order = 0, kabur = 0 }) => {
   const u = useMemo(() => ({ map: { value: tex }, rect: { value: new THREE.Vector4(...it.rect) }, op: { value: 1 }, dim: { value: 1 }, asp: { value: it.asp }, pantul: { value: pantul ? 1 : 0 }, kabur: { value: 0 } }), []);
+  u.rect.value.set(...it.rect); u.asp.value = it.asp;
   u.kabur.value = it.tex === 'dinding' ? 0 : kabur; u.map.value = tex; u.op.value = op; u.dim.value = dim;
   return (
     <mesh renderOrder={order}>
@@ -44,7 +45,7 @@ const Kad: React.FC<{ tex: THREE.Texture; it: Item; h: number; op: number; dim: 
 const FWATAK = 'uniform sampler2D map; uniform vec3 warna; uniform float op, mul; varying vec2 vUv; void main(){ vec4 c=texture2D(map,vUv); gl_FragColor=vec4(c.rgb*mul*warna, c.a*op); }';
 const Satah: React.FC<{ tex: THREE.Texture; w: number; h: number; mul?: number; op?: number; warna?: string; tambah?: boolean; order: number; z?: number; sisi?: boolean }> = ({ tex, w, h, mul = 1, op = 1, warna = '#ffffff', tambah = false, order, z = 0, sisi = false }) => {
   const u = useMemo(() => ({ map: { value: tex }, warna: { value: new THREE.Vector3(...[1, 3, 5].map((i) => parseInt(warna.slice(i, i + 2), 16) / 255)) }, op: { value: 1 }, mul: { value: 1 } }), []);
-  u.op.value = op; u.mul.value = mul;
+  u.map.value = tex; u.op.value = op; u.mul.value = mul;
   return (
     <mesh renderOrder={order} position-z={z}>
       <planeGeometry args={[w, h]} />
@@ -228,18 +229,18 @@ const Dunia: React.FC<{ tex: Tex; H: number; P: boolean }> = ({ tex, H, P }) => 
       {(satu ? p1 : p2).map((x) => <Panel3 key={`${satu}${x.id}`} x={x} f={f} tex={T(x.tex)} asal={satu || x.lahir < SPARK[1] - 5 ? undefined : LETUP} terang={satu ? 0.55 + 0.27 * ss(f, 60, 260) : 0.95} kabur={satu ? 2.6 * (1 - ss(f, 90, 300)) : 0} />)}
       {/* watak */}
       {satu ? (
-        <group position={[-0.45, 1.56 - hA / 2 + nafas, 0]}>
+        <group key="depan" position={[-0.45, 1.56 - hA / 2 + nafas, 0]}>
           <Satah tex={tex['watak-depan']} w={wA} h={hA} mul={0.03 + 0.97 * ss(f, 14, 60)} order={2} />
           <Satah tex={tex['watak-depan-biru']} w={wA} h={hA} warna="#6ea0ff" op={0.62 * ss(f, 0, 24)} tambah order={3} z={0.001} />
         </group>
       ) : (
-        <group position={[0.45, 1.53 - hB / 2 + nafas, 0]}>
+        <group key="tangan" position={[0.45, 1.53 - hB / 2 + nafas, 0]}>
           <Satah tex={tex['watak-tangan']} w={wB} h={hB} order={2} />
           <Satah tex={tex['watak-tangan-biru']} w={wB} h={hB} warna="#6ea0ff" op={0.5} tambah order={3} z={0.001} />
           <Satah tex={tex['watak-tangan-emas']} w={wB} h={hB} warna="#ffb24a" op={clamp(emas)} tambah order={3} z={0.002} />
         </group>
       )}
-      <Meja tex={tex} video={video} on={skrin} arah={satu ? 1 : -1} klip={satu ? KLIP.jawi : KLIP.siang} panel={depan} led={satu ? 0.02 + 0.98 * ss(f, 262, 306) : 0.02 + 0.98 * ss(f, 738, 775)} />
+      <Meja key={satu ? 'satu' : 'dua'} tex={tex} video={video} on={skrin} arah={satu ? 1 : -1} klip={satu ? KLIP.jawi : KLIP.siang} panel={depan} led={satu ? 0.02 + 0.98 * ss(f, 262, 306) : 0.02 + 0.98 * ss(f, 738, 775)} />
       <Butir data={debu} warna={[0.55, 0.68, 1]} H={H} order={20} />
       {ekor.length ? <Butir data={ekor} warna={[1, 0.62, 0.18]} H={H} order={22} /> : null}
       <Cahaya p={kepala} s={[0.75, 0.75]} warna={[1, 0.62, 0.22]} op={nyala * 0.85} order={21} tembus />
