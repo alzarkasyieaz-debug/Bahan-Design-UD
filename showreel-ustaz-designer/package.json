@@ -8,17 +8,25 @@
     "audio": "python3 scripts/generate_audio.py",
     "studio": "remotion studio",
     "render": "npm run check && remotion render Showreel out/showreel-ustaz-designer.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --color-space=bt709 --audio-codec=aac",
-    "render:potret": "npm run check && remotion render ShowreelPotret out/showreel-ustaz-designer-potret.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --color-space=bt709 --audio-codec=aac"
+    "render:potret": "npm run check && remotion render ShowreelPotret out/showreel-ustaz-designer-potret.mp4 --codec=h264 --crf=20 --pixel-format=yuv420p --color-space=bt709 --audio-codec=aac",
+    "dinding": "bash scripts/studio-dinding.sh",
+    "audio:studio": "python3 scripts/studio-audio.py && ffmpeg -v error -y -i public/audio/studio.wav -af \"volume=2.2dB,alimiter=limit=0.80:attack=4:release=90:level=false\" -b:a 256k public/audio/studio.mp3",
+    "render:studio": "npm run dinding && npm run check && remotion render Studio2027 out/studio-2027.mp4 --gl=swangle --codec=h264 --crf=17 --pixel-format=yuv420p --color-space=bt709 --audio-codec=aac",
+    "render:studio:potret": "npm run dinding && npm run check && remotion render Studio2027Potret out/studio-2027-potret.mp4 --gl=swangle --codec=h264 --crf=17 --pixel-format=yuv420p --color-space=bt709 --audio-codec=aac"
   },
   "dependencies": {
+    "@react-three/fiber": "9.2.0",
     "@remotion/cli": "4.0.542",
     "@remotion/fonts": "4.0.542",
+    "@remotion/three": "4.0.542",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "remotion": "4.0.542"
+    "remotion": "4.0.542",
+    "three": "0.178.0"
   },
   "devDependencies": {
     "@types/react": "19.1.0",
+    "@types/three": "0.178.0",
     "typescript": "^5.6.0"
   }
 }

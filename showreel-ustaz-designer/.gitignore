@@ -5,3 +5,5 @@ out/bahagian-*
 public/audio/music.wav
 .DS_Store
 out/semak*/
+public/audio/studio.wav
+public/studio/dinding.mp4

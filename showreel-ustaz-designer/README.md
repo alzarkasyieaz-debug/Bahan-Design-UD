@@ -40,10 +40,20 @@ Jika Chromium sudah ada: `REMOTION_BROWSER=/laluan/ke/chromium npm run render`.
 
 Semak bingkai tertentu: `node scripts/stills.mjs out/semak 60 480 1240` (tambah `COMP=ShowreelPotret` di depan untuk versi potret).
 
+## Video Studio 2027 (30 saat)
+
+Video sambutan 2026 ke 2027: Ustaz Designer di meja suntingan, karya sebenar terapung di sekelilingnya. Babak 3D dibina dengan Three.js melalui `@remotion/three`.
+
+- Landskap: `out/studio-2027.mp4` · Potret: `out/studio-2027-potret.mp4`
+- Teks: `src/studio/Teks.tsx`. Kamera, panel dan susunan karya: `src/studio/data.ts`. Meja, watak dan cahaya: `src/studio/Studio.tsx`.
+- Render: `npm run render:studio` atau `npm run render:studio:potret`.
+- Watak: dua gambar latihan sebenar berblazer hitam. Hanya latar dibuang dan warna digred; wajah dan badan tidak diubah (`scripts/studio-aset.py`).
+- Muzik asal: `scripts/studio-audio.py`. Skrin meja: `scripts/studio-skrin.html` (`node scripts/studio-skrin.js . <folder>`).
+
 ## Sumber
 
 - Muzik dijana oleh `scripts/generate_audio.py` (numpy dan scipy), tiada muzik pihak lain.
-- Fon: Bebas Neue dan Inter (SIL Open Font License).
+- Fon: Bebas Neue, Inter dan Libre Caslon Text (SIL Open Font License).
 - Karya Darul Mubarak (slaid Kursus Umrah, bunting, kalendar, poster kursus) dimasukkan atas arahan pemilik showreel. Nombor telefon pada bunting sudah dipotong daripada fail imej.
 - Klip Masjid Terapung dipotong daripada `video-masjid-terapung` pada cawangan `claude/zen-hopper-56k83j`.
 - Tiada karya Media Parit atau MyFix dimasukkan, atas permintaan pemilik.
