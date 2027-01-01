@@ -1,343 +1,343 @@
 1
-00:00:00,690 --> 00:00:02,227
+00:00:00,650 --> 00:00:02,250
 Assalamualaikum.
 
 2
-00:00:02,627 --> 00:00:04,378
+00:00:02,250 --> 00:00:04,210
 Ramai orang dah guna Claude,
 
 3
-00:00:04,378 --> 00:00:06,353
+00:00:04,210 --> 00:00:07,050
 tapi jawapan yang mereka terima masih
 
 4
-00:00:06,353 --> 00:00:07,952
+00:00:07,050 --> 00:00:08,890
 biasa-biasa sahaja.
 
 5
-00:00:07,952 --> 00:00:10,790
+00:00:08,890 --> 00:00:12,210
 Selalunya, masalahnya bukan pada Claude.
 
 6
-00:00:11,227 --> 00:00:13,602
+00:00:12,210 --> 00:00:15,260
 Masalahnya pada cara kita meminta.
 
 7
-00:00:13,602 --> 00:00:16,565
+00:00:15,370 --> 00:00:18,090
 Saya Zulhafeez, Ustaz Designer.
 
 8
-00:00:16,978 --> 00:00:20,103
+00:00:18,090 --> 00:00:21,130
 Dalam video ini, kita bina tiga tabiat:
 
 9
-00:00:20,103 --> 00:00:23,053
+00:00:21,130 --> 00:00:24,330
 arahan yang jelas, skill yang boleh diulang,
 
 10
-00:00:23,053 --> 00:00:25,415
+00:00:24,330 --> 00:00:26,940
 dan sambungan ke alat kerja anda.
 
 11
-00:00:26,115 --> 00:00:29,102
+00:00:27,650 --> 00:00:30,710
 Sebelum itu, kita betulkan tetapan dulu.
 
 12
-00:00:29,578 --> 00:00:31,790
+00:00:30,770 --> 00:00:33,410
 Buka aplikasi Claude di komputer,
 
 13
-00:00:31,790 --> 00:00:33,440
+00:00:33,410 --> 00:00:35,530
 dan pilih tab Code.
 
 14
-00:00:33,440 --> 00:00:36,015
+00:00:35,570 --> 00:00:38,290
 Di sini, Claude boleh bekerja terus dengan
 
 15
-00:00:36,015 --> 00:00:37,740
+00:00:38,290 --> 00:00:39,890
 fail dan folder anda,
 
 16
-00:00:37,740 --> 00:00:39,590
+00:00:39,890 --> 00:00:41,700
 bukan sekadar berbual.
 
 17
-00:00:39,590 --> 00:00:42,502
+00:00:41,810 --> 00:00:45,090
 Pada kotak arahan, pilih model Opus.
 
 18
-00:00:42,952 --> 00:00:45,540
+00:00:45,090 --> 00:00:47,930
 Itu titik mula yang disyorkan untuk kerja yang
 
 19
-00:00:45,540 --> 00:00:47,165
+00:00:47,930 --> 00:00:49,500
 ada banyak langkah.
 
 20
-00:00:47,165 --> 00:00:49,528
+00:00:49,570 --> 00:00:52,370
 Untuk tahap usaha, atau effort,
 
 21
-00:00:49,528 --> 00:00:51,265
+00:00:52,370 --> 00:00:54,210
 mulakan dengan medium.
 
 22
-00:00:51,653 --> 00:00:54,515
+00:00:54,210 --> 00:00:57,490
 Naikkan ke high bila tugasan memang susah.
 
 23
-00:00:54,515 --> 00:00:57,090
+00:00:57,490 --> 00:01:00,450
 Tahap paling tinggi tak semestinya lebih baik,
 
 24
-00:00:57,090 --> 00:00:59,278
+00:01:00,450 --> 00:01:02,910
 sebab Claude boleh terlebih fikir.
 
 25
-00:00:59,978 --> 00:01:02,690
+00:01:03,660 --> 00:01:07,160
 Tabiat pertama: arahan yang jelas.
 
 26
-00:01:03,103 --> 00:01:05,878
+00:01:07,180 --> 00:01:10,290
 Katakan kita nak buat poster kelas mengaji.
 
 27
-00:01:05,878 --> 00:01:07,653
+00:01:10,300 --> 00:01:12,220
 Ramai orang tulis begini:
 
 28
-00:01:07,653 --> 00:01:09,840
+00:01:12,220 --> 00:01:14,910
 buatkan poster kelas mengaji.
 
 29
-00:01:10,328 --> 00:01:12,453
+00:01:14,940 --> 00:01:17,520
 Claude terpaksa meneka semuanya.
 
 30
-00:01:12,453 --> 00:01:14,653
+00:01:17,580 --> 00:01:19,970
 Jadi, beri tiga perkara.
 
 31
-00:01:15,128 --> 00:01:16,753
+00:01:20,060 --> 00:01:21,970
 Satu, hasil.
 
 32
-00:01:17,215 --> 00:01:20,178
+00:01:21,980 --> 00:01:25,090
 Nyatakan apa yang anda mahu pada akhirnya:
 
 33
-00:01:20,178 --> 00:01:22,303
+00:01:25,220 --> 00:01:28,260
 poster A4, tajuk besar,
 
 34
-00:01:22,303 --> 00:01:25,915
+00:01:28,260 --> 00:01:32,020
 tarikh, masa, dan ruang untuk kod QR.
 
 35
-00:01:25,915 --> 00:01:27,465
+00:01:32,220 --> 00:01:34,060
 Dua, sebab.
 
 36
-00:01:27,853 --> 00:01:30,265
+00:01:34,060 --> 00:01:36,810
 Beritahu untuk siapa dan kenapa.
 
 37
-00:01:30,265 --> 00:01:33,228
+00:01:36,940 --> 00:01:40,140
 Contohnya, ibu bapa akan tengok poster ini di
 
 38
-00:01:33,228 --> 00:01:36,665
+00:01:40,140 --> 00:01:43,730
 telefon, jadi tulisannya mesti mudah dibaca.
 
 39
-00:01:36,665 --> 00:01:38,478
+00:01:43,820 --> 00:01:45,980
 Tiga, cara semak.
 
 40
-00:01:38,878 --> 00:01:40,453
+00:01:45,980 --> 00:01:47,820
 Beritahu Claude macam mana nak
 
 41
-00:01:40,453 --> 00:01:42,440
+00:01:47,820 --> 00:01:49,600
 pastikan kerjanya betul.
 
 42
-00:01:42,440 --> 00:01:44,440
+00:01:49,740 --> 00:01:51,820
 Contohnya, semak ejaan,
 
 43
-00:01:44,440 --> 00:01:47,290
+00:01:51,820 --> 00:01:55,100
 dan pastikan tarikh sama dengan senarai saya.
 
 44
-00:01:47,290 --> 00:01:49,428
+00:01:55,100 --> 00:01:57,330
 Arahan ini panjang sedikit.
 
 45
-00:01:49,815 --> 00:01:51,490
+00:01:57,340 --> 00:01:59,260
 Tapi anda jimat masa,
 
 46
-00:01:51,490 --> 00:01:54,040
+00:01:59,260 --> 00:02:01,770
 sebab tak perlu betulkan berkali-kali.
 
 47
-00:01:54,740 --> 00:01:56,653
+00:02:02,500 --> 00:02:04,990
 Tabiat kedua: skill.
 
 48
-00:01:57,128 --> 00:02:00,015
+00:02:05,220 --> 00:02:08,500
 Skill ialah panduan kerja yang ditulis sekali,
 
 49
-00:02:00,015 --> 00:02:02,690
+00:02:08,500 --> 00:02:11,520
 dan Claude ikut setiap kali diperlukan.
 
 50
-00:02:02,690 --> 00:02:04,853
+00:02:11,620 --> 00:02:14,140
 Katakan setiap minggu anda sediakan bahan
 
 51
-00:02:04,853 --> 00:02:06,740
+00:02:14,140 --> 00:02:16,220
 latihan: slaid, nota
 
 52
-00:02:06,740 --> 00:02:08,702
+00:02:16,220 --> 00:02:18,150
 peserta, dan kuiz.
 
 53
-00:02:08,702 --> 00:02:10,715
+00:02:18,180 --> 00:02:20,500
 Daripada menaip arahan yang sama,
 
 54
-00:02:10,715 --> 00:02:13,465
+00:02:20,500 --> 00:02:23,460
 simpan langkah itu sebagai satu skill.
 
 55
-00:02:13,465 --> 00:02:15,340
+00:02:23,460 --> 00:02:25,460
 Masukkan gaya tulisan anda,
 
 56
-00:02:15,340 --> 00:02:18,665
+00:02:25,460 --> 00:02:28,720
 format slaid, dan perkara yang mesti disemak.
 
 57
-00:02:18,665 --> 00:02:22,002
+00:02:28,740 --> 00:02:32,440
 Lepas itu, taip garis miring dan nama skill.
 
 58
-00:02:22,477 --> 00:02:24,565
+00:02:32,500 --> 00:02:34,790
 Claude terus ikut cara anda.
 
 59
-00:02:24,565 --> 00:02:27,552
+00:02:34,820 --> 00:02:37,920
 Kerja yang berulang pula boleh dijadualkan.
 
 60
-00:02:27,965 --> 00:02:30,102
+00:02:37,940 --> 00:02:40,500
 Dalam tab Code, cari Scheduled,
 
 61
-00:02:30,102 --> 00:02:31,802
+00:02:40,500 --> 00:02:42,570
 dan tekan New task.
 
 62
-00:02:31,802 --> 00:02:34,353
+00:02:42,580 --> 00:02:45,380
 Tapi ingat: kalau tugasan itu berjalan di
 
 63
-00:02:34,353 --> 00:02:36,927
+00:02:45,380 --> 00:02:48,340
 komputer anda, komputer mesti hidup dan
 
 64
-00:02:36,927 --> 00:02:38,878
+00:02:48,340 --> 00:02:50,460
 aplikasi mesti terbuka.
 
 65
-00:02:39,577 --> 00:02:41,652
+00:02:51,180 --> 00:02:53,980
 Tabiat ketiga: sambungkan Claude
 
 66
-00:02:41,652 --> 00:02:43,427
+00:02:53,980 --> 00:02:55,960
 dengan alat kerja anda.
 
 67
-00:02:43,427 --> 00:02:45,927
+00:02:55,980 --> 00:02:58,780
 Tekan tanda tambah di sebelah kotak arahan,
 
 68
-00:02:45,927 --> 00:02:47,590
+00:02:58,780 --> 00:03:00,780
 dan cari Connectors.
 
 69
-00:02:48,015 --> 00:02:49,902
+00:03:00,780 --> 00:03:02,940
 Di situ ada Gmail, Google
 
 70
-00:02:49,902 --> 00:02:51,927
+00:03:02,940 --> 00:03:05,340
 Calendar, dan banyak lagi.
 
 71
-00:02:51,927 --> 00:02:54,652
+00:03:05,340 --> 00:03:08,460
 Contohnya, minta Claude cari e-mel pertanyaan
 
 72
-00:02:54,652 --> 00:02:57,065
+00:03:08,460 --> 00:03:11,100
 kelas minggu ini, semak kalendar,
 
 73
-00:02:57,065 --> 00:02:59,615
+00:03:11,100 --> 00:03:13,900
 dan cadangkan tiga tarikh yang kosong.
 
 74
-00:02:59,615 --> 00:03:01,915
+00:03:13,900 --> 00:03:16,300
 Claude ambil maklumat itu sendiri.
 
 75
-00:03:02,390 --> 00:03:04,677
+00:03:16,300 --> 00:03:18,460
 Anda tak perlu salin dan tampal.
 
 76
-00:03:04,677 --> 00:03:07,765
+00:03:18,460 --> 00:03:21,980
 Cuma, beri akses pada yang perlu sahaja.
 
 77
-00:03:08,265 --> 00:03:11,202
+00:03:21,980 --> 00:03:25,410
 Dan semak dulu sebelum Claude hantar apa-apa.
 
 78
-00:03:11,902 --> 00:03:13,952
+00:03:26,160 --> 00:03:28,720
 Jadi, ingat tiga perkara:
 
 79
-00:03:13,952 --> 00:03:16,940
+00:03:28,720 --> 00:03:32,080
 arahan yang jelas, skill yang boleh diulang,
 
 80
-00:03:16,940 --> 00:03:19,365
+00:03:32,080 --> 00:03:34,720
 dan sambungan ke alat kerja anda.
 
 81
-00:03:19,365 --> 00:03:21,227
+00:03:34,720 --> 00:03:36,720
 Mulakan dengan satu kerja yang anda
 
 82
-00:03:21,227 --> 00:03:22,715
+00:03:36,720 --> 00:03:38,320
 buat setiap minggu.
 
 83
-00:03:23,190 --> 00:03:24,702
+00:03:38,320 --> 00:03:39,600
 Cuba hari ini.
 
 84
-00:03:24,702 --> 00:03:27,027
+00:03:39,600 --> 00:03:41,760
 Simpan video ini untuk rujukan,
 
 85
-00:03:27,027 --> 00:03:29,790
+00:03:41,760 --> 00:03:44,520
 dan ikuti saya di Ustaz Designer.
 
 86
-00:03:30,202 --> 00:03:31,740
+00:03:44,520 --> 00:03:46,000
 Assalamualaikum.
