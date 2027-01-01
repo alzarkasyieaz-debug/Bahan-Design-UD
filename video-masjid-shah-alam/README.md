@@ -4,6 +4,8 @@ Video menegak 1080x1920, 60 saat, 30 fps. Setiap bingkai dilukis dengan three.js
 
 **Status suara:** skrip sudah siap, tetapi suara Shahrul belum dirakam kerana kredit ElevenLabs tidak mencukupi (skrip 459 aksara). Versi pratonton (gambar, kapsyen, muzik dan bunyi lengkap, tanpa narator) dihantar terus dan tidak disimpan dalam repo kerana saiznya. Masa kapsyen dalam pratonton ialah anggaran.
 
+**Kecacatan yang diketahui dalam pratonton:** cahaya melompat sedikit (kira-kira 2/255) setiap ~8 bingkai antara 45.6 dan 48.5 s, kerana cahaya persekitaran dikira pada langkah 0.04 jam. Kod sudah dibetulkan; bingkai 3D perlu dirender semula untuk versi akhir.
+
 ## Jalan cerita
 
 | Masa | Babak |
@@ -80,4 +82,4 @@ node render.mjs gabung            # satukan jadi MP4
 node render.mjs semak             # sahkan fail akhir
 ```
 
-Untuk masukkan suara: letak `audio/vo_shahrul.wav` dan `audio/vo_kata.json` (cap masa perkataan), jalankan semula `04_masa.py`, `05_audio.py`, `kod` dan `gabung`. Bingkai 3D tidak perlu dirender semula.
+Untuk masukkan suara: letak `audio/vo_shahrul.wav` dan `audio/vo_kata.json` (cap masa perkataan), jalankan semula `04_masa.py`, `05_audio.py`, `kod` dan `gabung`. Bingkai 3D perlu dirender semula sekali (lihat kecacatan pratonton di atas).
