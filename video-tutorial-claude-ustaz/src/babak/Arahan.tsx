@@ -1,6 +1,6 @@
 import React from 'react';
 import { useCurrentFrame } from 'remotion';
-import { BODY, C, DISPLAY, Emas, Ikon, K, L, Muncul, Tajuk, Taip, kad, mula, ramp, tamat } from '../inti';
+import { BODY, C, DISPLAY, Emas, Ikon, K, L, Muncul, Tajuk, Pembuka, Taip, kad, mula, ramp, tamat } from '../inti';
 
 const Poster: React.FC<{ f: number; a: Record<'asas' | 'tajuk' | 'tarikh' | 'masa' | 'qr' | 'besar' | 'semak', number>; z: number }> = ({ f, a, z }) => {
   const p = (k: keyof typeof a) => ramp(f, a[k], a[k] + 16), besar = p('besar'), semak = p('semak');
@@ -35,6 +35,7 @@ export const Arahan: React.FC = () => {
   const SOAL: [string, number, number][] = [['Saiz apa?', 112, 560], ['Untuk siapa?', 420, 600], ['Tarikh dan masa?', 140, 690], ['Gaya macam mana?', 480, 726]];
   return <>
     <Tajuk a={s} z={z} kecil="TABIAT 1" besar="ARAHAN YANG JELAS" />
+    <Pembuka a={s + 12} z={K(id, 0, 'poster') - 8} no="1" ikon="sasaran" baris={['Beritahu Claude', 'apa yang anda mahu']} />
     <Muncul a={a1} z={a2 - 4} style={{ ...kad, left: 96, top: 300, width: 716, boxSizing: 'border-box', padding: '28px 34px', borderColor: 'rgba(224,100,92,.55)' }}>
       <div style={{ fontFamily: BODY, fontSize: 27, color: C.mute }}>Ramai orang tulis begini</div>
       <div style={{ fontFamily: BODY, fontWeight: 600, fontSize: 42, color: C.cream, marginTop: 14 }}><Taip a={K(id, 1, 'buatkan')} t="buatkan poster kelas mengaji" laju={20} /></div>

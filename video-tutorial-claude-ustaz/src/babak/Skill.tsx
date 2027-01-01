@@ -1,6 +1,6 @@
 import React from 'react';
 import { useCurrentFrame } from 'remotion';
-import { BODY, C, DISPLAY, Emas, Ikon, K, L, Muncul, NamaIkon, Nota, Tajuk, Taip, kad, mula, ramp, tamat } from '../inti';
+import { BODY, C, DISPLAY, Emas, Ikon, K, L, Muncul, NamaIkon, Nota, Tajuk, Pembuka, Taip, kad, mula, ramp, tamat } from '../inti';
 
 const BAHAN: [string, NamaIkon, string][] = [['Slaid', 'slaid', 'slaid'], ['Nota peserta', 'fail', 'nota'], ['Kuiz', 'kuiz', 'kuiz']];
 const ISI: [string, string, string][] = [['Gaya tulisan saya', 'Mesra, ringkas, ayat pendek', 'gaya'], ['Format slaid', 'Satu idea satu slaid', 'format'], ['Senarai semak', 'Ejaan, nama, tarikh', 'perkara']];
@@ -12,6 +12,7 @@ export const Skill: React.FC = () => {
   const baru = ramp(f, tekan, tekan + 10), hs = ramp(f, sch, sch + 12);
   return <>
     <Tajuk a={s} z={z} kecil="TABIAT 2" besar="SKILL YANG BOLEH DIULANG" />
+    <Pembuka a={s + 12} z={K(id, 0, 'panduan') - 18} no="2" ikon="ulang" baris={['Simpan cara kerja anda,', 'guna semula bila perlu']} />
     {/* apa itu skill */}
     <Muncul a={K(id, 0, 'panduan') - 10} z={a1 - 4} style={{ ...kad, left: 96, top: 330, width: 530, height: 330, boxSizing: 'border-box', padding: '44px 44px' }}>
       <Ikon n="fail" s={76} /><div style={{ fontFamily: DISPLAY, fontSize: 82, lineHeight: 1, color: C.cream, marginTop: 24 }}>TULIS SEKALI</div><div style={{ fontFamily: BODY, fontSize: 31, color: C.mute, marginTop: 8 }}>Panduan kerja anda</div>
@@ -21,8 +22,8 @@ export const Skill: React.FC = () => {
       <Ikon n="ulang" s={76} /><div style={{ fontFamily: DISPLAY, fontSize: 82, lineHeight: 1, marginTop: 24 }}><Emas>GUNA BERULANG</Emas></div><div style={{ fontFamily: BODY, fontSize: 31, color: C.mute, marginTop: 8 }}>Claude ikut setiap kali perlu</div>
     </Muncul>
     {/* bahan latihan mingguan */}
-    <Muncul a={K(id, 1, 'setiap')} z={a2 - 4} dx={-30} dy={0} style={{ left: 96, top: 312, fontFamily: BODY, fontWeight: 700, fontSize: 38, color: C.cream, display: 'flex', alignItems: 'center', gap: 18 }}><Ikon n="kalendar" s={52} />Setiap minggu: bahan latihan</Muncul>
-    {BAHAN.map(([t, ik, k], i) => <Muncul key={t} a={K(id, 1, k)} z={a2 - 4} dy={40} style={{ ...kad, left: 96 + i * 384, top: 404, width: 362, height: 320, boxSizing: 'border-box', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 28 }}><Ikon n={ik} s={118} /><div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 40, color: C.cream }}>{t}</div></Muncul>)}
+    <Muncul a={K(id, 1, 'setiap')} z={K(id, 2, 'simpan') - 8} dx={-30} dy={0} style={{ left: 96, top: 312, fontFamily: BODY, fontWeight: 700, fontSize: 38, color: C.cream, display: 'flex', alignItems: 'center', gap: 18 }}><Ikon n="kalendar" s={52} />Setiap minggu: bahan latihan</Muncul>
+    {BAHAN.map(([t, ik, k], i) => <Muncul key={t} a={K(id, 1, k)} z={K(id, 2, 'simpan') - 8} dy={40} style={{ ...kad, left: 96 + i * 384, top: 404, width: 362, height: 320, boxSizing: 'border-box', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 28 }}><Ikon n={ik} s={118} /><div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 40, color: C.cream }}>{t}</div></Muncul>)}
     {/* fail skill */}
     <Muncul a={K(id, 2, 'simpan')} z={a4 - 4} style={{ ...kad, left: 96, top: 300, width: 1130, height: 540, overflow: 'hidden' }}>
       <div style={{ height: 88, display: 'flex', alignItems: 'center', gap: 18, padding: '0 34px', background: 'rgba(3,8,18,.5)', borderBottom: '1.5px solid rgba(227,176,75,.25)', fontFamily: BODY, fontWeight: 700, fontSize: 33, color: C.cream }}><Ikon n="folder" s={44} />bahan-latihan<Ikon n="anak" s={30} w={C.mute} /><span style={{ color: C.gold }}>SKILL.md</span></div>

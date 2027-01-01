@@ -1,6 +1,6 @@
 import React from 'react';
 import { useCurrentFrame } from 'remotion';
-import { BODY, C, Ikon, K, L, Muncul, NamaIkon, Nota, Tajuk, kad, mix, mula, ramp, tamat } from '../inti';
+import { BODY, C, Ikon, K, L, Muncul, NamaIkon, Nota, Tajuk, Pembuka, kad, mix, mula, ramp, tamat } from '../inti';
 
 const Cip: React.FC<{ t: string; h: number }> = ({ t, h }) => <div style={{ padding: '10px 24px 12px', borderRadius: 14, fontWeight: 700, fontSize: 28, color: h > 0.5 ? C.navy1 : C.cream, background: h > 0.01 ? `rgba(227,176,75,${h})` : 'rgba(169,182,207,.12)', border: `1.5px solid rgba(227,176,75,${0.2 + 0.8 * h})`, whiteSpace: 'nowrap' }}>{t}</div>;
 const FAIL: [string, NamaIkon][] = [['bahan-latihan', 'folder'], ['poster-kelas', 'folder'], ['senarai-tarikh.xlsx', 'fail'], ['nota-peserta.docx', 'fail']];
@@ -15,6 +15,7 @@ export const Tetapan: React.FC = () => {
   const amaran = ramp(f, K(id, 4, 'terlebih'), K(id, 4, 'terlebih') + 14), lebarGaris = 900;
   return <>
     <Tajuk a={s} z={z} kecil="SEBELUM MULA" besar="BETULKAN TETAPAN DULU" />
+    <Pembuka a={s + 12} z={K(id, 0, 'buka') - 7} ikon="laras" baris={['Tab', 'Model', 'Tahap usaha']} />
     <Muncul a={K(id, 0, 'buka')} z={z} style={{ ...kad, left: 96, top: 296, width: 1130, height: 560, fontFamily: BODY, overflow: 'hidden' }}>
       <div style={{ height: 84, display: 'flex', alignItems: 'center', gap: 14, padding: '0 28px', background: 'rgba(3,8,18,.5)', borderBottom: '1.5px solid rgba(227,176,75,.2)' }}>
         {['#E0645C', '#E3B04B', '#7FD1A0'].map((c) => <div key={c} style={{ width: 16, height: 16, borderRadius: 8, background: c, opacity: 0.85 }} />)}

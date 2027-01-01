@@ -63,8 +63,22 @@ const IKON = {
   emel: <><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3.5 7l8.5 6 8.5-6" /></>, kalendar: <><rect x="3.5" y="5" width="17" height="15" rx="2" /><path d="M3.5 10h17M8 3v4M16 3v4" /></>,
   jam: <><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.5 2" /></>, kunci: <><rect x="5" y="11" width="14" height="9" rx="2" /><path d="M8 11V8a4 4 0 018 0v3" /></>, mata: <><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" /><circle cx="12" cy="12" r="2.8" /></>,
   komputer: <><rect x="3" y="4" width="18" height="12" rx="1.5" /><path d="M2 20h20" /></>, palam: <path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 01-12 0zM12 17v4" />, sasaran: <><circle cx="12" cy="12" r="8.5" /><circle cx="12" cy="12" r="4" /><circle cx="12" cy="12" r=".6" /></>,
+  laras: <><path d="M4 7h8M18 7h2M4 12h2M12 12h8M4 17h9M19 17h1" /><circle cx="15" cy="7" r="2.4" /><circle cx="9" cy="12" r="2.4" /><circle cx="16" cy="17" r="2.4" /></>,
   ulang: <><path d="M4 11a8 8 0 0114-4.5L20 9M20 4v5h-5" /><path d="M20 13a8 8 0 01-14 4.5L4 15M4 20v-5h5" /></>, simpan: <path d="M7 3h10v18l-5-4-5 4z" />, anak: <path d="M9 5l7 7-7 7" />,
 } as const;
 export type NamaIkon = keyof typeof IKON;
 export const Ikon: React.FC<{ n: NamaIkon; s?: number; w?: string }> = ({ n, s = 40, w = C.gold }) => <svg width={s} height={s} viewBox="0 0 24 24" style={{ color: w, flexShrink: 0, display: 'block' }} {...garis}>{IKON[n]}</svg>;
 export const Nota: React.FC<{ a: number; z?: number; t: string }> = ({ a, z, t }) => <Muncul a={a} z={z} dy={0} style={{ left: 96, top: 886, fontFamily: BODY, fontSize: 22, color: C.mute }}>{t}</Muncul>;
+/** Kad pembuka setiap bahagian: nombor atau ikon besar, kemudian satu hingga tiga baris teks */
+export const Pembuka: React.FC<{ a: number; z: number; no?: string; ikon: NamaIkon; baris: string[] }> = ({ a, z, no, ikon, baris }) => (
+  <Muncul a={a} z={z} dy={40} style={{ ...kad, left: 96, top: 316, width: 1130, height: 470, boxSizing: 'border-box', borderColor: C.gold, display: 'flex', alignItems: 'center' }}>
+    <div style={{ width: 380, height: 330, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRight: '2px solid rgba(227,176,75,.35)' }}>
+      {no ? <div style={{ fontFamily: DISPLAY, fontSize: 400, lineHeight: 0.84, paddingTop: 34 }}><Emas>{no}</Emas></div> : <Ikon n={ikon} s={230} />}
+    </div>
+    <div style={{ position: 'relative', flex: 1, height: 330, paddingLeft: 64, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: no ? 30 : 26 }}>
+      {no ? <Ikon n={ikon} s={104} /> : null}
+      {no ? <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 50, lineHeight: 1.28, color: C.cream }}>{baris.map((t) => <div key={t}>{t}</div>)}</div>
+        : baris.map((t, i) => <div key={t} style={{ height: 76, position: 'relative' }}><Muncul a={a + 10 + i * 12} dx={-30} dy={0} style={{ left: 0, top: 0, display: 'flex', alignItems: 'center', gap: 28, fontFamily: BODY, fontWeight: 700, fontSize: 50, color: C.cream, whiteSpace: 'nowrap' }}><span style={{ width: 18, height: 18, borderRadius: 9, background: C.gold }} />{t}</Muncul></div>)}
+    </div>
+  </Muncul>
+);
