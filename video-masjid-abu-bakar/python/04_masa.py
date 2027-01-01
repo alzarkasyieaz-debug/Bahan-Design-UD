@@ -31,7 +31,7 @@ for mula,had,teks in SKRIP:
             klip=K[i:i+len(W)]; assert [k[0] for k in klip]==[w[0] for w in W],(klip,W)
             a,b=klip[0][1],klip[-1][2]
             at=mula if mula is not None else akhir+min(.7,max(.12,a-K[i-1][2]))
-            vo.append([round(max(0,a-.06),3),round(b+.14,3),round(at-.06,3)]); T=[(at+k[1]-a,at+k[2]-a) for k in klip]
+            lepas=K[i+len(W)][1] if i+len(W)<len(K) else 1e9; vo.append([round(max(0,a-.06),3),round(min(b+.14,lepas-.015),3),round(at-min(.06,a),3)]); T=[(at+k[1]-a,at+k[2]-a) for k in klip]
         else:
             at=mula if mula is not None else akhir+.42; T=[];u=at
             for w,_ in W: d=(len(w)+1)/14.2; T.append((u,u+d-.06)); u+=d+(.28 if w[-1] in ',.' and w!=W[-1][0] else 0)

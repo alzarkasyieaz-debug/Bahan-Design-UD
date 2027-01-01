@@ -2,7 +2,7 @@
 
 Video menegak 1080x1920, 60 saat, 30 fps. Setiap bingkai dilukis dengan three.js dan dikod (H.264) di dalam headless Chrome. **FFmpeg tidak digunakan.** Python hanya untuk data peta, muzik dan adunan audio.
 
-**Status suara:** skrip sudah siap, tetapi suara Shahrul belum dirakam kerana kredit ElevenLabs tidak mencukupi (skrip 461 aksara). Versi pratonton (gambar, kapsyen, muzik dan bunyi lengkap, tanpa narator) dihantar terus dan tidak disimpan dalam repo kerana saiznya. Masa kapsyen dalam pratonton ialah anggaran.
+Video akhir: `out/masjid-abu-bakar-fpv.mp4` (dengan suara Shahrul). Kapsyen mengikut cap masa perkataan sebenar.
 
 ## Jalan cerita
 
@@ -59,7 +59,7 @@ Skrip kali ini dalam suara masjid itu sendiri ("aku"). Video sebelumnya mengguna
 
 ## Suara, muzik dan bunyi
 
-Suara yang dirancang: ElevenLabs, "Shahrul - Resonant Documentary Narrator".
+Suara: ElevenLabs v4, "Shahrul - Resonant Documentary Narrator" (`audio/vo_shahrul.mp3`, satu penjanaan, 461 aksara). Cap masa ElevenLabs lari sehingga kira-kira 0.14 s di sempadan ayat, jadi sempadan klip dibetulkan mengikut senyap sebenar dalam rakaman (`python/03b_sempadan_suara.py`).
 
 Muzik asal dalam D minor ke F major, 92 denyut seminit, bergaya ghazal Johor: gambus bersendirian dan detik jam mekanikal semasa imbasan, kemudian harmonium, biola, gambus dan tabla. Bunyi drone dikira daripada pecutan laluan sebenar. Bunyi ombak selat dan kereta mengikut jaraknya dari drone. Semuanya disintesis dalam Python.
 
@@ -68,13 +68,14 @@ Muzik asal dalam D minor ke F major, 92 denyut seminit, bergaya ghazal Johor: ga
 - Perlanggaran: 7,201 sampel laluan terhadap rupa bumi, bangunan, pokok, kereta dan 491,489 segi tiga model. Jarak terdekat 3.91 m (pokok, t = 49.4 s); had yang ditetapkan 2.5 m.
 - Cahaya persekitaran dikira untuk setiap bingkai. Versi awal mengira pada langkah 0.04 jam dan cahaya senja melompat setiap kira-kira 8 bingkai.
 
-- Video akhir (pratonton): 1080x1920, 60.0 s, 1,800 bingkai pada 30 fps, 0 bingkai gagal dinyahkod, tiada bingkai beku, beza audio dan gambar 0 sampel pada empat titik, audio -14 LUFS.
-- Audio disahkan dengan ukuran (kekuatan, kord setiap bar, klik dan ruang senyap), bukan dengan pendengaran.
+- Video akhir: 1080x1920, 60.0 s, 1,800 bingkai pada 30 fps, 0 bingkai gagal dinyahkod, tiada bingkai beku, beza audio dan gambar 0 sampel pada empat titik, audio -14 LUFS.
+- Audio disahkan dengan ukuran (kekuatan, kord setiap bar, klik dan ruang senyap), bukan dengan pendengaran. Pengecaman suara luar talian menangkap kesemua ayat, dalam rakaman asal dan dalam adunan penuh.
 
 ## Bina semula
 
 ```bash
 npm install                       # three, mediabunny, fon
+python3 python/03b_sempadan_suara.py  # sediakan WAV suara daripada MP3
 python3 python/04_masa.py         # masa suara + kapsyen + penanda
 node render.mjs laluan            # laluan drone dan kereta -> data/
 python3 python/05_audio.py        # muzik, drone, ambien, adunan (perlu fdkaac)
@@ -85,4 +86,4 @@ node render.mjs gabung            # satukan jadi MP4
 node render.mjs semak             # sahkan fail akhir
 ```
 
-Untuk masukkan suara: letak `audio/vo_shahrul.wav` dan `audio/vo_kata.json` (cap masa perkataan), jalankan semula `04_masa.py`, `05_audio.py`, `kod` dan `gabung`. Bingkai 3D tidak perlu dirender semula.
+Jika suara ditukar: ganti `audio/vo_shahrul.mp3` dan `audio/vo_kata.json` (cap masa perkataan), jalankan `03b_sempadan_suara.py --baru` sekali, kemudian `04_masa.py` hingga `05_audio.py`, kemudian `kod` dan `gabung`. Bingkai 3D tidak perlu dirender semula.
