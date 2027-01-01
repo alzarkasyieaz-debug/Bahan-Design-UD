@@ -11,7 +11,7 @@ if os.path.exists(CA):
 import edge_tts
 
 # Sebutan sahaja; kapsyen kekal guna ejaan asal.
-SEBUTAN = {"Claude": "Klod", "Zulhafeez": "Zulhafiz", "tab Code": "tab Kod", "effort": "éffort"}
+SEBUTAN = {"Claude": "Klod", "Zulhafeez": "Zulhafiz", "tab Code": "tab Kod", "effort": "éffort", "e-mel": "emel"}
 
 
 async def jana(teks, mp3, js, suara="ms-MY-OsmanNeural", kadar="+0%", nada="+0Hz"):

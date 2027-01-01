@@ -1,0 +1,343 @@
+1
+00:00:00,690 --> 00:00:02,227
+Assalamualaikum.
+
+2
+00:00:02,627 --> 00:00:04,378
+Ramai orang dah guna Claude,
+
+3
+00:00:04,378 --> 00:00:06,353
+tapi jawapan yang mereka terima masih
+
+4
+00:00:06,353 --> 00:00:07,952
+biasa-biasa sahaja.
+
+5
+00:00:07,952 --> 00:00:10,790
+Selalunya, masalahnya bukan pada Claude.
+
+6
+00:00:11,227 --> 00:00:13,602
+Masalahnya pada cara kita meminta.
+
+7
+00:00:13,602 --> 00:00:16,565
+Saya Zulhafeez, Ustaz Designer.
+
+8
+00:00:16,978 --> 00:00:20,103
+Dalam video ini, kita bina tiga tabiat:
+
+9
+00:00:20,103 --> 00:00:23,053
+arahan yang jelas, skill yang boleh diulang,
+
+10
+00:00:23,053 --> 00:00:25,415
+dan sambungan ke alat kerja anda.
+
+11
+00:00:26,115 --> 00:00:29,102
+Sebelum itu, kita betulkan tetapan dulu.
+
+12
+00:00:29,578 --> 00:00:31,790
+Buka aplikasi Claude di komputer,
+
+13
+00:00:31,790 --> 00:00:33,440
+dan pilih tab Code.
+
+14
+00:00:33,440 --> 00:00:36,015
+Di sini, Claude boleh bekerja terus dengan
+
+15
+00:00:36,015 --> 00:00:37,740
+fail dan folder anda,
+
+16
+00:00:37,740 --> 00:00:39,590
+bukan sekadar berbual.
+
+17
+00:00:39,590 --> 00:00:42,502
+Pada kotak arahan, pilih model Opus.
+
+18
+00:00:42,952 --> 00:00:45,540
+Itu titik mula yang disyorkan untuk kerja yang
+
+19
+00:00:45,540 --> 00:00:47,165
+ada banyak langkah.
+
+20
+00:00:47,165 --> 00:00:49,415
+Untuk tahap usaha, atau effort,
+
+21
+00:00:49,415 --> 00:00:51,103
+mulakan dengan medium.
+
+22
+00:00:51,478 --> 00:00:54,515
+Naikkan ke high bila tugasan memang susah.
+
+23
+00:00:54,515 --> 00:00:57,090
+Tahap paling tinggi tak semestinya lebih baik,
+
+24
+00:00:57,090 --> 00:00:59,278
+sebab Claude boleh terlebih fikir.
+
+25
+00:00:59,978 --> 00:01:02,690
+Tabiat pertama: arahan yang jelas.
+
+26
+00:01:03,103 --> 00:01:05,878
+Katakan kita nak buat poster kelas mengaji.
+
+27
+00:01:05,878 --> 00:01:07,653
+Ramai orang tulis begini:
+
+28
+00:01:07,653 --> 00:01:09,840
+buatkan poster kelas mengaji.
+
+29
+00:01:10,328 --> 00:01:12,453
+Claude terpaksa meneka semuanya.
+
+30
+00:01:12,453 --> 00:01:14,653
+Jadi, beri tiga perkara.
+
+31
+00:01:15,128 --> 00:01:16,753
+Satu, hasil.
+
+32
+00:01:17,215 --> 00:01:20,178
+Nyatakan apa yang anda mahu pada akhirnya:
+
+33
+00:01:20,178 --> 00:01:22,303
+poster A4, tajuk besar,
+
+34
+00:01:22,303 --> 00:01:25,915
+tarikh, masa, dan ruang untuk kod QR.
+
+35
+00:01:25,915 --> 00:01:27,465
+Dua, sebab.
+
+36
+00:01:27,853 --> 00:01:30,265
+Beritahu untuk siapa dan kenapa.
+
+37
+00:01:30,265 --> 00:01:33,228
+Contohnya, ibu bapa akan tengok poster ini di
+
+38
+00:01:33,228 --> 00:01:36,665
+telefon, jadi tulisannya mesti mudah dibaca.
+
+39
+00:01:36,665 --> 00:01:38,478
+Tiga, cara semak.
+
+40
+00:01:38,878 --> 00:01:40,453
+Beritahu Claude macam mana nak
+
+41
+00:01:40,453 --> 00:01:42,440
+pastikan kerjanya betul.
+
+42
+00:01:42,440 --> 00:01:44,440
+Contohnya, semak ejaan,
+
+43
+00:01:44,440 --> 00:01:47,290
+dan pastikan tarikh sama dengan senarai saya.
+
+44
+00:01:47,290 --> 00:01:49,428
+Arahan ini panjang sedikit.
+
+45
+00:01:49,815 --> 00:01:51,490
+Tapi anda jimat masa,
+
+46
+00:01:51,490 --> 00:01:54,040
+sebab tak perlu betulkan berkali-kali.
+
+47
+00:01:54,740 --> 00:01:56,653
+Tabiat kedua: skill.
+
+48
+00:01:57,128 --> 00:02:00,015
+Skill ialah panduan kerja yang ditulis sekali,
+
+49
+00:02:00,015 --> 00:02:02,690
+dan Claude ikut setiap kali diperlukan.
+
+50
+00:02:02,690 --> 00:02:04,853
+Katakan setiap minggu anda sediakan bahan
+
+51
+00:02:04,853 --> 00:02:06,740
+latihan: slaid, nota
+
+52
+00:02:06,740 --> 00:02:08,702
+peserta, dan kuiz.
+
+53
+00:02:08,702 --> 00:02:10,715
+Daripada menaip arahan yang sama,
+
+54
+00:02:10,715 --> 00:02:13,465
+simpan langkah itu sebagai satu skill.
+
+55
+00:02:13,465 --> 00:02:15,340
+Masukkan gaya tulisan anda,
+
+56
+00:02:15,340 --> 00:02:18,665
+format slaid, dan perkara yang mesti disemak.
+
+57
+00:02:18,665 --> 00:02:22,002
+Lepas itu, taip garis miring dan nama skill.
+
+58
+00:02:22,477 --> 00:02:24,565
+Claude terus ikut cara anda.
+
+59
+00:02:24,565 --> 00:02:27,552
+Kerja yang berulang pula boleh dijadualkan.
+
+60
+00:02:27,965 --> 00:02:30,102
+Dalam tab Code, cari Scheduled,
+
+61
+00:02:30,102 --> 00:02:31,802
+dan tekan New task.
+
+62
+00:02:31,802 --> 00:02:34,353
+Tapi ingat: kalau tugasan itu berjalan di
+
+63
+00:02:34,353 --> 00:02:36,927
+komputer anda, komputer mesti hidup dan
+
+64
+00:02:36,927 --> 00:02:38,878
+aplikasi mesti terbuka.
+
+65
+00:02:39,577 --> 00:02:41,652
+Tabiat ketiga: sambungkan Claude
+
+66
+00:02:41,652 --> 00:02:43,427
+dengan alat kerja anda.
+
+67
+00:02:43,427 --> 00:02:45,927
+Tekan tanda tambah di sebelah kotak arahan,
+
+68
+00:02:45,927 --> 00:02:47,590
+dan cari Connectors.
+
+69
+00:02:48,015 --> 00:02:49,902
+Di situ ada Gmail, Google
+
+70
+00:02:49,902 --> 00:02:51,927
+Calendar, dan banyak lagi.
+
+71
+00:02:51,927 --> 00:02:54,652
+Contohnya, minta Claude cari e-mel pertanyaan
+
+72
+00:02:54,652 --> 00:02:57,065
+kelas minggu ini, semak kalendar,
+
+73
+00:02:57,065 --> 00:02:59,615
+dan cadangkan tiga tarikh yang kosong.
+
+74
+00:02:59,615 --> 00:03:01,915
+Claude ambil maklumat itu sendiri.
+
+75
+00:03:02,390 --> 00:03:04,677
+Anda tak perlu salin dan tampal.
+
+76
+00:03:04,677 --> 00:03:07,765
+Cuma, beri akses pada yang perlu sahaja.
+
+77
+00:03:08,265 --> 00:03:11,202
+Dan semak dulu sebelum Claude hantar apa-apa.
+
+78
+00:03:11,902 --> 00:03:13,952
+Jadi, ingat tiga perkara:
+
+79
+00:03:13,952 --> 00:03:16,940
+arahan yang jelas, skill yang boleh diulang,
+
+80
+00:03:16,940 --> 00:03:19,365
+dan sambungan ke alat kerja anda.
+
+81
+00:03:19,365 --> 00:03:21,227
+Mulakan dengan satu kerja yang anda
+
+82
+00:03:21,227 --> 00:03:22,715
+buat setiap minggu.
+
+83
+00:03:23,190 --> 00:03:24,702
+Cuba hari ini.
+
+84
+00:03:24,702 --> 00:03:27,027
+Simpan video ini untuk rujukan,
+
+85
+00:03:27,027 --> 00:03:29,790
+dan ikuti saya di Ustaz Designer.
+
+86
+00:03:30,202 --> 00:03:31,740
+Assalamualaikum.

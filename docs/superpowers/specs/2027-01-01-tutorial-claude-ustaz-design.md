@@ -1,6 +1,6 @@
 # Video tutorial Claude oleh Ustaz Designer: reka bentuk ringkas
 
-**Status:** arah tuju diluluskan pengguna pada 1 Januari 2027. Avatar dan skrip menunggu semakan.
+**Status:** arah tuju diluluskan pengguna pada 1 Januari 2027. Avatar Canva diluluskan; skrip dan suara boleh diubah selepas semakan video pertama.
 
 ## Tujuan
 Video tutorial BM dengan gaya seperti reel rujukan (avatar kartun 3D bercakap, panel grafik, kapsyen),
@@ -17,7 +17,7 @@ Andaian: untuk menonjolkan beliau sebagai trainer AI.
 - Langkah dalam Claude ikut code.claude.com/docs. Nama menu pada skrin mesti disemak dalam aplikasi sebelum render akhir.
 - Avatar kartun sahaja; gambar sebenar tidak diubah.
 - Tiada nombor telefon, e-mel atau alamat.
-- Hasil Artlist pelan percuma tidak boleh dimuat turun, jadi tidak digunakan dalam video tanpa pelan berbayar.
+- Hasil Artlist pelan percuma tidak boleh dimuat turun, jadi tidak digunakan dalam video.
 
 ## Pendekatan
 1. **Remotion + avatar animasi setempat (dipilih):** tiada kos setiap minit; gerakan mulut lebih ringkas.
@@ -28,5 +28,5 @@ Andaian: untuk menonjolkan beliau sebagai trainer AI.
 ## Suara
 Edge TTS `ms-MY-OsmanNeural` dahulu (`scripts/suara.py`, memberi masa setiap perkataan). Boleh diganti dengan rakaman sendiri.
 
-## Belum diputuskan
-Sumber avatar: pelan Artlist, atau jana semula dalam Canva.
+## Avatar
+Dijana semula dalam Canva (diluluskan pengguna pada 1 Januari 2027): satu imej asas dan lima suntingan ekspresi.

@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+out/*
+!out/tutorial-claude-ustaz.mp4
+!out/tutorial-claude-ustaz.srt
+public/video/
+public/audio/*.wav

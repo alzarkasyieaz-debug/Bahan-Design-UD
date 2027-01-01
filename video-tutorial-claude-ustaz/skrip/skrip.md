@@ -66,7 +66,7 @@ Tabiat ketiga: sambungkan Claude dengan alat kerja anda.
 
 Tekan tanda tambah di sebelah kotak arahan, dan cari Connectors. Di situ ada Gmail, Google Calendar, dan banyak lagi.
 
-Contohnya, minta Claude cari emel pertanyaan kelas minggu ini, semak kalendar, dan cadangkan tiga tarikh yang kosong.
+Contohnya, minta Claude cari e-mel pertanyaan kelas minggu ini, semak kalendar, dan cadangkan tiga tarikh yang kosong.
 
 Claude ambil maklumat itu sendiri. Anda tak perlu salin dan tampal.
 
