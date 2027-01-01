@@ -75,15 +75,15 @@ Itu titik mula yang disyorkan untuk kerja yang
 ada banyak langkah.
 
 20
-00:00:47,165 --> 00:00:49,415
+00:00:47,165 --> 00:00:49,528
 Untuk tahap usaha, atau effort,
 
 21
-00:00:49,415 --> 00:00:51,103
+00:00:49,528 --> 00:00:51,265
 mulakan dengan medium.
 
 22
-00:00:51,478 --> 00:00:54,515
+00:00:51,653 --> 00:00:54,515
 Naikkan ke high bila tugasan memang susah.
 
 23

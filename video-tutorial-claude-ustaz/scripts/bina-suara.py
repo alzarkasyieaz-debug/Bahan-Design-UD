@@ -15,6 +15,8 @@ KERJA = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else AKAR / "out" / "kerj
 SR, FPS = 48000, 30
 JEDA_BARIS, JEDA_BABAK, MULA, AKHIR = 0.30, 1.0, 0.7, 2.6
 HAD_KAPSYEN = 46
+# Jarak tetap (saat) dari mula baris ini ke mula baris seterusnya, supaya baris lain tidak berganjak bila suaranya dijana semula.
+JARAK_TETAP = {"Untuk tahap usaha": 7.350}
 
 
 def pcm(f):
@@ -87,7 +89,10 @@ def main():
             for k in kel:
                 kapsyen.append({"t": " ".join(asal[j] for j in k), "a": kw[k[0]]["a"], "b": kw[k[-1]]["b"]})
             bar.append({"a": round(t, 3), "b": round(t + len(seg) / SR, 3), "kata": [[x["w"], x["a"]] for x in kw]})
-            t += len(seg) / SR + JEDA_BARIS; i += 1
+            tetap = next((v for k, v in JARAK_TETAP.items() if teks.startswith(k)), None)
+            if tetap is not None and tetap < len(seg) / SR + 0.1:
+                sys.exit(f"Baris {i} lebih panjang daripada jarak tetap: {len(seg) / SR:.2f} s")
+            t += tetap if tetap is not None else len(seg) / SR + JEDA_BARIS; i += 1
         t += JEDA_BABAK - JEDA_BARIS
         babak.append({"id": s["id"], "tajuk": s["tajuk"], "a": round(b0, 3), "baris": bar})
     tamat = t - JEDA_BABAK + AKHIR
