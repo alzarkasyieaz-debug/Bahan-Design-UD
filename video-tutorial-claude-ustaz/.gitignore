@@ -5,3 +5,5 @@ out/*
 !out/tutorial-claude-ustaz.srt
 public/video/
 public/audio/*.wav
+# Local secrets written by `elevenlabs onboard`
+/.env
