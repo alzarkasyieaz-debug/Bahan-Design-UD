@@ -68,6 +68,9 @@ Muzik asal dalam D minor ke F major, 92 denyut seminit, bergaya ghazal Johor: ga
 - Perlanggaran: 7,201 sampel laluan terhadap rupa bumi, bangunan, pokok, kereta dan 491,489 segi tiga model. Jarak terdekat 3.91 m (pokok, t = 49.4 s); had yang ditetapkan 2.5 m.
 - Cahaya persekitaran dikira untuk setiap bingkai. Versi awal mengira pada langkah 0.04 jam dan cahaya senja melompat setiap kira-kira 8 bingkai.
 
+- Video akhir (pratonton): 1080x1920, 60.0 s, 1,800 bingkai pada 30 fps, 0 bingkai gagal dinyahkod, tiada bingkai beku, beza audio dan gambar 0 sampel pada empat titik, audio -14 LUFS.
+- Audio disahkan dengan ukuran (kekuatan, kord setiap bar, klik dan ruang senyap), bukan dengan pendengaran.
+
 ## Bina semula
 
 ```bash
