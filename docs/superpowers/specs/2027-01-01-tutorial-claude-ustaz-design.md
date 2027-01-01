@@ -21,12 +21,15 @@ Andaian: untuk menonjolkan beliau sebagai trainer AI.
 
 ## Pendekatan
 1. **Remotion + avatar animasi setempat (dipilih):** tiada kos setiap minit; gerakan mulut lebih ringkas.
-   Satu imej asas, beberapa bentuk mulut dan kelipan mata, dipacu masa perkataan daripada suara.
+   Satu imej asas, lima bentuk mulut yang dilentur (bibir, gigi, lidah, rahang) dan kelipan mata, dipacu masa sebenar setiap bunyi dalam suara.
 2. Lip-sync AI berbayar (HeyGen atau setara): paling hampir dengan rujukan, perlukan kredit.
 3. Gambar statik tanpa gerakan mulut: paling mudah, tetapi hilang gaya rujukan.
 
 ## Suara
-Edge TTS `ms-MY-OsmanNeural` dahulu (`scripts/suara.py`, memberi masa setiap perkataan). Boleh diganti dengan rakaman sendiri.
+ElevenLabs "Shahrul - Resonant Documentary Narrator" (`eleven_v4`, dipilih pengguna), disimpan dalam `narasi/`. Versi pertama menggunakan Edge TTS `ms-MY-OsmanNeural`.
+
+Lip-sync AI ElevenLabs disemak atas permintaan pengguna supaya bibir nampak lebih nyata: seluruh video perlukan kira-kira 61,000 kredit, melebihi pelan Starter.
+Jadi gerak bibir dibina sendiri: masa setiap bunyi diukur daripada audio, kemudian mulut dilentur mengikut bunyi itu.
 
 ## Avatar
 Dijana semula dalam Canva (diluluskan pengguna pada 1 Januari 2027): satu imej asas dan lima suntingan ekspresi.

@@ -1,11 +1,15 @@
-"""Hidupkan avatar: enam ekspresi + data mulut -> video avatar 1920x1080 dalam studio.
+"""Hidupkan avatar: lima mulut yang dilentur ikut bunyi sebenar (bibir.py, mulut.py) + kelipan -> video avatar 1920x1080 dalam studio.
 
 python bina-avatar.py --uji <s1> [<s2> ...] --ke <folder>      bingkai contoh
 python bina-avatar.py --bahagian i/n --ke <fail.mp4>            satu bahagian video
 """
-import argparse, json, pathlib, subprocess
+import argparse, json, pathlib, subprocess, sys
 import cv2
 import numpy as np
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from bibir import garis  # noqa: E402
+from mulut import ASAS, X0, X1, Y0, Y1, Mulut  # noqa: E402
 
 AKAR = pathlib.Path(__file__).resolve().parent.parent
 W, H, FPS, SKALA = 1920, 1080, 30, 0.93
@@ -38,18 +42,7 @@ class Avatar:
     def __init__(self):
         def pra(n):  # RGBA pradarab, supaya rahang yang turun tidak membawa latar kelabu
             a, c = alfa(baca(n)); return np.dstack([c * a, a * 255]).astype(np.float32)
-        t = pra("tutup")
-        mulut = elips(540, 640, 150, 92, 0.34)
-        rahang = np.maximum(elips(540, 690, 205, 205, 0.22), mulut)
-        B = {"-": t}
-        for k, n, m in [("M", "separuh", mulut), ("E", "e", mulut), ("O", "o", np.maximum(mulut, elips(540, 620, 215, 130, 0.3)) ), ("A", "a", rahang)]:
-            B[k] = t * (1 - m) + pra(n) * m
-        # "S": bukaan sederhana. Mulut A dimampatkan menegak dari bibir atas, janggut dibawa naik tanpa diregang.
-        y, x = np.mgrid[0:1080, 0:1080].astype(np.float32)
-        u = np.interp(np.arange(1080), [0, 590, 668, 800, 905, 1079], [0, 0, 40, 34, 0, 0]).astype(np.float32)[:, None]
-        pinggir = np.clip(1.6 - np.abs(x - 540) / 170, 0, 1)
-        B["S"] = t * (1 - rahang) + cv2.remap(pra("a"), x, (y + u * pinggir).astype(np.float32), cv2.INTER_CUBIC) * rahang
-        self.sus = np.stack([B[k] for k in "-MEOSA"])
+        gambar = {n: pra(n) for n in ASAS}; self.muka, self.mulut = gambar["tutup"], Mulut(gambar)
         m = np.maximum(elips(408, 438, 78, 62, 0.25), elips(652, 438, 78, 62, 0.25))
         self.mata, self.topeng_mata = pra("kelip"), m
         y, x = np.mgrid[0:1080, 0:1080].astype(np.float32); self.x, self.y = x, y
@@ -60,24 +53,17 @@ class Avatar:
         self.latar = cv2.imread(str(AKAR / "public/img/studio.png")).astype(np.float32) if (AKAR / "public/img/studio.png").exists() else np.full((H, W, 3), (60, 32, 14), np.float32)
 
     def bingkai(self, w, kelip, sudut, pusing, angguk, naik, kening):
-        img = np.tensordot(w.astype(np.float32), self.sus, 1)
+        img = self.muka.copy(); t = self.mulut.bina(*w); img[Y0:Y1, X0:X1] += (t - img[Y0:Y1, X0:X1]) * self.mulut.pudar
         if kelip > 0:
             kelopak = 1 if kelip >= 1 else np.clip((388 + 104 * kelip - self.y) / 10 + 0.5, 0, 1)[..., None]
             img = img + (self.mata - img) * (self.topeng_mata * kelopak)  # kelopak turun, bukan pudar
-        k, d = self.kepala, self.dalam
-        c, s = np.cos(sudut), np.sin(sudut); px, py = 530, 860
-        dx, dy = self.x - px, self.y - py
-        rx, ry = c * dx + s * dy + px, -s * dx + c * dy + py
-        sx = self.x + (rx - self.x) * k - pusing * (0.45 * k + d)
-        sy = self.y + (ry - self.y) * k - angguk * (0.45 * k + d) - naik + self.kening * kening
-        # skala + letak di tengah bawah skrin
-        M = np.float32([[1 / SKALA, 0, -(W / 2 - 530 * SKALA) / SKALA], [0, 1 / SKALA, -(H - 1080 * SKALA + 2) / SKALA]])
-        px2, py2 = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32))
-        if not hasattr(self, "grid"):
-            self.grid = (M[0, 0] * px2 + M[0, 2], M[1, 1] * py2 + M[1, 2]); self.roi = slice(int(W / 2 - 530 * SKALA - 12), int(W / 2 + 550 * SKALA + 12))
-        gx, gy = self.grid[0][:, self.roi], self.grid[1][:, self.roi]
-        mx = cv2.remap(sx.astype(np.float32), gx, gy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
-        my = cv2.remap(sy.astype(np.float32), gx, gy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+        if not hasattr(self, "grid"):                     # skala + letak di tengah bawah skrin
+            self.roi = slice(int(W / 2 - 530 * SKALA - 12), int(W / 2 + 550 * SKALA + 12)); px2, py2 = np.meshgrid(np.arange(W, dtype=np.float32)[self.roi], np.arange(H, dtype=np.float32))
+            gx, gy = (px2 - (W / 2 - 530 * SKALA)) / SKALA, (py2 - (H - 1080 * SKALA + 2)) / SKALA; r = lambda a: cv2.remap(a.astype(np.float32), gx, gy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+            self.grid = gx, gy, r(self.kepala), r(self.dalam), r(self.kening)
+        gx, gy, k, d, kn = self.grid; c, s = np.float32(np.cos(sudut)), np.float32(np.sin(sudut)); dx, dy = gx - 530, gy - 860; g = 0.45 * k + d
+        mx = gx + ((c - 1) * dx + s * dy) * k - np.float32(pusing) * g
+        my = gy + (-s * dx + (c - 1) * dy) * k - np.float32(angguk) * g - np.float32(naik) + kn * np.float32(kening)
         o = cv2.remap(img.astype(np.float32), mx, my, cv2.INTER_CUBIC, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
         out = self.latar.copy(); al = np.clip(o[..., 3:] / 255, 0, 1)
         out[:, self.roi] = out[:, self.roi] * (1 - al) + np.clip(o[..., :3], 0, 255)
@@ -87,14 +73,7 @@ class Avatar:
 def gerakan(m):
     """Semua parameter setiap bingkai, dikira sekali supaya bahagian bersambung tanpa lompat."""
     F = m["bingkai"]; kuat = np.array(m["kuat"][:F]); t = np.arange(F) / FPS
-    satu = np.zeros((F, 6), np.float32); peta = {c: i for i, c in enumerate("-MEOSA")}
-    for f, c in enumerate(m["mulut"]):
-        if c == "A": c = "M" if kuat[f] < 0.35 else "S" if kuat[f] < 0.92 else "A"  # bukaan ikut kelantangan
-        satu[f, peta[c]] = 1
-    for f in range(1, F - 1):                        # buang kelipan satu bingkai (bukan bibir tertutup)
-        i = satu[f].argmax()
-        if i not in (0,) and satu[f - 1].argmax() == satu[f + 1].argmax() != i: satu[f] = satu[f - 1]
-    p = np.pad(satu, ((1, 1), (0, 0)), "edge"); w = 0.2 * p[:-2] + 0.6 * p[1:-1] + 0.2 * p[2:]
+    w, tekan, gigit, lidah, _ = garis(m); w = list(zip(w, tekan, gigit, lidah))
     licin = lambda x, s: cv2.GaussianBlur(x.astype(np.float32).reshape(-1, 1), (1, int(s * 6) | 1), s).ravel()
     r = np.random.default_rng(7); bunyi = lambda s, a: (lambda n: a * n / n.std())(licin(r.standard_normal(F), s))
     cakap = licin(np.clip(kuat, 0, 1), 9)

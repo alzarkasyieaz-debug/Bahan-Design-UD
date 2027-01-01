@@ -6,7 +6,7 @@ const pasti = (ok, t) => { if (!ok) salah.push(t); };
 const perlu = ['public/video/avatar.mp4', 'public/audio/campuran.wav', 'public/fonts/BebasNeue.woff2', ...['400', '600', '700'].map((w) => `public/fonts/inter-latin-${w}-normal.woff2`)];
 for (const p of perlu) pasti(existsSync(new URL(p, akar)), `Fail tiada: ${p}`);
 const m = JSON.parse(baca('src/data/masa.json')), s = JSON.parse(baca('skrip/skrip.json')), lama = m.bingkai / m.fps;
-pasti(m.mulut.length === m.bingkai, 'Data mulut tidak sama panjang dengan video');
+pasti(m.kuat.length === m.bingkai, 'Data kelantangan tidak sama panjang dengan video');
 pasti(m.kapsyen.map((k) => k.t).join(' ') === s.flatMap((b) => b.baris).join(' '), 'Kapsyen tidak sama dengan skrip');
 m.kapsyen.forEach((k, i) => { pasti(k.t.length <= 46, `Kapsyen terlalu panjang: ${k.t}`); pasti(k.b > k.a && k.b <= lama, `Masa kapsyen salah: ${k.t}`); if (i) pasti(k.a >= m.kapsyen[i - 1].b - 0.001, `Kapsyen bertindih: ${k.t}`); });
 if (!salah.length) for (const p of perlu.slice(0, 2)) { const d = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', new URL(p, akar).pathname])); pasti(Math.abs(d - lama) < 0.1, `Durasi ${p} ${d}s, sepatutnya ${lama.toFixed(2)}s`); }
