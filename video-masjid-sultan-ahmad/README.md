@@ -67,7 +67,8 @@ Muzik asal dalam G minor ke B-flat major, 92 denyut seminit. Semasa imbasan: syn
 
 ## Ujian
 
-@@UJIAN@@
+- Perlanggaran: 7,201 sampel laluan terhadap rupa bumi, bangunan, pokok, kereta, Menara Kuantan 188 dan 494,512 segi tiga model. Jarak terdekat 4.55 m (bumbung bangunan, t = 5.8 s); had yang ditetapkan 2.5 m.
+- Ujian fail video akhir: menunggu render penuh selesai.
 
 ## Bina semula
 
