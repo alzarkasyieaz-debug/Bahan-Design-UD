@@ -57,6 +57,7 @@ Skrip kali ini ialah kisah dua masjid pada satu tapak: masjid lama semasa imbasa
 - Menara Kuantan 188 ialah bentuk ringkas berdasarkan ketinggian yang diterbitkan, kerana foto rujukannya tidak dapat dimuat turun.
 - Merdeka Residensi ditunjukkan separuh siap (kira-kira 36 m), seperti dalam foto Mei 2024.
 - Tinggi kebanyakan bangunan bandar, pokok, kereta dan tiang lampu. Wisma TM (16.5 m) juga anggaran.
+- Model yang kelihatan semasa cerita masjid lama ialah masjid hari ini. Masjid lama tidak dimodelkan.
 - Urutan lampu malam menyala ialah reka bentuk sinematik. Warna tingkap dan kubah waktu malam mengikut foto senja.
 
 ## Suara, muzik dan bunyi
@@ -68,7 +69,9 @@ Muzik asal dalam G minor ke B-flat major, 92 denyut seminit. Semasa imbasan: syn
 ## Ujian
 
 - Perlanggaran: 7,201 sampel laluan terhadap rupa bumi, bangunan, pokok, kereta, Menara Kuantan 188 dan 494,512 segi tiga model. Jarak terdekat 4.55 m (bumbung bangunan, t = 5.8 s); had yang ditetapkan 2.5 m.
-- Ujian fail video akhir: menunggu render penuh selesai.
+- Cahaya persekitaran berubah licin dari siang ke malam; tiada lompatan kecerahan antara bingkai.
+- Video akhir: 1080x1920, 60.0 s, 1,800 bingkai pada 30 fps, 0 bingkai gagal dinyahkod, tiada bingkai beku (kecuali bingkai hitam terakhir), beza audio dan gambar 0 sampel pada empat titik, audio -14 LUFS.
+- Audio disahkan dengan ukuran, bukan dengan pendengaran. Pengecaman suara luar talian menangkap kesemua ayat dalam rakaman asal dan dalam adunan penuh; "berjalin" dibaca "berjalan" dan "Sungai" dibaca "Sumai" oleh alat itu.
 
 ## Bina semula
 

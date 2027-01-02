@@ -19,7 +19,7 @@ SKRIP=[(1.35,6.9,"Di tapak ini dahulu,/ada masjid *zaman* *angkasa.*"),
 # teks yang dihantar ke ElevenLabs (satu penjanaan sahaja)
 TEKS="Di tapak ini dahulu, ada masjid zaman angkasa. ... Kubahnya lima puluh meter, menaranya bagai roket... tapi bumbungnya selalu bocor. ... Maka ia dirobohkan. ... Lalu lahir yang baharu. ... Masjid Negeri Pahang, Kuantan. ... Empat menara setinggi lima puluh lima meter. ... Kubahnya biru diraja, berjalin berlian putih. ... Siang berlalu di Sungai Kuantan... dan Maghrib pun tiba. ... Toleh sekali lagi. ... Dahulu roket... kini cahaya."
 # penanda dalam mod imbasan: uv = paksi masjid (tinggi dari aras sungai; laman masjid = 4.2 m); ukuran daripada foto udara yang diselesaikan sebagai kamera, Mosqpedia (180 kaki) dan laman Menara Kuantan 188
-PENANDA=[{'n':'SUNGAI KUANTAN','k':'0 M','uv':[178,-500,1],'a':.9,'b':2.9},{'n':'MENARA KUANTAN 188','k':'188 M','uv':[127,-424,46],'a':2.2,'b':4.2},{'n':'PADANG MBK 1','k':'2.2 HEKTAR','uv':[-45,-170,5],'a':5.4,'b':7.6},{'n':'KUBAH UTAMA','k':'40 M','uv':[0,0,45],'a':15.9,'b':17.5},{'n':'MENARA','k':'180 KAKI ≈ 55 M','uv':[-21.2,-21.2,59],'a':15.4,'b':17.5}]
+PENANDA=[{'n':'SUNGAI KUANTAN','k':'0 M','uv':[178,-500,1],'a':.9,'b':2.9},{'n':'MENARA KUANTAN 188','k':'188 M','uv':[127,-424,20],'a':2.2,'b':4.2},{'n':'PADANG MBK 1','k':'2.2 HEKTAR','uv':[-45,-170,5],'a':5.4,'b':7.6},{'n':'KUBAH BAHARU','k':'40 M','uv':[0,0,45],'a':15.9,'b':17.5},{'n':'MENARA BAHARU','k':'180 KAKI ≈ 55 M','uv':[-21.2,-21.2,59],'a':15.4,'b':17.5}]
 def huraian(s): return [[(w.strip('*'),w.startswith('*')) for w in ln.split()] for ln in s.split('/')]
 AP='audio/vo_kata.json'; ada=os.path.exists(AP) and os.path.exists('audio/vo_shahrul.wav')
 K=[tuple(k) for k in json.load(open(AP))] if ada else None
