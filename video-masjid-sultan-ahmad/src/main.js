@@ -35,7 +35,7 @@ const tandai=()=>{ for(const p of kap.d.penanda){const v=new THREE.Vector3(...p.
 // lapisan 2D sahaja (kapsyen, tajuk, OSD) untuk diletakkan di atas bingkai bersih yang telah disimpan
 export async function lapis(t){ await siap; const s=setCam(t); tandai(); return kap.draw(t,s); }
 export async function renderAt(t){ await siap; const f=Math.round(t*FPS); env(t); const L=setLangit(t); 
-  const wr=t<T.gelombang?-60:interp([[T.gelombang,0],[T.gelombang+.6,30],[T.gelombang+1.2,66],[T.gelombang+1.75,130],[T.gelombang+2.3,700],[T.gelombang+2.8,4000],[T.gelombang+3.2,40000]],t); U.uWR.value=wr; U.uScan.value=t<T.gelombangTamat+.3?1:0; U.uSkyMix.value=interp([[T.gelombang+1.1,0],[T.gelombang+3.2,1.25]],t); U.uReveal.value=interp([[0,20],[1.2,260],[3.2,900],[6,2600]],t); U.uPulse.value=((t*.30)%1)*1300; /* cincin menyapu masjid (853 m) lalu pudar di belakangnya */ const sel=ss(T.gelombang+.5,T.gelombang+3,t);
+  const wr=t<T.gelombang?-60:interp([[T.gelombang,0],[T.gelombang+.6,30],[T.gelombang+1.2,66],[T.gelombang+1.75,130],[T.gelombang+2.0,700],[T.gelombang+2.2,4000],[T.gelombang+2.4,40000]],t); U.uWR.value=wr; U.uScan.value=t<T.gelombangTamat+.3?1:0; U.uSkyMix.value=interp([[T.gelombang+1.85,0],[T.gelombang+3.4,1.25]],t); U.uReveal.value=interp([[0,20],[1.2,260],[3.2,900],[6,2600]],t); U.uPulse.value=((t*.30)%1)*1300; /* cincin menyapu masjid (853 m) lalu pudar di belakangnya */ const sel=ss(T.gelombang+.5,T.gelombang+3,t);
   nyalaan(t,world,U); U.uDisk.value*=1;
   const s0=setCam(t-1/FPS); const pv=VP(); const s=setCam(t); U.uPix.value=2*Math.tan(s.fov*Math.PI/360)/RH;
   // bayang mengikut fokus

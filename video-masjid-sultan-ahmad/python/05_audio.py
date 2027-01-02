@@ -1,11 +1,11 @@
 """Muzik, bunyi drone, ambien dan mix akhir. Semuanya disintesis dengan numpy (bebas hak cipta), kecuali suara Shahrul (ElevenLabs)."""
-import json,numpy as np,soundfile as sf,subprocess,sys
+import json,re,numpy as np,soundfile as sf,subprocess,sys
 from scipy import signal as sg
 from scipy.ndimage import gaussian_filter1d as _gf
 def gf(x,s,axis=0): # penapis Gauss; sigma besar dikira pada kadar rendah supaya pantas
     if s<120 or x.ndim>1: return _gf(x,s,axis=axis)
     q=max(1,int(s/30));n=len(x)//q*q;y=_gf(x[:n].reshape(-1,q).mean(1),s/q);return np.interp(np.arange(len(x)),(np.arange(len(y))+.5)*q-.5,y)
-SR=48000;DUR=60;N=SR*DUR;t=np.arange(N)/SR;rng=np.random.default_rng(1900)
+SR=48000;DUR=60;N=SR*DUR;t=np.arange(N)/SR;rng=np.random.default_rng(1994)
 BAR=2.6;B0=2.0;bar=lambda i:B0+i*BAR;beat=BAR/4 # 92 denyut seminit: bar 6 = gelombang cahaya (17.6 s), bar 17 = junaman (46.2 s), bar 19 = lampu menyala (51.4 s)
 GEL=17.6;PUN=35.8;LAMPU=51.4
 st=lambda:np.zeros((N,2));db=lambda x:10**(x/20)
@@ -75,118 +75,88 @@ def agung(v=1,f=55): # gong agung: dengung dalam yang beralun perlahan
     o+=.12*lp(rng.standard_normal(n),500)*np.exp(-tt*30);return o*np.minimum(1,tt/.012)*v
 def ubi(v=1): # gendang besar
     n=int(1.6*SR);tt=np.arange(n)/SR;o=np.sin(2*np.pi*np.cumsum(61*(1+.4*np.exp(-tt*30)))/SR)*np.exp(-tt*3.4)+.4*np.sin(2*np.pi*np.cumsum(97*(1+.3*np.exp(-tt*30)))/SR)*np.exp(-tt*6)+.25*bp(rng.standard_normal(n),500,2600)*np.exp(-tt*60);o[:60]*=np.linspace(0,1,60);return o*v
-# alat ghazal Johor: harmonium, gambus, biola (gesek) dan tabla
-_c={}
-def simpan(fn):
-    def g(*a):
-        k=(fn.__name__,)+a
-        if k not in _c: _c[k]=fn(*a)
-        return _c[k]
-    return g
-@simpan
-def harmonium(f,d): # dua lidah logam sedikit lari nada, ditiup belos
-    n=int(d*SR);tt=np.arange(n)/SR;o=np.zeros(n)
-    for df,g in((-.55,1),(.6,.9)):
-        for h in range(1,22):
-            fh=(f+df)*h
-            if fh<9000: o+=g*np.sin(2*np.pi*fh*tt+h*h*.37+df)/h**.85*(1+.9*np.exp(-((fh-1150)/520)**2)+.5*np.exp(-((fh-2500)/700)**2))
-    o*=1+.07*np.sin(2*np.pi*.62*tt+f)+.03*np.sin(2*np.pi*5.2*tt);return lp(o,4200)*env(n,min(.16,d*.25),min(.55,d*.4))/5
-@simpan
-def gambus(f,d=2.2,v=.8): # tali berkembar dipetik dekat jambatan; badan kayu dan bunyi pemetik
-    n=int(d*SR);tt=np.arange(n)/SR;o=np.zeros(n)
-    for dt in(-.0009,.0010):
-        for h in range(1,18):
-            fh=f*(1+dt)*h
-            if fh<8000: o+=np.sin(2*np.pi*fh*tt+h*.9)*np.sin(np.pi*h*.19)/h**.95*np.exp(-tt*(1.5+.50*h+f/420))*v**(h*.22)
-    k=np.random.default_rng(int(f*10));o+=.5*bp(k.standard_normal(n),900,3800)*np.exp(-tt*190);o[:48]*=np.linspace(0,1,48);o=o*.8+bp(o,170,420)*.55;return o*env(n,.0005,.25)*v
-@simpan
-def dayan(j,v=1.): # gendang kanan tabla (F4): 'na' berdering, 'ti' tertutup, 'tin' lembut
-    n=int((.9 if j!='ti' else .16)*SR);tt=np.arange(n)/SR;f=349.2;o=np.zeros(n);A={'na':(.45,1,.75,.42,.2),'tin':(1,.55,.25,.1,.05),'ti':(.5,.5,.4,.3,.2)}[j];K={'na':7.5,'tin':5.5,'ti':48}[j]
-    for h,a in enumerate(A,1): o+=a*np.sin(2*np.pi*f*h*tt+h)*np.exp(-tt*K*(1+.28*h))
-    o+=.55*bp(np.random.default_rng(7).standard_normal(n),1800,7500)*np.exp(-tt*150);o[:20]*=np.linspace(0,1,20);return o*v
-@simpan
-def bayan(v=1.,naik=.35): # gendang kiri tabla: nada rendah yang ditekan tapak tangan
-    n=int(1.0*SR);tt=np.arange(n)/SR;f=82*(1+.5*np.exp(-tt*45)+naik*np.sin(np.pi*np.clip(tt/.30,0,1))**2);o=np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-tt*4.6)+.30*np.sin(4*np.pi*np.cumsum(f)/SR)*np.exp(-tt*8)+.2*bp(np.random.default_rng(3).standard_normal(n),300,1800)*np.exp(-tt*70);o[:40]*=np.linspace(0,1,40);return o*v
-@simpan
-def detik(t_=True,v=1.): # jam mekanikal: tik dan tok
-    n=int(.16*SR);tt=np.arange(n)/SR;f=2350 if t_ else 1780;o=bp(np.random.default_rng(5 if t_ else 6).standard_normal(n),f*.7,f*1.5)*np.exp(-tt*120)*1.2+.5*np.sin(2*np.pi*f*tt)*np.exp(-tt*85)+.35*np.sin(2*np.pi*(310 if t_ else 245)*tt)*np.exp(-tt*55);o[:10]*=np.linspace(0,1,10);return o*v
 # ===== MUZIK =====
-# D minor -> F major, 4/4, 92 denyut seminit: gambus bersendirian dan detik jam semasa imbasan, kemudian harmonium, biola, gambus dan tabla (keherwa) bergaya ghazal Johor selepas gelombang cahaya. Lagu baharu, lain daripada enam video sebelumnya
-CH={'Dm':[38,50,57,62,65,69],'Bb':[46,53,58,62,65,70],'Gm':[43,50,55,58,62,67],'A':[45,52,57,61,64,69],'F':[41,48,53,57,60,65],'C':[36,48,55,60,64,67],'Bbj':[46,53,58,62,65,69],'Am':[45,52,57,60,64,69],'Asus':[45,52,57,62,64,69],'F9':[41,53,57,60,67,69]}
-SEQ=['Dm','Dm','Bb','Gm','Dm','A','F','C','Dm','Bb','F','Gm','C','Bbj','Am','Gm','A','Dm','Asus','F','Bbj','F9']
-E8=BAR/8
-padb=st();hm=st();gb=st();bi=st();pn=st();bl=st();kt=st();bs=st();dr=st();sfx=st()
-add(padb,pad(m2f(38),3.2,420),-.2,.5);add(padb,pad(m2f(50),3.2,420),-.2,.35)
+# G minor -> B-flat major, 92 denyut seminit. Imbasan (masjid lama "zaman angkasa"): synth analog 1960-an dan theremin; selepas gelombang cahaya tema yang sama dimainkan gesekan bertali, choir dan vibrafon dengan rebana joget (tiga lawan dua). Lagu baharu, lain daripada tujuh video sebelumnya
+CH={'Gm':[43,50,55,58,62,67],'Eb':[39,51,55,58,63,67],'Cm':[36,48,55,60,63,67],'D':[38,50,57,62,66,69],'Bb':[46,53,58,62,65,70],'F':[41,53,57,60,65,69],'Ebj':[39,51,55,58,62,67],'Dm':[38,50,57,62,65,69],'Fsus':[41,53,58,60,65,70],'Bb9':[46,53,58,62,65,72]}
+SEQ=['Gm','Gm','Eb','Cm','Gm','D','Bb','F','Gm','Ebj','Bb','Cm','F','Ebj','Dm','Cm','D','Gm','Fsus','Bb','Ebj','Bb9']
+E8=BAR/8;TR=BAR/12
+def theremin(nota,d,v=1): # satu garis bersambung: nada meluncur antara not, getaran tangan, hampir sinus
+    n=int(d*SR);tt=np.arange(n)/SR;p=np.zeros(n);g=np.zeros(n)
+    for a,l,m in nota: i,j=int(a*SR),min(n,int((a+l)*SR));p[i:]=m;g[i:j]=1;g[max(i,j-int(.05*SR)):j]=.72
+    p[:max(1,int(nota[0][0]*SR))]=nota[0][2];p=gf(p,SR*.045);g=gf(g,SR*.07);f=m2f(p+.28*np.sin(2*np.pi*5.6*tt)*np.clip(gf(g,SR*.15)*1.3-.3,0,1));ph=2*np.pi*np.cumsum(f)/SR
+    return (np.sin(ph)+.22*np.sin(2*ph+.4)+.10*np.sin(3*ph)+.03*np.sin(5*ph))*g*env(n,.05,.3)*v
+def vibra(f,d=3.2,v=1): # vibrafon: bar logam, motor berputar perlahan
+    n=int(d*SR);tt=np.arange(n)/SR;o=(np.sin(2*np.pi*f*tt)*np.exp(-tt*1.3)+.28*np.sin(2*np.pi*f*4*tt)*np.exp(-tt*5)+.10*np.sin(2*np.pi*f*10*tt)*np.exp(-tt*14))*(1+.22*np.sin(2*np.pi*4.3*tt));o[:60]*=np.linspace(0,1,60);return o*env(n,.001,.3)*v
+def analog(f,c,v=1,d=.30): # denyut synth analog: gergaji melalui penapis rendah yang menutup cepat
+    n=int(d*SR);tt=np.arange(n)/SR;o=np.zeros(n)
+    for h in range(1,24):
+        if f*h<9000: o+=np.sin(2*np.pi*f*h*tt)/h/(1+((f*h)/(c*(.35+1.1*np.exp(-tt*16))))**3)
+    o[:30]*=np.linspace(0,1,30);return o*env(n,.001,.09)*v
+padb=st();cho=st();th=st();gs=st();pn=st();bl=st();kt=st();bs=st();dr=st();sfx=st()
+add(padb,pad(m2f(43),3.2,420),-.2,.5);add(padb,pad(m2f(50),3.2,420),-.2,.35)
 for i,c in enumerate(SEQ):
-    at=bar(i);d=BAR+1.0 if i<21 else 4.6;L=CH[c];g=.55 if i<6 else .95 if i<13 else .8 if i<17 else .55 if i<19 else 1.05;br=520+90*i if i<6 else 1900 if i<13 else 1300 if i<17 else 700 if i<19 else 2300
+    at=bar(i);d=BAR+1.0 if i<21 else 4.6;L=CH[c];g=.55 if i<6 else .95 if i<13 else .8 if i<17 else .55 if i<19 else 1.05;br=520+90*i if i<6 else 2000 if i<13 else 1300 if i<17 else 700 if i<19 else 2300
     for k,m in enumerate(L[1:]): add(padb,pad(m2f(m),d,br),at-.25,g*(.8 if k<2 else .5))
     n=int((BAR+.12 if i<21 else 3.9)*SR);tt=np.arange(n)/SR;f=m2f(L[0]);add(bs,(np.sin(2*np.pi*f*tt)+.35*np.sin(4*np.pi*f*tt)+.12*np.sin(6*np.pi*f*tt))*env(n,.04,.3),at,.55*g)
-    if 6<=i<17 or i>=19:
-        for m in L[2:]: add(hm,harmonium(m2f(m),round(d-.75,2)),at-.04,(.75 if i<13 else .55 if i<17 else .9),-.35+.12*(m%5))
-    if i<6: # imbasan: denyut digital halus
-        for k in range(16): m=L[[3,5,4,2,5,3,4,5,2,4,5,3,4,5,3,2][k]]+12;add(kt,denyut(m2f(m),.45+.35*(k%4==0)),at+k*E8/2,.30+.05*i,.8*np.sin(k*.9+i))
+    if 6<=i<13 or i>=19:
+        for m in L[2:]: add(cho,choir(m2f(m),d),at-.12,.8 if i<13 else 1.,-.4+.16*(m%6))
+    if i<6: # imbasan: jujukan synth angkasa, penapis terbuka sedikit demi sedikit
+        for k in range(16): m=L[[1,3,2,4,1,5,3,4,1,3,2,5,4,3,5,2][k]];add(kt,analog(m2f(m),620+260*i+240*(k%4==0),.6+.4*(k%4==0)),at+k*E8/2,.55+.05*i,.7*np.sin(k*1.3+i))
+        for k in range(0,8,2): add(kt,analog(m2f(L[0]),420+90*i,.9,.5),at+k*E8,.65)
         add(bl,loceng(m2f(L[4]+24),2.6,.16),at+[0,4,2,6][i%4]*E8,.45,(-1)**i*.6)
-    elif i<17: # iringan gambus: corak masri bersahaja
-        for k,q,a in((0,1,1),(1.5,3,.7),(2,4,.55),(3,2,.8),(4,3,.9),(5,5,.6),(6,4,.75),(7,3,.55)): add(gb,gambus(m2f(L[q]),1.5,.7),at+k*E8+rng.uniform(-.006,.006),a*(.40 if i<13 else .34),-.38)
+    elif i<17: # vibrafon: arpeggio tiga-tiga
+        for k,q in enumerate([1,3,4,5,4,3,2,4,5,4,3,4]): add(pn,vibra(m2f(L[q]+12),2.,.7),at+k*TR+rng.uniform(-.005,.005),(.40 if i<13 else .30)*(1.25 if k%3==0 else .8),-.35+.14*(k%6))
     elif i>=19:
-        for k,q in enumerate([1,2,3,4,5,4,3,4] if i<21 else [1,2,3,4,5]): add(pn,piano(m2f(L[q]+(12 if q>2 else 0)),4.,.85),at+k*E8*(1 if i<21 else 1.15),.42,-.3+.1*k)
-# gambus bersendirian semasa imbasan
-SOLO=[(1,0,2,69),(1,2,1,70),(1,3,1,69),(1,4,1,67),(1,5,3,65),(2,0,2,65),(2,2,1,67),(2,3,1,65),(2,4,4,62),(3,0,2,67),(3,2,1,69),(3,3,1,70),(3,4,2,69),(3,6,2,67),(4,0,3,65),(4,3,1,64),(4,4,4,62),(5,0,2,61),(5,2,2,64),(5,4,2,67),(5,6,1,70),(5,7,1,73)]
-for i,b,l,m in SOLO:
-    at=bar(i)+b*E8; add(gb,gambus(m2f(m-12),2.6,.95),at,.62,.1);add(gb,gambus(m2f(m),2.2,.8),at+.012,.50,.18)
-    if l>=3: # getaran petikan (tremolo) pada nota panjang
-        for k in range(1,int(l*2)): add(gb,gambus(m2f(m),.9,.6),at+k*E8/2,.22,.18)
-# melodi: biola berlenggok, dijawab gambus
-MEL=[(6,0,3,77),(6,3,1,76),(6,4,2,74),(6,6,2,72),(7,0,2,76),(7,2,2,74),(7,4,4,72),(8,0,3,74),(8,3,1,72),(8,4,2,69),(8,6,2,72),(9,0,3,74),(9,3,1,77),(9,4,4,74),(10,0,3,77),(10,3,1,79),(10,4,2,81),(10,6,2,79),(11,0,2,82),(11,2,1,81),(11,3,1,79),(11,4,2,77),(11,6,2,74),(12,0,3,76),(12,3,1,77),(12,4,4,79),
- (13,0,4,77),(13,4,4,74),(14,0,4,76),(14,4,4,72),(15,0,3,74),(15,3,1,72),(15,4,4,70),(16,0,4,69),(16,4,2,73),(16,6,2,76),(19,0,3,77),(19,3,1,79),(19,4,4,81),(20,0,3,82),(20,3,1,81),(20,4,2,79),(20,6,2,76),(21,0,9,77)]
+        for k,q in enumerate([1,2,3,4,5,4,3,4,5,4,3,2] if i<21 else [1,2,3,4,5]): add(pn,piano(m2f(L[q]+(12 if q>2 else 0)),4.,.85),at+k*TR*(1 if i<21 else 1.6),.38,-.3+.09*(k%7))
+# tema: theremin semasa imbasan
+TEMA=[(1,0,3,67),(1,3,1,69),(1,4,4,70),(2,0,3,70),(2,3,1,72),(2,4,4,74),(3,0,3,72),(3,3,1,70),(3,4,4,67),(4,0,3,70),(4,3,1,69),(4,4,4,62),(5,0,3,69),(5,3,1,70),(5,4,2,72),(5,6,2,78)]
+add(th,theremin([((i-1)*BAR+b*E8,l*E8,m) for i,b,l,m in TEMA],5*BAR+.3),bar(1),1.,.12)
+add(th,theremin([(0,3*E8,82),(3*E8,E8,81),(4*E8,4*E8,77),(BAR,3*E8,79),(BAR+3*E8,E8,81),(BAR+4*E8,4*E8,82),(2*BAR,8.5*E8,86)],2*BAR+3.2,.55),bar(19),1.,-.25) # kembali sayup di hujung: "dahulu roket"
+# tema yang sama, kini major: gesekan bertali
+MEL=[(6,0,3,74),(6,3,1,75),(6,4,4,77),(7,0,3,77),(7,3,1,79),(7,4,4,81),(8,0,3,82),(8,3,1,81),(8,4,4,79),(9,0,3,79),(9,3,1,77),(9,4,4,74),(10,0,3,77),(10,3,1,79),(10,4,2,82),(10,6,2,86),(11,0,3,84),(11,3,1,82),(11,4,2,79),(11,6,2,75),(12,0,3,77),(12,3,1,79),(12,4,4,81),
+ (13,0,4,79),(13,4,4,74),(14,0,4,77),(14,4,4,69),(15,0,3,75),(15,3,1,74),(15,4,4,72),(16,0,4,74),(16,4,2,78),(16,6,2,81),(19,0,3,74),(19,3,1,75),(19,4,4,77),(20,0,3,79),(20,3,1,81),(20,4,2,82),(20,6,2,79),(21,0,9,82)]
 for i,b,l,m in MEL:
     v=.9 if i<13 else .62 if i<17 else .95;at=bar(i)+b*E8
-    if l>=3 and i!=21: add(bi,gesek(m2f(m+2 if (m%12) in(0,2,5,7,9) else m+1),.11,v*.5),at-.085,.34,.18) # hiasan (grace note)
-    add(bi,gesek(m2f(m),l*E8*1.12,v),at,.46,.18)
-    if 10<=i<13 or i>=19: add(bi,gesek(m2f(m-12),l*E8*1.12,v*.7),at,.34,-.22)
+    add(gs,gesek(m2f(m),l*E8*1.14,v),at,.46,.18);add(gs,gesek(m2f(m-12),l*E8*1.14,v*.75),at,.36,-.24)
     if 13<=i<17: add(bl,loceng(m2f(m+12),2.6,.2),at,.5,-.3)
-for i,N_ in((7,(67,64,60)),(9,(70,67,65)),(12,(67,70,72)),(14,(69,67,64)),(15,(67,65,62))): # jawapan gambus di hujung frasa
-    for k,m in enumerate(N_): add(gb,gambus(m2f(m),1.6,.85),bar(i)+(6+k*.66)*E8,.5,-.15)
-for b,l,m in((0,8,50),(8,8,46),(16,6,43),(24,8,45)): add(bi,gesek(m2f(m),l*E8*1.1,.7),bar(2)+b*E8,.32,-.1) # selo rendah menjelang gelombang
-for i in(0,6,13,19): add(bl,agung(.9 if i in(6,19) else .45,m2f(CH[SEQ[i]][0]+12 if CH[SEQ[i]][0]<41 else CH[SEQ[i]][0])),bar(i) if i else .3,.66,.1)
-# tabla: keherwa lapan denyut (dha ge na ti na ka dhin na)
-def tabla(at,v,isi=False):
-    j=lambda b:at+b*E8+rng.uniform(-.004,.004)
-    for b,x in((0,1.),(1,.55),(6,.8)): add(dr,bayan(1.,.35 if b else .15),j(b),.62*x*v,-.22)
-    for b,x in((0,.9),(2,1.),(4,.95),(7,.8)): add(dr,dayan('na'),j(b),.40*x*v,.28)
-    add(dr,dayan('tin'),j(6),.38*v,.28)
-    for b,x in((3,.7),(5,.6),(3.5,.4)): add(dr,dayan('ti'),j(b),.44*x*v,.28)
+for b,l,m in((0,8,51),(8,8,48),(16,8,50),(24,6,50)): add(gs,gesek(m2f(m),l*E8*1.1,.7),bar(2)+b*E8,.32,-.1) # selo rendah menjelang gelombang
+for i in(0,6,13,19): add(bl,agung(.9 if i in(6,19) else .45,m2f(CH[SEQ[i]][0]+(12 if CH[SEQ[i]][0]<41 else 0))),bar(i) if i else .3,.66,.1)
+# rebana joget: pukulan tiga-tiga di atas denyut dua
+def joget(at,v,isi=False):
+    j=lambda k:at+k*TR+rng.uniform(-.004,.004)
+    for k,x in((0,1.),(4,.6),(6,.85),(10,.6)): add(dr,rebana(1.,88),j(k),.62*x*v,-.2)
+    for k,x in((2,.8),(3,1.),(5,.65),(8,.8),(9,1.),(11,.7)): add(dr,marwas(1.,False),j(k),.40*x*v,.3)
+    for k in(1,7): add(dr,marwas(1.,True),j(k),.30*v,.15)
     if isi:
-        for k in range(8): add(dr,dayan('ti' if k%2 else 'na'),j(4+k*.5),(.22+.035*k)*v,.28)
-        for k in(4,5.5,7): add(dr,bayan(1.,.5),j(k),.4*v,-.22)
-for i in range(6,17): tabla(bar(i),1. if i<13 else .66,i in(9,12,16))
+        for k in np.arange(6,12,.5): add(dr,marwas(1.,int(k*2)%3==0),j(k),(.16+.03*(k-6))*v,.3)
+for i in range(6,17): joget(bar(i),1. if i<13 else .62,i in(9,12,16))
 for i in range(6,13): add(dr,ubi(.75 if i%2==0 else .5),bar(i),.8)
-for i in range(19,21): tabla(bar(i),.5)
-for k in range(20): add(dr,dayan('ti' if k%3 else 'na'),47.2+k*.205,(.10+.017*k),.3*(-1)**k) # tabla berlari semasa junaman
-for k in range(8): add(dr,bayan(1.,.5),47.2+k*.5,.18+.04*k,-.2)
+for i in range(19,21): joget(bar(i),.45)
+for k in range(24): add(dr,marwas(1.,k%3==0),47.2+k*.172,(.12+.016*k),.3*(-1)**k) # rebana berlari semasa junaman
+for k in range(8): add(dr,rebana(1.,80),47.2+k*.5,.18+.04*k,-.2)
 add(dr,boom(38,5,1.2),GEL,1);add(dr,boom(42,3,.6),PUN,1);add(dr,boom(36,6,1.25),LAMPU,1)
 for (at,d) in((GEL-3.2,3.2),(LAMPU-2.6,2.6),(PUN-1.6,1.6)):
     n=int(d*SR);u=np.linspace(0,1,n);x=rng.standard_normal((n,2));lo_=lp(x,900)*(1-u)[:,None]*2+bp(x,900,5000)*(u**1.5)[:,None]+hp(x,5000)*(u**3)[:,None]*.7;tone=np.sin(2*np.pi*np.cumsum(140*2**(u*3))/SR)*u**2*.16
     add(sfx,(lo_*(u**2.4)[:,None]*.34+tone[:,None])*np.minimum(1,(1-u)*60)[:,None],at,.9)
 # bunyi gelombang cahaya: kilauan
-for k in range(70): add(sfx,loceng(m2f(rng.choice([77,81,84,86,89,91,93,96])),1.8,.10),GEL+rng.exponential(.8),.8*np.exp(-k/60),rng.uniform(-1,1))
+for k in range(70): add(sfx,loceng(m2f(rng.choice([74,77,79,82,84,86,89,91,94])),1.8,.10),GEL+rng.exponential(.8),.8*np.exp(-k/60),rng.uniform(-1,1))
 # imbasan: denyut sonar + detik data
 for k in range(8):
     at=.10+k/.30
     if at<GEL: n=int(1.6*SR);tt=np.arange(n)/SR;add(sfx,np.sin(2*np.pi*(1180*tt-190*tt**2))*np.exp(-tt*3.4)*.12,at,.7,.0)
 for k in range(200):
     at=rng.uniform(.2,GEL);n=int(.018*SR);tt=np.arange(n)/SR;add(sfx,np.sin(2*np.pi*rng.choice([2400,3100,3900,5200])*tt)*np.exp(-tt*260)*.05,at,.5,rng.uniform(-1,1))
+# kesan kecil mengikut kata sebenar: roket berlepas jauh, titisan air dari bumbung bocor, runtuhan rendah
+KATA={re.sub(r'\W','',w['t'].lower()):w for o in reversed(json.load(open('data/masa.json'))['kapsyen']) for l in o['t'] for w in l}
+at=KATA['menaranya']['f'];n=int(2.6*SR);u=np.linspace(0,1,n);add(sfx,(lp(rng.standard_normal((n,2)),260)*3.0+bp(rng.standard_normal((n,2)),260,1400)*.5*u[:,None])*(np.sin(np.pi*u**.6)**2)[:,None],at,.20)
+for k,(dt,f) in enumerate(((.12,1250),(.47,980),(.95,1430),(1.25,1120))): # titisan: nada naik pendek dalam ruang
+    n=int(.16*SR);tt=np.arange(n)/SR;add(sfx,np.sin(2*np.pi*np.cumsum(f*(1+1.1*np.clip(tt/.05,0,1)))/SR)*np.exp(-tt*38)*np.minimum(1,tt/.002),KATA['bocor']['f']+dt,.26-.03*k,(-1)**k*.5)
+add(sfx,boom(40,3.2,.8),KATA['dirobohkan']['f']-.25,.45)
 # suis lampu menyala bertingkat
 for k,at in enumerate((51.4,51.66,51.92,52.18,52.45,52.75)):
     n=int(.35*SR);tt=np.arange(n)/SR;add(sfx,(bp(rng.standard_normal(n),700,3800)*np.exp(-tt*70)*1.1+np.sin(2*np.pi*88*tt)*np.exp(-tt*18)*.7),at,.34+.03*k,(-1)**k*.45)
-# jam mekanikal: tetap pada rentak semasa imbasan dan ayat "menara jam Inggeris", kemudian berdetik laju semasa hari berlalu
-k=0
-for b in range(2,24): add(sfx,detik(b%2==0),bar(0)+b*beat,.20,.25)
-for b in range(38,48): add(sfx,detik(b%2==0),bar(0)+b*beat,.42,.25)
-at=37.7
-while at<46.1: add(sfx,detik(k%2==0),at,.34,.25);k+=1;u=(at-37.7)/8.4;at+=.46-.33*np.sin(np.pi*u)
-music=padb*.155+hm*.085+gb*.20+pn*.15+bl*.14+bs*.21+dr*.27+bi*.095+kt*.075
-music=music+rev(padb*.05+hm*.05+gb*.085+pn*.10+bl*.13+dr*.07+bi*.095+kt*.04,HALL)*1.2
+music=padb*.155+cho*.10+th*.075+pn*.12+bl*.14+bs*.21+dr*.25+gs*.095+kt*.085
+music=music+rev(padb*.05+cho*.08+th*.085+pn*.09+bl*.13+dr*.07+gs*.095+kt*.05,HALL)*1.2
 # ===== DRONE ===== daripada laluan sebenar
 P=np.array(json.load(open('data/laluan.json')));ft=np.arange(len(P))/30;pos=P[:,:3];sp=gf(P[:,3],3)
 vel=np.gradient(pos,1/30,axis=0);acc=gf(np.gradient(gf(vel,4,axis=0),1/30,axis=0),4,axis=0);thr=np.linalg.norm(acc+np.array([0,9.81,0]),axis=1)
@@ -200,19 +170,17 @@ wind=(lp(nz,520)*2.4+bp(nz,520,1700)*.7)*np.clip((S/48)**1.7,0,1.8)[:,None]
 g_dr=np.interp(t,[0,1.2,16.5,17.6,18.6,21,35,37.5,46.3,47.4,49.6,51.2,53,58.5,60],[0,.62,.70,.45,.7,.85,.62,.16,.16,1.25,1.3,.65,.17,.13,0])
 flight=drone*g_dr[:,None]*.20+wind*np.minimum(g_dr*1.2,1.4)[:,None]*.115
 # ===== AMBIEN =====
-# jarak drone ke Selat Johor daripada topeng air sebenar (data/air.png): selat terlindung, jadi ombaknya kecil
+# jarak drone ke Sungai Kuantan daripada topeng air sebenar (data/air.png): sungai lebar yang tenang, arus dan kocak kecil sahaja
 from PIL import Image
 from scipy.ndimage import distance_transform_edt
 MT=json.load(open('data/meta.json'));I=np.array(Image.open('data/air.png'));Hh,Ww=I.shape[:2];tasik=I[...,0]<126;yy=((MT['y1']+pos[:,2])/(MT['y1']-MT['y0'])*(Hh-1)).astype(int).clip(0,Hh-1);xx=((pos[:,0]-MT['x0'])/(MT['x1']-MT['x0'])*(Ww-1)).astype(int).clip(0,Ww-1)
-sel=(MT['x1']-MT['x0'])/Ww;jd=gf((distance_transform_edt(~tasik)*sel)[yy,xx],6);py=up(pos[:,1]);print('air selat di bawah drone %.0f%% masa'%(100*(jd<4).mean()))
+sel=(MT['x1']-MT['x0'])/Ww;jd=gf((distance_transform_edt(~tasik)*sel)[yy,xx],6);py=up(pos[:,1]);print('air sungai di bawah drone %.0f%% masa'%(100*(jd<4).mean()))
 def goyang(per,a): return 1+a*np.interp(t,np.arange(0,62,per),rng.standard_normal(len(np.arange(0,62,per))))
 arus=(lp(rng.standard_normal((N,2)),260)*1.2+bp(rng.standard_normal((N,2)),260,900)*.4)*np.clip(goyang(1.7,.25),.3,2)[:,None]
 kocak=bp(rng.standard_normal((N,2)),320,2400)*np.clip(goyang(.23,.55),.1,3)[:,None]
 dekat=np.exp(-np.maximum(py-4,0)/22)*np.exp(-up(jd)/30);amb=arus*(np.exp(-np.maximum(py-6,0)/45)*np.exp(-up(jd)/60)*.12+.012)[:,None]+kocak*(dekat*.10)[:,None]
-# ombak kecil memukul tembok pantai: kembang kempis perlahan, ikut jarak drone ke air
-omb=bp(rng.standard_normal((N,2)),260,3200)*np.stack([np.clip(np.sin(2*np.pi*(t/per+ph))+.25*np.sin(2*np.pi*(t/(per*.43)+ph*2)),0,2)**1.6 for per,ph in((4.3,.1),(5.1,.55))],1);amb+=omb*(np.exp(-np.maximum(py-5,0)/38)*np.exp(-up(jd)/55)*.075+.003)[:,None]
-# kereta di Jalan Abu Bakar: kedudukan sebenar daripada src/kawasan.js (data/kereta.json, 10 Hz); bunyi tayar dan enjin ikut jarak ke drone
-KR=np.array(json.load(open('data/kereta.json')));tk=np.arange(len(KR))/10;pk=np.stack([np.interp(tk,ft,pos[:,j]) for j in range(3)],1);jr=np.sqrt((KR[:,:,0]-pk[:,None,0])**2+(KR[:,:,1]+pk[:,None,2])**2+(pk[:,None,1]-7.)**2)
+# kereta di Jalan Mahkota, Jalan Besar dan Jalan Masjid: kedudukan sebenar daripada src/kawasan.js (data/kereta.json, 10 Hz); bunyi tayar dan enjin ikut jarak ke drone
+KR=np.array(json.load(open('data/kereta.json')));tk=np.arange(len(KR))/10;pk=np.stack([np.interp(tk,ft,pos[:,j]) for j in range(3)],1);jr=np.sqrt((KR[:,:,0]-pk[:,None,0])**2+(KR[:,:,1]+pk[:,None,2])**2+(pk[:,None,1]-5.)**2)
 kuat=np.interp(t,tk,(1/(1+(jr/16)**2)).sum(1));kn=np.interp(t,tk,((KR[:,:,0]-pk[:,None,0])/(1+(jr/16)**2)/jr).sum(1).clip(-.7,.7));tyr=bp(rng.standard_normal(N),160,1500)*.6+lp(rng.standard_normal(N),180)*1.6
 amb+=np.stack([tyr*(1-kn*.5),tyr*(1+kn*.5)],1)*(kuat*.075*np.interp(t,[0,17.2,18.8,37,39,46,47.5,60],[0,0,1,1,.3,.3,1,.7]))[:,None]
 day=np.interp(t,[0,17.6,19.5,37,41,45,47,60],[.0,.0,1,1,.45,.22,0,0]);nite=np.interp(t,[0,44,47.5,60],[0,0,1,1])
